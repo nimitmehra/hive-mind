@@ -31,64 +31,49 @@
    "trigger": "US cold-weather forecasts (0% crisis); TTF −5.3% the same day on US LNG supply"
   }
  ],
- "active_triggers": [
-  {
-   "condition": "European TTF reaches 2022 crisis levels (EUR100+/MWh)",
-   "status": "fired",
-   "cascade": [
-    "india",
-    "fertilizer-urea"
-   ],
-   "added": "2026-03-23",
-   "note_2026-06-10": "STAYS watching. TTF ~EUR51/MWh (Jun 9), still ~EUR49 below the EUR100 2022-crisis level. The +~11% 1M TTF move is the Qatar/Hormuz crisis premium (~70% crisis); the parallel Henry Hub +10.7% 1M is domestic weather (~0% crisis) and is irrelevant to this trigger. Not crossed.",
-   "notes": "REVIEWED 2026-10-13 — STAYS WATCHING — TTF €86.65.\n[prior] REVIEWED 2026-09-22 — STAYS WATCHING — €73.",
-   "note_2026-10-26": "[reviewed, stays watching] NOT FIRED — €97.19 intraday.",
-   "status_changed": "2026-10-31",
-   "note_2026-10-31": "[watching → fired] FIRED with european-ttf-gas: €100+ touched 28 Oct; Dec settled ~€103.6 on 30 Oct (CONFIRMED). (intel ISR-A7, MAC-A13)"
-  }
- ],
+ "active_triggers": [],
  "top_edges": [
   {
    "to": "qatar",
-   "type": "production_dependency_ttf_crisis_premium_~70pct_distinct_from_henry_hub_weather",
-   "weight": 10.0,
+   "type": "production_dependency",
+   "weight": 5.4,
    "directness": 1,
-   "last_activated": "2026-06-10",
-   "activation_count": 16,
+   "last_activated": "2026-07-17",
+   "activation_count": 0,
    "context": "2026-06-10: re-activated on the driver-split clarification. The TTF leg (~EUR51, +~11% 1M) carries the Qatar ~17%-liquefaction (Ras Laffan) crisis premium (~70% crisis); the parallel Henry Hub +10.7% 1M is domestic US weather (~0% crisis) and does NOT run through this Qatar edge. Weight held at cap 10.0."
-  },
-  {
-   "to": "strait-of-hormuz",
-   "type": "transit_dependency_3_lng_vessels_crossed_hormuz_first_thin_trickle_deal_relief",
-   "weight": 10,
-   "directness": 1,
-   "last_activated": "2026-05-25",
-   "activation_count": 11
   },
   {
    "to": "fertilizer-urea",
    "type": "feedstock_deal_relief_comove_ttf_minus42_urea_minus74",
-   "weight": 10,
+   "weight": 3.3,
    "directness": 1,
    "last_activated": "2026-05-25",
-   "activation_count": 9
+   "activation_count": 0
+  },
+  {
+   "to": "strait-of-hormuz",
+   "type": "transit_dependency_3_lng_vessels_crossed_hormuz_first_thin_trickle_deal_relief",
+   "weight": 3.3,
+   "directness": 1,
+   "last_activated": "2026-05-25",
+   "activation_count": 0
   },
   {
    "to": "india",
-   "type": "supply_to_importer",
-   "weight": 4.5,
+   "type": "related",
+   "weight": 1.5,
    "directness": 1,
    "last_activated": "2026-03-23",
-   "activation_count": 5
+   "activation_count": 0
   },
   {
    "to": "brent-crude",
-   "type": "correlation_DECOUPLED_henry_hub_rises_on_domestic_fundamentals_storage_production_lng_maintenance_not_brent_comove",
-   "weight": 3.5,
+   "type": "linked_pricing_deal_relief_both_fell_ttf_minus42_brent_sub100",
+   "weight": 1.2,
    "directness": 2,
    "last_activated": "2026-05-28",
-   "activation_count": 7,
-   "context": "2026-05-28 RE-CONFIRMED DOWN-WEIGHT (markets E2, NOT a formula output): the decoupling held for a second consecutive session. Henry Hub +5.8% on DOMESTIC US fundamentals (EIA storage build 92 bcf below the 95-96 bcf forecast + production easing to 109.4 bcfd + LNG-export flows down on seasonal maintenance) — NOT a Brent co-move. Weight held at 3.5 (thin residual link only). The crisis transmission runs ONLY through the structural LNG-export-utilization channel (US terminals near-max because Hormuz/Ras Laffan took ~1/5 of global LNG offline) → strait-of-hormuz, NOT a direct flat-price correlation. activation_count bumped to 7 to log the 2026-05-28 re-confirmation; the domestic Henry Hub leg does NOT reverse on an Iran deal."
+   "activation_count": 0,
+   "context": "2026-05-28 RE-CONFIRMED DOWN-WEIGHT (markets E2, NOT a formula output): the decoupling held for a second consecutive session. Henry Hub +5.8% on DOMESTIC US fundamentals (EIA storage build 92 bcf below the 95-96 bcf forecast + production easing to 109.4 bcfd + LNG-export flows down on seasonal maintenance) — NOT a Bren"
   }
  ],
  "recent_signals": [
@@ -116,214 +101,43 @@
    "date": "2026-11-11",
    "headline": "Henry Hub Dec $3.296 (+2.4%; +10% since Fri; no driver found); JKM ~$31.4 (week to 6 Nov); QatarEnergy force majeure unchanged (to end-December).",
    "verification": "REPORTED"
-  },
-  {
-   "date": "2026-11-10",
-   "headline": "JKM $31.40/MMBtu (Reuters weekly to 6 Nov; 'near a four-year high'); Henry Hub Dec +8% since Friday ($3.24; no attribution found); QatarEnergy force majeure unchanged (to end-December).",
-   "verification": "REPORTED"
-  },
-  {
-   "date": "2026-11-09",
-   "headline": "JKM $31.49/MMBtu (6 Nov); QatarEnergy force majeure unchanged (to end-December); Cheniere +0.4% Mon.",
-   "verification": "REPORTED"
-  },
-  {
-   "date": "2026-11-06",
-   "headline": "**QATAR SHOPS FOR US LNG; FORCE MAJEURE RUNS TO YEAR-END (5–6 Nov):** QatarEnergy seeking 3–6 mtpa more US LNG (Bloomberg); force majeure 'at least until the end of December 2026'. Henry Hub ~$2.95–3.00. JKM: no Platts print. (REPORTED; intel MAC-A8, SAU)",
-   "verification": "REPORTED"
-  },
-  {
-   "date": "2026-11-05",
-   "headline": "Cheniere −6.2%, Woodside −3.8% on Qatari-LNG-return expectations (4 Nov); Henry Hub Dec +2.2% ($2.959) on domestic factors. (CONFIRMED; intel MAC-A8)",
-   "verification": "CONFIRMED"
-  },
-  {
-   "date": "2026-11-04",
-   "headline": "JKM NYMEX $31.76 (3 Nov); Henry Hub Dec $2.895 (+1.4%), Freeport LNG shut. Qatar force majeure to end-December. Egypt cut gas to fertiliser plants 20% from 1 Nov (EGX filings). Petronet: 75–80 Qatar cargoes delayed. (CONFIRMED/REPORTED; intel MAC-A9/A10, IND-A6)",
-   "verification": "CONFIRMED/REPORTED"
-  },
-  {
-   "date": "2026-11-03",
-   "headline": "TTF −8.7% and Cheniere −5.6% on 2 Nov on deal headlines; Henry Hub Dec $2.856 (−1.4%). Qatar's Al Mayeda (Pakistan-bound LNG) hit 30 Oct after Iranian clearance (Bloomberg, REPORTED). LNG has no shuttle equivalent to crude's STS system (ING). (CONFIRMED prices; intel MAC-A10, KIN-B3)",
-   "verification": "CONFIRMED/REPORTED"
-  },
-  {
-   "date": "2026-10-31",
-   "headline": "TTF crossed €100 (28 Oct) and December settled ~€103.6 (30 Oct). Qatar extended LNG force majeure to end-December (was 'through November'); Ras Laffan berthed 30 carriers 1–26 Oct vs 21 in September but volumes ~one-fifth of pre-war (Energy Intelligence) — October 0.6–1.3 Mt, unresolved. QatarEnergy signed a second US offtake (Woodside, 3 Mtpa, 20 years, 29 Oct) after Cheniere (22 Oct). Henry Hub: November expired 28 Oct; December $2.90 (−4.1% since 26 Oct like-for-like; the script's '+11.4%' is a roll artefact) — the US–Europe gas spread is the widest of the war. A vessel possibly the LNG carrier Al Mayeda hit 40 nm south of Lavan (30 Oct; identity inferred). (CONFIRMED prices/notices; REPORTED volumes; markets C5, intel SAU-A12, KIN-B3)",
-   "verification": "CONFIRMED/REPORTED"
-  },
-  {
-   "date": "2026-10-26",
-   "headline": "Asian LNG (JKM December) hit $30.76/MMBtu on 22 Oct, highest since Dec 2022 (Platts via Forbes); Henry Hub November fell ~23% since 13 Oct to $2.53 on mild weather and storage — US supply is not the constraint, liquefaction and shipping are. QatarEnergy signed to buy up to 4 Mtpa of US LNG from Cheniere (2031–2054, 22 Oct). NG=F rolled to December on 26 Oct (its '+13.8%' is an artefact). (CONFIRMED; markets C6, A)",
-   "verification": "CONFIRMED"
-  },
-  {
-   "date": "2026-10-13",
-   "headline": "**Qatar LNG October tracking 0.6 Mt (Kpler) after September's war-high 1.6 Mt; LNG carriers now in the strike set (Maran Gas Mystras, 4–5 Oct).** Henry Hub $3.13 (+10% since 22 Sep; Isaias shut 59% of GoM gas 9 Oct). Cheniere $282.49 (+2.7%). TTF €86.65. — CONFIRMED."
-  },
-  {
-   "date": "2026-09-22",
-   "headline": "**Cooper (19 Sep): Hormuz oil AND LNG flows a six-month high; TTF −7.9% Mon on the de-escalation read; Cheniere +2.5% to $274.98 as US LNG is the marginal winner of Europe losing October Saudi barrels and Qatar LNG still constrained; Henry Hub $2.84 (decoupled).** EU storage 68%. (Bloomberg/BS for Cooper; yfinance) — CONFIRMED."
-  },
-  {
-   "date": "2026-09-14",
-   "headline": "Qatari LNG exits via Hormuz near zero (11 Sep); TTF >€80 (highest since Dec 2022); Henry Hub $2.88 (+5.7% 1M) — US gas barely moves (export capacity is the limiter; Cheniere +3.8% 1M). The Bab el-Mandeb (8% of global LNG) is now Houthi-held — the second LNG route at risk, though non-Saudi cargoes are declared safe. (LNGGlobal; markets.md — CONFIRMED)"
-  },
-  {
-   "date": "2026-06-17",
-   "headline": "LNG scarcity premium deflating as the blockade lifts and Hormuz reopens (Cheniere -1.9%, TTF easing). Physical LNG normalization still lags (shipments had been cut ~99%). REPORTED/CONFIRMED."
-  },
-  {
-   "date": "2026-06-16",
-   "headline": "LNG complex easing on the framework — TTF -5% to EUR44, Cheniere -2.5%; the prospective Hormuz reopening (~1/5 of global LNG transit) deflates the scarcity premium. Physical normalization still lags (strait closed Day 107; LNG shipments had been cut ~99%). REPORTED/CONFIRMED."
-  },
-  {
-   "date": "2026-06-12",
-   "headline": "Henry Hub +1.7% on US weather/storage (~zero crisis). The crisis-linked gauge is European TTF (~EUR48-49, easing on the deal), not Henry Hub. A signed deal reopening Hormuz would relieve the ~19%-of-global-LNG transit risk the strait carries.",
-   "sources": [
-    "market-data.py",
-    "markets.md F"
-   ],
-   "verification": "CONFIRMED (price)"
-  },
-  {
-   "date": "2026-06-11",
-   "headline": "Henry Hub -3.0% on US weather/storage -- ~zero crisis content (do NOT encode as crisis). The crisis-linked gas gauge is European TTF (EUR50.26, +0.5%, +7.65% 1M), NOT Henry Hub. Iran's formal Hormuz closure (the strait carries ~a fifth of global LNG) drew only a half-percent TTF move -- storage-refill framing, not panic.",
-   "sources": [
-    "markets.md C8/F",
-    "TradingEconomics"
-   ],
-   "verification": "CONFIRMED (price)"
-  },
-  {
-   "date": "2026-06-10",
-   "headline": "**THE HH-vs-TTF DRIVER SPLIT — SAME NUMBER, DIFFERENT CAUSE; DO NOT ENCODE HENRY HUB STRENGTH AS CRISIS.** Henry Hub $3.22 (+2.6% 1D, +10.7% 1M) is US SUMMER-HEAT DEMAND (above-normal temps through June 24) DESPITE ample storage (~5% above 5-yr avg) + softer LNG-export flows (seasonal maintenance Golden Pass/Freeport) — ~0% crisis, DOMESTIC WEATHER, does NOT reverse on a Hormuz deal. European TTF ~EUR51/MWh (+~5% 1D Jun 9, +~11% 1M) is the CRISIS gauge — ~70% crisis on Qatar's ~17% liquefaction (Ras Laffan) offline + Iran-Israel escalation, still sub-EUR70. The two legs share elevated 1M prints but are causally orthogonal; bundling Henry Hub's +10.7% MoM into the energy-crisis read is a textbook attribution error. Cheniere (LNG) $239.40 (+1.2%) is the US-LNG bid ON the TTF strength, not on Henry Hub weather. FIELD CLARIFICATION (not a new node): `current` now distinguishes HH (domestic/weather) from TTF (Qatar/Hormuz). Triggers stay watching.",
-   "sources": [
-    "Markets dossier 2026-06-10 C4/C6/Section E (Henry Hub $3.22 +2.6% 1D / +10.7% 1M = summer heat, ample storage ~5% above 5-yr avg, softer LNG feedgas; TTF ~EUR51 +~5% 1D / +~11% 1M = Qatar/Hormuz ~70% crisis; do NOT encode HH strength as crisis)",
-    "EIA / NGI (US storage, production, LNG feedgas); Trading Economics / ICE Endex (TTF); yfinance (Cheniere $239.40 +1.2%)"
-   ],
-   "verification": "Henry Hub $3.22 / +2.6% 1D / +10.7% 1M = CONFIRMED (market data); WEATHER attribution (above-normal temps through June 24, ample storage, softer LNG flows) = CONFIRMED (markets C6/EIA), ~0% crisis; TTF ~EUR51 / +~5% 1D / +~11% 1M / ~70% crisis Qatar-Hormuz = CONFIRMED (Trading Economics); Cheniere $239.40 +1.2% = CONFIRMED. The HH-vs-TTF split is the attribution-hygiene point: same number, different cause. No trigger to active."
-  },
-  {
-   "date": "2026-06-04",
-   "headline": "**HENRY HUB +22.7% MoM IS WEATHER, NOT WAR — KEEP IT SEPARATE; CHENIERE +2.4% ON THE HEAT-SURGE LNG BID; TTF FLAT.** US Henry Hub $3.35 (+22.7% MoM) on an unprecedented East-Coast heatwave (through 18 Jun) + a sub-avg 95 Bcf storage build + a Lower-48 production dip to 109.0 bcfd — a DOMESTIC weather/supply story with ZERO crisis content (markets C7); does NOT reverse on a Hormuz deal. Partial offset: LNG feedgas fell to 16.3 bcfd on seasonal maintenance. It partly explains Cheniere +2.4% ($241.07) — a US gas/LNG bid on the heat-surge + structural LNG-substitution premium (~25% crisis). The crisis-linked gauge is European TTF (EUR48.76, flat, +33% YoY, storage only 38% full) — structural premium intact (Ras Laffan ~17% force majeure, 3-5yr recovery). Do NOT let +22.7% MoM contaminate the energy-crisis read.",
-   "sources": [
-    "Markets dossier 2026-06-04 C7 (Henry Hub +22.7% MoM = WEATHER, zero crisis; East-Coast heat + 95 Bcf build + production dip; partly explains Cheniere +2.4%); Section F (TTF EUR48.76, storage 38% full)",
-    "EIA / NGI (storage, production); Trading Economics (TTF)"
-   ],
-   "verification": "Henry Hub +22.7% MoM = CONFIRMED (EIA/market data); WEATHER attribution (heatwave + storage + production) = CONFIRMED (markets C7), zero crisis content. TTF flat / +33% YoY / 38% storage = CONFIRMED (Trading Economics). Cheniere +2.4% = CONFIRMED. The correlation edge to brent stays down-weighted (3.5). No trigger to active."
-  },
-  {
-   "date": "2026-05-30",
-   "headline": "**TWO DIVERGENT STORIES — QATAR-DISRUPTION LNG PREMIUM CRACKS (CHENIERE -17% MoM) WHILE US HENRY HUB RIPS +24% MoM ON NON-CRISIS SUPPLY/DEMAND.** Cheniere -17.2% MoM de-prices the Hormuz/LNG tail; European TTF eased to EUR45.96/MWh (-2.2% 1D) but holds a ~+30% YoY floor (Ras Laffan ~17% force majeure persists). Separately, Henry Hub +24.3% MoM to $3.29 is NON-crisis: storage injections below forecast + an LNG-export ramp (Golden Pass Train 1, Corpus Christi Stage 3 Train 5) + easing production.",
-   "sources": [
-    "TradingEconomics TTF/US natgas; Cheniere yfinance",
-    "Market C6, D4, Section F"
-   ],
-   "verification": "Cheniere -17% MoM / Henry Hub +24% MoM / TTF EUR45.96 = CONFIRMED (data); Henry Hub driver NON-crisis = analyst; Ras Laffan FM persists = carried."
-  },
-  {
-   "date": "2026-05-28",
-   "headline": "**HENRY HUB $3.27 (+5.8% 1D, +27.8% MoM, +10.5% 3M) — A FUNDAMENTAL, DOMESTIC-US MOVE (~90% NON-CRISIS), DISTINCT FROM THE TTF / QATAR-LNG CRISIS CHANNEL. DOES NOT REVERSE ON AN IRAN DEAL.** (1) **The driver is all domestic US fundamentals tightening the near-term balance**: EIA weekly storage build of 92 bcf (week ended May 22) came in BELOW the 95-96 bcf forecast (a bullish surprise); US Lower-48 production eased to 109.4 bcfd (from 109.8 in April); flows to LNG export plants declined on seasonal maintenance. (2) **Range move, not a historic extreme**: Henry Hub is still -7% YoY. (3) **DO NOT bundle this into the 'war drives energy' narrative**: this is a separate, DOMESTIC US story, distinct from the European TTF / Qatar-LNG crisis channel — and it does NOT reverse on an Iran deal. (4) **Two channels kept separate**: (A) the domestic Henry Hub story above; (B) the CRISIS channel via European TTF + Qatar Ras Laffan, where TTF holds its ~+30% YoY structural premium because Qatar Ras Laffan Trains 4/6 (12.8 mtpa, ~17% Qatar LNG) force majeure is a 3-5yr recovery, NOT deal-contingent, and US LNG terminals run near-max because Hormuz/Ras Laffan took ~1/5 of global LNG offline. (5) **Edge**: the natural-gas-lng→brent-crude correlation edge stays DOWN-WEIGHTED (3.5) — the live Henry Hub driver is domestic fundamentals, not a Brent co-move.",
-   "sources": [
-    "Markets dossier 2026-05-28 C6 (Henry Hub $3.27 +5.8% 1D / +27.8% MoM / +10.5% 3M; EIA storage build 92 bcf BELOW 95-96 bcf forecast; production eased to 109.4 bcfd; LNG-export flows down on seasonal maintenance; ~90% NON-crisis domestic; does NOT reverse on a deal; still -7% YoY)",
-    "Markets dossier 2026-05-28 E2 (natural-gas→brent edge held DOWN-weighted — domestic-fundamental driver, not a Brent co-move)",
-    "EIA weekly natural gas storage report (week ended May 22 — 92 bcf build)"
-   ],
-   "verification": "Henry Hub $3.27 / +5.8% 1D (yfinance +7.6%) / +27.8% MoM / +10.5% 3M = CONFIRMED operational tape; EIA 92 bcf build below 95-96 bcf forecast = CONFIRMED (EIA); production 109.4 bcfd (from 109.8) + LNG-export flows down on maintenance = REPORTED; ~90% NON-crisis DOMESTIC attribution + 'does not reverse on a deal' + distinct-from-TTF/Qatar-channel = STRUCTURAL ANALYSIS (markets dossier C6); -7% YoY = CONFIRMED."
-  },
-  {
-   "date": "2026-05-27",
-   "headline": "**HENRY HUB DECOUPLED FROM THE CRISIS-OIL COMPLEX — $3.15, +8.8% 1D / +23.5% MoM TO ITS HIGHEST SINCE MARCH ON A US EAST COAST HEAT WAVE + A DROP IN US PRODUCTION. THIS IS WEATHER (~85% NON-CRISIS), NOT A CRISIS SIGNAL (C4).** (1) **The driver (~85% NON-crisis)**: an unprecedented US East Coast / Lower-48 heat wave drove early-summer cooling demand + a drop in US production pushed prompt-month Henry Hub to its highest since March (Natural Gas Intelligence). (2) **The decoupling is the intelligence**: Henry Hub FELL when oil fell earlier in the cycle; now it RISES on US weather while Brent DE-prices ~-14% MoM on the deal. The Henry-Hub↔Brent correlation BROKE this cycle. Do NOT read the +8.8% spike as a crisis signal. (3) **The crisis-relevant gas benchmark is European TTF (€46.22/MWh, -3.0% 1D, +30% YoY)**, which eased on deal hopes but holds its structural premium above the ~€31 pre-war baseline. (4) **Structural LNG underlay (~15%)**: US LNG export terminals at near-maximum utilization because the Hormuz/Ras Laffan disruption took ~1/5 of global LNG flows offline — the LEVEL of US-international spreads carries a crisis premium, but the +8.8% 1D spike is domestic weather/production. Qatar Ras Laffan Trains 4/6 (12.8 mtpa, ~17% Qatar LNG) force majeure is a 3-5yr recovery, NOT deal-contingent. (5) **EDGE ACTION (markets E2)**: the natural-gas-lng→brent-crude correlation edge is DELIBERATELY DOWN-WEIGHTED 9.0 → 3.5 — the live Henry Hub driver is weather/production, not a Brent co-move; the only crisis transmission runs through the structural LNG-export-utilization channel to strait-of-hormuz. (6) **Cheniere -10.3% MoM** (LNG-equity crisis trade unwinding despite tight physical; tracked on the cheniere-energy node).",
-   "sources": [
-    "Markets dossier 2026-05-27 C4 (Henry Hub +8.8% 1D / +23.5% MoM on US East Coast heat wave + production drop — Natural Gas Intelligence; ~85% NON-crisis; decoupled from oil)",
-    "Markets dossier 2026-05-27 A/F (European TTF €46.22/MWh -3.0% 1D, +30% YoY — TradingEconomics / ICE)",
-    "Markets dossier 2026-05-27 E2 (natural-gas→brent edge DOWN-weight — correlation broke; thin structural LNG-export channel only)",
-    "Markets dossier 2026-05-27 C6 (Cheniere -10.3% MoM — LNG-equity crisis trade unwinding)"
-   ],
-   "verification": "Henry Hub $3.15 / +8.8% 1D / +23.5% MoM = CONFIRMED operational tape; weather/production driver = CONFIRMED (Natural Gas Intelligence); decoupling from Brent = CONFIRMED divergence (HH up on weather while Brent de-prices); TTF €46.22 / -3.0% / +30% YoY = CONFIRMED (TradingEconomics / ICE); structural LNG-export underlay = CONFIRMED (US terminals near-max, ~1/5 global LNG offline); ~85% NON-crisis attribution = STRUCTURAL ANALYSIS (markets dossier C4)."
-  },
-  {
-   "date": "2026-05-25",
-   "headline": "**HENRY HUB $3.02 FROZEN (US MEMORIAL DAY — NYMEX DID NOT SETTLE); EUROPEAN TTF €46.63/MWh -4.2% LIVE ON DEAL-RELIEF + 3 LNG VESSELS CROSSED HORMUZ. STRUCTURAL LNG FLOOR HOLDS (TTF +25% YoY).** (1) **Data status**: Monday May 25 is US Memorial Day + UK Spring Bank Holiday — Henry Hub ($3.02) and Cheniere ($240.85) carry FROZEN Friday closes; do NOT read them as Monday moves. European TTF traded LIVE at €46.63, -4.2%. (2) **The LIVE move is the deal-relief leg**: US-Iran deal progress + 3 LNG vessels crossed Hormuz (a thin first trickle) re-priced the European gas tail premium DOWN, co-moving with Brent (sub-$100), urea (-7.4%), India equities (+1.3%). (3) **But the structural floor holds**: TTF +4.4% MoM, +25% YoY vs ~€31 pre-war. Qatar Ras Laffan Trains 4/6 (12.8 mtpa, ~17% Qatar LNG) force majeure is a 3-5yr recovery, NOT contingent on Iran deal architecture. (4) **C4 paper-physical non-confirmation**: paper prices the deal as near-done; physical (gas/LNG, insurance, shipping) prices ZERO operational change. Even on a clean signed deal the physical gas/LNG cost stack bleeds out over 6-12 weeks — 3 LNG vessels crossing Hormuz is not a reopening. (5) **Cheniere structural bid intact** (FROZEN $240.85) — US LNG fungibility into European-emergency supply remains structurally bid; Hormuz reopening is the bearish reversal but reopen-timeline is 2H26 (Baker Hughes). **Reversibility**: paper component reverses on Pakistan-track failure or Israeli kinetic action; physical Qatar recovery is years out regardless of diplomatic resolution.",
-   "sources": [
-    "Markets dossier 2026-05-25 STRUCTURAL NOTE (Henry Hub $3.02 + Cheniere FROZEN; US Memorial Day, NYMEX did not settle)",
-    "TradingEconomics / ICE (TTF €46.63 -4.2% 1D LIVE; +4.4% MoM, +25% YoY; 3 LNG vessels crossed Hormuz — markets dossier A/F)",
-    "Markets dossier 2026-05-25 C4 (paper-physical non-confirmation — physical bleeds out over 6-12 weeks)",
-    "Intel dossier 2026-05-25 A3, B1"
-   ],
-   "verification": "Henry Hub $3.02 / Cheniere $240.85 = FROZEN Friday May 22 closes, CONFIRMED data-status caveat (US Memorial Day); TTF €46.63 / -4.2% = CONFIRMED LIVE MARKET DATA (Europe-ex-UK traded); 3 LNG vessels crossed Hormuz = REPORTED; TTF +25% YoY structural floor = CONFIRMED (Qatar Ras Laffan FM ongoing); paper-physical non-confirmation = STRUCTURAL ANALYSIS (markets dossier C4)."
-  },
-  {
-   "date": "2026-05-19",
-   "headline": "**CHENIERE +2.4% — EU STORAGE 141 CARGOES BELOW 5-YEAR LOW + RAISED 2026 EBITDA GUIDE TO $7.25-7.75B; HORMUZ LNG BASIS STRUCTURAL.** European TTF €50.17/MWh holds elevated; Hormuz-LNG-dislocation re-priced US LNG basis structurally. **US LNG fungibility into European-emergency-supply is structurally bid; Hormuz reopening is bearish for this trade, but reopen-timeline says 2H26.** Henry Hub $3.02 (-0.3% 1D); +12.1% 1M (LNG export pull + Cheniere demand; partially crisis-driven via European basis). **Cheniere Energy as potential new node**: appears in 4+ independent sources as transmission mechanism between European TTF ↔ Hormuz LNG dislocation ↔ US LNG export.",
-   "sources": [
-    "yfinance Cheniere / Henry Hub",
-    "Oilprice / 24/7 Wall St (Cheniere EBITDA guide)",
-    "Cheniere management commentary (storage)",
-    "Trading Economics (TTF)",
-    "Markets dossier C4c E1 F"
-   ],
-   "verification": "Cheniere +2.4% = CONFIRMED operational; $7.25-7.75B EBITDA guide = CONFIRMED; EU storage 141 cargoes below 5y low = REPORTED (Cheniere management); Henry Hub flat = CONFIRMED."
-  },
-  {
-   "date": "2026-05-10",
-   "headline": "SUNDAY HOLIDAY — TTF ~€44/MWh weekly (-25%+ from March €60+ peak, +40%+ vs Feb ~€31 baseline); Cheniere $240.11 May 8 close (-2.7% 1D, -9.7% 1M, +11.3% 3M); Q1 $3.5B GAAP loss on derivative MtM (long-term hedges struck pre-war at lower TTF/HH spread became deep underwater after Qatar force majeure spiked TTF €60+ in March). Cheniere CCO Anatol Feygin: 'astounded that global gas prices have not risen higher with the closure of the Strait of Hormuz disrupting 100 cargoes a month.' 2026 adjusted EBITDA guidance RAISED to $7.25-7.75B (from $6.75-7.25B). HEADLINE GAAP LOSS IS NON-CASH; CASH EARNINGS POWER INCREASED. **Sunday May 10 bulk-carrier-near-Doha strike is operationally adjacent to Ras Laffan — Qatar's main LNG/helium export complex.** If strike location was deliberate, signals graduated escalation against Qatari LNG export infrastructure rather than against US-blockade-facilitating shipping. Qatar Ras Laffan Trains 4/6 (12.8 mtpa, ~17% Qatar LNG) still 3-5yr recovery. Cheniere is cleanest US-LNG-exporter beneficiary of any extended Qatar disruption.",
-   "sources": [
-    "yfinance (May 8 close)",
-    "Bloomberg/EIA/Euronews (TTF)",
-    "Bloomberg (Cheniere CCO comment + Q1 derivative loss)",
-    "UKMTO Warning notice (bulk carrier near Doha)",
-    "Markets dossier May 10 C4"
-   ],
-   "verification": "CONFIRMED prices yfinance multi-source; Cheniere Q1 derivative loss = CONFIRMED Bloomberg primary; Cheniere CCO Hormuz comment = CONFIRMED public; bulk carrier strike near Ras Laffan = CONFIRMED ACTION (UKMTO primary); deliberate-vs-coincidental strike location = OPEN question"
-  },
-  {
-   "date": "2026-04-27",
-   "headline": "BRANCH 3 → CHENIERE EUROPEAN-ENERGY-EMERGENCY PREMIUM COMPRESSION; HH +6.8% NON-CRISIS",
-   "sources": [
-    "Senior Market dossier",
-    "yfinance"
-   ],
-   "verification": "CONFIRMED Branch 3 → diplomatic-breakdown thesis f"
-  },
-  {
-   "date": "2026-07-02",
-   "headline": "LNG MARKET SPLIT: ZERO AIS-VISIBLE LNG THROUGH HORMUZ SINCE THE MoU (trackers) — QATAR EXPORT HOLE PERSISTS (RAS LAFFAN 12.8 MTPA OFFLINE, RESTART EXPLOSION 21-22 JUN); TTF +7% W/W IS HEATWAVE NOT SUPPLY; CHENIERE +0.8% (US EXPORT BENEFICIARY POSITION INTACT)",
-   "sources": [
-    "UANI/Windward",
-    "gasworld",
-    "TradingEconomics",
-    "market-data.py"
-   ],
-   "verification": "REPORTED (flows); CONFIRMED (prices)"
-  },
-  {
-   "date": "2026-07-17",
-   "headline": "LNG MARKET SPLIT WIDENS: ZERO QATARI LNG VIA HORMUZ SINCE 7 JUL (Al Rekayyat laden/awaiting salvage; Ras Laffan partial restart killed); CHENIERE +13% 1M — THE US-LNG QATAR-SUBSTITUTION TRADE IS THE CLEAN WINNER; HENRY HUB -11% (feedstock cheap) = US EXPORT MARGIN WIDENING",
-   "sources": [
-    "gCaptain",
-    "Bloomberg 3 Jul (baseline)",
-    "market-data.py"
-   ],
-   "verification": "CONFIRMED (tape); REPORTED (flows)"
-  },
-  {
-   "date": "2026-07-19",
-   "headline": "**THE CLEANEST DECOUPLING ON THE BOARD: US Henry Hub -10.1% on the month while European TTF is +29-42%.** This is the best available illustration that the crisis is a TRANSPORT-AND-CHOKEPOINT shock, not a global energy shortage — the US is long gas and has zero Hormuz exposure. Cheniere is the pure substitution beneficiary: **+13.7% on the month**, raised 2026 guidance, record export volumes, capturing the arb on its 10-15% marketed volume. India's channel is the opposite side of the same trade and is now the country's real Hormuz exposure: **LPG and LNG imports running 50% BELOW pre-conflict volumes**, hitting subsidised cooking-gas (direct fiscal cost) and fertiliser feedstock. India's Petronet force majeure to GAIL and the zero allocation from 4 March is STALE — July status unknown and should be re-checked. No confirmed Qatari LNG loading data since the 14 Jul blockade. CONFIRMED."
   }
  ],
  "historical_summaries": [
   {
-   "period": "2026-03",
-   "summary": "4 signals. QatarEnergy halted LNG production at Ras Laffan (world's largest LNG facility, ~20% of global supply) after attacks | Iranian missiles damaged LNG Trains 4 & 6 at Ras Laffan | European TTF surged 70% in March to EUR54",
-   "signal_count": 4,
+   "period": "2026-05",
+   "summary": "6 signals archived. [2026-05-30] **TWO DIVERGENT STORIES — QATAR-DISRUPTION LNG PREMIUM CRACKS (CHENIERE -17% MoM) WHILE US HENRY HUB RIPS +24% MoM ON NON-CRISIS SUPPLY/DEMAND.** Cheniere -17.2% MoM de-prices... | [2026-05-28] **HENRY HUB $3.27 (+5.8% 1D, +27.8% MoM, +10.5% 3M) — A FUNDAMENTAL, DOMESTIC-US MOVE (~90% NON-CRISIS), DISTINCT FROM THE TTF / QATAR-LNG CRISIS CHANNEL. DOES NOT REVERSE ON... | [2026-05-27] **HENRY HUB DECOUPLED FROM THE CRISIS-OIL COMPLEX — $3.15, +8.8% 1D / +23.5% MoM TO ITS HIGHEST SINCE MARCH ON A US EAST COAST HEAT WAVE + A DROP IN US PRODUCTION. THIS IS...",
+   "signal_count": 6,
    "auto": true
   },
   {
-   "period": "2026-04",
-   "summary": "18 signals. Eurozone inflation surged to 2 | CONFIRMED: European TTF gas at EUR 47 | CONFIRMED: Heating oil +3",
-   "signal_count": 18,
+   "period": "2026-06",
+   "summary": "6 signals archived. [2026-06-12] Henry Hub +1.7% on US weather/storage (~zero crisis). The crisis-linked gauge is European TTF (~EUR48-49, easing on the deal), not Henry Hub. A signed deal reopening Hormuz... | [2026-06-11] Henry Hub -3.0% on US weather/storage -- ~zero crisis content (do NOT encode as crisis). The crisis-linked gas gauge is European TTF (EUR50.26, +0.5%, +7.65% 1M), NOT Henry... | [2026-06-10] **THE HH-vs-TTF DRIVER SPLIT — SAME NUMBER, DIFFERENT CAUSE; DO NOT ENCODE HENRY HUB STRENGTH AS CRISIS.** Henry Hub $3.22 (+2.6% 1D, +10.7% 1M) is US SUMMER-HEAT DEMAND...",
+   "signal_count": 6,
+   "auto": true
+  },
+  {
+   "period": "2026-07",
+   "summary": "3 signals archived. [2026-07-17] LNG MARKET SPLIT WIDENS: ZERO QATARI LNG VIA HORMUZ SINCE 7 JUL (Al Rekayyat laden/awaiting salvage; Ras Laffan partial restart killed); CHENIERE +13% 1M — THE US-LNG... | [2026-07-02] LNG MARKET SPLIT: ZERO AIS-VISIBLE LNG THROUGH HORMUZ SINCE THE MoU (trackers) — QATAR EXPORT HOLE PERSISTS (RAS LAFFAN 12.8 MTPA OFFLINE, RESTART EXPLOSION 21-22 JUN); TTF +7%... | [2026-07-19] **THE CLEANEST DECOUPLING ON THE BOARD: US Henry Hub -10.1% on the month while European TTF is +29-42%.** This is the best available illustration that the crisis is a...",
+   "signal_count": 3,
+   "auto": true
+  },
+  {
+   "period": "2026-09",
+   "summary": "2 signals archived. [2026-09-22] **Cooper (19 Sep): Hormuz oil AND LNG flows a six-month high; TTF −7.9% Mon on the de-escalation read; Cheniere +2.5% to $274.98 as US LNG is the marginal winner of Europe... | [2026-09-14] Qatari LNG exits via Hormuz near zero (11 Sep); TTF >€80 (highest since Dec 2022); Henry Hub $2.88 (+5.7% 1M) — US gas barely moves (export capacity is the limiter; Cheniere...",
+   "signal_count": 2,
+   "auto": true
+  },
+  {
+   "period": "2026-10",
+   "summary": "3 signals archived. [2026-10-31] TTF crossed €100 (28 Oct) and December settled ~€103.6 (30 Oct). Qatar extended LNG force majeure to end-December (was 'through November'); Ras Laffan berthed 30 carriers 1–26... | [2026-10-26] Asian LNG (JKM December) hit $30.76/MMBtu on 22 Oct, highest since Dec 2022 (Platts via Forbes); Henry Hub November fell ~23% since 13 Oct to $2.53 on mild weather and storage... | [2026-10-13] **Qatar LNG October tracking 0.6 Mt (Kpler) after September's war-high 1.6 Mt; LNG carriers now in the strike set (Maran Gas Mystras, 4–5 Oct).** Henry Hub $3.13 (+10% since 22...",
+   "signal_count": 3,
+   "auto": true
+  },
+  {
+   "period": "2026-11",
+   "summary": "2 signals archived. [2026-11-10] JKM $31.40/MMBtu (Reuters weekly to 6 Nov; 'near a four-year high'); Henry Hub Dec +8% since Friday ($3.24; no attribution found); QatarEnergy force majeure unchanged (to... | [2026-11-09] JKM $31.49/MMBtu (6 Nov); QatarEnergy force majeure unchanged (to end-December); Cheniere +0.4% Mon.",
+   "signal_count": 2,
    "auto": true
   }
  ]

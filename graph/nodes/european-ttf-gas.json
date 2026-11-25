@@ -3,22 +3,16 @@
  "name": "European TTF Natural Gas",
  "type": "commodity",
  "created": "2026-03-28",
- "last_updated": "2026-11-20",
+ "last_updated": "2026-11-25",
  "summary": "European gas (TTF), Day 266. TTF had given back most of its October war premium — from above €100 in late October to €80.85 on 18 Nov on mild weather and record US LNG — but rose 8% in two days to ~€87 on 20 Nov, and the reason is winter supply, not the war: Norwegian outages (Troll, Aasgard, and Visund out to 1 January), a cold snap and EU storage near 70%, the lowest for the date since at least 2011. Hormuz is background (~15–25% of the move by estimate). That leaves Europe exposed into January–February: Qatar's force majeure runs to at least end-December, market reporting says Europe receives no Qatari cargoes, and US cargoes are turning to Asia as JKM rises. The ECB is watching ('very significant pressures'; gas 'concerns us'). Watches: settle above €120 or below €80 by 31 Dec — not fired, below-€80 leg further; €70 sustained (active) — stays active.",
  "current": {
-  "price": "~€87.30 live (19:30 IST 20 Nov, thin); €84.46 (19 Nov); €80.85 (18 Nov) — yfinance front month",
-  "driver": "Norwegian outages (Troll, Aasgard, Visund to 1 Jan) + cold snap + storage ~69.8%; Hormuz background (~15–25%)",
+  "price": "€91.67/MWh (24 Nov settle, +2.15% 1d; +8.5% since 19 Nov)",
+  "driver": "Cold snap + Norway Troll/Visund outages on top of Qatari LNG absence.",
   "delta_1m": "+8.0% in two days (18→20 Nov); −4.0% w/w",
   "regime": "WINTER SUPPLY SQUEEZE (NON-WAR) REVERSES THE PREMIUM UNWIND: from €80.85 back to ~€87 on Norway and cold; storage lowest for the date since 2011",
-  "storage": "~69.8% (~18–19 Nov, relays); 71.24% (11 Nov, AGSI+ via oilpriceapi)"
+  "storage": "68.9% EU (GIE, ~20pp below 5-yr avg)"
  },
  "price_snapshots": [
-  {
-   "date": "2026-05-25",
-   "price": "€46.63/MWh",
-   "trigger": "Deal-relief: US-Iran deal progress + 3 LNG vessels crossed Hormuz (first thin trickle) re-priced the European gas tail premium DOWN — the European leg of the deal-anticipation tape (Brent sub-$100, urea -7.4%, India +1.3%).",
-   "delta_context": "-4.2% 1D LIVE. But +4.4% MoM / +25% YoY — the structural floor holds (Qatar Ras Laffan 17% FM, 3-5yr recovery, NOT deal-contingent). C4 non-confirmation: physical gas/LNG cost stack bleeds out over 6-12 weeks even on a clean deal, not in a session."
-  },
   {
    "date": "2026-09-14",
    "price": ">€80/MWh (11 Sep)",
@@ -62,21 +56,6 @@
  ],
  "active_triggers": [
   {
-   "condition": "TTF reaches 100 euros/MWh (2022 crisis levels)",
-   "status": "fired",
-   "cascade": [
-    "ecb",
-    "fertilizer-urea",
-    "india"
-   ],
-   "added": "2026-03-28",
-   "note_2026-06-10": "STAYS watching. ~€51/MWh (Jun 9), ~€49 below the €100 2022-crisis level. The +~11% 1M move is the Qatar/Hormuz crisis premium, not a 2022-scale shock. Not crossed.",
-   "notes": "REVIEWED 2026-10-13 — STAYS WATCHING — €86.65; ~€13 away.\n[prior] REVIEWED 2026-09-22 — STAYS WATCHING — peak €82.57 (14 Sep).",
-   "note_2026-10-26": "[reviewed, stays watching] NOT FIRED — €97.19 intraday 26 Oct, the closest yet.",
-   "status_changed": "2026-10-31",
-   "note_2026-10-31": "[watching → fired] FIRED: November TTF touched €100–100.9 intraday on 28 Oct (Reuters/RTÉ, Euronews, Il Sole — CONFIRMED), the first time since December 2022; December settled ~€103.6 on 30 Oct (first clean settle above €100). (intel ISR-A7, MAC-A13)"
-  },
-  {
    "condition": "TTF crosses €70/MWh sustained 5 sessions (cascade-intensity threshold)",
    "status": "active",
    "cascade": [
@@ -86,25 +65,10 @@
     "qatar"
    ],
    "added": "2026-04-27",
-   "note_2026-06-10": "STAYS watching (Day 0 of 5). ~€51/MWh (Jun 9) vs €70 threshold = ~€19 gap; the +~5% 1D / +~11% 1M Iran-Israel-escalation + Qatar-premium bid did NOT approach the threshold. Not crossed.",
    "notes": "RE-MET 2026-10-13: de-activated 29 Sep (one close €69.81) per its own rule; met again from 6 Oct (5th consecutive close >€70 since 30 Sep); 10 consecutive closes >€70 through 13 Oct (€86.65).\n[prior] REVIEWED 2026-09-22 — REMAINS MET/ACTIVE — every session since ~3 Sep >€70; €73.25 now. A close <€70 de-activates.",
    "status_changed": "2026-10-13",
-   "note_2026-10-26": "[reviewed, stays active] Remains active — every session since 6 Oct above €84.",
-   "note_2026-10-31": "[reviewed, stays active] STAYS ACTIVE — ~€97–104 all week.",
-   "note_2026-11-03": "[reviewed, stays active] Stays ACTIVE (~€95).",
-   "note_2026-11-04": "[reviewed, stays active] Stays ACTIVE — ~€88–93.",
-   "note_2026-11-05": "[reviewed, stays active] Stays ACTIVE — ~€85–88. (intel MAC-A8, ISR-A6)",
-   "note_2026-11-06": "[reviewed, stays active] Stays ACTIVE — ~€86–91. (intel MAC-A8)",
-   "note_2026-11-08": "[reviewed, stays active] Stays ACTIVE — ~€85.6 Friday close. (intel ISR, MAC-A6)",
-   "note_2026-11-09": "[reviewed, stays active] Stays ACTIVE — ~€82–83 intraday. (intel ISR-A6, MAC-A9)",
-   "note_2026-11-10": "[reviewed, stays active] [stays active] TTF ~€81.7–81.8 (Tue intraday). (intel MAC-A10)",
-   "note_2026-11-11": "[reviewed, stays active] STAYS ACTIVE (€84.73). (markets)",
-   "note_2026-11-12": "[reviewed, stays active] STAYS ACTIVE (€86.65). (markets)",
-   "note_2026-11-13": "[reviewed, stays active] STAYS ACTIVE — €92.26 (+6.5%, 12 Nov). (markets A)",
-   "note_2026-11-15": "[reviewed, stays active] STAYS ACTIVE — €90.95 (−1.4%, 13 Nov). (markets A)",
-   "note_2026-11-16": "[reviewed, stays active] STAYS ACTIVE — €90.95 (Fri); Monday not open at pull. (intel MAC B-4)",
-   "note_2026-11-19": "[reviewed, stays active] STAYS ACTIVE — TTF €84.75 (Mon) / €85.40 (Tue) / €80.85 (Wed), still above €70. (intel MAC A-13)",
-   "note_2026-11-20": "[reviewed, stays active] STAYS ACTIVE — TTF €84.46 (Thu 19 Nov) / ~€87.30 live (Fri), still above €70. (markets.md A)"
+   "note_2026-11-20": "[reviewed, stays active] STAYS ACTIVE — TTF €84.46 (Thu 19 Nov) / ~€87.30 live (Fri), still above €70. (markets.md A)",
+   "note_2026-11-25": "[reviewed, stays active] 2026-11-25: STAYS ACTIVE at €91.67/MWh (24 Nov settle)."
   },
   {
    "condition": "TTF front-month settles above €120/MWh by 31 Dec (winter stress beyond the 2022-threshold) — OR back below €80 (premium unwinds on a deal/warm winter)",
@@ -118,60 +82,53 @@
    ],
    "added": "2026-10-31",
    "notes": "Dec ~€103.6 (30 Oct); storage ~75% (record-low for season); Qatar FM to end-Dec; BofA had Q4 ~€100, Citi €56 (Citi falsified in practice). (intel ISR-A7/D)",
-   "note_2026-11-03": "[reviewed, stays watching] NOT FIRED — ~€94.9; neither leg (€120 / €80).",
-   "note_2026-11-04": "[reviewed, stays watching] NOT FIRED — ~€88–93; €80 leg not hit (thin intraday ~€87). (intel MAC-A9)",
-   "note_2026-11-05": "[reviewed, stays watching] NOT FIRED — ~€85 late 4 Nov (yfinance close €88.08; feeds conflict); ~€5 above the €80 leg. (intel MAC-A8, ISR-A6)",
-   "note_2026-11-06": "[reviewed, stays watching] NOT FIRED — ~€90.7 Thu, ~€86.4–87.4 Fri (−15% on the week); €80 leg ~€6 away. EU storage 73.42% (4 Nov), below the ten-year minimum for the date. (intel MAC-A8)",
-   "note_2026-11-08": "[reviewed, stays watching] NOT FIRED — ~€85.59 Fri (ISR), ~−16–18% on the week; the €80 leg ~€5.6 away. (intel ISR, MAC-A6)",
-   "note_2026-11-09": "[reviewed, stays watching] NOT FIRED — rose to ~€86.7 in the morning (Hormuz shipping and Khor Mor reports), then ~€82–83 (−3 to −4%) on de-escalation; the €80 leg ~€2–3 away; ICE settle not checked. (intel ISR-A6, MAC-A9)",
-   "note_2026-11-10": "[reviewed, stays watching] NOT FIRED — the below-€80 leg is ~€1.8 away (Mon close €82.50; Tue ~€81.7–81.8); one ICE feed shows a €78.92 intraday low (single feed, unverified) — judged on a settle. (intel ISR-B2, MAC-A10)",
-   "note_2026-11-11": "[reviewed, stays watching] NOT FIRED — MOVED AWAY from the €80 leg: Tue close ~€84.73 (+2.7%; one feed), ~€4.7 above; storage 72.65% (7 Nov). (intel ISR-B2)",
-   "note_2026-11-12": "[reviewed, stays watching] NOT FIRED — FURTHER from €80 (€86.65, +2.3%; ~€6.65 above). (intel MAC-B2, ISR-A12)",
-   "note_2026-11-13": "[reviewed, stays watching] NOT FIRED — €92.26; €120 needs +30%; FURTHER from €80 (~€12 above). Driver mostly weather/Troll (Trading Economics), not Qatar. (intel ISR-B, SAU-C1)",
-   "note_2026-11-15": "[reviewed, stays watching] NOT FIRED — €90.95; slightly closer to the €80 leg (~€11 above). No single driver named. (intel ISR-B; markets A)",
-   "note_2026-11-16": "[reviewed, stays watching] NOT FIRED (€90.95). (intel MAC B-4)",
-   "note_2026-11-19": "[reviewed, stays watching] NOT FIRED — CLOSEST on the below-€80 leg: €80.85 Wed (yfinance; intraday low €80.385), −11% from Friday's €90.95, on mild weather, record US LNG feedgas and US cargoes diverting to Europe — not a peace move (war share of the fall ~20%; attacks capped it). ADVFN shows €84.71 for Wednesday — level gap unresolved; the ICE Endex settlement file was not read. €120 leg far. (intel MAC A-13, ISR B-3)",
-   "note_2026-11-20": "[reviewed, stays watching] NOT FIRED — the below-€80 leg moved FURTHER (CoS R8): from €80.85 (Wed) to €84.46 (Thu) and ~€87.30 live (Fri) — +8% in two days on Norwegian outages (Troll, Aasgard, Visund to 1 Jan), a cold snap and storage ~69.8%; war share ~15–25% (estimate). €120 leg far. yfinance front month, not the ICE Endex settlement. (intel MAC A-8, ISR B-4; markets.md C5)"
+   "note_2026-11-20": "[reviewed, stays watching] NOT FIRED — the below-€80 leg moved FURTHER (CoS R8): from €80.85 (Wed) to €84.46 (Thu) and ~€87.30 live (Fri) — +8% in two days on Norwegian outages (Troll, Aasgard, Visund to 1 Jan), a cold snap and storage ~69.8%; war share ~15–25% (estimate). €120 leg far. yfinance front month, not the ICE Endex settlement. (intel MAC A-8, ISR B-4; markets.md C5)",
+   "note_2026-11-25": "[reviewed, stays watching] 2026-11-25: NOT FIRED. €91.67 pushes <€80 leg further; €120 leg still +31% away."
   }
  ],
  "top_edges": [
   {
-   "to": "qatar",
-   "type": "supply_dependency_ras_laffan_17pct_liquefaction_fm_premium",
-   "weight": 10,
-   "directness": 1,
-   "last_activated": "2026-06-10",
-   "activation_count": 12,
-   "context": "2026-06-10: re-activated as TTF stepped to ~€51/MWh (+~11% 1M) on the Iran-Israel escalation + the persistent Ras Laffan ~17% liquefaction force majeure (3-5yr recovery, NOT deal-contingent) — ~70% crisis. Weight held at cap 10."
-  },
-  {
    "to": "natural-gas-lng",
    "type": "pricing_benchmark_deal_relief_comove_3_lng_vessels_crossed_hormuz",
-   "weight": 10,
+   "weight": 10.0,
    "directness": 1,
    "last_activated": "2026-10-31",
-   "activation_count": 10,
+   "activation_count": 1,
    "context": "2026-10-31: activation — TTF €100 crossed 28 Oct. (intel ISR-A7)"
+  },
+  {
+   "to": "ecb",
+   "type": "ttf_4_63_percent_acceleration_creeping_pricing_in_lagarde_new_energy_shock_framework",
+   "weight": 8.0,
+   "directness": 1,
+   "last_activated": "2026-11-20",
+   "activation_count": 3,
+   "context": "20 Nov: ECB's Santos Pereira — 'very significant pressures'; gas 'concerns us' (REPORTED words, no policy action) as TTF rose 8% in two days. [activation at unchanged weight: reported/preparation/rhetoric or tangential]"
+  },
+  {
+   "to": "qatar",
+   "type": "related",
+   "weight": 3.9,
+   "directness": 1,
+   "last_activated": "2026-06-10",
+   "activation_count": 0,
+   "context": "2026-06-10: re-activated as TTF stepped to ~€51/MWh (+~11% 1M) on the Iran-Israel escalation + the persistent Ras Laffan ~17% liquefaction force majeure (3-5yr recovery, NOT deal-contingent) — ~70% crisis. Weight held at cap 10."
   },
   {
    "to": "fertilizer-urea",
    "type": "input_cost_deal_relief_comove_ttf_minus42_urea_minus74",
-   "weight": 10,
+   "weight": 3.3,
    "directness": 1,
    "last_activated": "2026-05-25",
-   "activation_count": 9
-  },
-  {
-   "to": "ecb",
-   "type": "inflation_driver",
-   "weight": 8.0,
-   "directness": 1,
-   "last_activated": "2026-11-20",
-   "activation_count": 7,
-   "context": "20 Nov: ECB's Santos Pereira — 'very significant pressures'; gas 'concerns us' (REPORTED words, no policy action) as TTF rose 8% in two days. [activation at unchanged weight: reported/preparation/rhetoric or tangential]"
+   "activation_count": 0
   }
  ],
  "recent_signals": [
+  {
+   "date": "2026-11-25",
+   "headline": "European TTF front-month (TTF=F) climbed +2.15% on Tue 24 Nov to €91.67/MWh (+8.5% since 19 Nov's €84.46, after intraday €93–96 on 23 Nov), driven by a northwest Europe cold snap (3–5°C below norm), Norwegian outages (Visund extended to 1 Jan, Troll/Åsgard reductions), and EU gas storage falling to 68.9% (~20pp below 5-yr avg, Germany near/below 60%). War share ~15–25% (structural Qatari LNG absence removes winter cushion). (Source: yfinance TTF=F, GIE/AGSI+, OilPrice, TradingEconomics)",
+   "verification": "CONFIRMED"
+  },
   {
    "date": "2026-11-20",
    "headline": "TTF +8% IN TWO DAYS — NORWAY AND THE WEATHER, NOT THE WAR (19–20 Nov): €80.85 (Wed) → €84.46 (Thu, +4.5%) → ~€87.30 (Fri 19:30 IST bar, thin prints, +3.4%) — yfinance front month, not the ICE Endex settlement. Drivers (REPORTED; Reuters headline 'Norwegian outage, cooler weather forecast'; trade-press relays): Norwegian outages (Troll, Aasgard; Visund out to 1 Jan; exports 285.7 mcm/d vs ~335), a NW Europe cold snap (~3.9°C lower over the weekend), and EU storage ~69.8% — the lowest for the date since at least 2011 (secondary relays; an oilpriceapi blog citing AGSI+ has 71.24% on gas day 11 Nov, also the lowest for the date; AGSI+ not read directly). Hormuz is background (OilPrice headline 'as Hormuz Risks Resurface'; Tradingpedia adds the Riyadh missiles and IRGC mine claims for Friday) — war share ~15–25% (estimate). EnergyNow: 'US LNG Exports to Europe Decline as Asia Prices Surge' (headline; JKM number not found). ECB's Santos Pereira (Fri): 'very significant pressures'; gas 'concerns us'. The below-€80 leg of the €120/€80 watch moves FURTHER. (Sources: yfinance TTF=F; Reuters via TradingView; EnergyRiskIQ; oilpriceapi.com; markets.md A, B, C5, F; intel ISR B-4, B-5, MAC A-8; CoS R7)",
@@ -201,231 +158,43 @@
    "date": "2026-11-12",
    "headline": "TTF €86.65 (+2.3%) Wed, ~€87.2 late; Eurasia Business News (one outlet): 'renewed uncertainty over the Iran war revived concerns about winter energy supplies' plus cold risk; storage ~72% (carried). €80 leg ~€6.65 away — further. Henry Hub −2.5%.",
    "verification": "CONFIRMED (price) / REPORTED (cause)"
-  },
-  {
-   "date": "2026-11-11",
-   "headline": "TTF Tue close ~€84.73 (+2.7%; yfinance; Trading Economics €84.74); the rise began after the 19:00 IST US CPI and before Brent's evening jump. Only explanation found (Trading Economics): EU storage 'below 73%' vs ~89% five-year average, withdrawals up 'nearly sixfold', cold, low wind, Norwegian constraints. AGSI (via tracker) 72.65% on 7 Nov; Germany 59.21%. Below-€80 leg ~€4.7 away.",
-   "verification": "REPORTED (one-feed close; one-tracker narrative)"
-  },
-  {
-   "date": "2026-11-10",
-   "headline": "TTF December: Mon close €82.50 (−3.6%); Tue ~€81.7–81.8 (18:06–18:28 IST); one ICE feed shows a €78.92 low (single feed, unverified). The below-€80 leg is judged on a settle — not fired. EU storage 74.56% (1 Nov; IEA: lowest end-October in more than a decade).",
-   "verification": "CONFIRMED (prices, intraday) / REPORTED (storage, low)"
-  },
-  {
-   "date": "2026-11-09",
-   "headline": "Mon 9 Nov: TTF rose to ~€86.7 in the morning on Hormuz shipping and Khor Mor reports, then ~€82–83 (−3 to −4%) on de-escalation (yfinance €82.0; Investing.com €82.84 delayed); the €80 leg ~€2–3 away; ICE settle not checked. EU storage ~74.3–74.6% (relays conflict).",
-   "verification": "CONFIRMED (prices, intraday) / REPORTED (storage)"
-  },
-  {
-   "date": "2026-11-08",
-   "headline": "**TTF −16–18% ON THE WEEK (6 Nov):** December ~€85.59 close Friday (ISR; ~€85.6–86.8 across sources); the €80 leg ~€5.6 away. EU storage last 73.42% (4 Nov). (REPORTED; intel ISR, MAC-A6)",
-   "verification": "REPORTED"
-  },
-  {
-   "date": "2026-11-06",
-   "headline": "**TTF FOLLOWED CRUDE UP, THEN DOWN (5–6 Nov):** ~€90.7 Thu (+2.9%), €87.40 Fri (~15:28 IST; ~€86.4 at 16:37), ~−15% on the week from >€101.8. EU storage 73.42% (4 Nov), below the ten-year minimum for the date; Germany 60.25%. QatarEnergy force majeure to end-December at least. (REPORTED; intel MAC-A8)",
-   "verification": "REPORTED"
-  },
-  {
-   "date": "2026-11-05",
-   "headline": "**TTF FELL WITH CRUDE (4 Nov):** December ~€88.08 (yfinance close) then ~€85.0 late (feeds conflict; no ICE settle read); storage EU 73.79%, Germany 60.56% (3 Nov). Crisis share ~85%. (REPORTED level; intel MAC-A8, ISR-A6)",
-   "verification": "REPORTED"
-  },
-  {
-   "date": "2026-11-04",
-   "headline": "December TTF ~€91.6 Tue 3 Nov (−3.4%; intraday low ~€87.3 on the same 'draft approved' headline that hit Brent); Wednesday feeds conflict — €93.10 at 08:50 GMT (Reuters relay) vs a thin NYMEX look-alike €87.79 at ~10:15 GMT. EU storage ~74–75% and falling. Euro-area October flash HICP 4.0% with energy +20.8% y/y (Eurostat). Norwegian maintenance ends Thu. (CONFIRMED HICP; REPORTED TTF levels; intel MAC-A9, ISR-A7/A8)",
-   "verification": "CONFIRMED/REPORTED"
-  },
-  {
-   "date": "2026-11-03",
-   "headline": "**BACK BELOW €100 ON WORDS; STORAGE TURNED DOWN (2–3 Nov).** December TTF €103.94 (30 Oct; first close above €100 since 2022) → ~€94.9 (2 Nov, −8.7%; ING; feeds €93–98), steepest fall since 8 Apr, on the same diplomacy headlines as oil; ~€95–97 Tue on the Qeshm report. Offsets: Oseberg processing outage, cold forecasts. EU storage 74.62% (1 Nov) → 74.56% (2 Nov) — withdrawals have begun; Germany 61.03%. IEA (3 Nov): lowest storage entering winter since 2013; tightness 'into 2027'. ING: Gulf LNG flows 'haven't recovered as much as on the oil side'. Qatar force majeure to end-December. JKM $32.84 (30 Oct). (CONFIRMED settle; REPORTED storage; intel MAC-A10, ISR-A7)",
-   "verification": "CONFIRMED/REPORTED"
-  },
-  {
-   "date": "2026-10-31",
-   "headline": "**TTF CROSSED €100 FOR THE FIRST TIME SINCE DECEMBER 2022.** The November contract touched €100–100.9 intraday on 28 Oct (Reuters via RTÉ, Euronews, Il Sole); after the November expiry (~29 Oct) the December contract settled ~€103.6 on 30 Oct (Trading Economics; Investing €103.2–103.9; +5.8% like-for-like). October front-month average ~€86.8; +~36–41% in the month. Drivers (~75% crisis): Qatar force majeure extended to end-December; Ras Laffan ~one-fifth of pre-war; Hormuz LNG risk and post-3-Nov strike fear; plus EU storage ~75% (74.9% on 26 Oct — a crawl, not the 'stall' at 74.6% reported 26 Oct; lowest seasonal since 2011; Germany 61.7%), Asia competition (JKM $30.76 on 22 Oct; ~$34 unverified on 28 Oct), cold-winter risk. German front-year power €159.30 (highest since June 2023). Jørgensen: 'Europe faces another energy crisis.' (CONFIRMED price; intel ISR-A7, MAC-A13; markets C5)",
-   "verification": "CONFIRMED"
-  },
-  {
-   "date": "2026-10-26",
-   "headline": "**TTF €97.19 INTRADAY ON 26 OCT — HIGHEST SINCE LATE 2022, ~€3 FROM €100.** ICE close €87.22 (13 Oct; the brief's €86.65 was an indicative tick) → €93.85 (23 Oct) → ~€96 live 26 Oct (+10%). Chain: Qatar LNG still ~0.6 Mt/month (force majeure monthly since March) → JKM $30.76 (22 Oct, highest since Dec 2022) pulls cargoes to Asia → EU storage stalls at 74.6% (lowest for late October since 2009; injections ~+0.09pp/day, some states withdrawing). ~75% crisis / ~25% weather. BofA's Q4 ~€100 tracking; Citi's €56 effectively falsified. (CONFIRMED prices; REPORTED storage; markets C6, intel ISR-A8)",
-   "verification": "CONFIRMED"
-  },
-  {
-   "date": "2026-10-13",
-   "headline": "**TTF €73.25 (22 Sep) → €69.81 low (29 Sep) → €84.74 close (12 Oct, +4.05%) → €86.65 (13 Oct) — +18%; highest since late 2022/early 2023.** Drivers: Hormuz attacks on LNG carriers (Maran Gas Mystras hit 4–5 Oct) and rerouting; **Qatar October LNG tracking 0.6 Mt vs 1.6 Mt in September** (Kpler); QatarEnergy force majeure extended; North-Asian LNG ~3× pre-war bidding cargoes away; cold second-half-October forecast. EU storage (AGSI+ trackers) 70.87% (26 Sep) → 73.61% (10 Oct) vs ~83% a year ago; Germany ~60%; ~+0.20pp/day → ~78% by 1 Nov, short of the relaxed 80% target. Commission (8 Oct): system 'sufficiently flexible', no emergency measures; energy ministers 29 Oct. **The Saudi crude cut reversed for November while TTF rose — the gas cascade runs on Qatar LNG, not Saudi crude.** Baseline correction: 22-Sep storage was ~69.5–70%, not 68%. Citi Q4 €56 (relayed, low confidence). — CONFIRMED (prices, storage)."
-  },
-  {
-   "date": "2026-09-22",
-   "headline": "**TTF €73.25/MWh Mon 21 Sep, −7.9% (Fri €79.52) — erased Friday's Riyadh-attack spike and more, on the same de-escalation read as oil (Trump–Pezeshkian, Houthi stand-down, Cooper flows).** The counter-facts the price ignored: EU storage ~68% for the date — lowest in two decades (Bloomberg/TE) after Gulf LNG disruption + summer heat; Aramco's ZERO October crude allocations to European term buyers (crude, but the same Yanbu→SUMED bypass Europe depends on); Lagarde 18 Sep: rates 'do not move in lockstep with the price of energy.' Path: €59 (31 Jul) → €82 (10 Sep) → €73.25. The €70 cascade-intensity trigger (sustained 5 sessions) has been met since early Sep; a close <€70 would de-activate it. (yfinance TTF=F; Bloomberg; TE; OilPrice) — CONFIRMED."
-  },
-  {
-   "date": "2026-09-17",
-   "headline": "**TTF €80.5–81.7/MWh on 16 Sep (+0.3% to +2.0%), 'close to 2022 highs' on low storage into winter (OilPrice/Trading Economics); Qatar LNG still ~zero via Hormuz. Europe's press is watching US munitions/industrial-base limits (France 24/DW on the IG report) as much as the Gulf. No new ECB/energy-emergency measure found. (OilPrice; TE; France 24) — CONFIRMED price / REPORTED context.**"
-  },
-  {
-   "date": "2026-09-14",
-   "headline": "**TTF >€80–81/MWh (11 Sep) — highest since December 2022; +12% w/w, fifth straight weekly gain (biggest since July).** Mechanism: Qatari LNG exits via Hormuz 'near zero' (the structural hole) + Norway maintenance + lower Algerian flows to Italy + EU storage at a record LOW for the date (the Netherlands cut its fill target from 74% to 64%, due 1 Oct–1 Dec, under EU direction to ease prices). ~60% crisis / ~40% Norway/Algeria/storage. Rabobank Q4 average €60. BASF −2.8% Fri on gas feedstock. ECB: watch for the tightening wave reaching Frankfurt. (LNGGlobal/Reuters 11 Sep; Euronews 31 Aug; Tradingpedia — CONFIRMED price; REPORTED storage detail)"
-  },
-  {
-   "date": "2026-06-17",
-   "headline": "TTF easing toward ~EUR42-44/MWh as the Hormuz reopening (~1/5 global LNG) approaches operationally; fresh June-17 quote not available, direction down. ~85% crisis-linked. REPORTED."
-  },
-  {
-   "date": "2026-06-16",
-   "headline": "European TTF -5.0% to EUR44.24/MWh (5-week low) on the 14 Jun framework — Hormuz reopening would restore ~1/5 of global LNG flow. A physical-proxy confirmation that the market is treating the deal as real. ~90% crisis-linked. CONFIRMED (TradingEconomics/ICE Endex)."
-  },
-  {
-   "date": "2026-06-12",
-   "headline": "TTF held ~EUR48-49/MWh, sub-50 (10 Jun high EUR49.9), EASING as the deal lowers the Hormuz-LNG disruption premium (the strait carries ~19% of global LNG). Storage-refill-competition framing relaxes if the deal holds; ~+33% YoY floor intact. No new European emergency measures.",
-   "sources": [
-    "gmk.center",
-    "TradingEconomics",
-    "markets.md F"
-   ],
-   "verification": "CONFIRMED (price)"
-  },
-  {
-   "date": "2026-06-11",
-   "headline": "TTF EUR50.26/MWh (+0.53%, a 3-week high; +7.65% 1M) -- rose just half a percent through Iran's FORMAL complete-closure declaration of the strait that carries a fifth of global LNG. Europe's framing remains winter storage-refill COMPETITION, not crisis/panic; bid on escalation threatening conflict-resolution, not on supply fear. The ~+33% YoY floor is intact. No new European emergency measures or ECB language surfaced.",
-   "sources": [
-    "TradingEconomics",
-    "gmk.center",
-    "markets.md F"
-   ],
-   "verification": "CONFIRMED (price)"
-  },
-  {
-   "date": "2026-06-10",
-   "headline": "**TTF ~€51/MWh (+~5% 1D JUN 9, +~11% 1M) — THE CRISIS-LINKED GAS GAUGE STEPPED UP ON THE QATAR ~17%-LIQUEFACTION PREMIUM + IRAN-ISRAEL ESCALATION; STILL ~€19 BELOW THE €70 TRIGGER.** TTF rose to ~€51/MWh (vs €31.20 pre-crisis baseline on 28 Feb), +~5% on the Jun 9 session and +~11% MoM, on the Iran-Israel escalation plus the persistent Ras Laffan ~17% liquefaction force majeure (3-5yr recovery, NOT deal-contingent) — ~70% crisis. CRITICAL SEPARATION: do NOT bundle TTF with the parallel Henry Hub +10.7% 1M move, which is US summer-heat domestic weather (~0% crisis); TTF is the crisis gauge, Henry Hub is NOT. Trigger 'TTF crosses €70/MWh sustained 5 sessions' STAYS watching (~€19 gap); still far below 2022 crisis levels (€100+).",
-   "sources": [
-    "TradingEconomics / ICE Endex (TTF ~€51/MWh +~5% 1D Jun 9 / +~11% 1M)",
-    "Markets dossier 2026-06-10 Section E (TTF = crisis gauge ~70% crisis Qatar/Hormuz; distinct from Henry Hub domestic-weather leg); Ras Laffan ~17% liquefaction force majeure carried"
-   ],
-   "verification": "TTF ~€51/MWh / +~5% 1D / +~11% 1M = CONFIRMED (TradingEconomics/ICE Endex); Iran-Israel-escalation + Qatar Ras Laffan ~17% FM driver = CONFIRMED (carried structural premium); ~70% crisis attribution + distinct-from-Henry-Hub-weather = STRUCTURAL ANALYSIS (markets Section E); €70-sustained trigger NOT ACTIVATED = CONFIRMED ABSENCE (~€19 gap). No trigger to active."
-  },
-  {
-   "date": "2026-05-25",
-   "headline": "**TTF €46.63/MWh, -4.2% 1D LIVE — DEAL-RELIEF + 3 LNG VESSELS CROSSED HORMUZ; BUT THE +25% YoY STRUCTURAL FLOOR HOLDS. THE €70-SUSTAINED TRIGGER REMAINS NOT ACTIVATED (€23 GAP).** (1) **Mechanism**: TTF fell -4.2% as the European leg of the deal-anticipation tape — US-Iran deal progress + reports of 3 LNG vessels crossing Hormuz (a thin first trickle) re-priced the European gas tail premium DOWN, co-moving with Brent (sub-$100), urea (-7.4%), and India equities (+1.3%) in the LIVE-traded clean-room session (US/UK markets closed). (2) **But the structural floor holds**: +4.4% MoM, +25% YoY vs the ~€31.20 pre-crisis baseline. Qatar Ras Laffan Trains 4/6 (12.8 mtpa, ~17% Qatar LNG) force majeure is a 3-5yr recovery — NOT contingent on Iran deal architecture — so the YoY premium is durable. C4 paper-physical non-confirmation: even on a clean signed deal, the physical gas/LNG cost stack bleeds out over 6-12 weeks, not in a session; 3 LNG vessels is not a reopening. (3) **Trigger**: 'TTF crosses €70/MWh sustained 5 sessions' remains NOT ACTIVATED — €46.63 vs €70 = €23 gap, FURTHER from threshold than May 22's €48.69. (4) **B1 context**: the EU formally ADOPTED a Hormuz-disruption sanctions framework May 22 (CONFIRMED across multiple European outlets — upgrades the prior single-source Al Jazeera flag), enabling travel bans / asset freezes but with NO designations yet. A Hormuz-sanctions architecture being erected at the moment a US-Iran deal would reopen the strait and waive US oil sanctions is a transatlantic-divergence cross-current. (5) **Henry Hub $3.02 FROZEN** (US Memorial Day — NYMEX did not settle; do NOT read as a live Monday move). **Reversibility**: shallow on deal-anticipation (-€2 to -€5/MWh, realised today); structural floor ~€40-42 absent durable Qatar capacity return.",
-   "sources": [
-    "TradingEconomics / ICE (TTF €46.63/MWh -4.2% 1D LIVE; +4.4% MoM, +25% YoY; 3 LNG vessels crossed Hormuz — markets dossier Section A/F)",
-    "Markets dossier 2026-05-25 STRUCTURAL NOTE (Europe-ex-UK LIVE; UK FTSE/LME closed; Henry Hub FROZEN)",
-    "Markets dossier 2026-05-25 C4 (paper-physical non-confirmation — physical bleeds out over 6-12 weeks)",
-    "Brussels Signal / Marine Insight / Express Tribune May 22 (EU Hormuz sanctions framework adopted — intel B1)",
-    "Intel dossier 2026-05-25 B1, A3"
-   ],
-   "verification": "TTF €46.63 / -4.2% 1D = CONFIRMED LIVE MARKET DATA (Europe-ex-UK traded); 3 LNG vessels crossed Hormuz = REPORTED; +25% YoY structural floor = CONFIRMED (Qatar Ras Laffan FM ongoing); €70-sustained trigger NOT ACTIVATED = CONFIRMED ABSENCE; EU Hormuz sanctions framework = CONFIRMED (multi-source European), no designations yet; Henry Hub $3.02 = FROZEN Friday (US holiday data-status caveat)."
-  },
-  {
-   "date": "2026-05-19",
-   "headline": "**TTF €50.36/MWh TUESDAY (essentially flat vs Monday €50.16); SIX-WEEK PEAK AT €51.2 ON HORMUZ UNCERTAINTY — TRIGGER €70-SUSTAINED REMAINS DAY 0, ~€20/MWh FROM THRESHOLD.** No European emergency framing today — FT and BBC institutional caution holds; Deutsche Welle would carry European energy-emergency framing if TTF approached €70, no DW alarm at €50.36. **Cheniere's European-storage-141-cargoes-below-5y-low LNG basis structural** — gas-market remains tight but not in emergency. Cheniere raised 2026 EBITDA guide to $7.25-7.75B (Oilprice / 24/7 Wall St) — US LNG fungibility into European-emergency-supply is structurally bid; Hormuz reopening bearish for this trade, but reopen-timeline 2H26.",
-   "sources": [
-    "Trading Economics / Investing.com (TTF)",
-    "Cheniere management commentary (storage)",
-    "Oilprice / 24/7 Wall St (Cheniere EBITDA guide)",
-    "Intel dossier 2026-05-19 A13; Markets dossier C4c F"
-   ],
-   "verification": "TTF €50.36 flat = CONFIRMED (Trading Economics primary); €70-sustained trigger Day 0 = CONFIRMED ABSENCE; Cheniere $7.25-7.75B EBITDA guide = CONFIRMED (Cheniere primary)."
-  },
-  {
-   "date": "2026-05-14",
-   "headline": "**B4 TTF €46.63/MWh MAY 13 (-0.11% 1D, basically flat) — CONFIRMS QUIET, sustained-elevated mode at ~+47% from pre-war €31.20 baseline; no fresh European Council action priced; trigger TTF >€70 sustained 5 sessions NOT ACTIVATED.** Cheniere CCO Hormuz disruption framing carries forward; container freight FBX13 China-Mediterranean $4,179/FEU week ending May 12 (-5% w/w). European-energy-channel neither escalating nor relieving. **Henry Hub US Natural Gas $2.89 (+0.8% 1D, +10.6% 1M, -4.8% 3M)** — Hormuz-LNG bid spillover via TTF arbitrage (~80% crisis). **Cheniere (LNG) $239.38 (-2.0% 1D, -7.6% 1M, +9.6% 3M)** = Q1 $3.5bn hedge loss + LNG infrastructure trade-unwind on Hormuz-tail-risk diminishment (~85% crisis-trade-unwind). Structural offsets intact: Hormuz 2-5 ships/day; Qatar Ras Laffan Trains 4/6 (~17% Qatar LNG) still 3-5yr recovery; European inventory refill window tightening into summer.",
-   "sources": [
-    "Trading Economics EU Natural Gas (€46.63 May 13)",
-    "OilPriceAPI / Investing.com (TTF secondary)",
-    "yfinance (Henry Hub $2.89 +0.8% 1D / Cheniere LNG $239.38 -2.0% 1D)",
-    "Bloomberg May 7 (Cheniere Q1 $3.5bn hedge loss)",
-    "Freightos FBX13 ($4,179/FEU week ending May 12 -5% w/w)"
-   ],
-   "verification": "TTF €46.63 = CONFIRMED (Trading Economics + OilPriceAPI primary); Henry Hub + Cheniere = CONFIRMED (yfinance); FBX13 = CONFIRMED (Freightos primary); trigger NOT ACTIVATED = CONFIRMED ABSENCE."
-  },
-  {
-   "date": "2026-05-07",
-   "headline": "TTF CRASHED -6.8% MAY 6 TO ~€47.4/MWh ON MOU SCOOP — pricing pause as plausibly durable. -28% est 1M / +35% est 3M. MOU 'both sides lift Hormuz blockades' provision priced Qatar Ras Laffan reopening expectation. TTF still below €70+ cascade-intensity threshold; structural offsets (Hormuz closed, inventory tight, Ras Laffan 3-5yr recovery) intact.",
-   "sources": [
-    "ICE Endex / TradingEconomics",
-    "Reuters",
-    "Axios MOU framework"
-   ],
-   "verification": "CONFIRMED price tape (TradingEconomics primary); MOU framework = REPORTED multi-corroborated"
-  },
-  {
-   "date": "2026-05-03",
-   "headline": "TTF GAS €45.41/MWh -1.26% MAY 1 — DECOUPLED FROM BRENT MONTHLY (-3% 1M VS BRENT +6.9%)",
-   "sources": [
-    "TradingEconomics",
-    "Reuters"
-   ],
-   "verification": "CONFIRMED"
-  },
-  {
-   "date": "2026-04-28",
-   "headline": "TTF €45.17/MWh APR 27 (+0.75% 1D); BRANCH 3 'RETREATS TO €42-44' THESIS FALSIFIED; MERZ 'HUMILIATING' FRAMING IS EUROPEA",
-   "sources": [
-    "TradingEconomics",
-    "oilpriceapi"
-   ],
-   "verification": "CONFIRMED TTF data + CONFIRMED Merz framing + CONF"
-  },
-  {
-   "date": "2026-04-27",
-   "headline": "BRANCH 3 RESOLUTION → TTF LIKELY RETREATS TO €42-44 AREA MONDAY",
-   "sources": [
-    "Senior Market dossier",
-    "Trading Economics"
-   ],
-   "verification": "REPORTED — Branch 3 mechanism inferred; Monday cas"
-  },
-  {
-   "date": "2026-07-03",
-   "headline": "TTF EUR45.25 (+7% W/W, FIRST WEEKLY GAIN IN FOUR) — DRIVER IS THE EUROPEAN HEATWAVE (non-crisis), NOT QATAR; STRUCTURAL CRISIS FLOOR INTACT (~68% OVER PRE-CRISIS; RAS LAFFAN 3-5YR REPAIR + RESTART EXPLOSION; ZERO AIS-VISIBLE HORMUZ LNG)",
-   "sources": [
-    "TradingEconomics",
-    "Global LNG Hub",
-    "gasworld",
-    "UANI/Windward (LNG flows)"
-   ],
-   "verification": "CONFIRMED (price); REPORTED (flow/repair status)"
-  },
-  {
-   "date": "2026-07-16",
-   "headline": "TTF >EUR55 (+30% SINCE LATE JUNE, HIGHEST SINCE MARCH): THE AL REKAYYAT STRIKE + ZERO HORMUZ LNG RE-WEAPONIZED THE GAS MARKET; HEATWAVE + STORAGE RACE COMPOUND — ATTRIBUTION NOW GENUINELY MIXED",
-   "sources": [
-    "TradingEconomics",
-    "European Gas Hub",
-    "gCaptain (Al Rekayyat)"
-   ],
-   "verification": "CONFIRMED (price); REPORTED (flow attribution)"
-  },
-  {
-   "date": "2026-07-19",
-   "headline": "**GAS IS WHERE THE WAR IS ACTUALLY WINNING — oil has buffers, gas has none.** TTF **EUR57.49-58.91/MWh (17 Jul, two feeds disagree on the print), +29% to +42% in three weeks** and a four-month high; **JKM Asian spot jumped 18.5% IN A SINGLE DAY on 16 Jul to $19.93/MMBtu.** The physical picture is worse than the price: **EU storage 53% full vs a 75% five-year norm — the lowest in FIFTEEN YEARS** — with July injections at a six-year low and net injections since April covering only **40% of winter need**; the mandatory target has been relaxed 90%->80% plus 4% deviation. Two self-reinforcing mechanisms. (1) The Qatari loss is NOT a spike: **12.8 mtpa (17% of the 77 mtpa system) offline for 3-5 YEARS**, force majeure in its FOURTH consecutive month and extended to Italy's Edison through early September (21 cargoes lost Apr-Sep), and QatarEnergy has **PAUSED its restart ramp** after one of its own tankers was hit — the constraint is Hormuz safety, not repairs. Its guidance of 50% of capacity within a month of safe passage / ~80% within two months is entirely gated on that. (2) **US LNG is being pulled AWAY from Europe by Asia: 41.9% of US exports went to Europe in June, the first time below 50% in ~2 years, down from 50.2% in May.** JKM's one-day 18.5% jump is Asian buyers outbidding Europe for the marginal cargo — **Europe's shortfall and Asia's bid are the same trade.** CONFIRMED."
-  },
-  {
-   "date": "2026-07-21",
-   "headline": "**TTF broke to a new cycle high — EUR58.74/MWh on Monday 20 July, +2.3% on the day and +19.8% since 8 July**, with the UK equivalent +3.52%, both the highest since 23 March. **The proximate trigger was the Hormuz tanker fire**, and the physical driver is precise: **no laden Qatari LNG carrier appears to have transited Hormuz in nearly two weeks.** EU gas storage is **~51.8% (12 July)** against ~54% a year ago and roughly **14 points below the five-year average — the lowest in 15 years**, with the mandatory target already relaxed from 90% to 80% plus a 4% deviation allowance. Qatar's 12.8 mtpa (17% of its system) remains offline with force majeure live; Asian buyers had *expected* a July lapse in the force majeure — that expectation is **not** a confirmed lapse and should not be reported as one. **Gas remains the channel with no buffer: no SPR equivalent, no OPEC spare capacity, no pipeline bypass.** ⚠️ JKM could not be refreshed — the 16 July print of $19.93/MMBtu is **STALE**. CONFIRMED (TTF) / REPORTED (storage, secondary)."
-  },
-  {
-   "date": "2026-07-22",
-   "headline": "**New cycle high — EUR61.37/MWh (22 Jul), +2.8% d/d and +44.8% over 30 days**, above the EUR58.74 of 20 July. The driver is unchanged and physical: no laden Qatari LNG carrier has transited Hormuz in ~2 weeks. EU storage ~51.8% (STALE — could not refresh; 15-year low stands), mandatory target already relaxed 90%->80%. Pakistan paid its highest LNG spot since 2022 (17 Jul), evidence of Asian scramble for non-Qatari cargo. Gas remains the channel with no buffer, and it is now the clearest single price expression of the Qatari outage. CONFIRMED."
-  },
-  {
-   "date": "2026-07-23",
-   "headline": "New cycle high — EUR63.75/MWh (23 Jul), +EUR2.38 over EUR61.37, still driven by the absence of any laden Qatari LNG through Hormuz. EU storage ~53% (vs ~64% a year ago; refill lagging into a 15-year-low base). The ECB explicitly cited energy risk in pausing today. Gas remains the channel with no buffer and the clearest single price expression of the Qatari outage. JKM stale at $19.93 (16 Jul). CONFIRMED (TTF) / STALE (storage/JKM)."
   }
  ],
  "historical_summaries": [
   {
-   "period": "2026-03",
-   "summary": "3 signals. TTF at 54 | TTF surged 70% in March (EUR38->EUR54",
+   "period": "2026-05",
+   "summary": "5 signals archived. [2026-05-25] **TTF €46.63/MWh, -4.2% 1D LIVE — DEAL-RELIEF + 3 LNG VESSELS CROSSED HORMUZ; BUT THE +25% YoY STRUCTURAL FLOOR HOLDS. THE €70-SUSTAINED TRIGGER REMAINS NOT ACTIVATED (€23... | [2026-05-19] **TTF €50.36/MWh TUESDAY (essentially flat vs Monday €50.16); SIX-WEEK PEAK AT €51.2 ON HORMUZ UNCERTAINTY — TRIGGER €70-SUSTAINED REMAINS DAY 0, ~€20/MWh FROM THRESHOLD.** No... | [2026-05-14] **B4 TTF €46.63/MWh MAY 13 (-0.11% 1D, basically flat) — CONFIRMS QUIET, sustained-elevated mode at ~+47% from pre-war €31.20 baseline; no fresh European Council action priced;...",
+   "signal_count": 5,
+   "auto": true
+  },
+  {
+   "period": "2026-06",
+   "summary": "5 signals archived. [2026-06-12] TTF held ~EUR48-49/MWh, sub-50 (10 Jun high EUR49.9), EASING as the deal lowers the Hormuz-LNG disruption premium (the strait carries ~19% of global LNG).... | [2026-06-11] TTF EUR50.26/MWh (+0.53%, a 3-week high; +7.65% 1M) -- rose just half a percent through Iran's FORMAL complete-closure declaration of the strait that carries a fifth of global... | [2026-06-10] **TTF ~€51/MWh (+~5% 1D JUN 9, +~11% 1M) — THE CRISIS-LINKED GAS GAUGE STEPPED UP ON THE QATAR ~17%-LIQUEFACTION PREMIUM + IRAN-ISRAEL ESCALATION; STILL ~€19 BELOW THE €70...",
+   "signal_count": 5,
+   "auto": true
+  },
+  {
+   "period": "2026-07",
+   "summary": "6 signals archived. [2026-07-16] TTF >EUR55 (+30% SINCE LATE JUNE, HIGHEST SINCE MARCH): THE AL REKAYYAT STRIKE + ZERO HORMUZ LNG RE-WEAPONIZED THE GAS MARKET; HEATWAVE + STORAGE RACE COMPOUND — ATTRIBUTION... | [2026-07-03] TTF EUR45.25 (+7% W/W, FIRST WEEKLY GAIN IN FOUR) — DRIVER IS THE EUROPEAN HEATWAVE (non-crisis), NOT QATAR; STRUCTURAL CRISIS FLOOR INTACT (~68% OVER PRE-CRISIS; RAS LAFFAN... | [2026-07-23] New cycle high — EUR63.75/MWh (23 Jul), +EUR2.38 over EUR61.37, still driven by the absence of any laden Qatari LNG through Hormuz. EU storage ~53% (vs ~64% a year ago; refill...",
+   "signal_count": 6,
+   "auto": true
+  },
+  {
+   "period": "2026-09",
+   "summary": "3 signals archived. [2026-09-22] **TTF €73.25/MWh Mon 21 Sep, −7.9% (Fri €79.52) — erased Friday's Riyadh-attack spike and more, on the same de-escalation read as oil (Trump–Pezeshkian, Houthi stand-down,... | [2026-09-17] **TTF €80.5–81.7/MWh on 16 Sep (+0.3% to +2.0%), 'close to 2022 highs' on low storage into winter (OilPrice/Trading Economics); Qatar LNG still ~zero via Hormuz. Europe's press... | [2026-09-14] **TTF >€80–81/MWh (11 Sep) — highest since December 2022; +12% w/w, fifth straight weekly gain (biggest since July).** Mechanism: Qatari LNG exits via Hormuz 'near zero' (the...",
    "signal_count": 3,
    "auto": true
   },
   {
-   "period": "2026-04",
-   "summary": "21 signals. Eurostat flash estimate: Eurozone inflation surged to 2 | TTF at EUR 47 | Heating oil +3",
-   "signal_count": 21,
+   "period": "2026-10",
+   "summary": "3 signals archived. [2026-10-31] **TTF CROSSED €100 FOR THE FIRST TIME SINCE DECEMBER 2022.** The November contract touched €100–100.9 intraday on 28 Oct (Reuters via RTÉ, Euronews, Il Sole); after the... | [2026-10-26] **TTF €97.19 INTRADAY ON 26 OCT — HIGHEST SINCE LATE 2022, ~€3 FROM €100.** ICE close €87.22 (13 Oct; the brief's €86.65 was an indicative tick) → €93.85 (23 Oct) → ~€96 live... | [2026-10-13] **TTF €73.25 (22 Sep) → €69.81 low (29 Sep) → €84.74 close (12 Oct, +4.05%) → €86.65 (13 Oct) — +18%; highest since late 2022/early 2023.** Drivers: Hormuz attacks on LNG...",
+   "signal_count": 3,
+   "auto": true
+  },
+  {
+   "period": "2026-11",
+   "summary": "1 signals archived. [2026-11-11] TTF Tue close ~€84.73 (+2.7%; yfinance; Trading Economics €84.74); the rise began after the 19:00 IST US CPI and before Brent's evening jump. Only explanation found (Trading...",
+   "signal_count": 1,
    "auto": true
   }
  ]

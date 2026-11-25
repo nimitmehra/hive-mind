@@ -3,28 +3,14 @@
  "name": "S&P 500",
  "type": "index",
  "created": "2026-03-23",
- "last_updated": "2026-11-20",
+ "last_updated": "2026-11-25",
  "summary": "S&P 500, Day 266. 7,175.83 on 19 Nov after a −2.02% day, its sixth straight loss and −5.1% on the week, with the Nasdaq in correction and the Dow below 50,000 for the first time since June. The drivers are AI and chips, not the war: the AMD short report, the 'sell the rally' trade around Anthropic's record IPO, US export curbs hitting TSMC and Samsung, and a weak Philly Fed — no outlet read names Iran, and Trump's 'no rush' on Iran came after the falls. The war's route into US equities is indirect — energy-led inflation keeping the Fed hiking — and that route is weakening as oil falls and the market drops the 50bp tail. Credit spreads are widening (HY OAS 3.52%), so the falling 10-year reads as a growth/AI scare, not an all-clear. Watch: 20% bear market — not fired.",
  "current": {
-  "price": "7,175.83 (19 Nov close, −2.02%); 7,176.94 live (20:37 IST 20 Nov)",
-  "driver": "AMD short report + Anthropic IPO 'sell the rally' + TSMC/Samsung China-shipment pause + weak Philly Fed (CNBC); ~0–5% war",
+  "price": "7,201.09 (24 Nov close, −0.50%); Nasdaq 23,733.54 (−1.48%); Dow 50,018.70 (+0.85%)",
+  "driver": "AI/semiconductor whipsaw (Huang reinstatement bounce fading); old-economy rotation into Dow; ~0–5% war share.",
   "regime": "AI/tech-led drawdown (−5.1% w/w; Nasdaq in correction), not war-led; HY spreads widening"
  },
  "active_triggers": [
-  {
-   "condition": "VIX spikes 17→28+ within 48hr of Iran MOU response (~by 2026-05-09) — peace-dividend reversal test",
-   "status": "expired",
-   "cascade": [
-    "sp-500",
-    "us-10y-yield",
-    "gold",
-    "brent-crude",
-    "iran"
-   ],
-   "added": "2026-05-07",
-   "status_changed": "2026-10-26",
-   "note_2026-10-26": "[watching → expired] Dated spring window lapsed (VIX peak this window 22.31 intraday). Housekeeping."
-  },
   {
    "condition": "S&P 500 enters bear market (down 20% from peak)",
    "status": "watching",
@@ -34,115 +20,62 @@
     "nifty-50"
    ],
    "added": "2026-03-23",
-   "note_2026-06-10": "STAYS watching. S&P 7,386.65 (Jun 9) only ~-3-4% off its high — far from a -20% bear market. The chip-rotation pullback is shallow and not a war risk-off.",
    "notes": "REVIEWED 2026-10-13 — STAYS WATCHING — at/near records.\n[prior] REVIEWED 2026-09-22 — STAYS WATCHING — Nasdaq at a record; S&P +3.9% 3M.",
-   "note_2026-10-26": "[reviewed, stays watching] NOT FIRED — −2.5% from record.",
-   "note_2026-10-31": "[reviewed, stays watching] NOT FIRED — −3.1% from the 6-Oct record.",
-   "note_2026-11-03": "[reviewed, stays watching] NOT FIRED (−3.5% from peak).",
-   "note_2026-11-04": "[reviewed, stays watching] NOT FIRED — −3.2% from the 6-Oct peak.",
-   "note_2026-11-05": "[reviewed, stays watching] NOT FIRED — 7,688.62.",
-   "note_2026-11-06": "[reviewed, stays watching] NOT FIRED — 7,353.73 (−4.36% Thu, worst day since 4 Apr 2025), 5.9% below the 6-Oct peak (7,818.93). Driver non-war (AI). (CoS; intel MAC-A6)",
-   "note_2026-11-08": "[reviewed, stays watching] NOT FIRED — 7,376.86 (+0.31% Fri), 5.65% below the 6-Oct peak. (CoS)",
-   "note_2026-11-09": "[reviewed, stays watching] NOT FIRED — ~7,494 (~20:19 IST, +1.6%), ~4.2% below the 6-Oct peak (7,818.93). (CoS)",
-   "note_2026-11-10": "[reviewed, stays watching] NOT FIRED — 7,549.94 (9 Nov), −3.4% from the 7,818.93 peak. (intel MAC-A7)",
-   "note_2026-11-11": "[reviewed, stays watching] NOT FIRED — 7,520.93 (−3.8% from peak). (intel MAC-A10)",
-   "note_2026-11-12": "[reviewed, stays watching] NOT FIRED — 7,619.38 (~2.6% below the October record per the recap). (intel MAC-B1)",
-   "note_2026-11-13": "[reviewed, stays watching] NOT FIRED — 7,592.40 (−0.35%), ~3% below the record. (intel MAC-A7)",
-   "note_2026-11-15": "[reviewed, stays watching] NOT FIRED — 7,561.67 (−0.40%), ~3.3% below the record. (intel MAC-A6)",
-   "note_2026-11-16": "[reviewed, stays watching] NOT FIRED — S&P 7,561.67 (Fri); ES −0.8% Mon. (markets)",
    "note_2026-11-19": "[reviewed, stays watching] NOT FIRED — S&P 7,416.59 / 7,340.53 (−1.03%; lowest close since July) / 7,323.63 (16–18 Nov), single-digit % below the October record. (intel MAC A-9)",
    "note_2026-11-20": "[reviewed, stays watching] NOT FIRED — S&P 7,175.83 (19 Nov, −2.02%; sixth straight loss; −5.1% w/w); 7,176.94 live Fri. The 18-Nov close was single-digit % below the October record and Thursday's is 2.0% lower — still short of −20%. Nasdaq in correction (≥10% off its record). AI/chip-led, not war-led. (markets.md A, C1)"
-  },
-  {
-   "condition": "VIX cash breaks above 22 on Wednesday ceasefire lapse (binary escalation-hedging threshold)",
-   "status": "expired",
-   "cascade": [
-    "sp-500",
-    "us-10y-yield",
-    "gold",
-    "nifty-50"
-   ],
-   "added": "2026-04-21",
-   "note_2026-06-10": "STAYS watching. VIX 20.93 (Jun 9) — below the >22 threshold; the chip-rotation pullback did NOT bid VIX over 22 (and is not crisis-driven). Not crossed.",
-   "status_changed": "2026-10-26",
-   "note_2026-10-26": "[watching → expired] Dated spring window lapsed (VIX peak this window 22.31 intraday). Housekeeping."
-  },
-  {
-   "condition": "VIX gaps above 24 within 14 days (by 2026-05-12) on any escalation event = mispricing reverses; equity-vol catches up to oil-vol",
-   "status": "expired",
-   "cascade": [
-    "sp-500",
-    "us-10y-yield",
-    "gold",
-    "brent-crude",
-    "iran"
-   ],
-   "added": "2026-04-28",
-   "note_2026-06-10": "STAYS watching. VIX 20.93 (Jun 9) — below the >24 threshold. The Jun-5 AI-rout VIX spike (~21.51) was a rates/AI de-risking, not an escalation event; this window's VIX is lower still.",
-   "status_changed": "2026-10-26",
-   "note_2026-10-26": "[watching → expired] Dated spring window lapsed (VIX peak this window 22.31 intraday). Housekeeping."
-  },
-  {
-   "condition": "VIX trend-break confirmation — VIX prints 22+ within 5 sessions sustained (regime shift signal)",
-   "status": "expired",
-   "cascade": [
-    "sp-500",
-    "us-10y-yield",
-    "gold",
-    "brent-crude"
-   ],
-   "added": "2026-04-30",
-   "note_2026-06-10": "STAYS watching. VIX 20.93 (Jun 9) back below 22 after the Jun-5 spike to ~21.51 — no sustained 22+ print; the brief vol elevation was AI-rotation/rates, not a geopolitical regime shift.",
-   "notes": "REVIEWED 2026-09-22 — STAYS WATCHING — opposite: 14.87, three closes <16.",
-   "status_changed": "2026-10-26",
-   "note_2026-10-26": "[watching → expired] Dated spring window lapsed (VIX peak this window 22.31 intraday). Housekeeping."
   }
  ],
  "top_edges": [
   {
    "to": "united-states",
-   "type": "equity_market_decoupled_from_war_chip_rotation_tape_nasdaq_down_dow_up",
-   "weight": 10,
+   "type": "related",
+   "weight": 3.9,
    "directness": 1,
    "last_activated": "2026-06-10",
-   "activation_count": 26,
-   "context": "2026-06-10: the decoupling-from-war read held — the -0.26% S&P / -0.97% Nasdaq / +0.17% Dow divergence is the CHIP-ROTATION signature (post-Broadcom repricing out of AI/duration-tech into value), NOT a war risk-off (which would sink the Dow too and bid VIX over 22; VIX 20.93). 'Iran strikes' headlines are hyperbole pinned on a chip-rotation tape. Weight held at cap 10."
+   "activation_count": 0,
+   "context": "2026-06-10: the decoupling-from-war read held — the -0.26% S&P / -0.97% Nasdaq / +0.17% Dow divergence is the CHIP-ROTATION signature (post-Broadcom repricing out of AI/duration-tech into value), NOT a war risk-off (which would sink the Dow too and bid VIX over 22; VIX 20.93). 'Iran strikes' headlines are hyperbole pin"
   },
   {
    "to": "fed",
    "type": "rate_sensitivity_cpi_3_8_no_cut_path",
-   "weight": 10,
+   "weight": 3.7,
    "directness": 1,
    "last_activated": "2026-06-06",
-   "activation_count": 19,
-   "context": "2026-06-06: the rate-sensitivity channel fired hard — a hot May jobs print (+172K vs ~85K, AHE +3.4% YoY, +93K revisions) killed Fed-cut hopes and priced a quarter-point HIKE by year-end (CME FedWatch) -> 10Y 4.54% + DXY +0.7% -> duration-tech multiple compression, a co-driver (with the Broadcom AI crack) of the -2.6% S&P / -4.2% NASDAQ session. Weight stays 10 (formula caps; already at ceiling)."
+   "activation_count": 0,
+   "context": "2026-06-06: the rate-sensitivity channel fired hard — a hot May jobs print (+172K vs ~85K, AHE +3.4% YoY, +93K revisions) killed Fed-cut hopes and priced a quarter-point HIKE by year-end (CME FedWatch) -> 10Y 4.54% + DXY +0.7% -> duration-tech multiple compression, a co-driver (with the Broadcom AI crack) of the -2.6% "
   },
   {
    "to": "brent-crude",
-   "type": "earnings_risk_summit_pause_vix_paradox",
-   "weight": 10,
+   "type": "related",
+   "weight": 3.0,
    "directness": 1,
    "last_activated": "2026-05-13",
-   "activation_count": 21
+   "activation_count": 0
   },
   {
    "to": "vix",
    "type": "summit_pause_ceiling_mechanic",
-   "weight": 6.0,
+   "weight": 2.1,
    "directness": 1,
    "last_activated": "2026-05-30",
-   "activation_count": 2
+   "activation_count": 0,
+   "context": "Mirror of vix->sp-500. VIX behaviour now central to graph because it operationalises the kinetic vs paper-disruption-vs-de-escalation trinary in a tradeable way."
   },
   {
    "to": "helium",
-   "type": "supply_chain_risk_falsified",
-   "weight": 5.5,
+   "type": "related",
+   "weight": 1.4,
    "directness": 2,
    "last_activated": "2026-04-25",
-   "activation_count": 9
+   "activation_count": 0
   }
  ],
  "recent_signals": [
+  {
+   "date": "2026-11-25",
+   "headline": "US equities underwent a 4-session AI/semiconductor whipsaw (~0–5% war share): Fri 20 Nov capitulation (S&P −3.7% to 6,910, VIX 35.89) → Mon 23 Nov +4.7% surge to 7,237 on Nvidia reinstating Jensen Huang as CEO (Nvidia +31.5%) → Tue 24 Nov reversal with S&P −0.50% (7,201.09), Nasdaq −1.48% (23,733.54), while old-economy rotation lifted Dow +0.85% back above 50,000 (50,018.70). (Source: yfinance, CNBC, Guardian)",
+   "verification": "CONFIRMED"
+  },
   {
    "date": "2026-11-20",
    "headline": "S&P 500 −2.02% to 7,175.83 on Thu 19 Nov (Dow −2.19% to 49,097.06, first close below 50,000 since June; Nasdaq −2.25% to 23,879.20, in correction) — a sixth straight loss, −5.1% w/w. AN AI/CHIP SELL-OFF, NOT THE WAR (war share ~0–5%): two 5-minute legs — 20:40–21:05 IST (ES 7,409 → 7,293), speeding at 21:00 IST with Hunterbrook's AMD short report; 22:20–22:35 IST (ES 7,332 → 7,210) as Anthropic's IPO opened at $111.50 vs $83 ('sell the rally', Bogart Wealth via CNBC); earlier a weak Philly Fed (6.3 vs ~18–20 expected, 19:00 IST) and the FT's 15:51 IST TSMC/Samsung China-shipment report. Sosnick (Interactive Brokers): selling sped up after the S&P broke ~7,300. None of five outlets read names Iran; energy was among the few gainers; Trump's 'no rush' (23:34 IST) came after both legs. Fri live 20:37 IST: 7,176.94 (+0.02%; low 7,133.55; Dow +0.9% on rotation out of tech) — not a close. (Sources: CNBC; Motley Fool; Interactive Brokers; yfinance bars; markets.md A, B, C1; intel MAC B-1, B-3; CoS R6)",
@@ -172,371 +105,43 @@
    "date": "2026-11-11",
    "headline": "Tue 10 Nov close 7,520.93 (−0.38%; low 7,470.43); Nasdaq 25,065.87 (−0.74%); Dow 52,231.89 (−0.30%) — 'dragged down by Nvidia sell-off and rate-hike fears after hot inflation data' (CNBC). S&P futures +0.5% overnight to 11:20 IST Wed.",
    "verification": "CONFIRMED"
-  },
-  {
-   "date": "2026-11-10",
-   "headline": "Mon 9 Nov close 7,549.94 (+2.35%, best day since 8 Apr); Nasdaq 25,253.14 (+2.74%); Dow 52,389.75 (+2.15%). Falling oil 'the main driver' (StockTitan/CNBC). Tue post-CPI: S&P futures −0.6% (low −0.9%), Nasdaq-100 futures −0.8% at 19:15 IST.",
-   "verification": "CONFIRMED"
-  },
-  {
-   "date": "2026-11-09",
-   "headline": "Mon 9 Nov: ~7,494 (+1.6%) at ~20:19 IST; Nasdaq +2%; Bloomberg cites AI dip-buying and oil's fall. ~4.2% below the 6-Oct peak.",
-   "verification": "CONFIRMED (intraday)"
-  },
-  {
-   "date": "2026-11-08",
-   "headline": "**A HALF-HEARTED BOUNCE (6 Nov):** S&P 500 +0.31% to 7,376.86 (week −2.68%; 5.65% below the 6-Oct peak); Nasdaq +1.09%; Dow −0.46%. Chips led (SOX +4.21%, AMD +11%); hike fears capped it. Crisis share ~0–5%. (CONFIRMED; intel MAC-A2)",
-   "verification": "CONFIRMED"
-  },
-  {
-   "date": "2026-11-06",
-   "headline": "**WORST DAY SINCE APRIL 2025 (5 Nov):** S&P 500 −4.36% to 7,353.73 (5.9% below the 6-Oct peak); Nasdaq −5.52% (correction); Dow −3.44%. NBC/Reuters: Qualcomm and Arm results, then a reassessment of a Democratic Congress for data centres (Sanders: 'National data center moratorium now'); hyperscalers fell too (MSFT −3.6%). Crisis share ~0–5%. (CONFIRMED prices; REPORTED attribution; intel MAC-A6)",
-   "verification": "CONFIRMED"
-  },
-  {
-   "date": "2026-11-05",
-   "headline": "**S&P +1.6% (7,688.62), DOW +3.0% (best day since April 2025), VIX 16.61 (−20%) on 4 Nov:** gridlock 'clearing event' plus war-end bets; Nasdaq +1.4%; SOX −3.1%. (CONFIRMED; intel MAC-B1)",
-   "verification": "CONFIRMED"
-  },
-  {
-   "date": "2026-11-04",
-   "headline": "S&P 500 7,568.92 (+0.36%, 3 Nov). Overnight the Democratic sweep drove a ~10-hour selloff (NQ futures down as much as 2.4%) that fully reversed: ES ~7,681 (+1.1%) at ~17:00 IST Wed; gridlock read as market-friendly (Federated Hermes, MS IM, Edward Jones). Musk-linked names and data-centre plays lower; clean energy, batteries, banks higher. Hartnett (BofA) bear case >10% by year-end vs XTB's post-midterm rally. (CONFIRMED; intel MAC-B1)",
-   "verification": "CONFIRMED"
-  },
-  {
-   "date": "2026-11-03",
-   "headline": "S&P 500 7,541.40 (−0.5%, 2 Nov; −3.5% from the 6-Oct record 7,818.93); Nasdaq 25,164.31 (−1.1%); Dow +0.4% on cyclical rotation. ~90%+ of Monday's equity move was AI funding, not the war; energy (XLE −4.0%) fell with oil. (CONFIRMED; intel MAC-A7)",
-   "verification": "CONFIRMED"
-  },
-  {
-   "date": "2026-10-31",
-   "headline": "S&P 500 7,580.07 (30 Oct; −1.8% on the day, −1.3% since 26 Oct, −3.1% from the 6-Oct record); Nasdaq 25,437.00 (−2.9% Fri; October −5.3%, worst month since March 2025); Nasdaq-100 −3.5% Fri; Dow 51,770.31. Drivers ~95% non-war: Alphabet's record fall (29 Oct), Intel −28.6% and SOX −7.2% (30 Oct), Amazon's cash burn; Anthropic's IPO filing (26 Oct) lifted tech early in the week. Energy was the only sector up on Friday (+1.9%); 29 Oct equal-weight +1.2% vs cap-weight −0.3% (rotation, not liquidation). (CONFIRMED closes; markets C3, intel MAC-A10)",
-   "verification": "CONFIRMED"
-  },
-  {
-   "date": "2026-10-26",
-   "headline": "S&P 500 7,805.45 (13 Oct) → 7,623.68 (23 Oct, −2.3%; −2.5% from the 6-Oct record); Nasdaq −4.6% (−6.0% from record); Dow +1.1%. Drivers ~90% non-war: Meta/AI capex (22 Oct), CoreWeave credit, hot CPI; Lockheed (+19.9%) and Northrop (+14.6%) beats; energy up with oil. Yardeni cut his S&P target to 7,900. (CONFIRMED; markets A/C3/D)",
-   "verification": "CONFIRMED"
-  },
-  {
-   "date": "2026-10-13",
-   "headline": "**S&P 7,764.70 (21 Sep) → record 7,818.93 (6 Oct) → 7,807.24 (12 Oct, +0.5%); Nasdaq record 27,599.89 (6 Oct) → 27,245.90.** Drivers mostly non-war: payrolls +29k cut hike odds (rally to records), then the FT's OpenAI revenue gap (8 Oct; Nasdaq −1.25%) and China's CXMT memory claim (12 Oct; MU −3.9%). Energy (XLE +5.7%, Exxon +8.7%) up with oil; defence (ITA −4.7%) down on the end-date narrative. HY OAS +47bp. — CONFIRMED."
-  },
-  {
-   "date": "2026-09-22",
-   "headline": "**S&P 500 +1.5% to 7,764.70 and NASDAQ +2.3% to a RECORD 27,122.09 on Mon 21 Sep; Dow +0.7% to 52,048.83; SMH +4.0% ($596.03); VIX 14.87.** Mechanism (~75% non-crisis): Meta's MUSE AI agent → server-CPU/accelerator bid — Intel +12%, AMD +10% (crosses $1trn), Arm +10%, Qualcomm +9%; Xi state visit 23–25 Sep with a Thu state dinner (Huang/Altman/Nadella) → tariff-truce/AI-cooperation hopes; Korea Sept 1–20 chip exports a record $34.12bn (>3×). Crisis-relief leg (~25%): Brent −3.4% (sub-$100 intraday) and 10Y 4.96% on Trump 'open to meeting' + Houthi stand-down. Truist's Lerner: tech forward P/E 32× → ~21× since Oct, 20% EPS growth. Losers: XLE −2.3%, XOM −3.2%, Frontline −3.1%, CF −3.5%/Nutrien −3.3% (Belarus potash post). If the crisis resolved tomorrow the S&P keeps ~75% of Monday; the oil/yield leg (~0.4%) has already been paid. (Yahoo Finance; Motley Fool; TheStreet; yfinance) — CONFIRMED."
-  },
-  {
-   "date": "2026-09-17",
-   "headline": "**Fed day: S&P −0.4% to 7,551.81; Dow −1.2% (~600 pts) to 51,462; Nasdaq flat (25,978); XLF −1.5%, XLE −2.9%; Industrials led (IG/CBO replenishment read).** Attribution: ~70% the Fed REGIME (first hike in 3 years + dot median of one more; Warsh 'too high for too long'; 10Y 5.02%), ~30% the crisis cause behind it (energy CPI; CBO: >40% of Q2 PCE inflation = Hormuz/Red Sea energy). Futures rose Thursday pre-market — digestion, not reversal. 1M −2.5%. (CNBC/Yahoo/TheStreet; yfinance) — CONFIRMED."
-  },
-  {
-   "date": "2026-09-14",
-   "headline": "**S&P 7,657 (Fri 11 Sep, +0.9%; −1.8% 1M); Nasdaq 26,333 (+1.0%); Dow 52,573 (+1.0%); VIX 15.84 (−11% Fri).** Friday: a relief bounce after four down days (7,719 → 7,592; VIX 14.5 → 17.8) — headline CPI in line (core 0.1 hot), Brent −2.8% on the Salalah-talks headline. The month is a RATES story more than a war story (~40% crisis / ~60% hike repricing). Structure rotated: defense −12% (war-premium de-rated on 'ends after the midterms'), tankers +24%, fertilizer +12–17%, energy +6.7%. Friday's relief is stale — Oman postponed the talks Saturday night and Brent printed $108 Monday; the US open re-tests it into a Wednesday FOMC with a hike 83–85% priced. (yfinance; TheStreet/Yahoo — CONFIRMED)"
-  },
-  {
-   "date": "2026-06-26",
-   "headline": "US range-bound — S&P ~flat, SMH -4% (AI/Fed-duration wobble persists), but 10Y easing to 4.37% cushions. The war is no longer a US-market driver; the Fed/AI complex is. CONFIRMED."
-  },
-  {
-   "date": "2026-06-22",
-   "headline": "S&P -1.4%, NASDAQ -2.2%, VIX +12.8% to 19.49 — a US AI-valuation/hawkish-Fed risk-off, not geopolitical (oil fell, deal intact). The biggest fear spike of the week is monetary, not the war. ~5% crisis. CONFIRMED."
-  },
-  {
-   "date": "2026-06-19",
-   "headline": "US equities bounced (S&P +1.1%, NASDAQ +1.9%, SMH +5.8%) on the deal de-escalation + AI rebound after the hawkish-Fed dip; VIX eased to 16.87. Risk-on. CONFIRMED (yfinance; latest close)."
-  },
-  {
-   "date": "2026-06-18",
-   "headline": "S&P -1.2% to 7,420, NASDAQ -1.3%, Dow -1.0% on the hawkish FOMC (hike signalled). VIX +12.4% to 18.44. ~0% crisis -- a monetary shock independent of the war; does NOT reverse on Friday's signing. The de-escalation rally hit the Fed wall. CONFIRMED (yfinance)."
-  },
-  {
-   "date": "2026-06-17",
-   "headline": "US equities consolidated Tuesday into the FOMC (decision due 17 Jun): S&P +0.13% (~7,564), Dow record +0.78%, NASDAQ +0.02%, small-caps weak. SMH -4.8% (AI profit-taking, NOT war) was the day's big mover. The de-escalation rally paused for the Fed, not for risk-off (VIX only 16.41). CONFIRMED (reported closes; script prints were intraday)."
-  },
-  {
-   "date": "2026-06-16",
-   "headline": "S&P +1.7% to a RECORD 7,554.29, Dow record 51,671.03, NASDAQ +3.1% on the 14 Jun framework — but the move is ~50% de-escalation, ~50% the AI-semiconductor tailwind (SMH +4.4%) + lower yields. The Fed's hawkish hold (FOMC this week) caps the upside; 10Y barely moved. CONFIRMED (yfinance)."
-  },
-  {
-   "date": "2026-06-12",
-   "headline": "S&P +0.5% TO 7,431 — MUTED vs the global rally (India +2-3%, Europe +1.8%, KOSPI +4.6%). The deal eases OIL, which helps oil-importers directly, but the US's binding constraint is the CPI/Fed overhang, which a Hormuz deal does not reverse (10Y flat 4.49%). The S&P recovered the CPI-shock losses over 11-12 Jun (7,266 -> 7,431) but the de-escalation upside is capped by the rates channel. NASDAQ +0.3%, Dow +0.7%.",
-   "sources": [
-    "market-data.py",
-    "markets.md C6",
-    "Bloomberg"
-   ],
-   "verification": "CONFIRMED"
-  },
-  {
-   "date": "2026-06-11",
-   "headline": "CPI-SHOCK SELLOFF (operative 10 Jun close): S&P -1.62% to 7,266.99, Dow -1.87% to 49,918.78 (-953pts; industrials -3%), Nasdaq -1.98% to 25,169.50; VIX closed 22.22 (+11.8%, first >22 close of the war). yfinance shows +0.5-0.8% rebound prints -- those are overnight/11-Jun-early levels ABOVE the CPI-shock closes (data-vintage artifact, corrected). NOT a war risk-off: gold FELL, oil moved <1.5%, the overnight tape REBOUNDED with no de-escalation news. The drawdown migrated from the war-premium channel into the sticky CPI/Fed channel.",
-   "sources": [
-    "TheStreet 10 Jun",
-    "TechTimes",
-    "Yahoo Finance",
-    "Investing.com (VIX)"
-   ],
-   "verification": "CONFIRMED (web-verified closes; yfinance artifact corrected)"
-  },
-  {
-   "date": "2026-06-10",
-   "headline": "**THE CHIP-ROTATION SIGNATURE, NOT A WAR RISK-OFF — S&P 7,386.65 (-0.26% 1D), NASDAQ 25,678.82 (-0.97%, chip-rotation resumed) WHILE DOW 50,872.11 (+0.17%, VALUE HELD); VIX 20.93 (SUB-22).** The DIVERGENCE is the tell: Nasdaq DOWN while the Dow is UP is the chip-rotation signature (post-Broadcom June 4 repricing out of crowded AI/duration-tech into value), NOT a war risk-off — a war risk-off would sink the Dow TOO and bid VIX above 22. 'Iran strikes' headlines (TheStreet) are hyperbole pinned on a chip-rotation tape; do NOT read the move as crisis. DATA FLAG: a yfinance gap today (^GSPC/^IXIC/^DJI returned NaN); levels web-confirmed June 9 close. All VIX triggers stay watching (VIX 20.93, below >22/>24); the S&P bear-market trigger stays watching (only ~-3-4% off its high).",
-   "sources": [
-    "Markets dossier 2026-06-10 C7 (S&P 7,386.65 -0.26%; NASDAQ 25,678.82 -0.97% chip-rotation resumed; Dow 50,872.11 +0.17% value held; VIX 20.93 sub-22; yfinance ^GSPC/^IXIC/^DJI NaN gap, levels web-confirmed Jun 9 close)",
-    "TheStreet ('Iran strikes' headline — flagged as hyperbole on a chip-rotation tape)"
-   ],
-   "verification": "S&P 7,386.65 / NASDAQ 25,678.82 / Dow 50,872.11 / VIX 20.93 = web-confirmed June 9 close (yfinance ^GSPC/^IXIC/^DJI returned NaN — DATA GAP flagged); chip-rotation-signature-not-war-risk-off attribution = STRUCTURAL ANALYSIS anchored to the confirmed Nasdaq-down/Dow-up divergence + sub-22 VIX (a war risk-off sinks the Dow and bids VIX over 22); 'Iran strikes' headline = REPORTED hyperbole, NOT confirmed action. No trigger to active."
-  },
-  {
-   "date": "2026-06-06",
-   "headline": "**THE DECOUPLING BROKE ON RATES + AI, NOT THE WAR: S&P 7,383.74 (-2.6%), NASDAQ 25,709.43 (-4.2%, WORST DAY SINCE APRIL 2025), DOW 50,866.78 (-1.3%).** Two non-crisis vectors fired together on the 5-June session: (1) Broadcom failed to lift its AI outlook (Q3 AI ~$16B vs $17.2B est, FY AI $56B vs $57.6B, no FY26 raise) -> AVGO -15% / ~-$280B 2D, Micron -17% (2D), AMD -12.6%, Intel -9%, Nvidia -6%; SOX's largest 1-day plunge since March 2020, ~$1T erased; and (2) a HOT May jobs print (+172K vs ~85K exp, U-rate 4.3%, AHE +3.4% YoY, Mar/Apr revised +93K) killed Fed-cut hopes and priced a quarter-point HIKE by year-end (CME FedWatch) -> 10Y 4.54%, DXY +0.7%. THE TELL: gold FELL 3.1% and oil FELL 2% on a day VIX rose ~40% to 21.51 — a RATES/AI de-risking, not a war risk-off (which would bid gold + oil). The AI sector that LED the decoupling rally became the systemic-risk transmitter that broke it (semiconductors -> sp-500 in reverse), while the rates -> duration-tech channel compressed multiples. NO trigger moves: VIX 21.51 is approaching but does NOT cross >22; the S&P bear-market trigger stays watching (only ~-3-4% off its high).",
-   "sources": [
-    "Markets dossier 2026-06-06 (S&P 7,383.74 -2.6%; NASDAQ 25,709.43 -4.2% worst since April 2025; Dow 50,866.78 -1.3%; Broadcom AI miss -> AVGO -15% / ~-$280B 2D, Micron -17% 2D, AMD -12.6%, Intel -9%, Nvidia -6%; SOX largest 1D plunge since Mar 2020, ~$1T erased)",
-    "BLS May jobs (+172K vs ~85K exp, U-rate 4.3%, AHE +3.4% YoY, Mar/Apr revised +93K) -> 10Y 4.54%, DXY +0.7%, quarter-point hike priced by year-end (CME FedWatch)",
-    "Cross-asset tell: gold -3.1%, oil -2%, VIX +~40% to 21.51 (rates/AI de-risking, NOT war risk-off)"
-   ],
-   "verification": "S&P/NASDAQ/Dow + AVGO/Micron/AMD/Intel/Nvidia/SOX tape = CONFIRMED (market data); Broadcom guide = CONFIRMED (AVGO earnings); May jobs print = CONFIRMED (BLS); 10Y 4.54% / DXY +0.7% / gold -3.1% / oil -2% / VIX +~40% = CONFIRMED tape; rates/AI-de-risking-not-war-risk-off attribution = STRUCTURAL ANALYSIS anchored to the confirmed cross-asset divergence; no trigger to active (VIX 21.51 below >22; bear-market trigger far)."
-  },
-  {
-   "date": "2026-05-30",
-   "headline": "**FRESH RECORD ON THE SOFTER PCE + PEACE TAPE — VIX 15.3 ON AN UNSIGNED DEAL IS THE COMPLACENCY TELL.** S&P 7,580.06 (+0.2% 1D, +6.2% MoM), with NASDAQ and Dow also at records, on the AI/semis bid (SMH +19.9% MoM) + softer April monthly PCE. VIX at a 15.3 cycle low prices the ceasefire as done while the MOU is unsigned and Israel crossed the Beirut red line — a rejection or Lebanon break snaps the S&P -3-5% from record highs.",
-   "sources": [
-    "yfinance S&P/NASDAQ/Dow; TheStreet (PCE/records)",
-    "Market A, C7"
-   ],
-   "verification": "S&P 7,580 record / +6.2% MoM = CONFIRMED (data); VIX-complacency convexity = assessment grounded in the unsigned deal + Beirut crossing (CONFIRMED intel)."
-  },
-  {
-   "date": "2026-05-28",
-   "headline": "**S&P 500 7,563.61 (+0.6% 1D, +6.0% MoM, +9.9% 3M; pre-crisis ~6,880) — THE US HAS ESSENTIALLY DECOUPLED FROM THE WAR; THE AI STRUCTURAL TRADE LEADS. FRESH HIGH PRINTED ON A LIVE US-IRAN BALLISTIC-MISSILE-EXCHANGE DAY.** NASDAQ 26,914.32 (+0.9% 1D); DOW 50,600.38 (-0.1% 1D). (1) **The decoupling**: on a day the IRGC fired one calibrated, intercepted ballistic missile at a US base in Kuwait (in response to a 2nd US strike), the S&P made a fresh high. The bull-leg's primary cause is the AI/semiconductor capex cycle (SMH +22.5% MoM leads), NOT the crisis tape; the crisis-link is asymmetric-helpful (deal-anticipation removes a marginal headwind) rather than the driver. (2) **VIX 15.75 fresh cycle low** confirms the equity complex prices the de-escalation base case as DONE. (3) **The muted reaction IS the signal**: Brent +2.4% then faded sub-$100 (~$93-96); gold FELL below $4,400 to a 2-month low; equities up — the market read the missile as a calibrated message, not a war restart (both sides kept negotiating; deal hardened — Trump 'no sanctions relief', nuclear 'deadlock'). (4) **The complacency split persists**: broad-index vol prices de-escalation while defense names (ITA +2.1%) bid the discrete kinetic event — both can't be right for long. **For the investor: US equity has fully priced the AI cycle and the de-escalation base case; the asymmetry is to the downside if the calibrated-exchange frame breaks (Israeli unilateral, uncalibrated Iranian salvo, or a Beirut strike that breaks the talks).**",
-   "sources": [
-    "Markets dossier 2026-05-28 Section A (S&P 7,563.61 +0.6% 1D / +6.0% MoM / +9.9% 3M; NASDAQ 26,914.32 +0.9%; DOW 50,600.38 -0.1%; SMH +22.5% MoM — yfinance), C7/D",
-    "Intel dossier 2026-05-28 A4 (IRGC one calibrated intercepted missile at US base in Kuwait; both sides kept negotiating; deal hardened)",
-    "VIX node 2026-05-28 (VIX 15.75 fresh cycle low — equity complex prices de-escalation as done)"
-   ],
-   "verification": "S&P 7,563.61 / +0.6% 1D, NASDAQ 26,914.32 / +0.9%, DOW 50,600.38 / -0.1%, SMH +22.5% MoM = CONFIRMED operational tape (yfinance, markets dossier A); US-Iran calibrated missile exchange = CONFIRMED ACTION (intel A4); both sides negotiating / deal hardened = CONFIRMED; decoupling + AI-trade-leads read = STRUCTURAL ANALYSIS anchored to confirmed SMH outperformance and confirmed cross-asset tape (Brent faded sub-$100, gold below $4,400, VIX cycle low)."
-  },
-  {
-   "date": "2026-05-19",
-   "headline": "**S&P 500 FLAT TO DOWN MARGINALLY DESPITE TRUMP POSTPONEMENT — RATES OVERRIDING GEOPOLITICS.** S&P 7,403.05 (-0.1% 1D), NASDAQ 26,090.73 (-0.5% 1D), Dow 49,686.12 (+0.3% 1D). **The flat-to-down close despite a postponement-relief setup is the cleanest signal that US 30Y at 5.13% (10-month high) is now the dominant macro driver, not Iran tail risk.** Bloomberg framed last week as 'worst weekly Treasury rout in a year.' Postponement of the Iran strike removed a tail risk but did not remove the structural rate pressure from PPI +1.4% m/m, Warsh effective May 16, oil pass-through, and inflation-persistence framing from Fed officials. **VIX -3.3% to 17.82 confirms the tail-risk de-pricing**; the equity-market tape confirms the underlying macro is unchanged. **For the investor: the postponement is bearish for short-vol positioning that gets stopped in a market that doesn't snap back; defense-sector idiosyncratic catalysts (Lockheed $879M F-35) drove ITA +1.4% on a market-flat day; energy XLE +1.9% on Brent-down day is the structural-bid signal.**",
-   "sources": [
-    "yfinance S&P NASDAQ Dow",
-    "VIX confirmation",
-    "Bloomberg (Treasury rout framing)",
-    "Intel dossier 2026-05-19 A2; Markets dossier D1, C3, C4"
-   ],
-   "verification": "S&P -0.1% / NASDAQ -0.5% / Dow +0.3% = CONFIRMED operational tape; US 30Y 5.13% 10-month high = CONFIRMED; Bloomberg framing = CONFIRMED."
-  },
-  {
-   "date": "2026-05-14",
-   "headline": "**C3 CRISIS-TRADE UNWIND CONTINUES — S&P 500 7,444.25 (+0.6% 1D / +6.8% 1M / +8.8% 3M); NASDAQ +1.2% / +11.7% 1M; Dow -0.1%; VIX 17.87 SUB-18 on a 1-week-clock-day.** Markets pricing Trump-Xi pause. **Lockheed Martin $519.94 (-0.2% 1D, -15.0% 1M, -19.5% 3M) = DEFENSE DE-RATING IN MOTION** — single largest move in bellwether complex signalling market is unambiguously pricing crisis maturation, not escalation; ITA -4.1% 1M confirms broader rotation. **CF Industries -3.8% 1D** = Modi fertilizer-cut-50% appeal + Gulf urea normalization (~80% crisis-unwind). **Cheniere -2.0% 1D / -7.6% 1M** = Q1 $3.5bn hedge loss + LNG infrastructure unwind. **Frontline -3.5% 1D** = Evercore downgrade despite VLCC TD3C ~$420K/day spike — paper-physical bifurcation within same company. **Aluminum -5.6% 1D + RBOB -4.5% 1D = position unwind + summit-signal**. Agriculture rally on Black Sea + Trump-Xi tariff dialogue: Wheat +2.7% / +15% 1M; Corn +3.2%; Rough Rice +2.6%; Sugar +2.5% (Brazil + BRL +1.5%). **MSCI EM ETF (EEM) +2.1% 1D = clean Trump-Xi market vote.** Bovespa -1.8% / -10.3% 1M = idiosyncratic (Bolsonaro-Banco Master scandal + Brazil inflation). US 10Y 4.48% (CPI absorption, Fed easing closed). **A2 1-week clock closed today without strike order** — forced-pause-via-Beijing validated. Trump HEU-via-China door; Vance softer; Pentagon Sledgehammer. **Per markets dossier H: VIX 12-14 if MOU signs by May 21; VIX 26-32 if Hormuz remains closed through June; if summit fails to deliver framework, VIX +30% spike to 23-24 by Monday is base case.**",
-   "sources": [
-    "yfinance (S&P 7,444.25 / NASDAQ 26,402.34 / DOW 49,693.20 / VIX 17.87 / SMH $572.46 / Lockheed $519.94 / Cheniere $239.38 / Frontline $37.19 / CF $125.50 / EEM $67.21 / Bovespa 177,098)",
-    "yfinance (Aluminum LME $3,624.50 -5.6%; RBOB $3.45 -4.5%; Wheat 683.00 +2.7%; Corn 481.50 +3.2%; Sugar 15.38 +2.5%)",
-    "Bloomberg May 7 (Cheniere Q1 $3.5bn hedge loss)",
-    "Evercore ISI (Frontline downgrade May 13)",
-    "Discovery Alert (Aluminum cycle-low rebound monetized)",
-    "Pro Farmer (Black Sea grain rally)"
-   ],
-   "verification": "All tape = CONFIRMED (yfinance); crisis-trade-unwind reading = ANALYTICAL OBSERVATION (multi-bellwether confirmation); Lockheed Q1 miss + downgrade = CONFIRMED (broker primary); Cheniere Q1 hedge loss = CONFIRMED (Bloomberg primary)."
-  },
-  {
-   "date": "2026-05-13",
-   "headline": "A2 APRIL CPI 3.8% ABSORBED — S&P 500 -0.29% May 12 to 7,392 (off May 11 record 7,412.84); NASDAQ -0.7% to 26,088.20; Dow +0.1% to 49,760.56. SMH -2.6% (profit-take after vertical AI run + TAIEX -1.3% sympathy + rotation from AI-mega-caps to industrial-cyclicals — Cu +2.5%, Ag +2.6%). **C1 VIX FELL -2.1% TO 17.99 = THE PARADOX OF THE DAY** — expected on normal escalation+CPI+Litani day: VIX +5-10%; got -2.1%. **Markets pricing TRUMP-IN-BEIJING as forced kinetic pause through May 15-16 = 48-hour vol kill via timeline mechanics**; EIA forecast cut to $94.85 (TASS) institutional vote against Brent fear premium; Aramco+ADNOC quiet limited Hormuz resume confirms physical supply ~90% preserved through East-West routing; Iran missile fire rate -92% (JPost+CNN intel) = capability-vs-willingness gap publicly quantified. Investor asymmetric: if Trump returns from Beijing without order → VIX 16-handle + Brent $97-100; if order → VIX +30% intraday + Brent $115-120 (BINARY DIGITAL). US 10Y 4.46% (+5bps); gold +0.8% only (real-yield channel competing with safe-haven bid); URA -5.0% (positioning unwind). **C5 INDUSTRIAL METALS SPLIT — traders LONG China-reflation (Cu +2.5%, Ag +2.6%), SHORT war-premium-supply (Al -2.4%); STRUCTURAL DISAGREEMENT WITH ENERGY MARKET still paying crisis premium ($106 Brent vs $73 pre-war).** **C6 CF Industries +4.7% 1D (compounds Day 2 of +12.9% cumulative on Modi-Araghchi-UAE bracket); Wheat +0.6%, Corn +2.5% (fertilizer cost pass-through).** Defense ITA -0.3% on Litani crossing + 90% rhetoric — defense-falsified-trade pattern (CNBC+BofA Epstein peak-defense thesis) structurally accepted. Falsifications today: KOSPI +2.8% rebound after May 12 -1.7% on FM Cho 'too early' HMM Namu hedge (intel A13); MSCI EM -3.0% on composite breakdown (India structural, Brazil -0.9%, Taiwan -1.3% offset by Korea +2.8%); Saudi Tadawul -1.1% only on WSJ Saudi-strikes disclosure (slow amplification). EM-tech selling on rotation but Indian markets continuing decoupled bear cycle.",
-   "sources": [
-    "yfinance / barchart.com (S&P, NASDAQ, DOW, VIX, SMH, 10Y, gold, all sector ETFs)",
-    "Markets dossier 2026-05-13 Sections A + B + C1, C2, C3, C5, C6",
-    "BLS CPI release April 2026 (primary)",
-    "CNBC inflation breakdown",
-    "TASS EIA 2026 Brent forecast cut to $94.85",
-    "World Oil 'Aramco ADNOC quietly resume limited Hormuz crude exports'",
-    "Jerusalem Post 'Iran missile fire rate collapsed 92%'",
-    "CNN US intel Iran missile capability"
-   ],
-   "verification": "All sector ETF closes + index closes = CONFIRMED tape (yfinance/barchart.com); CPI 3.8% = CONFIRMED (BLS primary); VIX -2.1% to 17.99 = CONFIRMED tape; EIA $94.85 = CONFIRMED (EIA primary via TASS); ADNOC+Aramco quiet Hormuz resume = REPORTED (World Oil industry); Iran missile fire rate -92% = REPORTED (JPost+CNN intel); KOSPI +2.8% / SMH -2.6% / Cu +2.5% / Al -2.4% = CONFIRMED tape."
-  },
-  {
-   "date": "2026-05-12",
-   "headline": "US DECOUPLING ESSENTIALLY HOLDING: S&P 500 7,412.84 fresh record +0.2% / NASDAQ 26,274.13 +0.1% / Dow 49,704.47 +0.2% — first warning VIX +6.9% to 18.38 (cycle low ~13-14; March crisis-peak 32+; still NOT panic). US 10Y yield 4.41% +1.1% 1D (oil-driven inflation expectations). DRIVERS: Trump 'TOTALLY UNACCEPTABLE' rejection + WH Sit-Room weighing renewed strikes + Hormuz 2-5 ships/day per Aramco + Agios Fanourios VLCC U-turn + Houthi-attribution-unconfirmed strike Hodeidah breaking Day 80 quiet. **SECTORAL — CF Industries +8.2% 1D = MOVE OF THE DAY (Modi fertilizer-50% appeal + UBS PT $97→$140; YTD +71%); Nutrien +4.3%, BASF +3.5%, Linde +2.3% (fertilizer chain regime shift); URA +3.7% 1D / +12.3% 1M (Iran HEU concession = nuclear file now central diplomatic axis); Exxon +3.5% (Brent + Lavan offline); XLE +2.6% sector breadth strongest in 5 sessions; LMT +1.1% 1D / -16.5% 1M (defense-rotation paradox: Q1 EPS $6.44 vs $7.28 + FCF -$291M + supply-chain delays); Frontline -3.4% 1D / +11.1% 1M (Evercore ISI downgrade 2027-28 oversupply); Wheat +3.2%, Corn +3.2% (fertilizer cost pass-through); Aluminum -2.3% (COUNTER-NARRATIVE — cancelled-warrant decline -7% to 26,500t signals reduced near-term physical demand, China property + global industrial moderation; not all crisis-linked moves are crisis-driven); RBOB Gasoline -3.7% 1D (counter-trend mean-reversion after +80% 3M).** US-vs-India decoupling structural story (S&P +0.2% record vs Sensex -1.7% May 11; INR ₹95.54 record). Goldman raised 2026 Brent average $77→$85; JPM stays $60 — largest bulge-bracket divergence of cycle. **Watch level: VIX >20 confirms regime shift; until then, rotation signal not regime change.**",
-   "sources": [
-    "yfinance (closes)",
-    "barchart.com (S&P 7,412.84; NASDAQ 26,274.13; Dow 49,704.47; VIX 18.38; 10Y 4.41%)",
-    "Markets dossier 2026-05-12",
-    "Intel dossier 2026-05-12 (B11, B12)",
-    "EnergyNow (Goldman $85)",
-    "CNBC (JPM $60)",
-    "UBS research (CF PT $97→$140)",
-    "WSJ primary (UAE Lavan + Iran HEU terms)",
-    "Evercore ISI (Frontline downgrade)"
-   ],
-   "verification": "All prices = CONFIRMED yfinance/barchart multi-source; sectoral moves = CONFIRMED yfinance multi-source; Goldman $85 / JPM $60 = CONFIRMED bank-research notes; CF $124.48 (+8.2%) attribution to Modi fertilizer-50% appeal + UBS = CONFIRMED multi-source; LMT Q1 miss = CONFIRMED earnings release April 23; Aluminum -2.3% counter-narrative reading = CONFIRMED via LME cancelled-warrant data"
-  },
-  {
-   "date": "2026-05-10",
-   "headline": "SUNDAY HOLIDAY — MAY 8 CLOSES OPERATIVE: S&P 500 7,398.93 RECORD (+0.84% 1D, +8.4% 1M); NASDAQ 26,247.08 (+1.7% 1D, +15.0% 1M); SMH $566.54 (+4.9% 1D, +31.7% 1M); KOSPI 7,498.00 (+36.5% 1M, +41.5% 3M); VIX 17.19 cycle-low. **Two days of unsettled news flow accumulated against frozen prices** — Sunday bulk-carrier-near-Doha strike (NEW, first commercial vessel attack since CMA CGM May 5, FIRST inside Qatari EEZ), CENTCOM precision tally 58/4 (UPDATED), Qatar PM Miami trip + Axios Qatar-IRGC scoop (UPDATED-MAJOR), Bahrain 41 IRGC detentions (NEW), Kharg satellite slick (NEW), UAE air-defense scale refined (UPDATED). **Monday May 11 Asian open will be first re-pricing event.** Markets pricing Branch 3 (de-escalation) for risk assets, Branch 2 (trinary regime) for energy, Branch 1 (kinetic) for nobody — most internally inconsistent positioning of cycle. Defense complex actively unwinding (LMT $506.51 -1.2% 1D, -18.8% 1M, -20.2% 3M); Cheniere -2.7% 1D on $3.5B GAAP loss on derivative MtM; CF Industries -3.1% on Q1 EPS blowout (sell-the-news). **VIX 17.19 cycle-low is the most aggressive 'war doesn't matter for equities' trade since 2022 Russia-Ukraine post-shock period — if Iran rejects past May 21, VIX could spike to 28-32 in 2-3 sessions. Asymmetric long-vol setup of cycle.** **KOSPI +36.5% MoM is THE most reversible position in world if helium buffers deplete past mid-June (~5 weeks remaining).**",
-   "sources": [
-    "yfinance (May 8 close)",
-    "barchart.com (S&P + Nasdaq close data)",
-    "Markets dossier May 10",
-    "UKMTO (bulk carrier near Doha)",
-    "Axios primary scoop (Qatar back channels)",
-    "US CENTCOM May 9",
-    "Khaleej Times (Bahrain MoI)",
-    "Copernicus (Kharg slick)",
-    "UAE Defense Ministry (May 8 engagement)",
-    "Bloomberg (Cheniere CCO)"
-   ],
-   "verification": "CONFIRMED multi-source price tape (May 8 close); accumulated unpriced news = CONFIRMED ACTION (UKMTO/CENTCOM/Axios/Bahrain MoI/Copernicus/UAE Defense Ministry primaries)"
-  },
-  {
-   "date": "2026-05-09",
-   "headline": "MAY 8 TAPE: TWO SIMULTANEOUS REGIMES COEXISTING. S&P 500 NEW RECORD 7,398.93 (+0.84% 1D, +8.4% 1M); NASDAQ COMPOSITE 26,247.08 (+1.7% 1D, +15.0% 1M); SMH $566.54 (+4.9% 1D, +31.7% 1M, +39.3% 3M — Micron, Sandisk +15%; Nvidia +2%); KOSPI 7,498.00 (+0.1% 1D, +36.5% 1M, +41.5% 3M = LARGEST 30-DAY MOVE IN ANY MAJOR INDEX IN RECENT MEMORY); MSCI EM ETF $67.94 (+2.0% 1D, +12.7% 1M); VIX 17.08-17.19 cycle-low. **Crisis-decoupled assets running AI super-cycle independently** (markets pricing-through helium tail-risk because buffers haven't drawn down enough to bite Q2). **Crisis-driven assets continue to price trinary regime:** Brent $101.73 (+1.66% 1D, range $96-104 = trinary signature); Heating Oil +2.2% 1D / +61.3% 3M; RBOB Gasoline +2.0% 1D / +77.6% 3M; Frontline +3.6% 1D / +13.5% 1M; BOAT +2.3% 1D. **Defense complex unwinding**: LMT $506.51 (-1.2% 1D, -18.8% 1M, -20.2% 3M) — cleanest 'ceasefire takes the war premium out' signal in cycle, despite May 7 IRGC destroyer attacks + May 8 second tanker disabling + CENTCOM 70-tanker blockade scale + Mokhber 'atomic-bomb' Hormuz speech. Markets choosing diplomatic-track narrative over trinary-regime operational reality. **Cheniere -2.7% 1D, -9.7% 1M** = $3.5B GAAP loss on derivative MtM (long-term LNG hedged at pre-crisis prices); CCO 'astounded that global gas prices have not risen higher with the closure of the Strait of Hormuz disrupting 100 cargoes a month.' **CF Industries -3.1% 1D** on Q1 EPS $3.98 vs $2.50 est blowout — sell-the-news after +54% YTD run. Bonds: US 10Y 4.36% (-0.6% 1D, +1.7% 1M); 2Y 3.60%; DXY 97.84 (-0.4% 1D, -1.0% 1M). May 8 jobs print stronger than expected — reduces immediate June-cut probability. **KOSPI +36.5% MoM is THE most reversible position in the world if helium buffers deplete past mid-June.**",
-   "sources": [
-    "yfinance",
-    "barchart.com (S&P + Nasdaq close data)",
-    "intel dossier Section E",
-    "CNBC (Samsung $1T, Micron, Sandisk)",
-    "Reuters (jobs print, AI coverage)",
-    "Bloomberg (Cheniere CCO comment)",
-    "Lloyd's List (Frontline / VLCC)",
-    "Investing.com",
-    "FXEmpire (DXY)"
-   ],
-   "verification": "CONFIRMED multi-source price tape; two-regime structural read CONFIRMED via cross-asset disambiguation (defense decay + Cheniere derivative blowup vs SMH/KOSPI breakout); helium tail-risk pricing-through CONFIRMED via Cheniere CCO public comment"
-  },
-  {
-   "date": "2026-05-07",
-   "headline": "TEXTBOOK PEACE-DIVIDEND SESSION: S&P RECORD 7,365 (+1.5%) + NASDAQ 25,839 (+2.0%) + NIKKEI 62,918 (+5.7% Golden Week catch-up; SoftBank +13-16%, Advantest +8%, Tokyo Electron +9%) + SMH $549.76 (+5.2%, +37.5% 1M) + KOSPI 7,485 (+1.4% record). XLE -4.1% (forward-curve repricing despite flat spot Brent; Reuters: 'optimism that Middle East diplomacy will yield peace agreement'); CF -6.5% / NTR -4.4% on April-17-playbook rerun (Hormuz reopening = fertilizer normalization expectation); ITA +3.7% MASKS aerospace-vs-defense split (Boeing/GE/RTX > 40% of ETF; LMT only +1.0%, -18.1% 1M = peace bearish for pure defense). Saudi Tadawul -0.5% only major equity index in red on global risk-on day. VIX 17.39 cycle-low — most fragile structural risk; if Iran rejects MOU 17→28-32 plausible. URA +7.5% on HEU custodian path + AI power demand. Gold +1.1% to $4,732 = 85% dollar-driven, 15% war-risk residual.",
-   "sources": [
-    "yfinance",
-    "CNBC",
-    "Yahoo Finance",
-    "TradingEconomics",
-    "Bloomberg (Apple-Samsung-Intel)",
-    "Reuters/Investing.com (XLE attribution)",
-    "Lloyd's List (VLCC)",
-    "24/7 Wall St. (GE Aerospace)",
-    "FXEmpire (DXY/Rieder)"
-   ],
-   "verification": "CONFIRMED multi-source price tape; ITA aerospace-vs-defense split CONFIRMED via composition analysis; cross-asset disambiguation (gold dollar-driven, defense weak, VIX low, S&P record) confirms peace-dividend regime"
-  },
-  {
-   "date": "2026-05-06",
-   "headline": "S&P +0.8% TO 7,259 + NASDAQ +1.0% + VIX -5% TO 17.38 (BELOW PRE-MAY 4 BASELINE) + SMH +3.1% (+32% 1M) + KOSPI +6.7% RECORD ON SAMSUNG $1T — CLEANEST CROSS-ASSET RISK-ON REGIME OF 67-DAY ARC; LOCKHEED -1.8% (-20.2% 1M) DEFENSE-ROTATION UNWIND",
-   "sources": [
-    "MarketScreener KOSPI",
-    "CNBC Samsung $1T",
-    "yfinance",
-    "Yahoo Finance",
-    "TradingEconomics",
-    "FXEmpire (DXY/Rieder)"
-   ],
-   "verification": "CONFIRMED multi-source price tape; KOSPI break of 7,000 = CONFIRMED (May 6 close pending intraday move was 7,400.32). DISAMBIGUATION: metals rally (gold +2.7%, silver +4.5%) = DOLLAR-DRIVEN not war-risk; VIX/defense/yields confirm dollar story not war story"
-  },
-  {
-   "date": "2026-05-05",
-   "headline": "S&P -0.41% MAY 4 OFF MAY 1 RECORD; APPLE FLAT $280 ABSORBED MULTI-AXIS IRAN KINETIC DAY (INTRADAY $271-287); VIX +7.7% TO 18.29 PROPER RISK-OFF; KOSPI +5.1% RECORD = AI-CYCLE DECOUPLING",
-   "sources": [
-    "CNBC",
-    "Yahoo Finance live blog",
-    "TheStreet",
-    "Bloomberg",
-    "market-data.py"
-   ],
-   "verification": "CONFIRMED multi-source price tape"
-  },
-  {
-   "date": "2026-05-03",
-   "headline": "S&P 500 RECORD CLOSE 7,230.12 + AAPL +3.24% + VIX -10% + BRENT -2% — RISK-ON COORDINATION",
-   "sources": [
-    "TheStreet",
-    "CNBC"
-   ],
-   "verification": "CONFIRMED"
-  },
-  {
-   "date": "2026-04-30",
-   "headline": "S&P 7,135.95 FLAT + MAG 7 BEAT-AND-RAISE CAPEX (AI THESIS SURVIVED) + VIX +5.5% TREND-BREAK + APPLE TONIGHT THE LAST BIN",
-   "sources": [
-    "CNBC",
-    "24/7 Wall St."
-   ],
-   "verification": "CONFIRMED Mag 7 beat-and-raise (filings) + CONFIRM"
-  },
-  {
-   "date": "2026-04-28",
-   "headline": "VIX MISPRICING IS THE BIGGEST DIVERGENCE IN THE DOSSIER; CHIP RALLY INDEPENDENT OF CRISIS",
-   "sources": [
-    "yfinance",
-    "Senior Market dossier"
-   ],
-   "verification": "CONFIRMED VIX divergence + CONFIRMED equity record"
-  },
-  {
-   "date": "2026-04-27",
-   "headline": "BRANCH 3 RESOLUTION → VIX MISPRICING UNWINDS, RISK-ON CONTINUATION",
-   "sources": [
-    "yfinance",
-    "Senior Market dossier"
-   ],
-   "verification": "CONFIRMED Asian session + Branch 3 mechanism."
-  },
-  {
-   "date": "2026-04-27",
-   "headline": "LMT Q1 EARNINGS MISS = ~0% CRISIS ATTRIBUTION; DEFENSE ROTATION REMOVED",
-   "sources": [
-    "Lockheed Martin Q1 release",
-    "FactSet"
-   ],
-   "verification": "CONFIRMED LMT Q1 fundamentals."
-  },
-  {
-   "date": "2026-07-02",
-   "headline": "CHIP-ROTATION REDUX: SMH -4.5% (MICRON -10% ON APPLE-CXMT REPORT + DRAM COLLUSION SUIT) WHILE DOW +1.1% ON POST-NFP HIKE-UNWIND — ZERO CRISIS LINKAGE; DO NOT WIRE TO THE WAR (helium/Qatar channel is real but did NOT drive this move)",
-   "sources": [
-    "TradingKey",
-    "Invezz",
-    "CNBC",
-    "market-data.py"
-   ],
-   "verification": "CONFIRMED tape; attribution REPORTED (2+ sources)"
-  },
-  {
-   "date": "2026-07-17",
-   "headline": "SOX ENTERED BEAR MARKET; NASDAQ -1.6% FRI — DRIVERS: KIMI K3 (Beijing 2.8T-param open model, 16 Jul — DeepSeek-playbook AI-capex doubt) + DRAM LAWSUIT COMPLEX + NETFLIX WHIFF + 46.5% JULY-HIKE ODDS; IRAN ~10% OF THE MOVE — DO NOT OVER-ATTRIBUTE",
-   "sources": [
-    "Yahoo live blog",
-    "Axios (Kimi)",
-    "Bloomberg",
-    "TheStreet"
-   ],
-   "verification": "CONFIRMED tape; attribution REPORTED (2+ chains)"
-  },
-  {
-   "date": "2026-07-19",
-   "headline": "S&P 500 -1.0% to 7,457.69, NASDAQ -1.4%, Dow -0.8% — and **VIX +12.2% to 18.77.** A 12.2% one-day vol jump into a weekend with known escalation risk is straightforward gap-hedging, but **18.77 during a naval blockade, a formally declared strait closure and eight consecutive nights of US bombing is still historically low — and it was set BEFORE the US casualties were announced.** India VIX at 12.88 is lower still. **The US index-level war premium remains small: this war is priced in oil, diesel cracks, fertiliser, gas and the rupee — NOT in equity volatility.** Convexity is less absurdly cheap than 4 July's 15.8 but remains cheap against the named re-gap vectors (US casualties unpriced, the Darkhovin nuclear precedent, the 24 Jul tariff cliff). Supporting the benign read on rates: the 29 July Fed hike is now ~87% priced OUT, and the 10Y eased to 4.54%. CONFIRMED."
-  },
-  {
-   "date": "2026-07-21",
-   "headline": "**VIX FELL 4.8% TO 17.76 IN A WEEK CONTAINING THE FIRST US COMBAT DEATHS, THREE TANKERS STRUCK AND A NEW HOUTHI FRONT.** S&P 7,443.28 (-0.19% Monday), NASDAQ flat, Dow -0.6%. **Volatility declining into escalation is the single most contrarian print on the board** and is the clearest evidence that this tape is trading the Qatar/Pakistan ceasefire proposal rather than the war. The US index-level war premium is not merely small — it is **shrinking**. Set against: **Axios reports Trump has NOT decided between the 10-day ceasefire and a joint US-Israeli campaign**, and the decision lands within days. **Convexity is cheap into a binary that resolves on a known short horizon.** CONFIRMED."
-  },
-  {
-   "date": "2026-07-23",
-   "headline": "**THE DIVERGENCE HIT AN EXTREME — VIX FELL to 16.64 (-2.4%), toward pre-war levels, on the day Brent charged toward $100 and a SECOND chokepoint went kinetic.** S&P -0.1% (22 Jul close), KOSPI +4.4%, Bovespa +2.4% — global equity is risk-ON. The war premium lives ENTIRELY in oil and the physical-supply complex; the US index-level war premium is not merely small, it is SHRINKING as the physical shock intensifies. One of two things is mispriced: either oil over-prices a supply shock equity thinks won't land, or equity vol is dangerously cheap into a binary (Trump's decision, the Friday UNSC vote) that could gap oil through $100. **Given Rubio just declared the ceasefire dead and B-1s are surging, the risk skew favours the latter — convexity in equity vol is cheap.** CONFIRMED."
   }
  ],
  "historical_summaries": [
   {
-   "period": "2026-03",
-   "summary": "5 signals. Energy and defense stocks surged: Lockheed +15%, Exxon +5%+, Northrop +6% | S&P 500 dropped 1 | S&P 500 soared 2",
+   "period": "2026-05",
+   "summary": "12 signals archived. [2026-05-30] **FRESH RECORD ON THE SOFTER PCE + PEACE TAPE — VIX 15.3 ON AN UNSIGNED DEAL IS THE COMPLACENCY TELL.** S&P 7,580.06 (+0.2% 1D, +6.2% MoM), with NASDAQ and Dow also at records,... | [2026-05-28] **S&P 500 7,563.61 (+0.6% 1D, +6.0% MoM, +9.9% 3M; pre-crisis ~6,880) — THE US HAS ESSENTIALLY DECOUPLED FROM THE WAR; THE AI STRUCTURAL TRADE LEADS. FRESH HIGH PRINTED ON A... | [2026-05-19] **S&P 500 FLAT TO DOWN MARGINALLY DESPITE TRUMP POSTPONEMENT — RATES OVERRIDING GEOPOLITICS.** S&P 7,403.05 (-0.1% 1D), NASDAQ 26,090.73 (-0.5% 1D), Dow 49,686.12 (+0.3% 1D)....",
+   "signal_count": 12,
+   "auto": true
+  },
+  {
+   "period": "2026-06",
+   "summary": "10 signals archived. [2026-06-12] S&P +0.5% TO 7,431 — MUTED vs the global rally (India +2-3%, Europe +1.8%, KOSPI +4.6%). The deal eases OIL, which helps oil-importers directly, but the US's binding constraint... | [2026-06-11] CPI-SHOCK SELLOFF (operative 10 Jun close): S&P -1.62% to 7,266.99, Dow -1.87% to 49,918.78 (-953pts; industrials -3%), Nasdaq -1.98% to 25,169.50; VIX closed 22.22 (+11.8%,... | [2026-06-10] **THE CHIP-ROTATION SIGNATURE, NOT A WAR RISK-OFF — S&P 7,386.65 (-0.26% 1D), NASDAQ 25,678.82 (-0.97%, chip-rotation resumed) WHILE DOW 50,872.11 (+0.17%, VALUE HELD); VIX...",
+   "signal_count": 10,
+   "auto": true
+  },
+  {
+   "period": "2026-07",
+   "summary": "5 signals archived. [2026-07-17] SOX ENTERED BEAR MARKET; NASDAQ -1.6% FRI — DRIVERS: KIMI K3 (Beijing 2.8T-param open model, 16 Jul — DeepSeek-playbook AI-capex doubt) + DRAM LAWSUIT COMPLEX + NETFLIX WHIFF +... | [2026-07-02] CHIP-ROTATION REDUX: SMH -4.5% (MICRON -10% ON APPLE-CXMT REPORT + DRAM COLLUSION SUIT) WHILE DOW +1.1% ON POST-NFP HIKE-UNWIND — ZERO CRISIS LINKAGE; DO NOT WIRE TO THE WAR... | [2026-07-23] **THE DIVERGENCE HIT AN EXTREME — VIX FELL to 16.64 (-2.4%), toward pre-war levels, on the day Brent charged toward $100 and a SECOND chokepoint went kinetic.** S&P -0.1% (22...",
    "signal_count": 5,
    "auto": true
   },
   {
-   "period": "2026-04",
-   "summary": "29 signals. S&P surged +2 | S&P gave back -0 | VIX fell to 24",
-   "signal_count": 29,
+   "period": "2026-09",
+   "summary": "3 signals archived. [2026-09-22] **S&P 500 +1.5% to 7,764.70 and NASDAQ +2.3% to a RECORD 27,122.09 on Mon 21 Sep; Dow +0.7% to 52,048.83; SMH +4.0% ($596.03); VIX 14.87.** Mechanism (~75% non-crisis): Meta's... | [2026-09-17] **Fed day: S&P −0.4% to 7,551.81; Dow −1.2% (~600 pts) to 51,462; Nasdaq flat (25,978); XLF −1.5%, XLE −2.9%; Industrials led (IG/CBO replenishment read).** Attribution: ~70%... | [2026-09-14] **S&P 7,657 (Fri 11 Sep, +0.9%; −1.8% 1M); Nasdaq 26,333 (+1.0%); Dow 52,573 (+1.0%); VIX 15.84 (−11% Fri).** Friday: a relief bounce after four down days (7,719 → 7,592; VIX...",
+   "signal_count": 3,
+   "auto": true
+  },
+  {
+   "period": "2026-10",
+   "summary": "3 signals archived. [2026-10-31] S&P 500 7,580.07 (30 Oct; −1.8% on the day, −1.3% since 26 Oct, −3.1% from the 6-Oct record); Nasdaq 25,437.00 (−2.9% Fri; October −5.3%, worst month since March 2025);... | [2026-10-26] S&P 500 7,805.45 (13 Oct) → 7,623.68 (23 Oct, −2.3%; −2.5% from the 6-Oct record); Nasdaq −4.6% (−6.0% from record); Dow +1.1%. Drivers ~90% non-war: Meta/AI capex (22 Oct),... | [2026-10-13] **S&P 7,764.70 (21 Sep) → record 7,818.93 (6 Oct) → 7,807.24 (12 Oct, +0.5%); Nasdaq record 27,599.89 (6 Oct) → 27,245.90.** Drivers mostly non-war: payrolls +29k cut hike odds...",
+   "signal_count": 3,
+   "auto": true
+  },
+  {
+   "period": "2026-11",
+   "summary": "1 signals archived. [2026-11-10] Mon 9 Nov close 7,549.94 (+2.35%, best day since 8 Apr); Nasdaq 25,253.14 (+2.74%); Dow 52,389.75 (+2.15%). Falling oil 'the main driver' (StockTitan/CNBC). Tue post-CPI: S&P...",
+   "signal_count": 1,
    "auto": true
   }
  ],

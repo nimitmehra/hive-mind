@@ -3,71 +3,14 @@
  "name": "Semiconductors (SMH/SOX)",
  "type": "sector",
  "created": "2026-04-25",
- "last_updated": "2026-11-20",
+ "last_updated": "2026-11-25",
  "summary": "Semiconductors / AI complex, Day 266. The AI scare turned into a crash on 19–20 Nov, and it has nothing to do with the war. In the US on Thursday, Hunterbrook's short report on AMD (−7.7%) and the 'sell the news' trade around Anthropic's record IPO took the SOX down 2.4% and Nvidia to a 52-week low, after the FT reported TSMC and Samsung pausing some chip shipments to China under new US export rules. Asia followed on Friday: TAIEX −6.2% (−17.5% on the week), KOSPI −5.2% back below 5,000, Nikkei −5.1% (SoftBank −14.5%), Samsung −7%, SK hynix −6%, TSMC −4.8%; the SOX was −3.6% live. Earlier in the week Nvidia's beat had not stopped the slide. The strand that matters for this graph is where the money went: foreigners sold Korea and Taiwan and bought India (+₹17,720 cr on Thu–Fri), the rotation the `semiconductors → fii-flows` edge describes — so an AI rebound is now a risk to India's inflows. No helium or fab-gas story; no hyperscaler capex cut (the credit/capex watch stays open). Watches: hyperscaler capex cut or AI-basket CDS >100bp — not fired; Texas data-centre moratorium — not searched.",
  "current": {
-  "price": "SOX 9,419.72 (19 Nov close, −2.41%); 9,081.84 live (20 Nov, −3.59%); Nvidia $145.98 (19 Nov) / $141.49 live; AMD $489.19 (−7.72%)",
-  "driver": "Buyers of AI (Alphabet, Amazon, Meta) now spend more than they earn in cash and borrow to fund it; suppliers (SK hynix, Samsung) print records. Credit, not demand, is the market's worry.",
+  "price": "SOX 8,832.50 (24 Nov, −7.88%); SMH $426.75 (−7.26%); Nvidia $155.38 (−5.86%)",
+  "driver": "AI capex/monetization doubts + Nvidia governance whipsaw; ~0% war share.",
   "status": "AI/chip crash 19–20 Nov: AMD short report + Anthropic IPO 'sell the news' + TSMC/Samsung China-shipment pause; TAIEX −6.23%, KOSPI −5.21%, Nikkei −5.06% (20 Nov); no hyperscaler capex cut; war ~0–5%"
  },
  "active_triggers": [
-  {
-   "condition": "Apple Q2 2026 earnings disappoint on iPhone 17 China demand or supply chain (Hormuz/LNG/helium exposure)",
-   "status": "expired",
-   "cascade": [
-    "semiconductors",
-    "sp-500",
-    "south-korea",
-    "taiwan"
-   ],
-   "added": "2026-04-30",
-   "note_2026-06-10": "STAYS watching. No fresh Apple catalyst this window; the SMH -1.2% / chip-rotation move was AI-valuation/positioning, not Apple-supply-chain driven.",
-   "status_changed": "2026-10-26",
-   "note_2026-10-26": "[watching → expired] Q2 window lapsed. Housekeeping."
-  },
-  {
-   "condition": "Hyperscaler Q2 free cash flow compression confirms SemiAnalysis Patel zero-FCF thesis",
-   "status": "resolved",
-   "cascade": [
-    "semiconductors",
-    "sp-500"
-   ],
-   "added": "2026-04-30",
-   "note_2026-06-10": "STAYS watching. No hyperscaler FCF print this window.",
-   "status_changed": "2026-10-26",
-   "note_2026-10-26": "[watching → resolved] Q2 window passed; the thesis was confirmed in Q3 by Meta's −$2.12bn free cash flow (Meta's 21-Oct release — CONFIRMED). Replaced by a new watch for the 28–29 Oct prints.",
-   "note_2026-10-31": "[correction, stays resolved] Correction 31 Oct (fact-check flag 8): Alphabet's Q2 2026 free cash flow was already negative (−$5.86bn: OCF $39.07bn vs capex $44.92bn; reported 23 Jul, first negative quarter in its public history). The thesis was confirmed in Q2 by Alphabet, not first by Meta in Q3 as the 26-Oct note said."
-  },
-  {
-   "condition": "SOX 16-day consecutive-up streak breaks (any single down session)",
-   "status": "fired",
-   "cascade": [
-    "semiconductors",
-    "sp-500",
-    "taiwan",
-    "south-korea"
-   ],
-   "added": "2026-04-25",
-   "note_2026-06-10": "STAYS watching. The SOX streak already broke decisively in the June 4-5 Broadcom plunge; this window (SMH -1.2%) is post-break chip-rotation volatility, not a fresh streak-break event.",
-   "status_changed": "2026-10-26",
-   "note_2026-10-26": "[watching → fired] Long since broken (stale); SOX had an 8-day LOSING streak to 16 Oct. Housekeeping."
-  },
-  {
-   "condition": "A second hyperscaler (Microsoft or Alphabet 28 Oct; Amazon 29 Oct) reports quarterly capex above operating cash flow (negative FCF) — the AI-credit shock broadens beyond Meta",
-   "status": "fired",
-   "cascade": [
-    "semiconductors",
-    "sp-500",
-    "kospi",
-    "us-10y-yield",
-    "fii-flows"
-   ],
-   "added": "2026-10-26",
-   "notes": "Meta 22 Oct: OCF $32.79bn vs capex $34.9bn (REPORTED via CNBC/Fortune). Hyperscaler capex running near $800bn/yr.",
-   "status_changed": "2026-10-31",
-   "note_2026-10-31": "[watching → fired] FIRED: Alphabet (Q3 FCF −$9.07bn, 28 Oct) and Amazon (Q3 capex ~$77bn vs OCF ~$42bn, 29 Oct) — company filings (Alphabet 8-K on EDGAR; Amazon release). Microsoft did not (FCF +$18.6bn). (intel MAC-A9)",
-   "note_2026-10-31b": "Sequence note (fact-check): 'broadens beyond Meta' had the order backwards — Alphabet was first negative in Q2; Q3 made it Alphabet (second straight), Meta and Amazon. The fire stands on the literal condition."
-  },
   {
    "condition": "A hyperscaler (Microsoft, Alphabet, Amazon, Meta) CUTS 2027 capex guidance on its Q4 call (late Jan–early Feb 2027), OR the AI-basket CDS spread over CDX.IG widens beyond 100bp — the AI-credit shock turns into an AI-capex retrenchment",
    "status": "watching",
@@ -81,18 +24,6 @@
    ],
    "added": "2026-10-31",
    "notes": "Alphabet guides 2027 capex to 'increase significantly', Amazon 'meaningfully more'; SK hynix: DRAM/HBM sold out through 2029. Barclays: AI basket at ~76bp over CDX.IG vs ~10bp six months ago (REPORTED, secondary). (intel MAC-A9/A11/C)",
-   "note_2026-11-03": "[reviewed, stays watching] NOT FIRED. Note: Oracle's 5-yr CDS ~292bp alone would clear 100bp but Oracle is not a hyperscaler and no AI-basket CDS measure exists — define a measurable basket before this can fire. Correction logged on the 31-Oct fire: Meta (21 Oct) was the first hyperscaler with capex > OCF. (intel MAC-A7)",
-   "note_2026-11-04": "[reviewed, stays watching] NOT FIRED — Meta's negative outlook is a ratings signal, not a capex cut. (intel MAC-A6)",
-   "note_2026-11-05": "[reviewed, stays watching] NOT FIRED — hyperscalers rallied (Microsoft +6.7%). (intel MAC-A6)",
-   "note_2026-11-06": "[reviewed, stays watching] NOT FIRED — hyperscalers fell Thu (MSFT −3.6%, AMZN −2.2%) but no guidance change; AI CDS not found. (intel MAC-A6)",
-   "note_2026-11-08": "[reviewed, stays watching] NOT FIRED — earnings season ahead; CoreWeave reports 10 Nov. (intel MAC)",
-   "note_2026-11-09": "[reviewed, stays watching] NOT FIRED — Alphabet's new TPUs lifted chips; no capex cut. (intel MAC-A6)",
-   "note_2026-11-10": "[reviewed, stays watching] NOT FIRED — window late Jan–early Feb 2027. (intel MAC-A7)",
-   "note_2026-11-11": "[reviewed, stays watching] NOT FIRED — CoreWeave raised guidance and gave $37–39bn 2026 capex; no hyperscaler cut. (intel MAC-A10)",
-   "note_2026-11-12": "[reviewed, stays watching] NOT FIRED — the WSJ Nvidia board report is governance, not capex. (intel MAC-B1)",
-   "note_2026-11-13": "[reviewed, stays watching] NOT FIRED — Huang's resignation (8-K) is governance, not capex. (intel MAC-A7)",
-   "note_2026-11-15": "[reviewed, stays watching] NOT FIRED — a sell-off (SOX −3.4%), not a capex cut; window late Jan–Feb 2027. (intel MAC-A6)",
-   "note_2026-11-16": "[reviewed, stays watching] NOT FIRED — none; the rout is Nvidia-, NAND- and China-driven. (intel MAC B-1)",
    "note_2026-11-19": "[reviewed, stays watching] NOT FIRED — no capex cut; Nvidia beat (Q3 revenue $115.8bn; Q4 guide $130bn ±3%) yet closed −2.9% Wed on doubts about AI-infrastructure returns; the 16-Nov US export-control interim rule hit Asian chips. (intel MAC A-9, A-11)",
    "note_2026-11-20": "[reviewed, stays watching] NOT FIRED — no capex cut (next test: Q4 calls, late Jan–early Feb 2027); the AI unwind of 19–20 Nov is equity-led (AMD short report, Anthropic IPO 'sell the news', the TSMC/Samsung China-shipment pause; SOX −2.41% Thu, −3.59% live Fri); no AI-basket CDS print found (HY OAS 3.52% is a different measure). (intel MAC B-1; markets.md C1)"
   },
@@ -109,47 +40,55 @@
    ],
    "added": "2026-11-04",
    "notes": "Hinojosa (D) won the governorship 3 Nov and has backed a moratorium (CNBC paraphrase; her own wording not found). Wells Fargo: 27% of planned US data-centre gigawatts are in Texas. A non-war tail risk for the AI complex that drives Korean/Taiwanese flows and the capital-substitution channel to India. (intel MAC-A6)",
-   "note_2026-11-05": "[reviewed, stays watching] NOT FIRED — the governor-elect's campaign position (relays); she takes office in January. (intel MAC-A6)",
-   "note_2026-11-06": "[reviewed, stays watching] NOT FIRED — no formal Texas action; Sanders' 'National data center moratorium now' (5 Nov) is federal rhetoric. SOX −12.25% Thu. (intel MAC-A6)",
-   "note_2026-11-08": "[reviewed, stays watching] NOT FIRED — Goldman's 45%-at-risk estimate is analysis, not law. (intel MAC)",
-   "note_2026-11-09": "[reviewed, stays watching] NOT FIRED — a US Senate AI data-centre bill was cited by one Indian outlet; no Texas moratorium. (intel IND-A1, MAC)",
-   "note_2026-11-10": "[reviewed, stays watching] NOT FIRED — no news. (intel MAC-A7)",
-   "note_2026-11-11": "[reviewed, stays watching] NOT FIRED. (intel)",
-   "note_2026-11-12": "[reviewed, stays watching] NOT FIRED. (intel)",
-   "note_2026-11-13": "[reviewed, stays watching] NOT FIRED — not searched this run. (intel MAC-F)",
-   "note_2026-11-15": "[reviewed, stays watching] NOT FIRED — not searched this run. (intel MAC)",
-   "note_2026-11-16": "[reviewed, stays watching] NOT FIRED — not searched this run. (intel MAC)",
    "note_2026-11-19": "[reviewed, stays watching] NOT FIRED — not searched this run. (intel MAC trigger summary)",
    "note_2026-11-20": "[reviewed, stays watching] NOT FIRED — not searched this run. (intel MAC trigger summary)"
   }
  ],
  "top_edges": [
   {
-   "to": "taiwan",
-   "type": "regulatory_direct_driver",
+   "to": "kospi",
+   "type": "index_heavyweights_memory_cycle",
+   "weight": 10.0,
+   "directness": 1,
+   "last_activated": "2026-11-25",
+   "activation_count": 11,
+   "context": "Confirmed SOX −7.88% → KOSPI −5.96% sidecar (Samsung −9.53%, SK hynix −10.54%)"
+  },
+  {
+   "to": "sp-500",
+   "type": "sector_component_systemic_risk_transmitter_ai_valuation_crack_drove_broad_us_risk_off",
    "weight": 10.0,
    "directness": 1,
    "last_activated": "2026-11-20",
-   "activation_count": 4,
+   "activation_count": 8,
+   "context": "19 Nov: S&P −2.02% in two legs minute-matched to the AMD short report and the Anthropic IPO open (MAC bars; CNBC) — CONFIRMED close; no Iran link. [formula 10.0; CONFIRMED → max(old, formula)]"
+  },
+  {
+   "to": "taiwan",
+   "type": "related",
+   "weight": 10.0,
+   "directness": 1,
+   "last_activated": "2026-11-20",
+   "activation_count": 5,
    "context": "20 Nov: TAIEX −6.23% to 36,033.29 (TWSE; −17.5% w/w) on the AI rout and TSMC China-curbs story — CONFIRMED close. [formula 10.0; CONFIRMED → max(old, formula)]"
   },
   {
    "to": "south-korea",
-   "type": "ai_memory_supply_dependency_hbm_meltup_sk_hynix_joins_1T_club",
+   "type": "related",
    "weight": 9.5,
    "directness": 1,
    "last_activated": "2026-11-20",
-   "activation_count": 6,
+   "activation_count": 1,
    "context": "20 Nov: KOSPI second break below 5,000 on chip-export curbs and the AI rout; foreigners −₩1.14trn. [activation at unchanged weight: reported/preparation/rhetoric or tangential]"
   },
   {
-   "to": "sp-500",
-   "type": "sector_component_systemic_risk_transmitter_ai_rotation_chip_tape_drives_nasdaq",
-   "weight": 10.0,
-   "directness": 1,
-   "last_activated": "2026-11-20",
-   "activation_count": 7,
-   "context": "19 Nov: S&P −2.02% in two legs minute-matched to the AMD short report and the Anthropic IPO open (MAC bars; CNBC) — CONFIRMED close; no Iran link. [formula 10.0; CONFIRMED → max(old, formula)]"
+   "to": "nifty-50",
+   "type": "capital_substitution_jun4_FIRST_CRACK_broadcom_miss_kospi_-5.3pct_potential_REVERSE_firing_NOT_flipped_one_session",
+   "weight": 7.0,
+   "directness": 2,
+   "last_activated": "2026-11-06",
+   "activation_count": 5,
+   "context": "5–6 Nov: inverse/substitution reading — SOX −12.25% and Asian chip crash coincided with Nifty +2.0% Fri ('India was least impacted', Geojit). Held at 7.0."
   },
   {
    "to": "vix",
@@ -157,47 +96,34 @@
    "weight": 6.0,
    "directness": 2,
    "last_activated": "2026-11-20",
-   "activation_count": 1,
+   "activation_count": 3,
    "context": "19 Nov: VIX through 25 at 21:00 IST (AMD report) and to ~29 at 22:35 IST (Anthropic open) — minute timing by MAC (inference). [activation at unchanged weight: reported/preparation/rhetoric or tangential]"
   },
   {
-   "to": "united-states",
-   "type": "structural_capital_flow_destination",
-   "weight": 6.5,
-   "directness": 2,
-   "last_activated": "2026-04-25",
-   "activation_count": 1
-  },
-  {
-   "to": "helium",
-   "type": "supply_chain_cascade_real_but_buffered_~6mo_inventory_lag_not_live",
-   "weight": 3.0,
-   "directness": 3,
-   "last_activated": "2026-05-30",
-   "activation_count": 3,
-   "context": "2026-05-27 (markets dossier E1): NOT bumped as active. The helium→semiconductor cascade is REAL on the supply side (~1/3 of global helium offline, spot +40-100% since the war) but BUFFERED by ~6-month Korean fab stockpiles + long-term contracts → LAGGED ~6 months, not currently firing. The May 25-27 KOSPI/SMH/Taiwan AI moves are ~95% NON-crisis — they did NOT activate this edge. Weight held at 4.5; directness re-rated to 3rd-order (buffered, multi-hop). FORWARD trigger added: cascade activates if the war runs past ~Q4 2026 and the buffer empties (see helium node)."
-  },
-  {
-   "to": "nifty-50",
-   "type": "capital_substitution_em_reallocation_north_asia_ai_vs_india_jun4_POTENTIAL_REVERSE_FIRING_broadcom_crack_NOT_flipped_on_one_session_watch_inflection",
-   "weight": 7.0,
-   "directness": 2,
-   "last_activated": "2026-11-06",
-   "activation_count": 6,
-   "context": "5–6 Nov: inverse/substitution reading — SOX −12.25% and Asian chip crash coincided with Nifty +2.0% Fri ('India was least impacted', Geojit). Held at 7.0."
+   "to": "us-10y-yield",
+   "type": "risk_off_flight_to_quality",
+   "weight": 5.0,
+   "directness": 1,
+   "last_activated": "2026-10-31",
+   "activation_count": 2,
+   "context": "2026-10-31: RAISED 4.0→5.0. Second AI-credit episode in eight days (Alphabet FCF −$9.07bn, Amazon capex ~$77bn vs OCF ~$42bn, Intel −28.6%) moved the 10Y 5.05→4.94% over two sessions while oil rose; HY OAS +12bp. (CONFIRMED filings + Treasury curve; markets C3)"
   },
   {
    "to": "fii-flows",
    "type": "capital_rotation_inverse_ai_unwind_into_india",
-   "weight": 4.0,
+   "weight": 4.3,
    "directness": 2,
-   "last_activated": "2026-11-20",
-   "activation_count": 3,
-   "sign": "inverse",
-   "context": "ACTIVATION 19–20 Nov (markets.md E1; CoS-approved 3 → 4 if the formula supports it): within two sessions of the edge being added, the predicted inverse sign showed on the largest chip-down day of the run — Fri 20 Nov foreigners −₩1.14trn in Korea (SBS) and −NT$9.51bn in Taiwan (TWSE) while India took +₹10,308.42 cr; Thu 19 Nov Taiwan −NT$76.6bn while India took +₹7,411.41 cr (flows CONFIRMED). Attribution (REPORTED): HDFC Sky ('a sharp rotation of global funds away from artificial intelligence-l"
+   "last_activated": "2026-11-25",
+   "activation_count": 4,
+   "context": "Confirmed reverse AI trade: 16th straight FII buying session (+₹5,673 cr prov.) + Nifty +2.18% amid Asia chip rout"
   }
  ],
  "recent_signals": [
+  {
+   "date": "2026-11-25",
+   "headline": "Semiconductors suffered a violent AI-governance whipsaw: after SOX plunged −10.7% (8,409) on Fri 20 Nov and surged +14.0% (9,588) on Mon 23 Nov when Nvidia reinstated Jensen Huang (+31.5% to $165.10), Tue 24 Nov reversed sharply — SOX −7.88% (8,832.50), SMH −7.26% ($426.75), Nvidia −5.86% ($155.38), AMD −8.86%, Dell −11.83%, Anthropic below $83 IPO price. Spillover hit Asia Wed 25 Nov: Samsung −9.53%, SK hynix −10.54%, TSMC −3.59%. War share ~0%. (Source: yfinance, CNBC, Kotak Neo)",
+   "verification": "CONFIRMED"
+  },
   {
    "date": "2026-11-20",
    "headline": "THE AI/CHIP CRASH, 19–20 Nov — NOT THE WAR (war share ~0–5%). US Thu 19 Nov: SOX −2.41% (9,419.72), Nvidia −3.30% ($145.98; a 52-week low on Fri, CNBC), AMD −7.72% ($489.19) on Hunterbrook's short report (21:00 IST; AMD says the claims 'Misrepresent AMD's Business Practices And Relationships', Bloomberg relay) — leg 1 of the S&P's fall 20:40–21:05 IST; leg 2, 22:20–22:35 IST, as Anthropic's IPO opened at $111.50 vs $83 ('largest IPO on record' is CNBC's word) and investors 'sell the rally'; earlier, the FT's 15:51 IST report that TSMC and Samsung suspended some chip shipments to China under new US rules (Reuters 18:18 IST: 'TSMC tightens China AI chip curbs as new US rules close manufacturing loophole'). Asia Fri 20 Nov (closes CONFIRMED at exchanges): TAIEX −6.23% (36,033.29; −17.5% w/w), KOSPI −5.21% (4,869.96), Nikkei −5.06% (SoftBank −14.5% on OpenAI exposure as Anthropic lists; Advantest −10.3%); Samsung −7.01%, SK hynix −5.92%, TSMC −4.76%. NOT 'record' — TAIEX fell 6.03% on 16 Nov. SOX −3.59% live Fri (9,081.84; −10.5% w/w). No helium, fab-gas or yen story; no Iran link in any outlet read. The money left for India: foreigners sold ₩1.14trn in Korea and NT$9.51bn in Taiwan on Fri while India took +₹10,308.42 cr (Thu: Taiwan −NT$76.6bn vs India +₹7,411.41 cr) — `semiconductors → fii-flows` activated. (Sources: CNBC; Hunterbrook; FT/Reuters; TWSE; SBS; IBTimes AU; yfinance; markets.md A, B, C1, C2, E1; intel MAC B-1, B-2, A-6, A-7; CoS R6)",
@@ -227,292 +153,43 @@
    "date": "2026-11-12",
    "headline": "SOX +5.66% to 10,564.11 on CoreWeave's beat (11 Nov); Nvidia +2.87% to $173.73 then −8.6% after hours on the WSJ report that its board is preparing to remove Huang (REPORTED; board meeting Wednesday per Reuters' source). Thursday Asia: TAIEX −1.2% (AP)/−1.85% (10:43 IST), TSMC −1.5%; AP ties it to 'concerns over leadership at chipmaker Nvidia'. Governance, not capex: the 31-Oct capex watch is not touched.",
    "verification": "REPORTED"
-  },
-  {
-   "date": "2026-11-11",
-   "headline": "Nvidia −5.47% (168.89) on the Huang alleged-spy story (FBI investigating; Reuters could not verify a new report); −18% in five sessions; earnings 17 Nov. CoreWeave Q3 revenue $3.66bn (vs ~$3.55bn), FY26 guide raised to $13.0–13.3bn, 2026 capex $37–39bn, backlog $132.5bn; +5–8% after hours. SOX −0.35%.",
-   "verification": "CONFIRMED (prices, results) / REPORTED (Nvidia cause)"
-  },
-  {
-   "date": "2026-11-10",
-   "headline": "SOX +6.86% Mon (10,033.93) on an oversold bounce and AMD's Oppenheimer upgrade (+13.3%); Nvidia −4.27% (board probe). TSMC October revenue ~NT$586.9bn, +59.7% y/y (6-K). CoreWeave reports after Tuesday's US close.",
-   "verification": "CONFIRMED"
-  },
-  {
-   "date": "2026-11-09",
-   "headline": "SOX ~+4% (oversold bounce; Alphabet's new TPUs); Nvidia ~−5% on the board probe into Huang (FT/NYT relays). TAIEX +4.94%, TSMC +4.7%. Crisis share ~0%.",
-   "verification": "CONFIRMED (prices) / REPORTED (causes)"
-  },
-  {
-   "date": "2026-11-08",
-   "headline": "**PARTIAL BOUNCE (6 Nov):** SOX +4.21% to 9,390.25 (week −12.15%); AMD +11% (targets, dip-buying), Nvidia +2.8%; a reported Anthropic run-rate >$80bn helped (TradeTheNews). Goldman: moratoriums could touch ~45% of planned US data-centre capacity; UBS ~30% of 2028 additions. Truist's 'SOX below 9,011 by 20 Nov' not met. (CONFIRMED; intel MAC-A2, D)",
-   "verification": "CONFIRMED"
-  },
-  {
-   "date": "2026-11-06",
-   "headline": "**SOX −12.25%, WORST DAY SINCE MARCH 2020 (5 Nov).** 10,268.65 → 9,011.14 (38.4% below the 22-Jun peak); Nvidia −9.3%. Qualcomm and Arm results; Democratic data-centre politics (Sanders, Ansari's 'pause on advanced AI development'). Friday: KOSPI −6.0%, SK Hynix −10.4%, Samsung −6.4%, TSMC −4.7%; Nikkei and TAIEX in bear markets. Non-war. Wells Fargo's SOX ≤9,540 call met. (CONFIRMED; intel MAC-A6)",
-   "verification": "CONFIRMED"
-  },
-  {
-   "date": "2026-11-05",
-   "headline": "**THE AI TRADE'S RISK MOVED FROM FUNDING TO PERMISSION (4–5 Nov, non-war):** SOX −3.13% (10,268.65, lowest close since 28 Apr); Nvidia −3.2%, Micron −7.0%; CoreWeave −9.9%, Vistra −13.8%, Vertiv −12.9%; hyperscalers up (Microsoft +6.7%, Amazon +6.1%). Driver (REPORTED): expected Democratic and Texas limits on new data centres; Texas's governor-elect backs a moratorium (relays). Altimeter's Gerstner: 'at least 10 to 15 gigawatts of the expected build' may not come online. Crisis share ~0–5%. (intel MAC-A6)",
-   "verification": "CONFIRMED/REPORTED"
-  },
-  {
-   "date": "2026-11-04",
-   "headline": "**FROM 'CAN THEY FUND IT' TO 'WHERE CAN THEY BUILD IT' (3–4 Nov).** Meta priced a $15bn five-part bond (5.85% 2031s, 6.25% 2033s; ~3.9× covered, Bloomberg); S&P reportedly moved Meta to AA− negative (single relay). Oracle +5.85% (CDS ~294bp). SOX +2.63% to 10,600.40; Nasdaq-100 −9.75% from peak (just out of correction); AMD beat. Then Texas elected Gina Hinojosa governor, who backs a data-centre moratorium (CNBC); Wells Fargo: 27% of planned US data-centre gigawatts are in Texas; Kwon: 'a left-tail event to the AI trade'. Nikkei almost −5% and KOSPI to 5,421.72 intraday Wednesday before reversing. (CONFIRMED/REPORTED; intel MAC-A6/A7)",
-   "verification": "CONFIRMED/REPORTED"
-  },
-  {
-   "date": "2026-11-03",
-   "headline": "**AI CREDIT BECAME AN AI FUNDING SCARE (2 Nov).** Oracle filed $10bn stock + $10bn notes (−8.8%; 5-yr CDS ~292bp, 'high-end junk', S&P Global MI); Meta weighing ≥$20bn of bonds (Bloomberg, REPORTED) after $25bn stock + $12.5bn mandatory convertible; Alphabet €6bn bond, priced wider than May; Anthropic S-1/A: ~$895bn of commitments vs ~$132bn cash; Marvell–Lumentum $115bn all-stock; Intel −8.8% (two-day −35%). Nasdaq-100 27,989.82, −10.4% from 6 Oct (correction); SOX 10,328.33 (−3.4%; −29.4% from June); KOSPI/TAIEX −3.59% Tue. GRAPH CORRECTION: Meta's Q3 capex $34.91bn exceeded operating cash flow $32.79bn (8-K, 21 Oct) — three of four hyperscalers (Meta, Alphabet, Amazon) ran negative FCF in Q3; Microsoft did not. (CONFIRMED filings/prices; intel MAC-A7/A8)",
-   "verification": "CONFIRMED/REPORTED"
-  },
-  {
-   "date": "2026-10-31",
-   "headline": "**THE AI-CREDIT TRIGGER FIRED TWICE.** Alphabet Q3 (28 Oct, 8-K): operating cash flow $42.29bn vs capex $51.36bn → FCF −$9.07bn (incl. a $5.2bn EC fine; ex-fine ≈ −$3.9bn); 2027 capex to 'increase significantly'; shares −12.64% on 29 Oct ($283.82), the worst day in its history; 5Y CDS ~84bp (REPORTED). Amazon Q3 (29 Oct): OCF $42.42bn vs gross capex $77.26bn → quarterly FCF ≈ −$33.5bn (TTM −$42.4bn); $48.1bn of long-term debt issued in the quarter; 2026 cash capex ~$220bn. Microsoft stayed FCF-positive (+$18.6bn) then sold $25bn of bonds (29 Oct; first since 2017; $100–115bn of orders). Intel −28.6% on a Q4 guide (30 Oct); SOX −7.2% to 10,688.80; SMH −7.0%; Nvidia −4.2%. Meanwhile suppliers printed records (SK hynix 80% margin; Samsung first >KRW100trn quarter). The 10Y fell 11bp over the two days. (CONFIRMED company filings + exchange data; intel MAC-A9/A10/A11)",
-   "verification": "CONFIRMED"
-  },
-  {
-   "date": "2026-10-26",
-   "headline": "**THE AI COMPLEX CRACKED INTO CREDIT.** SOX 12,208.79 (13 Oct) → 10,779.46 (23 Oct, −11.7%); SMH −10.4%. 16 Oct: SOX's 8th straight loss, longest since 2008; tech lost >$1trn (NBC). 22 Oct: Meta Q3 operating cash flow $32.79bn vs capex $34.9bn = free cash flow −$2.12bn, first negative in over a decade (Meta's own 21-Oct release: OCF $32.79bn, FCF −$2.12bn — CONFIRMED; 'first since 2012' framing per CNBC); FY capex guide $135–145bn; Meta −7.0%, CDS record; SOX −6.7%; Intel/AMD/Sandisk/Marvell >−8%. CoreWeave 2030s >15% yield (14 Oct), stock −30%. TSMC beat (Q3 US$46.7bn; Q4 guide $52.3–54.3bn) but slipped on margins. Non-war ~90%. Ahead: MSFT/GOOGL 28 Oct, AMZN 29 Oct, SK hynix 28 Oct, Samsung 29 Oct. (CONFIRMED prices and Meta FCF; markets C3/C5, intel MAC-A12)",
-   "verification": "CONFIRMED/REPORTED"
-  },
-  {
-   "date": "2026-10-13",
-   "headline": "**AI/memory shock — non-war (~90%).** SMH peak $633.90 (5 Oct) → $590.99 (12 Oct, −6.8%); FT (8 Oct): OpenAI annualised revenue ~$50bn vs ~$70bn reported (Reuters: methodology); 12 Oct China's CXMT memory listing + claimed 4F2 DRAM cell (pricing 5–10% below incumbents) → MU −3.9% ($989; −9% from 7-Oct high), NVDA −1.3%, AMD −2.3%; 13 Oct Samsung −7.4%, SK hynix −10.1%, Tokyo Electron −6.6%, TAIEX −1.9%. Crisis share ~10% (UST 5.2–5.37% compresses long-duration valuations); no helium-driven fab notice found. TSMC Q3 results Thu 15 Oct (record revenue NT$1,494.2bn known). Capital-substitution read: the AI complex is sold but FPIs still sold India — money leaving EM, not rotating. — CONFIRMED (prices); OpenAI/CXMT REPORTED."
-  },
-  {
-   "date": "2026-09-22",
-   "headline": "**SMH +4.0% to $596.03 Mon 21 Sep (+5.9% 1M): Intel +12%, AMD +10% ($1trn cap), Arm +10%, Qualcomm +9% on Meta's MUSE AI-agent traction (server CPUs), the Xi state dinner (Huang/Altman/Nadella) and Korea's record Sept 1–20 chip exports ($34.12bn, >3×).** Helium: no allocation notice; Korean record exports say the buffer is holding — the cascade is not biting. Adverse for India's re-rating trigger (capital substitution). (Yahoo Finance; Korea Times; yfinance) — CONFIRMED."
-  },
-  {
-   "date": "2026-09-17",
-   "headline": "**Bargain-hunting rally: Samsung +2.0%, SK Hynix +4.1% (Wed), KOSPI ends a 4-day slide; won −1.4% Thu post-Fed. SMH $545.56 (+0.6%; −8.2% 1M) — the monthly drawdown is rates (10Y 5%) + AI-capex debate, not the war; helium (Qatar Helium2 ~25%) remains a structural, not acute, drag. (Korea JoongAng; yfinance) — CONFIRMED prices.**"
-  },
-  {
-   "date": "2026-06-22",
-   "headline": "SMH -7.0% — the day's biggest US move, an AI-valuation + hawkish-Fed (2Y/10Y +0.9%) risk-off, NOT the war (oil fell, deal held). Do not misread the semis selloff as Iran-deal wobble. ~0% crisis. CONFIRMED (yfinance)."
-  },
-  {
-   "date": "2026-06-19",
-   "headline": "SMH +5.8% to a fresh high (+67% 3M) — AI-cycle rebound after the hawkish-Fed dip, leading NASDAQ +1.9%. The day's biggest move; ~5% crisis-linked. AI remains the dominant non-war force. CONFIRMED."
-  },
-  {
-   "date": "2026-06-18",
-   "headline": "SMH ~$624 (+58.5% 3M) -- AI complex still elevated but faces hawkish-Fed duration pressure; broad Nasdaq fell -1.3% on the decision. ~10% crisis. CONFIRMED."
-  },
-  {
-   "date": "2026-06-17",
-   "headline": "SMH -4.8% to $616 -- the day's largest move, but it is AI-cycle profit-taking after Monday's parabolic +4.4% rip (SK Hynix), NOT a war/risk-off signal (oil fell, VIX calm). SMH still +55% 3M. Do not misread the semis pullback as crisis-driven. ~0% crisis-linked. CONFIRMED (intraday)."
-  },
-  {
-   "date": "2026-06-16",
-   "headline": "SMH +4.4% to $647.10 (+64.3% 3M) — the AI-rotation tape resumed in force; SK Hynix +11%, Samsung rally on HBM/AI demand. ~20% crisis-linked; this is structural AI-cycle, not war. CONFIRMED (yfinance)."
-  },
-  {
-   "date": "2026-06-12",
-   "headline": "SMH +1.7% (+8.3% 1M) — the AI/memory complex rebounding, doing much of the lifting in the US/North-Asia rally. Partly de-escalation relief, mostly the post-10-Jun valuation bounce. The IDC -13% 2026 smartphone demand cut and the helium overhang remain the structural bears; Micron-Bechtel NY fab proceeds.",
-   "sources": [
-    "market-data.py",
-    "markets.md D"
-   ],
-   "verification": "CONFIRMED (price)"
-  },
-  {
-   "date": "2026-06-11",
-   "headline": "IDC: 2026 global smartphone volumes forecast -13% -- the LARGEST YoY decline on record. A pure demand-side negative for memory/semis (Samsung, SK Hynix, Micron), non-war, layered on the post-Broadcom AI unwind; the war (helium) is only the third factor. Counter: Micron-Bechtel broke ground on the New York fab (10 Jun) -- US memory capex proceeding, marginal positive for US-domiciled semis vs Korea.",
-   "sources": [
-    "IDC (via markets.md D)",
-    "Micron/Bechtel"
-   ],
-   "verification": "REPORTED (IDC forecast); CONFIRMED (Micron fab)"
-  },
-  {
-   "date": "2026-06-10",
-   "headline": "**THE AI-ROTATION TAPE, NOT WAR — SMH $591.01 (-1.2% 1D, +4.3% 1M, +48.7% 3M); CHIP-ROTATION RESUMED (NASDAQ -0.97%) AFTER THE BROADCOM JUNE 4 REPRICING; NARROW BREADTH = FRAGILITY.** SMH eased -1.2% to $591.01 in post-Broadcom (June 4) volatility as the chip-rotation resumed (Nasdaq -0.97%) — the AI-rotation tape, ~0% crisis, NOT war. The +48.7% 3M still dwarfs any crisis move, but narrow breadth (a handful of AI names carry the complex; the Korea analogue is KOSPI's ~4% of components at highs, tripping 5% circuit breakers in BOTH directions on consecutive days Jun 8/9) is the fragility. The capital_substitution edge to nifty-50 stays a WATCH inflection (NOT flipped): a post-Broadcom AI-memory repricing rotates FII back to India only if ORDERLY and India FII turns net-positive for 3+ sessions. Triggers all stay watching.",
-   "sources": [
-    "Markets dossier 2026-06-10 C7 (SMH $591.01 -1.2% 1D / +4.3% 1M / +48.7% 3M; Nasdaq -0.97% chip-rotation resumed; narrow breadth; post-Broadcom June 4 volatility)"
-   ],
-   "verification": "SMH $591.01 / -1.2% 1D / +4.3% 1M / +48.7% 3M + Nasdaq -0.97% = CONFIRMED (market data); AI-rotation-not-war attribution (~0% crisis) + narrow-breadth-fragility = STRUCTURAL ANALYSIS (markets C7); capital_substitution edge to nifty-50 NOT flipped (WATCH inflection) = deliberate graph hygiene. No trigger to active."
-  },
-  {
-   "date": "2026-06-06",
-   "headline": "**THE CRACK REALIZED — BROADCOM FAILED TO LIFT ITS AI OUTLOOK AND THE COMPLEX BROKE: AVGO -15% / ~-$280B (2D), MICRON -17% (2D), AMD -12.6%, INTEL -9%, NVIDIA -6%; SOX'S LARGEST 1-DAY PLUNGE SINCE MARCH 2020 (~$1T ERASED); SMH $569.69 (-9.2% 1D). A HOT MAY JOBS PRINT KILLED FED-CUT HOPES THE SAME MORNING — THIS IS A RATES/AI DE-RISKING, NOT A WAR RISK-OFF.** The 04-June preview became reality on the 5-June US session: Broadcom guided Q3 AI revenue ~$16B (vs $17.2B est), FY AI $56B (vs $57.6B) and did NOT raise FY26 -> AVGO -15% / ~-$280B over two days, dragging Micron -17% (2D), AMD -12.6%, Intel -9%, Nvidia -6%; the SOX posted its largest 1-day plunge since March 2020, ~$1T of chip-cap erased; SMH $569.69 (-9.2% 1D, +3.6% 1M, +49.7% 3M) on top of the -4.4% on 4 June. THE TELL: the SAME morning a HOT May jobs report (+172K vs ~85K expected, U-rate 4.3%, AHE +3.4% YoY, Mar/Apr revised +93K) killed Fed-cut hopes and priced a quarter-point HIKE by year-end (CME FedWatch) -> 10Y 4.54% + DXY +0.7%, firing the rates->duration-tech channel; gold FELL 3.1% and oil FELL 2% on a day VIX rose ~40% — a war risk-off does the OPPOSITE. So a sector-specific AI-valuation crack drove a broad US risk-off (semis are systemic enough to be a stand-alone vol source) AND the rates channel compressed the multiple. FOR INDIA: the AI-memory FII-sink cracked hard, but the rotation-to-India read is CONTESTED ANALYST OPINION (Kotak: FPI muted, India AI-light; Morgan Stanley: rotate to EM/RoW broadly), NOT a confirmed turn — India closed 5 June (Nifty -0.21%) BEFORE the rout; Monday 8 June is its reaction day. Edge NOT flipped; a VIOLENT crack is first a global risk-off that hits India too.",
-   "sources": [
-    "Markets dossier 2026-06-06 (Broadcom guided Q3 AI ~$16B vs $17.2B est, FY AI $56B vs $57.6B, no FY26 raise; AVGO -15% / ~-$280B 2D; Micron -17% 2D / AMD -12.6% / Intel -9% / Nvidia -6%; SOX largest 1D plunge since Mar 2020, ~$1T erased; SMH $569.69 -9.2%)",
-    "BLS May jobs report (+172K vs ~85K exp, U-rate 4.3%, AHE +3.4% YoY, Mar/Apr revised +93K) -> 10Y 4.54% + DXY +0.7%, quarter-point hike priced by year-end (CME FedWatch)",
-    "Cross-asset tell: gold -3.1%, oil -2%, VIX +~40% (rates/AI de-risking, NOT war risk-off)"
-   ],
-   "verification": "SMH/AVGO/Micron/AMD/Intel/Nvidia/SOX tape = CONFIRMED (market data); Broadcom guide (Q3 AI ~$16B vs $17.2B, FY AI $56B vs $57.6B, no FY26 raise) = CONFIRMED (AVGO earnings); May jobs +172K / U-rate 4.3% / AHE +3.4% / revisions +93K = CONFIRMED (BLS print); 10Y 4.54% / DXY +0.7% / gold -3.1% / oil -2% / VIX +~40% = CONFIRMED tape; rates/AI-de-risking-not-war-risk-off attribution = STRUCTURAL ANALYSIS anchored to the confirmed cross-asset divergence (gold + oil fell as VIX rose); India-rotation implication = ANALYST OPINION, two camps (Kotak vs Morgan Stanley) — NOT a confirmed turn; edge NOT flipped (deliberate graph hygiene)."
-  },
-  {
-   "date": "2026-06-04",
-   "headline": "**THE FIRST VALUATION-DRIVEN CRACK — BROADCOM'S AI-GUIDANCE MISS CRACKED THE COMPLEX: SMH ~-4.4% LIVE (AVGO -12.6%), KOSPI -5.3% (SAMSUNG -7%, SK HYNIX -9%). THE FII-SINK FOR CAPITAL LEAVING INDIA TOOK ITS FIRST CRACK.** Broadcom reported fiscal-Q2 after the bell — Q2 AI-semi revenue $10.8B (+143% YoY, ABOVE its forecast), guided Q3 AI revenue +200% YoY to ~$16B — but the guide FAILED to justify the lofty valuation -> AVGO -12.6% to -14%, dragging SMH -4.4% live (the $627.53 -1.6% yfinance snap UNDERSTATES it) and Nasdaq -1%+ intraday. 5 Jun Asia follow-through: KOSPI -5.3% (Samsung -7%, SK Hynix -9%, near a circuit-breaker), Nikkei -1.3%, TAIEX -1.3%, USD/KRW +0.6% (won weaker). Korea co-drivers: CPI 3.1% (2-yr high) + profit-take after +46% 3M; helium overhang EASED today (SK hynix secured inventory, intel A11) so this is VALUATION, not input-supply, ~0% crisis. THE INTELLIGENCE: this complex has been the SINK for FII fleeing India (the nifty-50 <-> semiconductors capital_substitution edge) — its first crack is the cleanest non-oil reversal channel for the India deployment thesis; IF Broadcom marks the top, the FII drain can reverse (AI sell -> India bid). CAVEAT: one session is not a regime change; a VIOLENT crack is first a global risk-off that hits India too — the reversal only helps India if ORDERLY. Edge NOT flipped (markets E1); WATCH trigger added on nifty-50.",
-   "sources": [
-    "Markets dossier 2026-06-04 C1/C5/E1 (Broadcom AVGO -12.6%, SMH -4.4% live; KOSPI -5.3% / Samsung -7% / SK Hynix -9%; capital_substitution potential reverse-firing; do NOT flip sign on one session)",
-    "Intel 2026-06-04 A11 (SK hynix secured helium inventory — this crack is valuation not input-supply)",
-    "Yahoo/Blockonomi/BBN (Broadcom + Dow rotation) + CNBC/TradingKey (KOSPI/Samsung/SK Hynix) — 3+ independent"
-   ],
-   "verification": "SMH/KOSPI/Samsung/SK Hynix tape = CONFIRMED (market data; the -4.4% live confirmed by the KOSPI -5.3% Asia follow-through); Broadcom guide miss = CONFIRMED (AVGO earnings); ~0% crisis / VALUATION attribution + potential capital_substitution reversal = STRUCTURAL ANALYSIS (markets C1/E1); edge NOT flipped, WATCH inflection logged — deliberate graph hygiene (one bellwether's guide is not a confirmed regime change)."
-  },
-  {
-   "date": "2026-05-30",
-   "headline": "**AI-MEMORY SUPERCYCLE FULLY DECOUPLED — SK HYNIX JOINS THE $1T CLUB; SMH +47% 3M; KOSPI/TAIEX RECORDS.** KOSPI +3.6% to a record (+46% 3M), Taiwan +2.5% (+27.5% 3M), SMH +19.9% MoM / +47.4% 3M. SK Hynix +~11% to a $1T valuation on HBM/AI-memory demand; Goldman calls Korea 'highest-conviction' (+300% 2026 EPS). Concentration extreme: 82% of Korean stocks fell MoM, Samsung+SK Hynix = ~50% of KOSPI; the won is weakening (Won1,507, +4.8% 3M) even as KOSPI rips. ~0% crisis — the destination of capital leaving India (new nifty<->semis capital-substitution edge).",
-   "sources": [
-    "The Star / Seoul Economic Daily (KOSPI record, SK Hynix $1T, 82% fell); Goldman; SMH yfinance",
-    "Intel 2026-05-30 A5; Market C3, E1"
-   ],
-   "verification": "KOSPI/SMH/Taiwan deltas + SK Hynix $1T = CONFIRMED (data); 82%-fell concentration = CONFIRMED (Seoul Economic Daily); ~0% crisis = assessment. No crack in the thesis visible."
-  },
-  {
-   "date": "2026-05-28",
-   "headline": "**AI/HBM MELT-UP CONTINUES — SMH $601.53 (+1.0% 1D, +22.5% MoM, +48.0% 3M). KOSPI FRESH RECORD 8,228 (SK HYNIX JOINS THE $1T CLUB), TAIEX 44,256 (+11.7% MoM). THE HELIUM PARADOX: SEMIS MELT UP DESPITE ~1/3 OF GLOBAL HELIUM OFFLINE — A DELAYED CASCADE, NOT AN ABSENT ONE.** (1) **Melt-up + structural demand**: SMH +1.0% to $601.53 (+48.0% 3M) on structural AI-infra demand; the AI lane explains why US/Asia indices sit at records on a week of US strikes inside Iran — KOSPI fresh record 8,228 (SK Hynix joins Samsung + Micron in the $1T club; Samsung + SK Hynix now >half of KOSPI cap), Taiwan TAIEX +11.7% MoM (TSMC). (2) **Capital rotation (new edge)**: part of the Korea/Taiwan AI bid is capital rotating OUT of expensive, oil-import-exposed India INTO Korea/Taiwan AI — the lead engineer is adding an india↔semiconductor capital-rotation edge. (3) **THE HELIUM PARADOX**: the graph's documented cascade (Qatar/Ras Laffan → helium → semiconductors → tech valuations) would predict semis UNDER pressure — Qatar supplies ~1/3 of global helium and ~1/3 is offline. Instead semis are melting up. WHY: South Korean chipmakers stockpiled ~6 months of helium, buffering the disruption. This is a DELAYED cascade, not an absent one — the non-confirmation is INFORMATIVE: it DATES the cascade (re-emergence horizon ~Nov 2026, when the stockpile empties), it does NOT disprove it. Linde (helium proxy) calm = no near-term squeeze priced. (4) **The vulnerability is concentration, not the war**: 2 Korean names ≈ half of KOSPI, independent of the crisis. **Do NOT model the AI rally as crisis-correlated (~95% non-war).**",
-   "sources": [
-    "Markets dossier 2026-05-28 A/C4 (SMH $601.53 +1.0% 1D / +22.5% MoM / +48.0% 3M; KOSPI fresh record 8,228; SK Hynix joins $1T club; TAIEX +11.7% MoM; the helium paradox / buffered-delayed cascade ~Nov 2026 horizon)",
-    "Markets dossier 2026-05-28 E (capital rotation India → Korea/Taiwan AI; new india↔semiconductor edge)",
-    "web (~1/3 of global helium offline / Qatar ~1/3 of global helium; Korean chipmakers ~6-month helium stockpile)"
-   ],
-   "verification": "SMH $601.53 +1.0% 1D / +22.5% MoM / +48.0% 3M + KOSPI/TAIEX tape = CONFIRMED (market data, markets dossier A); SK Hynix $1T = REPORTED (web); helium paradox / ~6-month Korean buffer / ~Nov-2026 re-emergence horizon = STRUCTURAL ANALYSIS (markets dossier C4) on REPORTED supply data (~1/3 global helium offline); capital-rotation read = STRUCTURAL ANALYSIS (markets dossier E); cascade DELAYED-not-active = deliberate graph-hygiene, reinforced by Linde calm + AI rally to records."
-  },
-  {
-   "date": "2026-05-27",
-   "headline": "**AI/HBM SUPER-CYCLE DECOUPLED — THE SINGLE LARGEST NON-WAR FORCE IN THE TAPE. SMH $592.59 (-1.6% 1D = ONE-DAY BREATHER, +17.1% MoM, +45.8% 3M); MICRON/SK HYNIX/SAMSUNG EACH $1T. THE HELIUM CASCADE IS REAL ON SUPPLY BUT BUFFERED (~6-MO STOCKPILES) → LAGGED, NOT ACTIVE.** (1) **Decoupling**: the AI lane explains why US/Asia indices sit at records on a week of US strikes inside Iran — SMH +45.8% 3M, KOSPI all-time highs (~8,131, intraday 8,450, +90% YTD 2026), Taiwan TAIEX +11.8% MoM (TSMC). SK Hynix +11% Wed crossed $1T; Micron $1T May 26; Samsung $1T earlier in May → Samsung + SK Hynix ≈ HALF of KOSPI cap. SMH's -1.6% today is a one-day breather, NOT a regime change. (2) **The crisis cross-check — why the helium cascade is NOT biting**: the documented war→helium→semiconductor cascade is REAL on the supply side (~1/3 of global helium offline, spot +40-100% since the war) but BUFFERED — Korean chipmakers stockpiled ~6 months of helium and large fabs are insulated by long-term contracts → the cascade is LAGGED ~6 months, not active. Linde (helium proxy) calm at +0.3% MoM = no near-term squeeze priced. (3) **The forward intelligence**: if the war runs past ~Q4 2026, the helium buffer empties and the cascade finally bites — exactly when the AI cycle is most extended. (4) **The vulnerability is concentration, not the war**: watch the H2 'peak-out' warnings (Seoul Economic Daily) — 2 Korean names ≈ half of KOSPI, independent of the crisis. **Do NOT model the AI rally as crisis-correlated (~95% non-war).**",
-   "sources": [
-    "Markets dossier 2026-05-27 C3 (decoupled AI super-cycle; helium buffered ~6-mo not biting; H2 peak-out / concentration risk) + E1 (helium→semis inventory-buffer lag)",
-    "Markets dossier 2026-05-27 Section A (SMH $592.59 -1.6% 1D / +17.1% MoM / +45.8% 3M; KOSPI 8,048 +2.5%; Taiwan TAIEX 43,525 +11.8% MoM; Linde +0.3% MoM)",
-    "web (SK Hynix +11% Wed → $1T; Micron $1T May 26; Samsung $1T earlier May; ~1/3 global helium offline, spot +40-100%; Korean ~6-mo helium stockpiles + long-term contracts)"
-   ],
-   "verification": "SMH $592.59 -1.6% 1D / KOSPI / Taiwan tape = CONFIRMED (yfinance, markets dossier A); $1T market caps (Micron/SK Hynix/Samsung) = REPORTED (web, multi-source); helium ~1/3 supply offline + spot +40-100% = REPORTED (web, GOLDINVEST/NAM); ~6-month Korean buffer + long-term contracts = REPORTED (web); cascade LAGGED-not-active + decoupling read = STRUCTURAL ANALYSIS (markets dossier C3/E1) reinforced by Linde +0.3% MoM calm."
-  },
-  {
-   "date": "2026-05-19",
-   "headline": "**SMH $546.16 -1.8% 1D / +17.7% 1M / +33.1% 3M — KOREA READ-THROUGH + SAMSUNG STRIKE + HELIUM-CLOCK DAY 4 BACKGROUND.** The move is ~25% crisis-linked, ~75% Korea-specific. HBM4 ramp into Feb-Mar 2026 mass-production makes helium constraint operationally testable within 60 days. **The investor read: SK Hynix relative-strength play remains operative inside the memory complex while helium clock runs.**",
-   "sources": [
-    "yfinance SMH",
-    "Digitimes (HBM4)",
-    "Markets dossier C5"
-   ],
-   "verification": "SMH operational tape = CONFIRMED; crisis-linkage breakdown analytical = REPORTED; HBM4 schedule = REPORTED."
-  },
-  {
-   "date": "2026-05-14",
-   "headline": "**C4 SMH $572.46 +2.0% 1D / +26.7% 1M / +40.5% 3M; KOSPI +1.2% / +36.7% 1M; Taiwan TAIEX +0.9% / +15.0% 1M — AI SUPER-CYCLE OVERWHELMING THE WAR**. Samsung +111% YTD / SK Hynix +144% YTD = 42% of KOSPI; chip exports +150% YoY first 10 days May; JPM raised KOSPI 12m bull-case to 10,000 (+26% upside); Goldman 9,000 'top conviction.' **HELIUM 2-WEEK-CLOCK at Day 73 since Ras Laffan halt; helium-clock-expiry window MAY 16-23 — MOST TIME-SENSITIVE TRIGGER IN GRAPH** — would gut KOSPI/SMH MoM rally if Tier-1 fab announces production cut. Per markets dossier H reversibility map: KOSPI -15-25% / SMH -20-30% snap-back if forced fab shutdown triggers. Per markets dossier C4: AI rally is dominant global equity narrative, NOT a war-relief trade and would NOT reverse on war-resolution; would collapse violently on helium-shortage-forced-fab-shutdown (3rd-order Hormuz cascade market is not pricing). SK hynix 'diversified supplies' (CLAIMED, one-sided); no Samsung/SK hynix production-halt or cut. Linde $513.26 (+1.9% 1D, +2.7% 1M, +6.8% 3M) industrial-gas bid INTACT. NVIDIA earnings May 28 next major catalyst.",
-   "sources": [
-    "yfinance (SMH $572.46 +2.0% 1D / KOSPI 7,941.95 +1.2% / Taiwan 41,751.75 +0.9% / NIKKEI 62,654.05 -1.0% / NASDAQ 26,402.34 +1.2% / Linde $513.26 +1.9%)",
-    "CNBC May 12 (Samsung+SK Hynix 42% KOSPI; chip exports +150% YoY)",
-    "JPMorgan KOSPI 10,000 bull-case target",
-    "Goldman Sachs 9,000 KOSPI ('top conviction')",
-    "TrendForce (helium 2-week clock)"
-   ],
-   "verification": "Tape = CONFIRMED (yfinance); JPM/Goldman targets = REPORTED (broker primary); helium-clock-window = INFERRED (TrendForce March 24 + Day 73 elapsed); SK hynix 'diversified supplies' = REPORTED (one-sided claim)."
-  },
-  {
-   "date": "2026-05-09",
-   "headline": "MAY 8 TAPE CONFIRMS LARGEST 30-DAY MOVE IN ANY MAJOR INDEX IN RECENT MEMORY: SMH $566.54 (+4.9% 1D, +31.7% 1M, +39.3% 3M FRESH PEAK); KOSPI 7,498.00 (+0.1% 1D, +36.5% 1M, +41.5% 3M); SK HYNIX +144% YTD; SAMSUNG +111% YTD; MICRON, SANDISK +15% EACH MAY 8 ON AI DATA-CENTER BUILDOUT DEMAND; NVIDIA +2%; MSCI EM +2.0% 1D PULLED BY KOREA WEIGHT (~14% OF EEM). With Brent at $101 and Hormuz blocked Day 71, the AI cycle is producing the largest 30-day rally in major-market history. Markets making binary call: AI capex super-cycle DOMINATES Iran-war risk premium. **Helium tail-risk pricing-through (~5% crisis discount only)** — Cheniere CCO publicly: 'astounded that gas prices haven't risen more.' Korean fab buffer dates 6-12 weeks per Smith/Discovery Alert puts absorptive capacity through approximately mid-June. **If Hormuz remains closed past Korean fab buffers depleting, the KOSPI 36.5% gain is THE most reversible position in the world.** Reversibility: ~5% crisis-discount reverses on ceasefire; ~95% structural AI capex story persists. Apple-Samsung-Intel chip-production talks remain preliminary, no orders placed.",
-   "sources": [
-    "yfinance",
-    "intel dossier Section E",
-    "CNBC (Micron, Sandisk, Samsung)",
-    "Reuters (AI memory)",
-    "Bloomberg (Cheniere CCO comment, Apple-Samsung-Intel)",
-    "Smith / Discovery Alert (Korean fab helium buffers)",
-    "Manila Times (Samsung $1T)",
-    "Star (KOSPI)",
-    "barchart.com"
-   ],
-   "verification": "CONFIRMED multi-source price tape; structural AI-decoupling thesis CONFIRMED via cross-asset disambiguation (Brent $101 + Hormuz Day 71 + KOSPI +36.5% MoM); helium pricing-through CONFIRMED via Cheniere CCO public comment; Korean buffer dates REPORTED via industry analysts (Smith, Discovery Alert)"
-  },
-  {
-   "date": "2026-05-06",
-   "headline": "KOSPI BROKE 7,000 + SAMSUNG CROSSED $1T MKT CAP ON APPLE-SAMSUNG-INTEL CHIP-PRODUCTION TALKS; SK HYNIX +10%; SAMSUNG+SK HYNIX = 42.2% OF KOSPI RECORD CONCENTRATION; SMH +3.1% TO $522.69 (+32% 1M); TAIEX +26.3% 1M — STRUCTURAL AI-CYCLE DECOUPLING FROM WEST ASIA RISK CONFIRMED",
-   "sources": [
-    "MarketScreener KOSPI",
-    "CNBC Samsung $1T",
-    "Seoul Economic Daily",
-    "Yahoo Finance",
-    "Let's Data Science"
-   ],
-   "verification": "CONFIRMED — May 6 KOSPI break of 7,000 = primary multi-source. Final May 6 close framing requires May 6 close confirmation; intraday print 7,400.32"
-  },
-  {
-   "date": "2026-05-05",
-   "headline": "AI-CYCLE STRUCTURAL DECOUPLING CONFIRMED MAY 4-5: KOSPI +5.1% RECORD 6,936.99, SK HYNIX +12.52% MKT CAP >₩1T WON, FOREIGN NET BUY ₩3.57T (RECORD 7M); APPLE FLAT $280 ABSORBED MULTI-AXIS IRAN KINETIC; SMH -0.6% TUE / +29.2% 1M; TAIEX 40,769 (+22.9% 1M)",
-   "sources": [
-    "Seoul Economic Daily",
-    "Bloomberg",
-    "market-data.py",
-    "Yahoo Finance"
-   ],
-   "verification": "CONFIRMED multi-source"
-  },
-  {
-   "date": "2026-05-03",
-   "headline": "APPLE Q2 BEAT CLOSES LAST MAG 7 BINARY BULLISH — $111.2B REV, $20.5B GREATER CHINA, $100B BUYBACK",
-   "sources": [
-    "Apple IR",
-    "CNBC"
-   ],
-   "verification": "CONFIRMED"
-  },
-  {
-   "date": "2026-04-30",
-   "headline": "MAG 7 BEAT-AND-RAISE CAPEX (AI THESIS SURVIVED) + SAMSUNG Q1 NO HELIUM MENTION (KORNBLUTH FALSIFICATION CONFIRMED) + SMH",
-   "sources": [
-    "CNBC",
-    "24/7 Wall St."
-   ],
-   "verification": "CONFIRMED on all four Mag 7 filings + CONFIRMED Sa"
-  },
-  {
-   "date": "2026-04-28",
-   "headline": "SAMSUNG Q1 PRELIM RECORD 57.2T WON ($37.9B), +755% YoY — APR 30 IS THE BINARY CLOSE FOR HELIUM-CASCADE FALSIFICATION",
-   "sources": [
-    "Samsung",
-    "Quartz"
-   ],
-   "verification": "CONFIRMED Samsung preliminary Q1 + CONFIRMED Asian"
-  },
-  {
-   "date": "2026-04-27",
-   "headline": "Asian Monday session chip-led rally extends Branch 3 confirmation",
-   "sources": [
-    "yfinance",
-    "Trading Economics"
-   ],
-   "verification": "CONFIRMED Asian session live data."
-  },
-  {
-   "date": "2026-07-02",
-   "headline": "SMH -4.5% (MICRON -10%: APPLE-CXMT DEFECTION REPORT + DRAM COLLUSION SUIT + REBALANCING) — ZERO CRISIS LINKAGE, DO NOT WIRE TO WAR; HELIUM CHANNEL SEPARATELY TIGHTENING (Nippon Sanso +30%) BUT DID NOT DRIVE THIS",
-   "sources": [
-    "TradingKey",
-    "Invezz",
-    "CNBC"
-   ],
-   "verification": "CONFIRMED tape; attribution REPORTED (2+ sources)"
-  },
-  {
-   "date": "2026-07-17",
-   "headline": "SOX BEAR MARKET / SMH -10.5% 1M: DRAM LAWSUIT + CXMT + **KIMI K3 (16 JUL)** + ASML PRICING; TSMC'S BLOWOUT QUARTER SOLD = POSITIONING UNWIND NOT FUNDAMENTALS; NO NEW EXPORT-CONTROL ACTION FOUND; ~80-85% NON-CRISIS — KEEP THE WAR OUT OF THIS ATTRIBUTION",
-   "sources": [
-    "Axios (Kimi K3)",
-    "BigGo/Investing Engineer (TSMC)",
-    "Yahoo",
-    "TheStreet"
-   ],
-   "verification": "CONFIRMED catalysts; split REPORTED"
-  },
-  {
-   "date": "2026-07-19",
-   "headline": "SMH -2.2% Friday, -9.7% on the month, +20.0% still on three months — the AI complex is de-rating from an extreme, not collapsing. The bear case is fully non-Iranian (DRAM litigation, CXMT, Kimi K3, ASML-TSMC pricing) with one genuine war leg: helium. **The timing point that matters: helium rationing that began in March/April shows up in wafer starts within 1-2 weeks but in SHIPMENTS on an 8-12 WEEK LAG — i.e. it lands now, July-September.** Korea is 64.7% Qatar-dependent for helium and Taiwan ~69% GCC-dependent, against ~30-35% of global supply offline for 3-5 years. No formal production cut has been announced by Samsung, SK Hynix or TSMC. Watch for the unusual configuration of a SUPPLY-constrained memory market inside a DEMAND downturn. CONFIRMED."
   }
  ],
  "historical_summaries": [
   {
-   "period": "2026-04",
-   "summary": "2 signals. SMH $506 | SAMSUNG Q1 GUIDANCE 8x YoY OPERATING PROFIT — HELIUM REUSE SYSTEM DEPLOYED",
+   "period": "2026-05",
+   "summary": "9 signals archived. [2026-05-30] **AI-MEMORY SUPERCYCLE FULLY DECOUPLED — SK HYNIX JOINS THE $1T CLUB; SMH +47% 3M; KOSPI/TAIEX RECORDS.** KOSPI +3.6% to a record (+46% 3M), Taiwan +2.5% (+27.5% 3M), SMH... | [2026-05-28] **AI/HBM MELT-UP CONTINUES — SMH $601.53 (+1.0% 1D, +22.5% MoM, +48.0% 3M). KOSPI FRESH RECORD 8,228 (SK HYNIX JOINS THE $1T CLUB), TAIEX 44,256 (+11.7% MoM). THE HELIUM... | [2026-05-27] **AI/HBM SUPER-CYCLE DECOUPLED — THE SINGLE LARGEST NON-WAR FORCE IN THE TAPE. SMH $592.59 (-1.6% 1D = ONE-DAY BREATHER, +17.1% MoM, +45.8% 3M); MICRON/SK HYNIX/SAMSUNG EACH...",
+   "signal_count": 9,
+   "auto": true
+  },
+  {
+   "period": "2026-06",
+   "summary": "10 signals archived. [2026-06-12] SMH +1.7% (+8.3% 1M) — the AI/memory complex rebounding, doing much of the lifting in the US/North-Asia rally. Partly de-escalation relief, mostly the post-10-Jun valuation... | [2026-06-11] IDC: 2026 global smartphone volumes forecast -13% -- the LARGEST YoY decline on record. A pure demand-side negative for memory/semis (Samsung, SK Hynix, Micron), non-war,... | [2026-06-10] **THE AI-ROTATION TAPE, NOT WAR — SMH $591.01 (-1.2% 1D, +4.3% 1M, +48.7% 3M); CHIP-ROTATION RESUMED (NASDAQ -0.97%) AFTER THE BROADCOM JUNE 4 REPRICING; NARROW BREADTH =...",
+   "signal_count": 10,
+   "auto": true
+  },
+  {
+   "period": "2026-07",
+   "summary": "3 signals archived. [2026-07-17] SOX BEAR MARKET / SMH -10.5% 1M: DRAM LAWSUIT + CXMT + **KIMI K3 (16 JUL)** + ASML PRICING; TSMC'S BLOWOUT QUARTER SOLD = POSITIONING UNWIND NOT FUNDAMENTALS; NO NEW... | [2026-07-02] SMH -4.5% (MICRON -10%: APPLE-CXMT DEFECTION REPORT + DRAM COLLUSION SUIT + REBALANCING) — ZERO CRISIS LINKAGE, DO NOT WIRE TO WAR; HELIUM CHANNEL SEPARATELY TIGHTENING (Nippon... | [2026-07-19] SMH -2.2% Friday, -9.7% on the month, +20.0% still on three months — the AI complex is de-rating from an extreme, not collapsing. The bear case is fully non-Iranian (DRAM...",
+   "signal_count": 3,
+   "auto": true
+  },
+  {
+   "period": "2026-09",
+   "summary": "2 signals archived. [2026-09-22] **SMH +4.0% to $596.03 Mon 21 Sep (+5.9% 1M): Intel +12%, AMD +10% ($1trn cap), Arm +10%, Qualcomm +9% on Meta's MUSE AI-agent traction (server CPUs), the Xi state dinner... | [2026-09-17] **Bargain-hunting rally: Samsung +2.0%, SK Hynix +4.1% (Wed), KOSPI ends a 4-day slide; won −1.4% Thu post-Fed. SMH $545.56 (+0.6%; −8.2% 1M) — the monthly drawdown is rates...",
    "signal_count": 2,
+   "auto": true
+  },
+  {
+   "period": "2026-10",
+   "summary": "3 signals archived. [2026-10-31] **THE AI-CREDIT TRIGGER FIRED TWICE.** Alphabet Q3 (28 Oct, 8-K): operating cash flow $42.29bn vs capex $51.36bn → FCF −$9.07bn (incl. a $5.2bn EC fine; ex-fine ≈ −$3.9bn);... | [2026-10-26] **THE AI COMPLEX CRACKED INTO CREDIT.** SOX 12,208.79 (13 Oct) → 10,779.46 (23 Oct, −11.7%); SMH −10.4%. 16 Oct: SOX's 8th straight loss, longest since 2008; tech lost >$1trn... | [2026-10-13] **AI/memory shock — non-war (~90%).** SMH peak $633.90 (5 Oct) → $590.99 (12 Oct, −6.8%); FT (8 Oct): OpenAI annualised revenue ~$50bn vs ~$70bn reported (Reuters:...",
+   "signal_count": 3,
+   "auto": true
+  },
+  {
+   "period": "2026-11",
+   "summary": "1 signals archived. [2026-11-11] Nvidia −5.47% (168.89) on the Huang alleged-spy story (FBI investigating; Reuters could not verify a new report); −18% in five sessions; earnings 17 Nov. CoreWeave Q3 revenue...",
+   "signal_count": 1,
    "auto": true
   }
  ],
@@ -526,6 +203,11 @@
    "date": "2026-11-20",
    "price": "SOX 9,081.84 live (20 Nov, −3.59%); 9,419.72 (19 Nov, −2.41%)",
    "trigger": "AI/chip crash: AMD short report, Anthropic IPO 'sell the news', TSMC/Samsung China-shipment pause under new US rules; Asia −5–6% (markets.md C1, C2)"
+  },
+  {
+   "date": "2026-11-25",
+   "price": "SOX 8,832.50 (24 Nov close, −7.88%)",
+   "trigger": "Sharp reversal of Mon's +14% Jensen Huang reinstatement bounce; Nvidia −5.86%, AMD −8.86%, Dell −11.83%; ~0% war share."
   }
  ]
 }

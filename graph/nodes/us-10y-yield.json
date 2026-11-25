@@ -3,56 +3,17 @@
  "name": "US 10-Year Treasury Yield",
  "type": "index",
  "created": "2026-03-23",
- "last_updated": "2026-11-20",
+ "last_updated": "2026-11-25",
  "summary": "US 10-year, Day 266. The 10-year fell to 5.04% (par, 19 Nov) from 5.15% a week earlier and traded just below 5% intraday on 20 Nov, while high-yield spreads widened to 3.52% (+29bp since 13 Nov) as US tech sold off — the 'yields down, credit wider' pattern of a growth scare, not a benign oil-led rally. The drivers are weak US data (Philly Fed 6.3), flight to quality in the AI rout and a market dropping the 50bp December hike tail; oil's fall contributes through lower breakevens (2.16%). Deployment condition 2 (10Y below 5% with credit not widening) still fails: even a sub-5% close would fail the credit leg. The rally spilled into Indian bonds (~7.19%). Watch: HY OAS above 3.75% with the 10Y below 5% by 30 Nov — closer on both legs, not fired (needs +23bp).",
  "current": {
-  "price": "5.04% par (19 Nov); ^TNX ~4.98 intraday (20 Nov, not a close)",
-  "driver": "Weak US data + AI-rout flight to quality + 50bp tail gone; HY OAS widening with equities",
+  "price": "4.91% par (24 Nov; 4.92% on 20 & 23 Nov — 3 straight closes <5.00%); 2Y 4.63%",
+  "driver": "Flight to quality during AI rout; HY OAS 3.76% (20 Nov) / 3.63% (23 Nov) REPORTED pending FRED.",
   "regime": "YIELDS DOWN, CREDIT WIDER: the growth/AI-scare pattern the HY OAS watch is built for — neither threshold met yet",
   "delta_1d": "−3bp (19 Nov par)",
   "level": "5.04% par (19 Nov); 5.07 (18 Nov); 5.15 (13 Nov)",
   "note": "Condition 2 FAILS: 10Y par 5.04% and HY OAS widening (3.43 → 3.47 → 3.52%, 17–19 Nov)"
  },
  "active_triggers": [
-  {
-   "condition": "10Y crosses 5%",
-   "status": "fired",
-   "cascade": [
-    "sp-500",
-    "nifty-50",
-    "fed"
-   ],
-   "added": "2026-03-23",
-   "notes": "FIRED 2026-10-13 (sustained): closed above 5% every session since 23 Sep (13 sessions); 5.37% intraday high 7 Oct.\n[prior] REVIEWED 2026-09-22 — REVIEWED — crossed 16 Sep (5.02%), back to 4.96% Mon; oscillating around the line.",
-   "status_changed": "2026-10-13"
-  },
-  {
-   "condition": "US 10Y closes above 5.50% OR falls back below 5.00% (regime test) by 28 Oct FOMC",
-   "status": "fired",
-   "cascade": ">5.50% = term-premium spiral (EM outflows intensify, India spread <170bp); <5.00% = relief for gold, EM and India FPI.",
-   "added": "2026-10-13",
-   "notes": "Added 2026-10-13.",
-   "status_changed": "2026-10-26",
-   "note_2026-10-26": "[watching → fired] FIRES on the 'falls back below 5.00%' leg on ONE close (4.96%, 22 Oct, FRED DGS10); 5.00% on 23 Oct (Treasury); ~4.99% live. Caveat: a risk-off rally on AI credit, not inflation relief — breakevens flat, HY wider. Do not read as a regime change. (markets C8)"
-  },
-  {
-   "condition": "US 10Y closes below 5.00% for 3 consecutive sessions by 30 Nov WITH HY OAS not widening (the 13-Oct deployment condition met, not merely touched)",
-   "status": "fired",
-   "cascade": [
-    "us-10y-yield",
-    "fii-flows",
-    "inr-usd",
-    "nifty-50"
-   ],
-   "added": "2026-10-26",
-   "notes": "Single close 4.96% (22 Oct) then 5.00%; HY OAS 3.40% (+24bp). The quality of the rally decides whether it helps EM flows.",
-   "note_2026-10-31": "[reviewed, stays watching] NOT FIRED — 2 sessions (4.98% 29 Oct, 4.94% 30 Oct); Mon 2 Nov could be the third, but the HY leg is FAILING (OAS +12bp on 29 Oct; 30-Oct print pending). (markets C3)",
-   "note_2026-11-03": "[reviewed, stays watching] NOT FIRED — leg 1 MET (4.98/4.94/4.91, 29 Oct–2 Nov); leg 2 FAILING (HY OAS +26bp 27–30 Oct; 2-Nov ETF proxy wider). Fires only on a fresh three-close run below 5% with HY OAS flat or tighter. (intel MAC-A5)",
-   "note_2026-11-04": "[reviewed, stays watching] NOT FIRED, PENDING — per its 3-Nov note it needs a FRESH three-close run with OAS flat or tighter. OAS flat on 2 Nov (3.43%); 3 Nov and 4 Nov OAS not yet published. Closes 4.91% (2 Nov), 4.95% (3 Nov), Wednesday pending (~4.92% intraday). Can fire on Wednesday's close if OAS prints flat. (intel MAC-A4; CoS R9)",
-   "note_2026-11-05": "[reviewed, stays watching] NEAR-FIRE, PENDING ONE PRINT — fresh run 2–4 Nov: closes 4.91 / 4.95 / 4.90% (Treasury par) ✔; HY OAS base 3.44 (30 Oct) → 3.43 (2 Nov) → 3.40 (3 Nov) → 4 Nov unpublished at 11:24 IST (ETF proxy ~10–15bp tighter). Fires when FRED prints 4-Nov HY OAS ≤3.44%. Note the driver this time: breakevens −4bp on the oil fall, spreads tighter — not a growth scare. (intel MAC-A4; CoS R3)",
-   "status_changed": "2026-11-06",
-   "note_2026-11-06": "[watching → fired] FIRED. The trigger's own 5-Nov note set the test: a fresh three-close run (2–4 Nov: 4.91 / 4.95 / 4.90%, Treasury par ✔) with HY OAS at or below its level the day before the run (30 Oct 3.44%). FRED printed 4-Nov HY OAS 3.32% (IG 0.91%), tighter on every day of the run ✔. A sixth close followed on 5 Nov (4.84%; 2Y −12bp to 4.46%). CAVEAT for the record: the condition was met in a benign way (oil-driven breakevens, tighter credit on 2–4 Nov) and is now being extended in a stressed way (5 Nov flight to safety after the AI crash; HYG −0.3%, so the unpublished 5-Nov OAS is probably wider). Successor watch added (HY OAS >3.75% while 10Y <5%). (intel MAC-A4; CoS fred-check)"
-  },
   {
    "condition": "HY OAS (FRED) prints above 3.75% on any day by 30 Nov while the US 10Y stays below 5% — the yield rally turns from benign (oil, tighter credit) to stressed (flight to safety, wider credit)",
    "status": "watching",
@@ -64,65 +25,71 @@
    ],
    "added": "2026-11-06",
    "notes": "Successor to the fired 'three closes below 5% with HY OAS not widening' (fired 6 Nov on 2–4 Nov data, OAS 3.32%). Thursday's 4.84% came with the AI crash and HYG −0.3%. Base: 3.32% (4 Nov). (intel MAC-A4)",
-   "note_2026-11-08": "[reviewed, stays watching] NOT FIRED — HY OAS 3.48% on 5 Nov (+16bp on the AI crash; 6 Nov unpublished, HYG ~flat Fri); 10Y 4.86% (6 Nov, seventh close <5%). NOTE for deployment condition 2: the credit base the fired 6-Nov trigger used (≤3.44%) was breached on 5 Nov — the 'credit not widening' leg has reversed though the 10Y leg holds. (intel MAC-A4; CoS fred-check)",
-   "note_2026-11-09": "[reviewed, stays watching] NOT FIRED — HY OAS 3.42% (6 Nov, −6bp), back below the 3.44% base; 10Y 4.86% (6 Nov), ~4.85% intraday 9 Nov. (intel MAC-A5; CoS)",
-   "note_2026-11-10": "[reviewed, stays watching] NOT FIRED — 3.42% (6 Nov, latest; 9 Nov not yet published); 10Y 4.88% (9 Nov par). (intel MAC-A6)",
-   "note_2026-11-11": "[reviewed, stays watching] NOT FIRED — HY OAS 3.34% (9 Nov); the 10Y closed 4.98% par after trading above 5% intraday (high 5.021%); bond market shut 11 Nov. (intel MAC-A9)",
-   "note_2026-11-12": "[reviewed, stays watching] NOT FIRED — HY 3.34% (9 Nov, latest); no 11-Nov par print (holiday); 10Y ~4.99% in Asia Thu. (intel MAC-A6/A7)",
-   "note_2026-11-13": "[reviewed, stays watching] NOT FIRED — CANNOT FIRE AS WRITTEN while the 10Y is above 5%: par 10Y 5.10% (12 Nov); HY OAS 3.30% (11 Nov), tighter. Deployment condition 2 now fails on the 10Y leg, not on credit. (intel MAC-A4; CoS R6)",
-   "note_2026-11-15": "[reviewed, stays watching] NOT FIRED — CANNOT FIRE AS WRITTEN while the 10Y is above 5%: par 10Y 5.15% (13 Nov, highest since 19 Oct); HY OAS 3.20% (12 Nov), tighter. (intel MAC-A4)",
-   "note_2026-11-16": "[reviewed, stays watching] NOT FIRED — 3.20% (12 Nov; 13 Nov not posted); the 10Y is above 5% anyway. (intel MAC A-4)",
-   "note_2026-11-19": "[reviewed, stays watching] NOT FIRED — both legs short: HY OAS 3.34% (16 Nov) → 3.43% (17 Nov), wider from 3.23% (13 Nov) — needs +32bp; the 10Y par is 5.12 / 5.10 / 5.07% (16–18 Nov), still above 5%. The yield-down/credit-wider pattern the watch is built for has started, but neither threshold is met. (intel MAC A-8)",
-   "note_2026-11-20": "[reviewed, stays watching] NOT FIRED — CLOSER ON BOTH LEGS (CoS R8): HY OAS 3.47% (18 Nov) → 3.52% (19 Nov), +29bp since 13 Nov — needs >3.75% (+23bp more); the 10Y par is 5.04% (19 Nov), still above 5%, with ^TNX ~4.98% INTRADAY on Fri 20 Nov (not a close — Friday's par posts after the US close). The yield-down/credit-wider pattern the watch is built for is under way. (intel MAC A-3; markets.md A, C7)"
+   "note_2026-11-20": "[reviewed, stays watching] NOT FIRED — CLOSER ON BOTH LEGS (CoS R8): HY OAS 3.47% (18 Nov) → 3.52% (19 Nov), +29bp since 13 Nov — needs >3.75% (+23bp more); the 10Y par is 5.04% (19 Nov), still above 5%, with ^TNX ~4.98% INTRADAY on Fri 20 Nov (not a close — Friday's par posts after the US close). The yield-down/credit-wider pattern the watch is built for is under way. (intel MAC A-3; markets.md A, C7)",
+   "note_2026-11-25": "[reviewed, stays watching] 2026-11-25: WATCHING (POTENTIALLY FIRED ON 20 NOV — PENDING FRED). 10Y par CONFIRMED <5% (4.92/4.92/4.91%); secondary aggregators report HY OAS 3.76% on 20 Nov (3.63% on 23 Nov), but FRED CSV timed out. Do not fire until FRED directly confirms."
   }
  ],
  "top_edges": [
   {
+   "to": "fii-flows",
+   "type": "term_premium_duration_competition_india_us_spread_22yr_low_oct2026",
+   "weight": 6.5,
+   "directness": 1,
+   "last_activated": "2026-11-06",
+   "activation_count": 3,
+   "context": "4–5 Nov: 10Y below 5% for six closes (4.84%) with HY OAS 3.32% (4 Nov) — the US-rates headwind to EM flows eased as FII buying posted its largest single day in nearly six years (Reuters). Held at 6.5."
+  },
+  {
    "to": "fed",
-   "type": "fed_hike_repricing_dec_hike_70pct_from_45pct_oil_fed_inflation_plus_hot_jobs_pins_10y_452_dxy_999",
-   "weight": 10.0,
+   "type": "in_line_core_pce_caps_yields_cuts_priced_out_hikes_being_priced",
+   "weight": 3.9,
    "directness": 1,
    "last_activated": "2026-06-10",
-   "activation_count": 19,
-   "context": "2026-06-10: the Fed-path -> yield channel is the engine under the window — oil-fed inflation + hot May jobs pushed market-implied December Fed-HIKE odds to ~70% (from ~45% a week ago), pinning the 10Y at 4.52% and lifting DXY to ~99.9, which crushed metals (gold -2.1%) and explains why the war-risk complex did not bid. Weight stays 10 (formula caps; at ceiling)."
+   "activation_count": 0,
+   "context": "2026-06-10: the Fed-path -> yield channel is the engine under the window — oil-fed inflation + hot May jobs pushed market-implied December Fed-HIKE odds to ~70% (from ~45% a week ago), pinning the 10Y at 4.52% and lifting DXY to ~99.9, which crushed metals (gold -2.1%) and explains why the war-risk complex did not bid."
   },
   {
    "to": "sp-500",
    "type": "discount_rate",
-   "weight": 10,
+   "weight": 3.7,
    "directness": 1,
    "last_activated": "2026-06-06",
-   "activation_count": 16,
+   "activation_count": 0,
    "context": "2026-06-06: the discount-rate channel fired — the hot May jobs print pushed the 10Y to 4.54% (highest since 21 May), compressing equity multiples and co-driving the broad 5-June risk-off (S&P -2.6%, NASDAQ -4.2%) alongside the Broadcom AI crack. Weight stays 10 (formula caps; already at ceiling)."
+  },
+  {
+   "to": "gold",
+   "type": "real_yield_suppression_caps_zero_yield_gold",
+   "weight": 2.0,
+   "directness": 2,
+   "last_activated": "2026-10-31",
+   "activation_count": 3,
+   "context": "2026-10-31: activation, weight held; relationship INVERTED again — 30 Oct real yield −3bp, gold −3.3% (as on 22–23 Oct). Gold trades Fed-hike pricing and liquidity, not the real-yield level. (markets C4)"
   },
   {
    "to": "semiconductors",
    "type": "rates_duration_tech_multiple_compression_hot_jobs_10y_into_ai_rout",
-   "weight": 5.0,
+   "weight": 1.9,
    "directness": 2,
    "last_activated": "2026-06-06",
-   "activation_count": 1,
-   "context": "2026-06-06 (markets E1): ADDED. The rates -> duration-tech channel fired hard — the hot May jobs print took the 10Y to 4.54%, compressing long-duration tech multiples directly into the Broadcom-led AI rout (SOX largest 1D plunge since March 2020). STRENGTHEN per the edge proposal; first explicit activation (act 1). Initial weight 5.0 for a 2nd-order systemic channel that genuinely fired (directness 1.5; not inflated on one session)."
+   "activation_count": 0,
+   "context": "2026-06-06 (markets E1): ADDED. The rates -> duration-tech channel fired hard — the hot May jobs print took the 10Y to 4.54%, compressing long-duration tech multiples directly into the Broadcom-led AI rout (SOX largest 1D plunge since March 2020). STRENGTHEN per the edge proposal; first explicit activation (act 1). Ini"
   },
   {
    "to": "nifty-50",
-   "type": "em_capital_flows",
-   "weight": 6.5,
+   "type": "related",
+   "weight": 1.7,
    "directness": 2,
    "last_activated": "2026-04-27",
-   "activation_count": 7
-  },
-  {
-   "to": "gold",
-   "type": "real_yield_suppression",
-   "weight": 2.0,
-   "directness": 2,
-   "last_activated": "2026-10-31",
-   "activation_count": 1,
-   "context": "2026-10-31: activation, weight held; relationship INVERTED again — 30 Oct real yield −3bp, gold −3.3% (as on 22–23 Oct). Gold trades Fed-hike pricing and liquidity, not the real-yield level. (markets C4)"
+   "activation_count": 0
   }
  ],
  "recent_signals": [
+  {
+   "date": "2026-11-25",
+   "headline": "Official US Treasury 10Y par closed below 5.00% for three straight sessions: 4.92% (20 Nov) → 4.92% (23 Nov) → 4.91% (24 Nov) (2Y par 4.63%, 30Y 5.30%) on equity risk-off flight to quality. FRED CSV timed out on HY OAS (BAMLH0A0HYM2); secondary aggregators (govspending.org, equibles.com) report HY OAS hit 3.76% on 20 Nov before easing to 3.63% on 23 Nov (HYG $76.43 orderly). Because 3.76% is REPORTED pending direct FRED confirmation, the HY OAS >3.75% watch is NOT flipped to fired yet. (Source: US Treasury CSV, yfinance HYG, secondary aggregators)",
+   "verification": "CONFIRMED"
+  },
   {
    "date": "2026-11-20",
    "headline": "US 10-year, 19–20 Nov: Treasury par 5.04% on 19 Nov (2Y 4.76%, 30Y 5.40%) from 5.07% (18 Nov) and 5.15% (13 Nov); ^TNX ~4.98 intraday Fri (below 5% — not a close; Friday's par posts after the US close). HY OAS (FRED) 3.47% (18 Nov) → 3.52% (19 Nov), +29bp since 13 Nov — WIDENING. 10Y breakeven 2.16% (19 Nov) from 2.24% (13 Nov), −8bp as oil fell. Drivers: weak data (Philly Fed 6.3; claims 203k vs 197k), flight to quality in the AI rout (TLT +0.6%, LQD +0.4% Fri; HYG flat), and the 50bp December tail vanishing. A falling 10Y with widening spreads is a growth/AI scare, not an all-clear. Crisis share ~20–30% of the week's yield fall via oil → breakevens (estimate). Spillover: India's 10Y ~7.19% from 7.25% (Reuters: 'Treasury rally spills over to Indian bonds'). DEPLOYMENT CONDITION 2 FAILS — the 10Y par is still 5.04% and the credit leg fails on widening even if Friday closes below 5%. Watch (HY OAS >3.75% with the 10Y <5%): closer on both legs, not fired. (Sources: Treasury par CSV; FRED BAMLH0A0HYM2, T10YIE; yfinance; Reuters; markets.md A, C7, G; intel MAC A-3; CoS R12)",
@@ -152,269 +119,47 @@
    "date": "2026-11-11",
    "headline": "Treasury par 10 Nov: 2Y 4.73% (+17bp), 10Y 4.98% (+10bp), 30Y 5.35%; 2s10s 32 → 25bp (bear flattener). ^TNX ≥5.00% from ~21:30 to ~23:30 IST (high 5.021%) and closed 4.983%. Breakevens fell (T10YIE 2.22 → 2.20): a real-yield, Fed-driven move. HY OAS 3.34% (9 Nov, from 3.42%); IG 0.91%. US bond market shut 11 Nov (Veterans Day). Deployment condition 2 holds on the close by 2bp.",
    "verification": "CONFIRMED (par, FRED)"
-  },
-  {
-   "date": "2026-11-10",
-   "headline": "Treasury par 9 Nov: 2Y 4.56% (+5bp as oil fell 5.85%), 10Y 4.88%, 30Y 5.26%. Tue: 2Y ~4.61% after Waller (Reuters relay); ~+5–6bp after CPI (~4.68% 2Y / ~4.94% 10Y, desk estimates from note futures). HY OAS 3.42% (6 Nov, latest); HYG +0.36% Mon; T10YIE 2.22%.",
-   "verification": "CONFIRMED (par, FRED) / REPORTED (intraday estimates)"
-  },
-  {
-   "date": "2026-11-09",
-   "headline": "FRED HY OAS 3.42% for 6 Nov (−6bp from 3.48%), back below the 3.44% base: deployment condition 2's credit leg restored on the latest print. 10Y 4.86% (6 Nov par), ~4.85% intraday 9 Nov.",
-   "verification": "CONFIRMED"
-  },
-  {
-   "date": "2026-11-08",
-   "headline": "**CREDIT WIDENED ON THE CRASH (5 Nov).** FRED HY OAS 3.48% (+16bp) — above the 3.44% base the fired 6-Nov trigger used, below the 3.75% watch. Fri 6 Nov: 10Y 4.86% (+2bp; seventh close <5%), 2Y 4.51% (+5bp) on payrolls; breakeven 2.23%. CoreWeave 5Y CDS ~1,155–1,289bp. (CONFIRMED; intel MAC-A4; CoS)",
-   "verification": "CONFIRMED"
-  },
-  {
-   "date": "2026-11-06",
-   "headline": "**THE 10-YEAR CONDITION FIRED — THEN TURNED STRESSED (4–5 Nov).** FRED HY OAS 3.32% on 4 Nov (≤3.44% base) completes the 2–4 Nov run (4.91/4.95/4.90%). Thu 5 Nov: 10Y 4.84% (sixth close <5%, lowest since 9 Sep), 2Y 4.46% (−12bp), 2s10s 38bp; breakevens FELL to 2.24% while oil rose — a flight to safety after the AI crash, not oil. HYG −0.3%: the 5-Nov spread is probably wider (unpublished). (CONFIRMED; intel MAC-A4)",
-   "verification": "CONFIRMED"
-  },
-  {
-   "date": "2026-11-05",
-   "headline": "**FIFTH STRAIGHT CLOSE BELOW 5%: 4.90% (4 Nov), LOWEST SINCE 9 SEP.** Treasury par: 2Y 4.58%, 30Y 5.28%. About 4bp of the 5bp fall came through breakevens (2.30 → 2.26%), i.e. oil. HY OAS 3.44 (30 Oct) → 3.43 → 3.40% (3 Nov); 4-Nov print pending (ETF proxy ~10–15bp tighter). (CONFIRMED; intel MAC-A4)",
-   "verification": "CONFIRMED"
-  },
-  {
-   "date": "2026-11-04",
-   "headline": "US 10Y 4.91% → 4.95% (3 Nov, Treasury par; JOLTS beat) — a fourth straight close below 5% (29 Oct–3 Nov); ~4.92% Wed intraday on the Democratic sweep (overnight low 4.89%). 2Y 4.61%, 30Y 5.32%; breakeven 2.30%; real 2.65%. HY OAS 3.43% (2 Nov, flat from 3.44%); 3-Nov OAS not yet on FRED; HY ETFs firmer Tue. ING: 10Y 'biased towards 5.25%'; Lombard Odier: post-midterm average −20–25bp over three months. (CONFIRMED; intel MAC-A4)",
-   "verification": "CONFIRMED"
-  },
-  {
-   "date": "2026-11-03",
-   "headline": "**THIRD CLOSE BELOW 5% — THIS TIME BECAUSE OF OIL (2 Nov).** Treasury par: 10Y 4.94 → 4.91% (29 Oct 4.98, 30 Oct 4.94, 2 Nov 4.91 = three consecutive); 2Y 4.56 → 4.59% (+3bp, strong ISM); 30Y 5.28%; 2s10s 38 → 32bp. 10Y real 2.60 → 2.62%; breakeven (T10YIE) 2.34 → 2.29% — the whole fall was inflation compensation falling with oil, the first time in this run oil moved the long end down. Credit: HY OAS 3.18% (27 Oct) → 3.44% (30 Oct, +26bp); IG 0.88 → 0.94%; 2 Nov not yet on FRED but HYG −0.7%/JNK −0.8%/LQD −0.5% on a Treasury rally = wider again. (CONFIRMED Treasury/FRED; intel MAC-A5; markets C3)",
-   "verification": "CONFIRMED"
-  },
-  {
-   "date": "2026-10-31",
-   "headline": "**10Y 4.94% — TWO CLOSES UNDER 5%, AGAIN FOR THE AI REASON.** Treasury par: 5.00 (26 Oct), 4.99, 5.05 (28, post-FOMC), 4.98 (29, Alphabet day), 4.94% (30, Intel/Amazon selloff) — while Dec Brent rose 2.4% on 30 Oct. 2Y 4.68 → 4.56% (−12bp; 'one more and done' pricing); 30Y 5.31%; 2s10s 38bp (bull steepener). 10Y real 2.60% (−6bp); breakeven flat 2.34%. October −35bp, the biggest monthly rally since 2024. HY OAS 3.14 → 3.26% (+12bp on 29 Oct); IG 0.86 → 0.89. Warsh: rates 'rolled over to the downside' while oil rose. Crisis share of the move ~0–10% (against it). (CONFIRMED Treasury/FRED; markets C3/C8, intel MAC-A8)",
-   "verification": "CONFIRMED"
-  },
-  {
-   "date": "2026-10-26",
-   "headline": "**FIRST CLOSE BELOW 5% SINCE 22 SEP — ON AN AI-CREDIT SCARE, NOT A CALMER WAR.** 10Y 5.21% (13 Oct) → 5.13% (21 Oct) → **4.96% on 22 Oct (−17bp, biggest one-day fall since Mar 2023)** → 5.00% (23 Oct, Treasury) → ~4.99% live. 2Y 4.79 → 4.65 → 4.69%; 30Y 5.56 → 5.33%. 10Y real 2.88 → 2.64–2.66%; breakevens flat (2.33 → 2.34); ACM term premium −7bp. Same day: Meta −7.0%, SOX −6.7%, HY +13bp (HY OAS 3.40%, +24bp since 13 Oct) while Brent rose 4% — a flight to quality. October hike odds faded (~17% → 7–10%); December hike ~76–80%. Crisis contribution ~15% and acting AGAINST the move. (CONFIRMED FRED/Treasury; markets C3/C8)",
-   "verification": "CONFIRMED"
-  },
-  {
-   "date": "2026-10-13",
-   "headline": "**10Y to the highest since 2002: 4.96% (22 Sep) → 5.31% close (5 Oct) → intraday 5.35–5.37% (7 Oct) → 5.24% (9 Oct; 12 Oct bond holiday). Closed above 5% every session since 23 Sep (13 sessions) — trigger FIRED (sustained).** 10Y breakeven 2.33% → 2.33%, 5y5y 2.35 → 2.32 — the whole rise is real yield + term premium. 30Y 5.73% intraday (7 Oct); 2Y (real) 4.71 → 4.80% (the script's '2Y' is the 13-week bill). HY OAS 2.66 → 3.15 (+47bp). DXY 102.58 (12 Oct), strongest since Apr 2025. Drivers: Fed path, ~$1.9trn deficit/issuance, AI-capex bond supply, global long-end selloff (30Y JGB record 4.235%; OAT–Bund 154bp). BMO: one-month crude/10Y correlation 0.96. **Second-order for India: India–US 10Y spread ~194bp, near a 22-year low (BS, 8 Oct); PTI/Geojit cite 'US 10Y above 5.2%' among top FPI-selling reasons.** — CONFIRMED (FRED)."
-  },
-  {
-   "date": "2026-09-22",
-   "headline": "**10Y 4.96% Mon 21 Sep (Fri 5.00%; 16-Sep 5.01% high close) — back below 5% as Brent fell 3.4%; 2Y 3.98% (flat) — the curve's oil leg transmitted in reverse (`brent-crude → us-10y-yield`).** India 10Y did NOT follow (7.065%, +3bp) — domestic OMO drain dominates. Tech rally (Nasdaq record) partly duration-driven. (yfinance; TE) — CONFIRMED."
-  },
-  {
-   "date": "2026-09-17",
-   "headline": "**US 10Y through 5.00% for the first time in the cycle (5.02% close 16 Sep; 5.01% live) on the FOMC hike + hawkish dots; 2Y 3.97%.** Drivers: the Fed's first hike in 3 years with a dot median of one more; Warsh's 'too high for too long'; CBO (15 Sep): the war adds +0.5pp to PCE inflation by Q1-27 and >40% of Q2 PCE inflation was Hormuz/Red Sea energy — the official attribution of the yield move to the war. The `brent-crude → us-10y-yield` edge added 14 Sep transmitted as expected. Onward: India 10Y GOI 6.96% → 7.06% (+10bp, one-year high) across the same window. (CNBC/Yahoo close; TheStreet 5.02%; CBO via CNBC/Roll Call/CNN; Trading Economics GOI) — CONFIRMED."
-  },
-  {
-   "date": "2026-09-14",
-   "headline": "**10Y 4.97% (+33bp 1M from 4.64%; 2Y 3.91%, +21bp) — repriced from a cut to ~54bp of hikes.** Mechanism: Brent +$20 → gasoline +27% y/y, fuel oil +52% → Aug CPI 0.4% m/m → Warsh 'work to do' → hike 83–85% (16 Sep), 91% (Oct), 99% (Dec). Real yields up with DXY only −0.6% → gold flat, EM carry unwinds (India 10Y 6.96%, FPI −₹13,138 cr). Core CPI 2.4% y/y: the bear-steepening is an energy bet. (BLS; CME; yfinance — CONFIRMED)"
-  },
-  {
-   "date": "2026-06-26",
-   "headline": "US 10Y eased to 4.37% on oil-at-pre-war disinflation — a mild offset to the hawkish-Fed/AI overhang that has pressured equities. CONFIRMED."
-  },
-  {
-   "date": "2026-06-22",
-   "headline": "US 2Y +0.9% to 3.69%, 10Y +0.9% to 4.49% — hawkish-Fed higher-for-longer repricing, the duration driver behind the SMH -7% / NASDAQ -2.2% selloff. The dominant non-war force. CONFIRMED."
-  },
-  {
-   "date": "2026-06-18",
-   "headline": "Hawkish-Fed signature: US 2Y +0.8% to 3.65% (front-end prices the hike), 10Y ~flat at 4.46% (flattening), DXY +0.8% to >100. The rates channel is stickier, not looser -- caps equity upside and pressures EM-FX. CONFIRMED."
-  },
-  {
-   "date": "2026-06-17",
-   "headline": "US 10Y eased to 4.43% on oil-down disinflation + pre-FOMC positioning; the FOMC decision (17 Jun) is the near-term swing factor for whether the rates channel loosens. India 10Y 6.863% (oil-down + FAR/tax-relief inflows). CONFIRMED."
-  },
-  {
-   "date": "2026-06-16",
-   "headline": "US 10Y eased only -0.4% to 4.47% despite oil -5% — the de-escalation does NOT reverse the May CPI print or the Fed's hawkish hold (FOMC this week); the US rates channel remains sticky. India 10Y ~6.85-6.91%, easing on oil-down + FAR/tax-relief FPI debt inflows (Rs11,026cr/4d). CONFIRMED."
-  },
-  {
-   "date": "2026-06-12",
-   "headline": "10Y ~4.49% — BARELY MOVED even as oil fell 4%: the 'deal helps oil-importers, not the Fed' split. De-escalation eases oil but does NOT un-print May CPI 4.2% or reverse the December-hike repricing -- the US's binding constraint is domestic and sticky. DXY soft (99.81) on risk-on. India 10Y eased to ~6.85-6.90% on the oil-down + G-sec tax exemption.",
-   "sources": [
-    "market-data.py",
-    "markets.md C6"
-   ],
-   "verification": "CONFIRMED"
-  },
-  {
-   "date": "2026-06-11",
-   "headline": "10Y ~4.53% -- BARELY MOVED on the 4.2% CPI print: the bond market had PRE-PRICED the inflation/hike path; equities had not (hence the -1.6% S&P vs a pinned 10Y). DXY 100.26 (+0.3%, back above 100). India 10Y G-Sec fell to ~6.90% (4-week low) on the G-sec FII tax-exemption ordinance -- a clean policy win on the DEBT channel despite oil up and the US CPI shock abroad.",
-   "sources": [
-    "markets.md",
-    "TradingEconomics",
-    "CME FedWatch"
-   ],
-   "verification": "CONFIRMED"
-  },
-  {
-   "date": "2026-06-10",
-   "headline": "**THE 10Y PINNED AT 4.52% BY A FED-HIKE REPRICING — THE ENGINE UNDER THE METALS COLLAPSE AND THE NON-BID OF THE WAR-RISK COMPLEX. 10Y 4.52% (-0.7% 1D, +3.6% 1M, +9.3% 3M); 2Y 3.63%; DXY 99.91 (firm).** Oil-fed inflation + a hot May jobs print pushed market-implied DECEMBER Fed-HIKE odds to ~70% (from ~45% a week ago), lifting the dollar (~99.9) and pinning the 10Y at 4.52%. The elevated real yield + firm dollar CRUSHED the precious-metals complex (gold -2.1% to a ~23-March low, silver -24.7% 1M) and is the proximate reason zero-yield gold could not bid a three-country missile strike on US installations. This is a DOMESTIC MACRO regime — TRIGGERED by the crisis (oil -> inflation) but it does NOT fully reverse on Gulf de-escalation (sticky inflation + a hot labour market persist independently); critical for deployment timing. India 10Y G-Sec ~7.02% (RBI held repo 5.25%). The rate stress does NOT reverse on a Hormuz deal. '10Y crosses 5%' trigger stays watching, far below.",
-   "sources": [
-    "Market data 2026-06-09/10 (US 10Y 4.52% -0.7% 1D / +3.6% 1M / +9.3% 3M; US 2Y 3.63%; DXY 99.91)",
-    "Fed-path: market-implied December Fed-HIKE odds ~70% (from ~45% a week ago) on hot May jobs + oil-fed inflation (CME FedWatch / market-implied)",
-    "Cross-asset: gold -2.1% / silver -24.7% 1M as real yields + DXY firm; war-risk complex (gold, Brent, VIX) did not bid the maximum kinetic escalation"
-   ],
-   "verification": "10Y 4.52% / 2Y 3.63% / DXY 99.91 / India 10Y ~7.02% = CONFIRMED market data; December Fed-HIKE odds ~70% from ~45% = REPORTED (market-implied / CME FedWatch); 'rates regime is the engine crushing metals + explaining the non-bid' = STRUCTURAL ANALYSIS anchored to the confirmed gold/silver tape + firm DXY; 'triggered by crisis but does not reverse on de-escalation' = STRUCTURAL ANALYSIS (sticky inflation + hot labour market are domestic). RBI hold 5.25% = CONFIRMED. No trigger to active (4.52% far below the 5% trigger)."
-  },
-  {
-   "date": "2026-06-06",
-   "headline": "**HOT MAY JOBS SENT THE 10Y TO 4.54% (HIGHEST SINCE 21 MAY) AND PRICED A QUARTER-POINT HIKE BY YEAR-END — THE RATES LEG OF THE RISK-OFF, FIRING THE DURATION-TECH CHANNEL INTO THE AI ROUT.** May NFP +172K vs ~85K exp, U-rate 4.3%, AHE +0.3% m/m / +3.4% YoY, Mar/Apr revised +93K — a decisively hot read that killed Fed-cut hopes and, per CME FedWatch, priced a quarter-point HIKE by year-end. 10Y 4.54% (+1.3% 1D, +4.1% 1M, +9.4% 3M), 2Y 3.62%, DXY 100.07 (+0.7%). A DOMESTIC MACRO datum — does NOT reverse on crisis resolution. Double duty: discount-rate channel compressed equity multiples (-> sp-500); rates -> duration-tech channel fired into the Broadcom-led AI rout (-> semiconductors). THE TELL: gold FELL 3.1% and oil FELL 2% as 10Y + DXY rose and VIX spiked ~40% — a rates/AI de-risking, not a war risk-off (real yields + strong dollar crushed zero-yield gold). India 10Y ~7.02% (RBI held repo 5.25%, 3rd straight hold, neutral, hike-bias). Does NOT reverse on a Hormuz deal.",
-   "sources": [
-    "BLS May jobs report (+172K vs ~85K exp, U-rate 4.3%, AHE +0.3% m/m / +3.4% YoY, Mar/Apr revised +93K)",
-    "Markets dossier 2026-06-06 (10Y 4.54% highest since 21 May, 2Y 3.62%, DXY 100.07 +0.7%; quarter-point hike priced by year-end per CME FedWatch; rates -> duration-tech channel into AI rout)",
-    "Intel 2026-06-06 (RBI held repo 5.25%, neutral, hike-bias); cross-asset tell gold -3.1% / oil -2% as VIX +~40%"
-   ],
-   "verification": "May jobs +172K / U-rate 4.3% / AHE +3.4% YoY / +93K revisions = CONFIRMED (BLS print); 10Y 4.54% / 2Y 3.62% / DXY 100.07 / India 10Y ~7.02% = CONFIRMED (market data); quarter-point-hike-by-year-end = REPORTED (CME FedWatch, market-implied); RBI hold 5.25% = CONFIRMED; rates/AI-de-risking-not-war-risk-off = STRUCTURAL ANALYSIS anchored to confirmed gold -3.1% + oil -2% as 10Y/DXY rose. No trigger to active (10Y 4.54%, far below the 5% trigger)."
-  },
-  {
-   "date": "2026-06-04",
-   "headline": "**10Y HELD ~4.49% AS OIL EASED — THE REAL-YIELD CHANNEL KEPT METALS CAPPED; 2Y HELD 3.62%.** With Brent softening ~1% the inflation impulse eased, but the 10Y held 4.49% (2Y 3.62%) — the structural PPI/Warsh higher-for-longer regime is sticky. The metals complex STABILISED (mirror image of 3 June) on the oil-down move, yet real yields at 4.49% keep zero-yield gold capped (gold a non-mover -0.2%). TAG DISCIPLINE: the dossier cites 'Fed expected to hike by year-end (CME FedWatch)'; the 2Y at 3.62% is consistent with cuts-priced-out, NOT a priced hike (fed node 3-June fact-check). India 10Y held ~7.02% (RBI held 5.25%). Does NOT reverse on a Hormuz deal.",
-   "sources": [
-    "Markets dossier 2026-06-04 Section A/Bonds (10Y 4.49%, 2Y 3.62%, India 10Y 7.02%), C6 (rates backdrop suppressing gold)",
-    "Intel 2026-06-04 A6 (RBI held 5.25%)"
-   ],
-   "verification": "10Y 4.49% / 2Y 3.62% / India 10Y 7.02% = CONFIRMED (market data). The 'hike by year-end' framing = REPORTED, NOT elevated (2Y at 3.62% does not corroborate a priced hike; fed-node fact-check). Real-yield-channel-caps-gold = STRUCTURAL ANALYSIS. No trigger to active."
-  },
-  {
-   "date": "2026-05-30",
-   "headline": "**10Y AT 4.45%, CAPPED BY A SOFTER MONTHLY PCE — FED CUTS PRICED OUT.** The 10Y held 4.45% (+0.8% MoM), 2Y 3.59%. April PCE (28 May) printed headline 3.8% YoY (3-yr high) but monthly +0.4% vs +0.5% expected — a softer read that capped yields and dialed back the rate-HIKE bets pressuring gold. Cuts remain fully priced out (PPI/Warsh inflation regime, structural through Q3); does not reverse on a Hormuz deal.",
-   "sources": [
-    "TradingEconomics US 10Y/2Y; TheStreet (PCE 28 May)",
-    "Market D1, C4"
-   ],
-   "verification": "10Y 4.45% / 2Y 3.59% = CONFIRMED (data); April PCE 3.8% YoY / +0.4% monthly = CONFIRMED; cuts priced out = market-implied."
-  },
-  {
-   "date": "2026-05-28",
-   "headline": "**US 10Y 4.45% (-0.7% 1D, +2.2% MoM, +10.0% 3M) — REGIME NEAR 2026 HIGHS, BUT TODAY'S MOVE CAPPED BY AN IN-LINE CORE PCE; FED CUTS FULLY PRICED OUT, HIKES BEING PRICED.** (1) **April PCE released TODAY (May 28)**: headline PCE 3.8% (highest since May 2023), core PCE 3.3% (as expected, strongest since Oct). Because core printed IN-LINE — not a hot surprise — the yield reaction was muted (10Y -0.7% 1D); but the regime read is decisive: the Fed easing path is closed indefinitely and the market is now beginning to price potential HIKES rather than cuts. (2) **The 2026-high caveat**: one source cited an intraday 2026-high of 4.67%; the in-line core print likely capped the move back to 4.45% — flag as a data caveat, not a confirmed close. (3) **Real-yield channel is the day's transmission engine**: elevated real yields (oil↑→inflation↑→real-yields↑) pinned gold BELOW $4,400 to a 2-month low even on a day with a LIVE US-Iran ballistic-missile exchange (IRGC fired one missile at a US base in Kuwait, intercepted, zero casualty — calibrated). Zero-yield gold loses the opportunity-cost contest decisively; the safe-haven flow did NOT go to gold. (4) US 2Y 3.59% (curve steep). **This is the PPI/Warsh regime doing double duty — capping gold and competing with EM-FX — structural through Q3 2026 and NOT reversible on a Hormuz reopening.** India 10Y G-Sec ~7.03% STALE (last live May 25 — needs CCIL refresh).",
-   "sources": [
-    "Markets dossier 2026-05-28 Section A Bonds (US 10Y 4.45% -0.7% 1D / +2.2% MoM / +10.0% 3M; US 2Y 3.59%) + C7/D",
-    "Markets dossier 2026-05-28 A4 / intel A4 (April PCE released May 28: headline 3.8% highest since May 2023, core 3.3% as expected strongest since Oct; cuts fully priced out, hikes being priced)",
-    "Markets dossier 2026-05-28 (real-yield channel pinned gold below $4,400 to a 2-month low; 2026-high 4.67% caveat — in-line core likely capped the move)"
-   ],
-   "verification": "US 10Y 4.45% / 2Y 3.59% = CONFIRMED operational tape (yfinance, markets dossier A); April PCE headline 3.8% / core 3.3% = CONFIRMED (BLS/BEA primary release May 28); cuts-priced-out / hikes-being-priced = CONFIRMED market pricing; real-yield suppression of gold below $4,400 = STRUCTURAL ANALYSIS supported by confirmed gold-tape; 4.67% intraday 2026-high = REPORTED CAVEAT (single source, likely capped by in-line core)."
-  },
-  {
-   "date": "2026-05-27",
-   "headline": "**US 10Y 4.48% (~-0.2% 1D, +3.4% MoM, +13.1% 3M) — ELEVATED; THE CLEANEST NON-CRISIS DRIVER, DOING DOUBLE DUTY: CAPPING GOLD AND COMPETING WITH EM-FX.** (1) **Real-yield suppression of gold**: at 4.48% the 10Y is the proximate reason gold did NOT bid the May 25 US strikes / Lebanon ground op — zero-yield gold loses the opportunity-cost contest, and the safe-haven flow went into the DOLLAR (DXY 99.22) instead (see gold node C5). (2) **EM-FX competition**: elevated US real yields are a structural rupee headwind INDEPENDENT of oil — a steady portfolio-outflow pull that helps explain why India refused the oil-relief bounce (rupee back to ₹95.68). (3) **Sticky pass-through**: yields are +13.1% over 3M even as Brent de-prices ~-14% MoM — the bond market has banked the inflation-via-oil pulse and does not expect it to fully reverse; the PPI/Warsh regime is structural through Q3 2026 and does NOT unwind on a Hormuz reopening. (4) US 2Y 3.58% (curve steep); VIX 16.7 cycle-low = no escalation priced. **Next regime data: Friday May 30 PCE deflator (Fed's preferred inflation gauge).** India 10Y G-Sec ~7.03% STALE (last live May 25 — needs CCIL refresh).",
-   "sources": [
-    "Markets dossier 2026-05-27 Section A Bonds (US 10Y 4.48% -0.2% 1D / +3.4% MoM / +13.1% 3M; US 2Y 3.58%; VIX 16.67) + Currencies (DXY 99.22)",
-    "Markets dossier 2026-05-27 C5 (10Y caps gold — real-yield competition) + D3 (yields elevated, EM-FX competition, sticky pass-through)",
-    "Markets dossier 2026-05-27 Section F (India 10Y ~7.03% STALE, needs CCIL refresh)"
-   ],
-   "verification": "US 10Y 4.48% / 2Y 3.58% / VIX 16.67 = CONFIRMED operational (yfinance, markets dossier A); real-yield suppression of gold = STRUCTURAL ANALYSIS supported by gold -0.4% + DXY 99.22 confirmed tape; EM-FX competition = STRUCTURAL ANALYSIS (markets dossier D3); India 10Y ~7.03% = STALE (carry-forward, flagged for CCIL refresh)."
-  },
-  {
-   "date": "2026-05-19",
-   "headline": "**US 10Y 4.62% (+9% 1M) / US 30Y ~5.13% (10-MONTH HIGH, +30bp 3M) — BLOOMBERG 'WORST WEEKLY TREASURY ROUT IN A YEAR' STILL OPERATIVE.** US 2Y 3.57% (-0.6% 1D) — hold cuts priced. India 10Y G-Sec ~7.10-7.13% (flat to +5-7 bp; six-week high on crude + UST). **The rate stress is the cleanest non-crisis driver — does NOT reverse on Hormuz reopening.** Drivers: PPI +1.4% m/m hot, Warsh effective May 16, oil pass-through (partial crisis-link), inflation-persistence framing from Fed officials. S&P/NASDAQ flat-to-down marginally despite postponement = rates overriding geopolitics.",
-   "sources": [
-    "CNBC / FRED DGS30",
-    "Bloomberg (Treasury rout framing)",
-    "Trading Economics (India 10Y)",
-    "Intel dossier 2026-05-19 A13; Markets dossier D1 F"
-   ],
-   "verification": "10Y 4.62% / 30Y 5.13% 10-month high = CONFIRMED operational; Bloomberg framing = CONFIRMED; India 10Y ~7.10-7.13% = CONFIRMED (Trading Economics)."
-  },
-  {
-   "date": "2026-05-03",
-   "headline": "US 10Y 4.38% -3BPS — REVERSED APR 29 SPIKE ON BRENT COLLAPSE",
-   "sources": [
-    "yfinance",
-    "CME FedWatch"
-   ],
-   "verification": "CONFIRMED"
-  },
-  {
-   "date": "2026-04-30",
-   "headline": "US 10Y +7BPS TO 4.42% — HIGHEST IN 3 MONTHS, PRICING STRUCTURAL INFLATION ACCEPTANCE POST-FOMC",
-   "sources": [
-    "CNBC",
-    "Fox Business"
-   ],
-   "verification": "CONFIRMED 10Y +7bps to 4"
-  },
-  {
-   "date": "2026-04-28",
-   "headline": "10Y AT 4.34% (+0.6% 1D) — SLIGHT STEEPENING ON OIL-INFLATION REFLEX; FOMC FORWARD-GUIDANCE LANGUAGE THE CATALYST",
-   "sources": [
-    "TradingEconomics",
-    "CNBC"
-   ],
-   "verification": "CONFIRMED 10Y data + CONFIRMED Brent correction."
-  },
-  {
-   "date": "2026-04-27",
-   "headline": "BRANCH 3 → MODEST INFLATION-EXPECTATIONS COMPRESSION; FOMC FORWARD-GUIDANCE LANGUAGE THE CATALYST",
-   "sources": [
-    "Senior Market dossier",
-    "Trading Economics"
-   ],
-   "verification": "REPORTED — yield reaction to Branch 3 PENDING Apri"
-  },
-  {
-   "date": "2026-07-02",
-   "headline": "HIKE-REPRICING BROKE: NFP +57K vs +115K (+/-74K REVISIONS; PARTICIPATION 61.5%) -> SEPT HIKE ODDS <50%, 2Y TOWARD 4.13%, WARSH AT SINTRA 'NO URGENCY TO RAISE'; 10Y LEVEL PRINTS CONFLICT (4.37 script vs 4.46 TE) — DIRECTION DOWN CONFIRMED",
-   "sources": [
-    "CNBC",
-    "Morningstar",
-    "TradingEconomics",
-    "investingLive (JOLTS 7.594M)",
-    "Advisor Perspectives (ISM 53.3)"
-   ],
-   "verification": "CONFIRMED data; level conflict flagged"
-  },
-  {
-   "date": "2026-07-17",
-   "headline": "10Y BACK AT 4.52% — THE POST-PAYROLLS EASING (4-Jul state) FULLY REVERSED BY WAR-OIL HIKE-REPRICING",
-   "sources": [
-    "market-data.py",
-    "TradingEconomics"
-   ],
-   "verification": "CONFIRMED tape"
   }
  ],
  "historical_summaries": [
   {
-   "period": "2026-03",
-   "summary": "4 signals. Yield rose to 4 | US 10Y at 4 | US 10Y dropped to 4",
-   "signal_count": 4,
+   "period": "2026-05",
+   "summary": "5 signals archived. [2026-05-30] **10Y AT 4.45%, CAPPED BY A SOFTER MONTHLY PCE — FED CUTS PRICED OUT.** The 10Y held 4.45% (+0.8% MoM), 2Y 3.59%. April PCE (28 May) printed headline 3.8% YoY (3-yr high) but... | [2026-05-28] **US 10Y 4.45% (-0.7% 1D, +2.2% MoM, +10.0% 3M) — REGIME NEAR 2026 HIGHS, BUT TODAY'S MOVE CAPPED BY AN IN-LINE CORE PCE; FED CUTS FULLY PRICED OUT, HIKES BEING PRICED.** (1)... | [2026-05-27] **US 10Y 4.48% (~-0.2% 1D, +3.4% MoM, +13.1% 3M) — ELEVATED; THE CLEANEST NON-CRISIS DRIVER, DOING DOUBLE DUTY: CAPPING GOLD AND COMPETING WITH EM-FX.** (1) **Real-yield...",
+   "signal_count": 5,
    "auto": true
   },
   {
-   "period": "2026-04",
-   "summary": "20 signals. 10Y yield FELL (-2bps to 4 | ISM Prices Index at 78 | US 10Y at 4",
-   "signal_count": 20,
+   "period": "2026-06",
+   "summary": "10 signals archived. [2026-06-12] 10Y ~4.49% — BARELY MOVED even as oil fell 4%: the 'deal helps oil-importers, not the Fed' split. De-escalation eases oil but does NOT un-print May CPI 4.2% or reverse the... | [2026-06-11] 10Y ~4.53% -- BARELY MOVED on the 4.2% CPI print: the bond market had PRE-PRICED the inflation/hike path; equities had not (hence the -1.6% S&P vs a pinned 10Y). DXY 100.26... | [2026-06-10] **THE 10Y PINNED AT 4.52% BY A FED-HIKE REPRICING — THE ENGINE UNDER THE METALS COLLAPSE AND THE NON-BID OF THE WAR-RISK COMPLEX. 10Y 4.52% (-0.7% 1D, +3.6% 1M, +9.3% 3M); 2Y...",
+   "signal_count": 10,
+   "auto": true
+  },
+  {
+   "period": "2026-07",
+   "summary": "2 signals archived. [2026-07-17] 10Y BACK AT 4.52% — THE POST-PAYROLLS EASING (4-Jul state) FULLY REVERSED BY WAR-OIL HIKE-REPRICING | [2026-07-02] HIKE-REPRICING BROKE: NFP +57K vs +115K (+/-74K REVISIONS; PARTICIPATION 61.5%) -> SEPT HIKE ODDS <50%, 2Y TOWARD 4.13%, WARSH AT SINTRA 'NO URGENCY TO RAISE'; 10Y LEVEL PRINTS...",
+   "signal_count": 2,
+   "auto": true
+  },
+  {
+   "period": "2026-09",
+   "summary": "3 signals archived. [2026-09-22] **10Y 4.96% Mon 21 Sep (Fri 5.00%; 16-Sep 5.01% high close) — back below 5% as Brent fell 3.4%; 2Y 3.98% (flat) — the curve's oil leg transmitted in reverse (`brent-crude →... | [2026-09-17] **US 10Y through 5.00% for the first time in the cycle (5.02% close 16 Sep; 5.01% live) on the FOMC hike + hawkish dots; 2Y 3.97%.** Drivers: the Fed's first hike in 3 years... | [2026-09-14] **10Y 4.97% (+33bp 1M from 4.64%; 2Y 3.91%, +21bp) — repriced from a cut to ~54bp of hikes.** Mechanism: Brent +$20 → gasoline +27% y/y, fuel oil +52% → Aug CPI 0.4% m/m →...",
+   "signal_count": 3,
+   "auto": true
+  },
+  {
+   "period": "2026-10",
+   "summary": "3 signals archived. [2026-10-31] **10Y 4.94% — TWO CLOSES UNDER 5%, AGAIN FOR THE AI REASON.** Treasury par: 5.00 (26 Oct), 4.99, 5.05 (28, post-FOMC), 4.98 (29, Alphabet day), 4.94% (30, Intel/Amazon selloff)... | [2026-10-26] **FIRST CLOSE BELOW 5% SINCE 22 SEP — ON AN AI-CREDIT SCARE, NOT A CALMER WAR.** 10Y 5.21% (13 Oct) → 5.13% (21 Oct) → **4.96% on 22 Oct (−17bp, biggest one-day fall since Mar... | [2026-10-13] **10Y to the highest since 2002: 4.96% (22 Sep) → 5.31% close (5 Oct) → intraday 5.35–5.37% (7 Oct) → 5.24% (9 Oct; 12 Oct bond holiday). Closed above 5% every session since 23...",
+   "signal_count": 3,
+   "auto": true
+  },
+  {
+   "period": "2026-11",
+   "summary": "1 signals archived. [2026-11-10] Treasury par 9 Nov: 2Y 4.56% (+5bp as oil fell 5.85%), 10Y 4.88%, 30Y 5.26%. Tue: 2Y ~4.61% after Waller (Reuters relay); ~+5–6bp after CPI (~4.68% 2Y / ~4.94% 10Y, desk...",
+   "signal_count": 1,
    "auto": true
   }
  ],
  "price_snapshots": [
-  {
-   "date": "2026-09-14",
-   "price": "4.97% (Fri 11 Sep)",
-   "trigger": "Aug CPI 0.4% m/m + Warsh Jackson Hole → hike 83–85% for 16 Sep; +33bp 1M."
-  },
-  {
-   "date": "2026-09-17",
-   "price": "5.02% close 16 Sep",
-   "trigger": "First 5% print of the cycle on the FOMC hike"
-  },
-  {
-   "date": "2026-10-13",
-   "price": "5.35–5.37% intraday 7 Oct — highest since 2002",
-   "trigger": "Term premium + issuance + global long-end selloff; breakevens flat"
-  },
-  {
-   "date": "2026-10-26",
-   "price": "4.96% close 22 Oct (−17bp) — first close <5% since 22 Sep; 5.00% on 23 Oct",
-   "trigger": "AI-credit flight to quality (Meta, SOX −6.7%) — real yields −12bp, breakevens flat"
-  },
   {
    "date": "2026-10-31",
    "price": "4.94% close 30 Oct (second straight close <5%); 2Y 4.56%",

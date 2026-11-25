@@ -22,61 +22,34 @@
     "fed"
    ],
    "added": "2026-03-28",
-   "note_2026-10-26": "[reviewed, stays watching] NOT FIRED.",
-   "note_2026-10-31": "[reviewed, stays watching] NOT FIRED — no evidence.",
-   "note_2026-11-03": "[reviewed, stays watching] NOT FIRED.",
-   "note_2026-11-04": "[reviewed, stays watching] NOT FIRED.",
-   "note_2026-11-05": "[reviewed, stays watching] NOT FIRED — XLE −4.7%. (intel MAC-A9)",
-   "note_2026-11-06": "[reviewed, stays watching] NOT FIRED — XLE −3.0% Thu even as crude rose. (intel MAC-A9)",
-   "note_2026-11-08": "[reviewed, stays watching] NOT FIRED — XLE flat Fri, −11% on the week. (intel MAC-A8)",
-   "note_2026-11-09": "[reviewed, stays watching] NOT FIRED — XLE flat with oil −4.5%. (CoS)",
-   "note_2026-11-10": "[reviewed, stays watching] NOT FIRED. (intel MAC)",
-   "note_2026-11-11": "[reviewed, stays watching] NOT FIRED. (markets)",
-   "note_2026-11-12": "[reviewed, stays watching] NOT FIRED. (markets)",
-   "note_2026-11-13": "[reviewed, stays watching] NOT FIRED — XLE +1.5%. (markets A)",
-   "note_2026-11-15": "[reviewed, stays watching] NOT FIRED — XLE +1.0%. (markets A)",
-   "note_2026-11-16": "[reviewed, stays watching] NOT FIRED — XLE +1.0% (Fri); nowhere near the largest sector by weight. (markets)",
    "note_2026-11-19": "[reviewed, stays watching] NOT FIRED — XLE $63.69 / $63.36 / $61.29 (−3.3% Wed with crude and the commodity rout). (intel MAC A-9)",
    "note_2026-11-20": "[reviewed, stays watching] NOT FIRED — XLE $60.89 (19 Nov) / $61.27 live (20 Nov), −5.7% w/w; energy was among the few gainers in Thursday's AI sell-off. (markets.md A)"
-  },
-  {
-   "condition": "Energy-sector vs Brent divergence resolves within 21 days (by 2026-05-19) — sector ETF (XLE) -7.7% 1M while Brent flat-positive 1M",
-   "status": "expired",
-   "cascade": [
-    "energy-sector",
-    "brent-crude",
-    "sp-500"
-   ],
-   "added": "2026-04-28",
-   "notes": "REVIEWED 2026-09-22 — STAYS WATCHING — moving together this week (both down).",
-   "status_changed": "2026-10-26",
-   "note_2026-10-26": "[watching → expired] Window (by 19 May) lapsed. Housekeeping."
   }
  ],
  "top_edges": [
   {
    "to": "brent-crude",
-   "type": "revenue_driver",
-   "weight": 10,
+   "type": "related",
+   "weight": 3.2,
    "directness": 1,
-   "last_activated": "2026-04-27",
-   "activation_count": 20
+   "last_activated": "2026-05-19",
+   "activation_count": 0
   },
   {
    "to": "sp-500",
-   "type": "sector_rotation",
-   "weight": 10,
+   "type": "related",
+   "weight": 2.5,
    "directness": 1,
    "last_activated": "2026-04-23",
-   "activation_count": 12
+   "activation_count": 0
   },
   {
    "to": "uranium-sector",
-   "type": "complement_substitute",
-   "weight": 6.0,
+   "type": "related",
+   "weight": 1.5,
    "directness": 1,
    "last_activated": "2026-04-23",
-   "activation_count": 1
+   "activation_count": 0
   }
  ],
  "recent_signals": [
@@ -109,159 +82,43 @@
    "date": "2026-11-11",
    "headline": "XLE +0.4% Tue; Cheniere +3.0%; Lockheed +2.5%; Aramco −1.9% (worst since May).",
    "verification": "CONFIRMED"
-  },
-  {
-   "date": "2026-11-10",
-   "headline": "XLE +0.5% Mon despite Brent −5.85%; Frontline −2.5%; Lockheed +3.7%.",
-   "verification": "CONFIRMED"
-  },
-  {
-   "date": "2026-11-08",
-   "headline": "**XLE FLAT FRIDAY, −11% ON THE WEEK (6 Nov).** (CONFIRMED; intel MAC-A8)",
-   "verification": "CONFIRMED"
-  },
-  {
-   "date": "2026-11-06",
-   "headline": "**ENERGY FELL WITH THE MARKET WHILE CRUDE ROSE (5 Nov):** XLE −2.98% ($61.63, lowest close since 30 Sep), Exxon −2.3%. Crisis share ~0% — energy traded with equity risk, not with oil. (CONFIRMED; intel MAC-A9)",
-   "verification": "CONFIRMED"
-  },
-  {
-   "date": "2026-11-05",
-   "headline": "**WAR-END TRADE (4 Nov):** XLE −4.74% ($63.52, lowest close since 7 Oct), Exxon −4.6%; S&P energy −4.77%, its second-worst day since April 2025 (TheStreet). Crisis share ~85%. (CONFIRMED; intel MAC-A9)",
-   "verification": "CONFIRMED"
-  },
-  {
-   "date": "2026-11-04",
-   "headline": "XLE −0.85% (3 Nov), Exxon −1.2%. Diesel crack widened ~$81 → ~$86.7 as heating oil rose 2.5% on a day crude fell (Gulf product exports ~half of normal per Vortexa; Ukraine hit the Yaroslavl refinery). US retail diesel $6.29 (2 Nov). Aramco/TASI flat Wed. (CONFIRMED; intel MAC-A3/A11)",
-   "verification": "CONFIRMED"
-  },
-  {
-   "date": "2026-11-03",
-   "headline": "XLE −4.0%, Exxon −4.0% (2 Nov) as the oil premium unwound; Aramco Q3 adjusted net income $31.2bn (+9%). (CONFIRMED; intel MAC-A12, SAU-A6)",
-   "verification": "CONFIRMED"
-  },
-  {
-   "date": "2026-10-31",
-   "headline": "Energy was the only S&P sector up on 30 Oct (+1.9%); XLE $70.02 (+0.5% since 26 Oct). Exxon Q3 adj. EPS $4.23 vs $4.08 est. — energy products ($7.2bn) out-earned upstream ($7.1bn), Gulf Coast refineries at 100%; Chevron adj. EPS $5.28 vs $4.89, downstream $4.9bn, $20bn 2027 buyback. The margin is in refining (diesel), not crude. Reliance's O2C EBITDA +68% (30 Oct) shows the same in India. (CONFIRMED results; intel MAC-A15, IND-B5)",
-   "verification": "CONFIRMED"
-  },
-  {
-   "date": "2026-10-26",
-   "headline": "XLE $69.33 (+3.2% since 13 Oct; +2.6% on 23 Oct); Exxon $183.21 (+5.2%), Chevron $233.21 (+7.1%); energy lagged Brent's +10% because the rally is front-loaded (Dec-27 flat) and equity investors price long-dated oil. Exxon/Chevron report 30 Oct. (CONFIRMED prices; markets A/B)",
-   "verification": "CONFIRMED"
-  },
-  {
-   "date": "2026-10-13",
-   "headline": "**XLE $62.46 → $66.01 (+5.7%), Exxon $158.30 → $172.15 (+8.7%) with Brent back >$100; Hurricane Isaias shut up to 72% of GoM oil (9 Oct; ~7.2mb lost).** Aramco/Saudi energy ministers at WPC Riyadh (11–12 Oct): 'no nation… can safeguard [energy routes] alone'; Exxon/Total/Shell/BP CEOs skipped Riyadh after the airport strikes. G7 100mb release (2 Oct, diesel front-loaded). — CONFIRMED."
-  },
-  {
-   "date": "2026-09-22",
-   "headline": "**XLE −2.3% to $62.46, Exxon −3.2% to $158.30 Mon 21 Sep on Brent −3.4% + crack collapse (Oct RBOB −1.7%, Oct HO −3.4%) + rotation into AI/tech; XLE −1.4% 1M, +16.2% 3M.** Frontline −3.1% from a 52-week high; Cheniere +2.5% the exception. (yfinance) — CONFIRMED."
-  },
-  {
-   "date": "2026-09-17",
-   "headline": "**Energy equities fell WITH crude on the guidance retrace: XLE −2.9%, Exxon −3.5% (−3.3% TradingKey), Chevron −3.1% on 16 Sep; products crushed — RBOB −6.8%, heating oil −5.0% (from a record Tuesday settle).** ~55% of the product move is the Saudi 'half capacity within days' guidance hitting the most crowded longs; ~45% is EIA: gasoline +0.8mb (vs −1.0 exp), distillate +1.6mb, refinery runs −256kb/d, utilisation 96.8%; API crude +7.1mb. Diesel remains THE crisis product (EIA still sees distillate stocks <100mb this month and below the 5-yr range through 2027; retail $6.27 record). Sector +18% 3M is intact. (yfinance; BOE Report/EIA; TradingKey) — CONFIRMED."
-  },
-  {
-   "date": "2026-09-14",
-   "headline": "XLE $65.14 (+6.7% 1M, +14% 3M); Exxon +4.6% 1M; Cheniere +3.8% 1M — the equity expression of Brent +23% is muted vs tankers (+24%) because integrateds are also rate-sensitive and gasoline cracks compressed (RBOB +1.4% 1M vs diesel +14%). Saudi Jazan refinery (400 kb/d) hit by Houthis 8 Sep; East-West pipeline shut 11 Sep. (yfinance; markets.md — CONFIRMED)"
-  },
-  {
-   "date": "2026-06-22",
-   "headline": "Energy steadied (XLE +0.7%, Exxon +0.9%, Cheniere +1.5%) even as crude fell — an oversold bounce after the de-escalation de-rating; LNG firm on reopening. ~crisis-linked but stabilising. CONFIRMED."
-  },
-  {
-   "date": "2026-06-19",
-   "headline": "Energy de-rated on the signed deal: XLE -1.6%, Exxon -2.1%, RBOB -3.6%, Cheniere -1.9%. The de-escalation losers' move; war premium out of the complex. ~85% crisis. CONFIRMED."
-  },
-  {
-   "date": "2026-06-18",
-   "headline": "Energy XLE -1.2% (-9.8% 1M) as the war-premium trade fades and the hawkish Fed adds risk-off. Cheniere steadied (+0.2%). De-escalation losers' move largely complete. CONFIRMED."
-  },
-  {
-   "date": "2026-06-17",
-   "headline": "Energy sector consolidating at sub-$80 oil; Cheniere -1.9% as the Hormuz reopening (~1/5 of global LNG) erodes the US-LNG scarcity premium. Exxon +0.7% steadied. De-escalation losers' move largely played out. CONFIRMED (yfinance)."
-  },
-  {
-   "date": "2026-06-16",
-   "headline": "Energy XLE -3.5%, Exxon -4.1%, Cheniere -2.5% on oil/gas -5% — the textbook de-escalation losers; US-LNG scarcity premium deflates as Hormuz reopening approaches. ~85-95% crisis-linked, reverses if oil re-arms on Lebanon. CONFIRMED (yfinance)."
-  },
-  {
-   "date": "2026-05-19",
-   "headline": "**XLE +1.9% TO $60.58 / EXXON +1.6% — STRUCTURAL SECTOR BID DESPITE BRENT -1.6%; CYCLE MARGIN + LNG/REFINER MIX.** Energy +1.9% on a Brent-down day is the cleanest demonstration that the war premium has migrated OUT of crude flat-price (which can spike and crash on Trump posts) INTO the cycle margin and sector mix. **Composite assessment with Frontline +2.9% (ton-miles) and Cheniere +2.4% (LNG basis)**: the structural-bid trio is the cleanest non-Iran-conditional long thesis the cycle now permits. All three moved UP on a Brent-down day. The Hormuz-still-closed structural premium is what they share. **The defense de-rating thesis flagged in yesterday's brief is substantially weakened**: Lockheed +2.4% on $879M F-35 contract on the same day as the postponement is the falsification signal.",
-   "sources": [
-    "yfinance XLE",
-    "Exxon operational",
-    "Markets dossier C4 G2 G3"
-   ],
-   "verification": "XLE +1.9% = CONFIRMED operational tape; Exxon +1.6% = CONFIRMED; structural-bid trio inverse-to-Brent move = CONFIRMED operational pattern; analytical reading = high-confidence."
-  },
-  {
-   "date": "2026-04-28",
-   "headline": "ENERGY SECTOR EQUITY FIGHTING BRENT'S SIGNAL — XLE -7.7% 1M WHILE BRENT HELD $100+ ENTIRE MONTH",
-   "sources": [
-    "TradingEconomics",
-    "CNBC"
-   ],
-   "verification": "CONFIRMED Brent correction + CONFIRMED energy-sect"
-  },
-  {
-   "date": "2026-04-27",
-   "headline": "SADARA JV SHUTDOWN UPGRADED REPORTED → CONFIRMED + ARAMCO MAY OSP +$19.50/BBL PRICING-RESTRAINT SIGNAL",
-   "sources": [
-    "Argus Media",
-    "Sadara company statement"
-   ],
-   "verification": "CONFIRMED Sadara shutdown via Argus + Sadara state"
-  },
-  {
-   "date": "2026-04-27",
-   "headline": "BRENT GLOBEX -4.6% TO $100.47 SUNDAY/MONDAY ASIA LIVE = BRANCH 3 (POSITIONING) CONFIRMED; UNWINDS DEFENSE-ROTATION TAIL",
-   "sources": [
-    "Bloomberg Globex",
-    "Tadawul"
-   ],
-   "verification": "CONFIRMED Brent Globex print + Tadawul close."
-  },
-  {
-   "date": "2026-07-02",
-   "headline": "XLE $53.22 (+0.8% THU, -7.5% 1M) — SECTOR TRACKING THE WAR-PREMIUM UNWIND; RBOB -4.9% FRI (CRUDE-COMPLEX DRAG, NOT DEMAND: EIA BULLISH — CRUDE STOCKS 7.75-YR LOW, GASOLINE DRAW -2.3MB vs -0.9 EXPECTED)",
-   "sources": [
-    "market-data.py",
-    "Yahoo/Barchart EIA"
-   ],
-   "verification": "CONFIRMED tape + EIA"
-  },
-  {
-   "date": "2026-07-17",
-   "headline": "XLE +4.9% 1M / EXXON +4.6% ON THE WAR-PREMIUM RE-ARM; DIESEL CRACKS AT RECORD HIGHS (IEA) — PRODUCT TIGHTNESS IS THE HIDDEN INFLATION CHANNEL (heating oil +24% 1M)",
-   "sources": [
-    "market-data.py",
-    "IEA OMR",
-    "Axios diesel"
-   ],
-   "verification": "CONFIRMED"
-  },
-  {
-   "date": "2026-07-19",
-   "headline": "**ENERGY EQUITIES BADLY LAGGED CRUDE — a direct market vote against the >$100 scenario.** XLE +1.2% and Exxon +1.0% against Brent +4.6%. Equity markets are pricing this oil move as a TEMPORARY RISK PREMIUM, not a durable earnings upgrade. Set that against Goldman's standing call that another month of closure implies Brent above $100 through H2-2026 ($120 Q3 / $115 Q4 if extended) — **at $88 on day ~8 of a formally declared closure, with energy equities refusing to follow, the market is implicitly pricing a reopening that Goldman is not.** Corroborating the skepticism from the other direction: the **Reuters monthly analyst survey (31 analysts, ~17 Jul) CUT its 2026 Brent average to $84.50 from $90.44 IN THE SAME WEEK the war restarted and the blockade went up**, explicitly on an assumption of near-term normalisation — while **Polymarket gives Hormuz normalisation by 31 August just 12%.** Consensus and the prediction market are flatly contradicting each other; one is badly wrong, and the trade lives in that gap. The EIA's July STEO ($74 Q3 average) should be treated as dead. CONFIRMED."
-  },
-  {
-   "date": "2026-07-21",
-   "headline": "**Energy equities lagged crude AGAIN — XLE +0.5% and Exxon +0.7% against Brent +1.3% on the day and +13.2% on the month.** Equity continues to vote 'temporary risk premium,' not 'durable supply loss,' and has now done so through the first US combat deaths. **Tanker equities say the same thing from the other direction: Frontline +1.2% and BOAT +0.9% with transits at 4/day and the escorted corridor collapsed to a 2% share — tanker equities are pricing VOLUME collapse over rate spikes, because utilisation not spot rate drives the earnings.** Goldman's standing call that Brent could top $120 if Hormuz disruption persists is now roughly three weeks from its falsification window; at $90.37 with energy equities refusing to follow, **the market is implicitly pricing a reopening that Goldman is not.** CONFIRMED."
   }
  ],
  "historical_summaries": [
   {
-   "period": "2026-03",
-   "summary": "1 signals. XLE +1",
+   "period": "2026-05",
+   "summary": "1 signals archived. [2026-05-19] **XLE +1.9% TO $60.58 / EXXON +1.6% — STRUCTURAL SECTOR BID DESPITE BRENT -1.6%; CYCLE MARGIN + LNG/REFINER MIX.** Energy +1.9% on a Brent-down day is the cleanest...",
    "signal_count": 1,
    "auto": true
   },
   {
-   "period": "2026-04",
-   "summary": "12 signals. Energy sector collapsed on de-escalation signals — XLE $58 | XLE Energy Sector at $58 | XLE (energy ETF) at $59",
-   "signal_count": 12,
+   "period": "2026-06",
+   "summary": "5 signals archived. [2026-06-22] Energy steadied (XLE +0.7%, Exxon +0.9%, Cheniere +1.5%) even as crude fell — an oversold bounce after the de-escalation de-rating; LNG firm on reopening. ~crisis-linked but... | [2026-06-19] Energy de-rated on the signed deal: XLE -1.6%, Exxon -2.1%, RBOB -3.6%, Cheniere -1.9%. The de-escalation losers' move; war premium out of the complex. ~85% crisis. CONFIRMED. | [2026-06-18] Energy XLE -1.2% (-9.8% 1M) as the war-premium trade fades and the hawkish Fed adds risk-off. Cheniere steadied (+0.2%). De-escalation losers' move largely complete. CONFIRMED.",
+   "signal_count": 5,
+   "auto": true
+  },
+  {
+   "period": "2026-07",
+   "summary": "4 signals archived. [2026-07-17] XLE +4.9% 1M / EXXON +4.6% ON THE WAR-PREMIUM RE-ARM; DIESEL CRACKS AT RECORD HIGHS (IEA) — PRODUCT TIGHTNESS IS THE HIDDEN INFLATION CHANNEL (heating oil +24% 1M) | [2026-07-02] XLE $53.22 (+0.8% THU, -7.5% 1M) — SECTOR TRACKING THE WAR-PREMIUM UNWIND; RBOB -4.9% FRI (CRUDE-COMPLEX DRAG, NOT DEMAND: EIA BULLISH — CRUDE STOCKS 7.75-YR LOW, GASOLINE DRAW... | [2026-07-21] **Energy equities lagged crude AGAIN — XLE +0.5% and Exxon +0.7% against Brent +1.3% on the day and +13.2% on the month.** Equity continues to vote 'temporary risk premium,'...",
+   "signal_count": 4,
+   "auto": true
+  },
+  {
+   "period": "2026-09",
+   "summary": "3 signals archived. [2026-09-22] **XLE −2.3% to $62.46, Exxon −3.2% to $158.30 Mon 21 Sep on Brent −3.4% + crack collapse (Oct RBOB −1.7%, Oct HO −3.4%) + rotation into AI/tech; XLE −1.4% 1M, +16.2% 3M.**... | [2026-09-17] **Energy equities fell WITH crude on the guidance retrace: XLE −2.9%, Exxon −3.5% (−3.3% TradingKey), Chevron −3.1% on 16 Sep; products crushed — RBOB −6.8%, heating oil −5.0%... | [2026-09-14] XLE $65.14 (+6.7% 1M, +14% 3M); Exxon +4.6% 1M; Cheniere +3.8% 1M — the equity expression of Brent +23% is muted vs tankers (+24%) because integrateds are also rate-sensitive...",
+   "signal_count": 3,
+   "auto": true
+  },
+  {
+   "period": "2026-10",
+   "summary": "3 signals archived. [2026-10-31] Energy was the only S&P sector up on 30 Oct (+1.9%); XLE $70.02 (+0.5% since 26 Oct). Exxon Q3 adj. EPS $4.23 vs $4.08 est. — energy products ($7.2bn) out-earned upstream... | [2026-10-26] XLE $69.33 (+3.2% since 13 Oct; +2.6% on 23 Oct); Exxon $183.21 (+5.2%), Chevron $233.21 (+7.1%); energy lagged Brent's +10% because the rally is front-loaded (Dec-27 flat) and... | [2026-10-13] **XLE $62.46 → $66.01 (+5.7%), Exxon $158.30 → $172.15 (+8.7%) with Brent back >$100; Hurricane Isaias shut up to 72% of GoM oil (9 Oct; ~7.2mb lost).** Aramco/Saudi energy...",
+   "signal_count": 3,
+   "auto": true
+  },
+  {
+   "period": "2026-11",
+   "summary": "1 signals archived. [2026-11-10] XLE +0.5% Mon despite Brent −5.85%; Frontline −2.5%; Lockheed +3.7%.",
+   "signal_count": 1,
    "auto": true
   }
  ],

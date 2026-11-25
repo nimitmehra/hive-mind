@@ -3,10 +3,10 @@
  "name": "Indian Oil Marketing (IOC/BPCL/HPCL)",
  "type": "sector",
  "created": "2026-03-28",
- "last_updated": "2026-11-20",
+ "last_updated": "2026-11-25",
  "summary": "Indian OMCs (IOC, BPCL, HPCL), Day 266. With Brent down to ~$91 (four straight settles below $95, 16–19 Nov), the retailers' squeeze is easing and the stocks trade on crude: +1.6–1.9% on 20 Nov and about +4% on the week. Pump prices remain frozen and the government has announced no excise relief or compensation; Puri says of the Hormuz talks 'we are encouraged' but 'we are not out of the woods yet'. The last under-recovery estimate in our record (ICRA, ~₹20/L on diesel at a ~$120 basket, October) is stale and far above today's cost. Watch: a government order to freeze prices with oil above $110 — condition not live at ~$91.",
  "current": {
-  "brent_futures": "Jan $91.98 settle (19 Nov); ~$90.9 live (20 Nov)",
+  "brent_futures": "Jan $90.41 live (25 Nov); $91.40 settle (24 Nov)",
   "india_crude_basket": "~$120 (BS: 15-year-high average)",
   "structural_losses": "Diesel under-recovery ~₹20/L (ICRA)",
   "retail_fuel_prices": "Frozen",
@@ -18,7 +18,8 @@
   "ppac_signal": "PPAC publishing daily international crude rates — Economic Times read as preparation tell for fuel-price pass-through",
   "monday_cash_open_expected": "IOC/BPCL/HPCL +1.5-3% on diesel margin recovery (Branch 3 base case)",
   "government_forced_choice": "30-day window (by 2026-05-27): (a) raise pump prices, (b) fiscal subsidy ~₹2,800 cr/week, (c) Iran-rupee oil track via Chabahar, (d) wait for Brent normalisation",
-  "status": "Day 266: IOC 150.50 / BPCL 314.10 / HPCL 396.35 (20 Nov, +1.6–1.9%); pump prices unchanged; Brent ~$90.9; Puri: 'we are encouraged… not out of the woods yet'"
+  "status": "Day 266: IOC 150.50 / BPCL 314.10 / HPCL 396.35 (20 Nov, +1.6–1.9%); pump prices unchanged; Brent ~$90.9; Puri: 'we are encouraged… not out of the woods yet'",
+  "retail_prices": "Unchanged 23 & 25 Nov (Delhi petrol ₹102.12/l, diesel ₹95.20/l); $110+ freeze trigger not live."
  },
  "active_triggers": [
   {
@@ -31,71 +32,50 @@
    ],
    "added": "2026-03-28",
    "notes": "REVIEWED 2026-10-13 — NOT FIRED on its text (no instruction reported) but MET IN SUBSTANCE: de facto freeze with basket >$110; support routed via the RBI dollar window.\n[prior] REVIEWED 2026-09-22 — STAYS WATCHING — no instruction reported.",
-   "note_2026-10-26": "[reviewed, stays watching] De facto freeze holds with Brent >$110 and the basket ~$120, but no documented government INSTRUCTION found — stays watching (tag lower).",
-   "note_2026-10-31": "[reviewed, stays watching] De facto freeze at $110+ Brent; no documented instruction found — stays watching. (intel IND-A9)",
-   "note_2026-11-03": "[reviewed, stays watching] De facto freeze continues; no documented instruction. (intel IND-A9)",
-   "note_2026-11-04": "[reviewed, stays watching] NOT FIRED — prices frozen without a new instruction; Brent ~$102. (intel IND-A6)",
-   "note_2026-11-05": "[reviewed, stays watching] NOT FIRED — Brent $94.62; pumps frozen without a new instruction; OMCs +2.7–4.7% Thu. (intel IND-A5)",
-   "note_2026-11-06": "[reviewed, stays watching] Condition not live — Brent ~$98; pumps frozen on 6 Nov (all metros); OMCs +3–6% in two days, +12–14% since 30 Oct. (intel IND-A6)",
-   "note_2026-11-08": "[reviewed, stays watching] Condition not live — Brent ~$98; pumps frozen. (intel IND-A6)",
-   "note_2026-11-09": "[reviewed, stays watching] Condition not live — Brent ~$94; pump prices frozen; IOC 146.85, BPCL 316.00, HPCL 385.75. (intel IND-A1/A5)",
-   "note_2026-11-10": "[reviewed, stays watching] NOT FIRED — Brent ~$89.5. (intel IND)",
-   "note_2026-11-11": "[reviewed, stays watching] Condition not live (Brent ~$92). (intel IND-A2)",
-   "note_2026-11-12": "[reviewed, stays watching] Condition not live (Brent ~$92). (intel IND-A11)",
-   "note_2026-11-13": "[reviewed, stays watching] NOT FIRED — Brent ~$96; Modi: ₹14,000 crore a month absorbed on diesel; pump prices unchanged (no instruction at $110+). (intel IND-A5)",
-   "note_2026-11-15": "[reviewed, stays watching] NOT FIRED — condition not live (Brent ~$95.8); Puri (14 Nov) restates past absorption; pump prices unchanged. (intel IND)",
-   "note_2026-11-16": "[reviewed, stays watching] CONDITION NOT LIVE — Brent ~$96.4 live, below $110; pump prices unchanged. (intel IND)",
    "note_2026-11-19": "[reviewed, stays watching] CONDITION NOT LIVE — Brent ~$92.4 live, below $110; no pump-price revision, Puri statement or under-recovery figure found 16–19 Nov. (intel IND-A5)",
    "note_2026-11-20": "[reviewed, stays watching] CONDITION NOT LIVE — Brent ~$90.9 live (settle $91.98), far below $110; pump prices unchanged; no under-recovery update. (intel IND-A6)"
-  },
-  {
-   "condition": "OMC fuel-price pass-through announced OR Iran-rupee oil track via Chabahar restart within 30 days (by 2026-05-27)",
-   "status": "active_fired",
-   "cascade": [
-    "india",
-    "inr-usd",
-    "rbi",
-    "nifty-50"
-   ],
-   "added": "2026-04-27",
-   "activated": "2026-05-19",
-   "activation_note": "Pass-through fired with the May 15-19 hikes inside the 30-day window. By May 25 it has fired FOUR times (May 15 +₹3; May 19 +~90p; May 23 +~87-91p; May 25 +₹2.61-2.71, the largest), cumulative ~₹7.5/L.",
-   "update_2026-05-25": "Now firing HARDER — fourth hike May 25 is the largest single hike and breaks the Saturday-only cadence (a big Monday hike on a US/UK holiday before the RBI swap auction + Quad), reading as cost-recovery/refining-margin + weak-rupee pass-through, not a political calendar.",
-   "update_2026-05-27": "PAUSE/PLATEAU — NO fifth hike over the May 26-27 window. The trigger stays `active_fired` but is NOT firing harder (no new action). The May 25 fourth hike fully propagated — Delhi petrol crossed ₹100 to ₹102.12 (diesel ₹95.20). A plateau after four hikes + the marginal oil easing (Brent ~$99) is consistent with OMCs having recovered enough under-recovery for now; watch for whether the pause holds or a fifth hike resumes the cadence."
   }
  ],
  "top_edges": [
   {
    "to": "brent-crude",
-   "type": "cost_exposure_brent_rebound_to_99_marginal_relief_still_above_breakeven",
-   "weight": 10,
+   "type": "cost_exposure_brent_sub100_marginal_relief_still_above_breakeven",
+   "weight": 4.8,
    "directness": 1,
-   "last_activated": "2026-05-27",
-   "activation_count": 18
+   "last_activated": "2026-07-04",
+   "activation_count": 0
   },
   {
    "to": "india",
-   "type": "fiscal_tool_no_fifth_hike_pause_delhi_petrol_crosses_100_to_10212",
-   "weight": 10,
+   "type": "fiscal_tool_fourth_hike_cost_recovery_cadence_breaks_saturday_only",
+   "weight": 3.4,
    "directness": 1,
    "last_activated": "2026-05-27",
-   "activation_count": 13
-  },
-  {
-   "to": "rbi",
-   "type": "dollar_funding_lifeline",
-   "weight": 9.0,
-   "directness": 1,
-   "last_activated": "2026-04-27",
-   "activation_count": 1
+   "activation_count": 0
   },
   {
    "to": "nifty-50",
    "type": "index_weight_fuel_squeeze_overpowered_by_relief_bid",
-   "weight": 10,
+   "weight": 3.3,
    "directness": 1,
    "last_activated": "2026-05-25",
-   "activation_count": 8
+   "activation_count": 0
+  },
+  {
+   "to": "rbi",
+   "type": "related",
+   "weight": 2.3,
+   "directness": 1,
+   "last_activated": "2026-04-27",
+   "activation_count": 0
+  },
+  {
+   "to": "russia",
+   "type": "related",
+   "weight": 1.5,
+   "directness": 1,
+   "last_activated": "2026-04-20",
+   "activation_count": 0
   }
  ],
  "recent_signals": [
@@ -133,167 +113,43 @@
    "date": "2026-11-11",
    "headline": "Wed 11:30 IST: HPCL ₹396.80 (+2.86%), BPCL ₹320.45 (+1.41%), IOC ₹147.94 (+0.74%); IndiGo +4.8%. Fuel prices unchanged (Delhi petrol ₹102.12, diesel ₹95.20; latest dated 9 Nov).",
    "verification": "REPORTED (intraday)"
-  },
-  {
-   "date": "2026-11-10",
-   "headline": "No session Tue; pump prices unchanged (latest found 7 Nov). Two Brent settles (−5.85% Mon; Tuesday ~−3% intraday) land on Wednesday's open.",
-   "verification": "REPORTED"
-  },
-  {
-   "date": "2026-11-09",
-   "headline": "Mon 9 Nov closes (yfinance): IOC 146.85, BPCL 316.00, HPCL 385.75 — no oil-trade signal (OMCs, airlines and paints did not move together); Brent was ~−1% during India's session, most of its fall came after the close. Pump prices frozen.",
-   "verification": "CONFIRMED (prices)"
-  },
-  {
-   "date": "2026-11-08",
-   "headline": "**OMCs BUY THEIR OWN SHIPS (8 Nov):** IOC's board approved buying crude and LPG carriers as LPG freight runs $160–180/t vs ~$40 normal (PTI). Pumps frozen; no under-recovery print. IOC/BPCL/HPCL Fri 146.25 / 319.90 / 387.15. (CONFIRMED; intel IND-B1)",
-   "verification": "CONFIRMED"
-  },
-  {
-   "date": "2026-11-06",
-   "headline": "**OMCs EXTEND THE RALLY; REFINERS SLUMP (5–6 Nov):** IOC 146.25, BPCL 319.90, HPCL 387.15 (Fri closes; +3–6% in two days, +12–14% since 30 Oct). Standalone refiners MRPL −7.2%, CPCL −9.5% Thu. Pumps frozen 6 Nov (all metros); no Puri/MoPNG move. MoPNG Secretary Mittal (The National, 5 Nov): 'I am more worried about the volatility than the absolute levels of crude.' (CONFIRMED; intel IND-A6/B3)",
-   "verification": "CONFIRMED"
-  },
-  {
-   "date": "2026-11-05",
-   "headline": "**OMCs RALLY ON INDIA'S FIRST SESSION AFTER THE OIL CRASH (Thu 5 Nov, 11:10 IST):** IOC +2.7%, BPCL +4.3%, HPCL +4.7%; upstream ONGC −2%, Oil India −4%; standalone refiners MRPL/CPCL −3.3%. Pumps still frozen; crude cost back near JM Financial's ~$95 landed breakeven, but diesel cracks (~$82) and LPG losses (₹309/cylinder projected Nov) are not. No Puri/MoPNG word. (CONFIRMED prices; intel IND-A3/A5)",
-   "verification": "CONFIRMED"
-  },
-  {
-   "date": "2026-11-04",
-   "headline": "OMCs +7–9% since 30 Oct as Brent eases to ~$102–103 (HPCL +3.9%, BPCL +2.6%, IOC +2.4% Wed); pump prices still frozen. But the diesel crack widened to ~$86.7 — cheaper crude is not reaching the diesel bill. October LPG demand −12% (the Hormuz shortfall in Indian data); Petronet: 75–80 Qatar cargoes delayed. (CONFIRMED prices; REPORTED volumes; intel IND-A6, MAC-A3)",
-   "verification": "CONFIRMED/REPORTED"
-  },
-  {
-   "date": "2026-11-03",
-   "headline": "Pump prices still frozen; commercial LPG +₹10 (1 Nov). IOC +3.4%, BPCL +2.9%, HPCL +2.2% (2 Nov) on a 7.6% Brent fall — muted because the diesel crack (~$81) barely eased, so the ~₹20/l diesel under-recovery (ICRA) shrinks less than Brent's headline. RBI/SBI oil-dollar route operating. (CONFIRMED; intel IND-A9; markets C2)",
-   "verification": "CONFIRMED"
-  },
-  {
-   "date": "2026-10-31",
-   "headline": "Pump prices frozen (Delhi diesel ₹95.20, petrol ₹102.12) with a ~₹20/l diesel under-recovery (ICRA, 25 Oct). IOC Q2 FY27 standalone profit ₹21,630 cr (30 Oct) on 'a temporary decline in crude oil prices from mid-June to mid-August', petchem/gas margins and LPG compensation — and warned 'profitability in upcoming quarters may be adversely impacted by inventory losses'; HPCL carries an unrecognised ₹18,049 cr negative LPG buffer. The Q3 loss is ahead. Shares flat-to-down (IOC −0.5%, BPCL −1.9%, HPCL −0.8% since 26 Oct) while crude rose — the RBI dollar window still priced as a put. Private refiners win: Reliance O2C EBITDA +68% on 'exceptional refining cracks' (30 Oct, after the close). Diesel export levy raised to ₹11.5/l (31 Oct) keeps product at home. (CONFIRMED results/notifications; intel IND-A9, B5, B6)",
-   "verification": "CONFIRMED"
-  },
-  {
-   "date": "2026-10-26",
-   "headline": "**NON-MOVER: OMC EQUITIES ROSE WITH CRUDE.** IOC +3.7%, BPCL +1.0%, HPCL +4.4% since 13 Oct while Brent rose 10% and ICRA puts the diesel under-recovery at ~₹20/L (doubled). Pump prices frozen with the Indian basket ~$120 (BS: 15-year high average); diesel export levy cut to ₹8.50 (16 Oct); no excise relief, no OMC compensation announced, LPG unchanged. The RBI's dollar window removes OMC currency risk — a policy put the market is pricing. (CONFIRMED prices; REPORTED under-recovery; markets C9, intel IND-A11)",
-   "verification": "CONFIRMED/REPORTED"
-  },
-  {
-   "date": "2026-10-13",
-   "headline": "**OMCs: pump prices frozen with the basket $116–121; under-recoveries ~₹5/l petrol, ~₹23/l diesel (BusinessToday 23 Sep, unnamed govt source — REPORTED); commercial LPG +₹62.50 to ₹2,810 (1 Oct); domestic LPG unchanged ₹942.** Export windfall levies cut from 1 Oct (diesel ₹20→₹16/l; ATF ₹15→₹10.5/l). **State support moved to the currency: RBI's 10-Oct window meets IOC/BPCL/HPCL's entire daily dollar needs from reserves** — removes OMC dollar buying from the market. Sourcing (Kpler, Sept): imports ~5.3 mb/d; Russia 1.74 mb/d (lowest since April; ~35% share vs ~56% July); Iraq 575 kb/d, Saudi 566 kb/d (+63%), UAE 480 kb/d, US 141 kb/d; no Iranian crude. IOC ₹126.14 / BPCL ₹287.4 / HPCL ₹329.0 (13 Oct; flat-to-down since 7 Oct). — mixed tags."
-  },
-  {
-   "date": "2026-09-22",
-   "headline": "**No OMC pricing action or government freeze instruction surfaced 17–21 Sep; Brent −7.7% to $100.34 eases the under-recovery arithmetic at the margin; US retail diesel a record $6.31 shows product cracks lag crude.** — negative finding."
-  },
-  {
-   "date": "2026-09-17",
-   "headline": "**One-day crack relief: heating oil −5.0% / RBOB −6.8% on 16 Sep (restart guidance + EIA builds) trims the OMC margin squeeze at the margin — but Brent >$100 for six settles, INR 96 and diesel scarcity (EIA: distillate <100mb this month) keep under-recoveries live. No pump-price change found. Autos −2% Tue on the fuel read-through. (yfinance; EIA; HDFC Sky) — CONFIRMED prices.**"
-  },
-  {
-   "date": "2026-09-14",
-   "headline": "OMCs (IOC/BPCL/HPCL) back in the margin squeeze: Brent $107 (+23% 1M) with no visible pump-price pass-through found this sweep; the Iranian-crude discount channel ($3–4/bbl offers) is dead with the waiver; the RBI OMC credit-facility wind-down trigger is off the table. Diesel is the crisis product globally (US record $6.05–6.20; heating oil +48% 3M) — India's diesel-heavy demand mix is the exposure. (markets.md; Mint — CONFIRMED prices; pass-through NOT FOUND)"
-  },
-  {
-   "date": "2026-06-17",
-   "headline": "OMC tailwind strengthening as Brent falls toward the ~$73 baseline (sub-$80); Oil & Gas/OMCs among the named beneficiaries of the importer dividend. Full import-cost relief gradual as Hormuz physically reopens. REPORTED."
-  },
-  {
-   "date": "2026-06-16",
-   "headline": "OMC tailwind on oil -5%: marketing margins improve as crude falls toward the ~$73 baseline; Oil & Gas index +1-1.8% in the 15 Jun rally. But full import-cost relief is gradual (Hormuz physical reopening weeks-to-months away). REPORTED."
-  },
-  {
-   "date": "2026-05-27",
-   "headline": "**NO FIFTH HIKE — THE PASS-THROUGH PAUSED AFTER FOUR HIKES; THE MAY 25 FOURTH HIKE STANDS AND DELHI PETROL HAS NOW CROSSED ₹100 TO ₹102.12.** Over the ~48h window (no brief May 26) there was no new OMC price action: the cumulative ~₹7.5/L since May 15 (May 15 +₹3; May 19 +~90p; May 23 +~87-91p; May 25 +₹2.61-2.71, the largest) remains the operative total. The May 25 hike fully propagated city-by-city — **Delhi petrol crossed ₹100 to ₹102.12 (diesel ₹95.20)**, Mumbai petrol ₹111.21 (Goodreturns, India.com, BusinessToday May 27). **The trigger stays `active_fired` but is NOT firing harder** — no new action this window; the pause is itself the signal. A plateau after four hikes is consistent with the cadence having broken to economics-led on May 25 and OMCs having recovered enough of the under-recovery envelope for now. **The oil backdrop eased marginally but stays out-of-range**: operative Brent rebounded to ~$99 (CNBC: Brent +3.58% to $99.58 May 26 on the US strikes; ~-14% MoM net tail-premium de-pricing) and USD/INR gave back its firming to ₹95.68 (rupee weaker) — net, the import-bill / under-recovery envelope is marginally better than the May peak but $99 Brent + ₹95.68 still sits above the ~$85-90 break-even ceiling. Hardeep Puri's ~₹1,000 cr/day under-recovery quantification (May 13) remains the operative fiscal framing; the cumulative ₹7.5/L is the inflation-transmission channel feeding core CPI. **Watch**: whether the pause holds or a fifth hike resumes the cadence. (NOTE: operative Brent ~$99, NOT the yfinance -6.8%/$92.78 roll artifact.)",
-   "sources": [
-    "Intel dossier 2026-05-27 A9 (no fifth hike; Delhi petrol crossed ₹100 to ₹102.12, diesel ₹95.20, Mumbai ₹111.21)",
-    "Markets dossier 2026-05-27 C1 (operative Brent ~$99, +3.58% to $99.58 May 26; ~-14% MoM), A (USD/INR ₹95.68 weaker), C2 (India fuel pass-through now structural)",
-    "Goodreturns + India.com + BusinessToday May 27 (city fuel prices); CNBC 'Brent oil jumps more than 3%' May 26"
-   ],
-   "verification": "No fifth hike + cumulative ~₹7.5/L stands = CONFIRMED non-event (intel A9, negative confirmation); Delhi petrol ₹102.12 / diesel ₹95.20 / Mumbai ₹111.21 = CONFIRMED city pricing (Goodreturns + India.com + BusinessToday); operative Brent ~$99 rebound on the strikes = CONFIRMED (CNBC + markets dossier C1; yfinance $92.78/-6.8% is a roll/settlement artifact, NOT a real 1D move); marginal-relief-still-above-breakeven = CONFIRMED analytical observation."
-  },
-  {
-   "date": "2026-05-25",
-   "headline": "**FOURTH OMC HIKE +₹2.61-2.71/L MAY 25 — LARGEST OF THE SEQUENCE; PATTERN-BREAK TO A COST-RECOVERY CADENCE.** OMCs (IOC/BPCL/HPCL, ~90% of retail) raised petrol+diesel by ₹2.61-2.71/litre Monday May 25 — the fourth increase in under two weeks and the LARGEST single hike of the cascade (May 15 +₹3; May 19 +~90p; May 23 +~87-91p; May 25 +₹2.61-2.71), cumulative ~₹7.5/L since revisions resumed May 15. Prices: Mumbai petrol ₹111.21 / diesel ₹97.83; Kolkata petrol ₹113.51 / diesel ₹99.82; Chennai petrol ₹107.77 (India TV News, Goodreturns May 25). **The mechanism / regime read**: a large Monday hike landing on a US/UK market holiday, the day before the RBI swap auction and the Quad, materially revises the prior 'Saturday-only, calibrated-to-political-tolerance' thesis. OMC pass-through is now tracking cost recovery / refining-margin pressure and a weak rupee more than a political-tolerance calendar — the seal is fully broken and the cadence is now economics-led. **Counter-current**: this landed on a deal-relief day (Brent slid below $100, USD/INR firmed to ₹95.22), which modestly eases the import-bill/under-recovery envelope at the margin — but $100 Brent + ₹95.22 still sits above the ~$85-90 break-even ceiling, so marketing margins stay structurally compressed. That the LARGEST hike came on a relief day is itself the cleanest confirmation the pass-through is cost-recovery-driven, not opportunistic. Hardeep Puri's ~₹1,000 cr/day under-recovery quantification (May 13) remains operative; the cumulative ₹7.5/L is the inflation-transmission channel feeding core CPI and compressing RBI optionality. The April 27 fuel-pass-through trigger stays `active_fired`, firing harder.",
-   "sources": [
-    "India TV News May 25 (₹2.61-2.71 hike, cumulative ₹7.5, city prices)",
-    "Goodreturns May 25 (daily fuel price corroboration)",
-    "Intel dossier 2026-05-25 A10; Markets dossier C2"
-   ],
-   "verification": "Fourth fuel hike ₹2.61-2.71/L + cumulative ₹7.5 + city prices = CONFIRMED ACTION (India TV News + Goodreturns multi-source); pattern-break to cost-recovery cadence = CONFIRMED analytical read (timing on US/UK holiday before swap auction + Quad); Brent sub-$100 marginal relief vs break-even = CONFIRMED analytical observation."
-  },
-  {
-   "date": "2026-05-19",
-   "headline": "**OMC PASS-THROUGH ACTIVATED — TWO ~90 PAISE PETROL/DIESEL HIKES IN A WEEK; APRIL 27 FUEL-PASS-THROUGH TRIGGER FIRES INSIDE 30-DAY WINDOW.** The Modi government chose to break the political seal — pre-2024-election it deferred price hikes for 5 quarters; choosing TWO hikes in a week now signals fiscal patience is exhausted. **Mechanism**: India imports ~85% of crude; sustained Brent $109-111 + USD/INR ₹96 + the May 1 weekly-reserves drawdown of $7.79B forced OMCs to either continue absorbing the import-bill shock (IOC/BPCL/HPCL Q4 margin destruction, 3 weeks of stock-price punishment of OMCs has been pricing this) or pass it through to consumers. **The government chose passthrough — margin-protective for OMCs but politically explosive.** Pre-election the deferral was political; the pass-through now is policy. **Follow-on**: 90 paise increase = ~0.85% inflation contribution if sustained; food/transport inflation will follow with 2-3 week lag.",
-   "sources": [
-    "WION News + Goodreturns (fuel hike primary)",
-    "Business Standard (under-recovery)",
-    "Intel dossier 2026-05-19 A4; Markets dossier C6"
-   ],
-   "verification": "India fuel hike ~90 paise = CONFIRMED ACTION (WION + Goodreturns multi-source); second hike in a week = CONFIRMED; OMC pass-through choice = CONFIRMED operational/political signal."
-  },
-  {
-   "date": "2026-04-28",
-   "headline": "BRANCH 3 FALSIFIED — OMC MARGIN RECOVERY DEFERRED; CHABAHAR ESCAPE HATCH CLOSING",
-   "sources": [
-    "TradingEconomics",
-    "CNBC"
-   ],
-   "verification": "CONFIRMED Brent correction + CONFIRMED Chabahar wa"
-  },
-  {
-   "date": "2026-04-27",
-   "headline": "RBI ASKED OMCs TO USE CRISIS-ERA SPECIAL CREDIT FACILITIES — IOC/HPCL/BPCL DOLLAR ROUTING NOW RBI-ADMINISTERED",
-   "sources": [
-    "Reuters via MarketScreener India",
-    "ORF"
-   ],
-   "verification": "CONFIRMED Reuters + ORF expert-speak."
-  },
-  {
-   "date": "2026-04-27",
-   "headline": "BRANCH 3 CONFIRMED MONDAY — IOC/BPCL/HPCL EXPECTED +1.5-3% ON DIESEL MARGIN RECOVERY",
-   "sources": [
-    "Sunday Globex Brent tape",
-    "Goodreturns"
-   ],
-   "verification": "CONFIRMED Sunday Globex repricing + retail fuel pr"
-  },
-  {
-   "date": "2026-07-02",
-   "headline": "OMC RALLY ON CHEAP CRUDE: HPCL +3.58% (392.20), BPCL +3.33% (314.35), IOC +2.75% (143.75) 2 JUL; ICICI SEC UPGRADED HPCL TO BUY; PSU OMCs MADE NO RETAIL CUT (vs private Nayara petrol -Rs5/diesel -Rs3 from 1 Jul) — MARGIN REBUILD OVER POLITICS (legacy under-recoveries ~Rs3/L petrol, Rs27/L diesel); IMPORTER DIVIDEND FLOWING TO MARGINS NOT PUMPS",
-   "sources": [
-    "BusinessToday 2 Jul",
-    "INDmoney/Newsdrum (pump prices)"
-   ],
-   "verification": "CONFIRMED (prices, moves); REPORTED (margin arithmetic)"
-  },
-  {
-   "date": "2026-07-17",
-   "headline": "IMPORTER-DIVIDEND TRADE DEAD: BRENT $86 CONSUMES THE RS 8-10/L MARGIN CUSHION; NO RETAIL CUT EVER CAME (politically stable only while crude rises gradually); THE 2-JUL OMC RALLY THESIS FULLY REVERSED",
-   "sources": [
-    "BusinessToday 2 Jul (baseline)",
-    "crude path via TradingEconomics"
-   ],
-   "verification": "CONFIRMED (crude); INFERENCE (margin burn — no post-8-Jul OMC prints found, flagged)"
-  },
-  {
-   "date": "2026-07-19",
-   "headline": "The OMC margin hole is materially larger than any published official figure and no relief is coming. Brent settled $88.10 with pump prices never cut. The last official numbers — Q1 FY27 under-recoveries ~Rs1.88 lakh cr and actual OMC losses ~Rs74,781 cr — were framed by Petroleum Minister Puri on 2 July **around crude at ~$70**, and PREDATE the July spike; his '2-3 months away' timeline for any price cut was built on a price that no longer exists. No excise cut, no OMC compensation package, no SPR release announced 17-19 Jul, no GST Council meeting, no stimulus. Given Rs1 lakh cr of excise revenue already sacrificed, the absence of action may reflect fiscal CAPACITY rather than choice. **Expect this to surface as a FISCAL story before a pump-price story.** Adjacent and under-priced: India's LPG import channel is Hormuz-dependent and running 50% below pre-conflict volumes, which hits the subsidised cooking-gas book directly. CONFIRMED (the non-action)."
   }
  ],
  "historical_summaries": [
   {
-   "period": "2026-03",
-   "summary": "1 signals. IOC fell 3",
-   "signal_count": 1,
+   "period": "2026-05",
+   "summary": "3 signals archived. [2026-05-27] **NO FIFTH HIKE — THE PASS-THROUGH PAUSED AFTER FOUR HIKES; THE MAY 25 FOURTH HIKE STANDS AND DELHI PETROL HAS NOW CROSSED ₹100 TO ₹102.12.** Over the ~48h window (no brief May... | [2026-05-25] **FOURTH OMC HIKE +₹2.61-2.71/L MAY 25 — LARGEST OF THE SEQUENCE; PATTERN-BREAK TO A COST-RECOVERY CADENCE.** OMCs (IOC/BPCL/HPCL, ~90% of retail) raised petrol+diesel by... | [2026-05-19] **OMC PASS-THROUGH ACTIVATED — TWO ~90 PAISE PETROL/DIESEL HIKES IN A WEEK; APRIL 27 FUEL-PASS-THROUGH TRIGGER FIRES INSIDE 30-DAY WINDOW.** The Modi government chose to break...",
+   "signal_count": 3,
    "auto": true
   },
   {
-   "period": "2026-04",
-   "summary": "11 signals. Government slashed excise duty: petrol from ₹13 to ₹3/liter, diesel duty eliminated entirely (March 27, effective) | Oil at $109-112 keeps marketing margins deeply NEGATIVE for IOC, BPCL, HPCL | Indian crude basket at $120",
-   "signal_count": 11,
+   "period": "2026-06",
+   "summary": "2 signals archived. [2026-06-17] OMC tailwind strengthening as Brent falls toward the ~$73 baseline (sub-$80); Oil & Gas/OMCs among the named beneficiaries of the importer dividend. Full import-cost relief... | [2026-06-16] OMC tailwind on oil -5%: marketing margins improve as crude falls toward the ~$73 baseline; Oil & Gas index +1-1.8% in the 15 Jun rally. But full import-cost relief is gradual...",
+   "signal_count": 2,
+   "auto": true
+  },
+  {
+   "period": "2026-07",
+   "summary": "3 signals archived. [2026-07-17] IMPORTER-DIVIDEND TRADE DEAD: BRENT $86 CONSUMES THE RS 8-10/L MARGIN CUSHION; NO RETAIL CUT EVER CAME (politically stable only while crude rises gradually); THE 2-JUL OMC... | [2026-07-02] OMC RALLY ON CHEAP CRUDE: HPCL +3.58% (392.20), BPCL +3.33% (314.35), IOC +2.75% (143.75) 2 JUL; ICICI SEC UPGRADED HPCL TO BUY; PSU OMCs MADE NO RETAIL CUT (vs private Nayara... | [2026-07-19] The OMC margin hole is materially larger than any published official figure and no relief is coming. Brent settled $88.10 with pump prices never cut. The last official numbers...",
+   "signal_count": 3,
+   "auto": true
+  },
+  {
+   "period": "2026-09",
+   "summary": "3 signals archived. [2026-09-22] **No OMC pricing action or government freeze instruction surfaced 17–21 Sep; Brent −7.7% to $100.34 eases the under-recovery arithmetic at the margin; US retail diesel a record... | [2026-09-17] **One-day crack relief: heating oil −5.0% / RBOB −6.8% on 16 Sep (restart guidance + EIA builds) trims the OMC margin squeeze at the margin — but Brent >$100 for six settles,... | [2026-09-14] OMCs (IOC/BPCL/HPCL) back in the margin squeeze: Brent $107 (+23% 1M) with no visible pump-price pass-through found this sweep; the Iranian-crude discount channel ($3–4/bbl...",
+   "signal_count": 3,
+   "auto": true
+  },
+  {
+   "period": "2026-10",
+   "summary": "3 signals archived. [2026-10-31] Pump prices frozen (Delhi diesel ₹95.20, petrol ₹102.12) with a ~₹20/l diesel under-recovery (ICRA, 25 Oct). IOC Q2 FY27 standalone profit ₹21,630 cr (30 Oct) on 'a temporary... | [2026-10-26] **NON-MOVER: OMC EQUITIES ROSE WITH CRUDE.** IOC +3.7%, BPCL +1.0%, HPCL +4.4% since 13 Oct while Brent rose 10% and ICRA puts the diesel under-recovery at ~₹20/L (doubled).... | [2026-10-13] **OMCs: pump prices frozen with the basket $116–121; under-recoveries ~₹5/l petrol, ~₹23/l diesel (BusinessToday 23 Sep, unnamed govt source — REPORTED); commercial LPG +₹62.50...",
+   "signal_count": 3,
+   "auto": true
+  },
+  {
+   "period": "2026-11",
+   "summary": "3 signals archived. [2026-11-09] Mon 9 Nov closes (yfinance): IOC 146.85, BPCL 316.00, HPCL 385.75 — no oil-trade signal (OMCs, airlines and paints did not move together); Brent was ~−1% during India's... | [2026-11-08] **OMCs BUY THEIR OWN SHIPS (8 Nov):** IOC's board approved buying crude and LPG carriers as LPG freight runs $160–180/t vs ~$40 normal (PTI). Pumps frozen; no under-recovery... | [2026-11-10] No session Tue; pump prices unchanged (latest found 7 Nov). Two Brent settles (−5.85% Mon; Tuesday ~−3% intraday) land on Wednesday's open.",
+   "signal_count": 3,
    "auto": true
   }
  ]

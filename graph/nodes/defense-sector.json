@@ -23,84 +23,44 @@
    ],
    "added": "2026-03-28",
    "notes": "REVIEWED 2026-10-13 — STAYS WATCHING — $67.1bn request, no action; House in recess.\n[prior] REVIEWED 2026-09-22 — STAYS WATCHING — House recessed to mid-Nov; Pentagon tally $43.6bn.\n[prior] REVIEWED 2026-09-17 — STAYS WATCHING — House recessed to mid-Nov; no supplemental possible before then.",
-   "note_2026-10-26": "[reviewed, stays watching] NOT FIRED — no October movement; House in recess to mid-Nov.",
-   "note_2026-10-31": "[reviewed, stays watching] NOT FIRED — House in recess to mid-November.",
-   "note_2026-11-03": "[reviewed, stays watching] NOT FIRED — Congress out until mid-November. (intel DIP-B2)",
-   "note_2026-11-04": "[reviewed, stays watching] NOT FIRED — odds fall with a Democratic House from January; the lame-duck Congress returns mid-November. (intel MAC-A11)",
-   "note_2026-11-05": "[reviewed, stays watching] NOT FIRED — Congress returns mid-November; defence stocks fell on peace and a Democratic Congress. (intel MAC-A9, DIP-A6)",
-   "note_2026-11-06": "[reviewed, stays watching] NOT FIRED — Hegseth demands $350B (Fox headline); Lockheed −3.2% Thu with the market; Congress returns mid-November. (intel MAC-A9, DIP)",
-   "note_2026-11-08": "[reviewed, stays watching] NOT FIRED — no vote; Lockheed −1.6% (third straight fall). (intel MAC-A8, DIP)",
-   "note_2026-11-09": "[reviewed, stays watching] NOT FIRED — no vote; ITA +2.5%, Lockheed +1.7% (~20:19 IST). (CoS)",
-   "note_2026-11-10": "[reviewed, stays watching] NOT FIRED. (intel MAC-A11)",
-   "note_2026-11-11": "[reviewed, stays watching] NOT FIRED. (intel)",
-   "note_2026-11-12": "[reviewed, stays watching] NOT FIRED. (intel)",
-   "note_2026-11-13": "[reviewed, stays watching] NOT FIRED — no supplemental vote found; ITA −2.1%, LMT −1.0%. (markets A)",
-   "note_2026-11-15": "[reviewed, stays watching] NOT FIRED — no supplemental vote found (not searched); ITA −0.3%, LMT −1.3%. (markets A)",
-   "note_2026-11-16": "[reviewed, stays watching] NOT FIRED — no supplemental vote found (not searched); LMT −1.3%, ITA −0.3% (Fri). (markets)",
    "note_2026-11-19": "[reviewed, stays watching] NOT FIRED — no supplemental vote found (not searched this run); LMT $585 / $590 / $578 (16–18 Nov), no move on the Qeshm strike or the NYT strike-planning report. (intel MAC A-9)",
    "note_2026-11-20": "[reviewed, stays watching] NOT FIRED — no supplemental vote found (not searched this run); the only Iran vote was the Senate's 48–51 rejection of the war-powers resolution (19 Nov). LMT $571.85 / $574.37 live and ITA $68.20 / $68.67 — not bid on CBS's assault report. (markets.md A, B; intel DIP A-7)"
-  },
-  {
-   "condition": "ITA tests $208 sustained on Branch 3 deepening (3+ sessions)",
-   "status": "fired",
-   "cascade": [
-    "defense-sector",
-    "sp-500"
-   ],
-   "added": "2026-04-27",
-   "notes": "FIRED 2026-10-13 on PRICE (four closes <$208, 7–12 Oct; $206.03) — NARRATIVE CAVEAT: cause is the end-date/supplemental-stall narrative, not 'Branch 3 deepening'.\n[prior] REVIEWED 2026-09-22 — STAYS WATCHING — low $213.84 (18 Sep); $216.14 now.\n[prior] REVIEWED 2026-09-17 — STAYS WATCHING — $215.27; ~3% above. Bounced on IG/CBO replenishment read.",
-   "status_changed": "2026-10-13"
-  },
-  {
-   "condition": "Lockheed bounces +10% in 5 sessions on Iran rejection scenario = falsification of May 5 pause durability (back to $620+)",
-   "status": "expired",
-   "cascade": [
-    "defense-sector",
-    "sp-500",
-    "iran",
-    "united-states"
-   ],
-   "added": "2026-05-09",
-   "note": "LMT $506.51 May 8; -18.8% MoM. Defense rotation reversal = market call MOU signs. If Iran rejects past May 21, sharp reversal expected.",
-   "notes": "REVIEWED 2026-09-17 — STAYS WATCHING — +0.7% only.",
-   "status_changed": "2026-10-26",
-   "note_2026-10-26": "[watching → expired] May-dated window lapsed (LMT's October +20% is an earnings re-rating, not that test). Housekeeping."
   }
  ],
  "top_edges": [
   {
    "to": "united-states",
-   "type": "fiscal_driver_jun4_trump_pledged_15T_defence_spend_plus_50pct_tariff_funded_ita_plus_30pct_policy_floor_persists_through_crisis_resolution_NEW_driver_type",
-   "weight": 10.0,
+   "type": "fiscal_driver_jun4_trump_15T_defence_spend_pledge_tariff_funded_policy_floor_persists_through_crisis_resolution",
+   "weight": 3.7,
    "directness": 1,
-   "last_activated": "2026-06-12",
-   "activation_count": 14,
+   "last_activated": "2026-06-04",
+   "activation_count": 0,
    "context": "2026-06-12: Strikes cancelled / deal track -> defense gave back the kinetic bid (ITA -1.0%, LMT -1.5%). De-escalation fades the trade."
   },
   {
-   "to": "sp-500",
-   "type": "sector_component_unwinding",
-   "weight": 9.0,
-   "directness": 1,
-   "last_activated": "2026-05-09",
-   "activation_count": 10
-  },
-  {
    "to": "iran",
-   "type": "re_escalation_bid_discrete_kinetic_events_vs_vix_complacency",
-   "weight": 7.5,
+   "type": "war_premium_inverse_rotation_unwind",
+   "weight": 2.9,
    "directness": 1,
    "last_activated": "2026-06-10",
-   "activation_count": 3,
-   "context": "2026-06-10: maximally kinetic window (US strikes on Iran June 9; Iran strikes on three US-allied capitals June 10 — Kuwait/Bahrain/Jordan; Apache downed) but a MUTED defense tape — ITA a NaN data gap, only Frontline +3.6% caught the bid. The strikes were performative-deterrence (intercepted, zero-casualty), so the market did NOT re-rate a defense-spending surge. Edge re-activated on the kinetic events; weight held at 7.5 (muted event-bid, no structural shift)."
+   "activation_count": 0,
+   "context": "E7 from markets.md: Lockheed -18.8% MoM + ITA -3.6% MoM directly attributable to ceasefire/MOU rotation reversal despite May 7 IRGC destroyer attacks + May 8 second tanker disabling + Mokhber 'atomic-bomb' speech. Markets choosing diplomatic-track narrative over trinary-regime operational reality. Cleanest 'ceasefire t"
+  },
+  {
+   "to": "sp-500",
+   "type": "related",
+   "weight": 2.2,
+   "directness": 1,
+   "last_activated": "2026-05-06",
+   "activation_count": 0
   },
   {
    "to": "vix",
    "type": "complacency_split_defense_bids_kinetic_events_while_index_vol_prices_peace",
-   "weight": 1.5,
+   "weight": 1.0,
    "directness": 2,
    "last_activated": "2026-05-30",
-   "activation_count": 1
+   "activation_count": 0
   }
  ],
  "recent_signals": [
@@ -118,232 +78,43 @@
    "date": "2026-11-12",
    "headline": "11 Nov: LMT +1.1% (610.05), ITA +1.2%; in Europe CSG −21.6% on a margin cut and Rheinmetall ~−7% (Reuters widget) — defence fell as the STOXX 600 hit a record on AI.",
    "verification": "REPORTED"
-  },
-  {
-   "date": "2026-11-08",
-   "headline": "**LOCKHEED'S THIRD STRAIGHT FALL (6 Nov):** −1.6% to $567.08 (−11.8% since 2 Nov), unattributed; ITA +1.3%. No supplemental vote. (CONFIRMED; intel MAC-A8)",
-   "verification": "CONFIRMED"
-  },
-  {
-   "date": "2026-11-06",
-   "headline": "**DEFENCE FELL WITH THE MARKET (5 Nov):** Lockheed −3.2% ($576.16; −13.8% from its March peak), ITA −4.0%. Hegseth demands $350B (Fox headline). Rheinmetall −16.5% on its own forecast cut (non-war). (CONFIRMED; intel MAC-A9, ISR)",
-   "verification": "CONFIRMED"
-  },
-  {
-   "date": "2026-11-05",
-   "headline": "**PEACE PLUS A STINGIER CONGRESS (4 Nov):** Lockheed −6.9% ($595.04), L3Harris −6.5%, Northrop −4.5%, RTX −2.6%, ITA −1.5%; Korean defence −8 to −13% Thu. Crisis share ~40%; the rest is the Democratic Congress. (CONFIRMED; intel MAC-A9)",
-   "verification": "CONFIRMED"
-  },
-  {
-   "date": "2026-11-04",
-   "headline": "European defence fell 2–5% Wednesday (BAE −3.8 to −5.2%, Hensoldt −4.9%, Thales −4.5%, Rheinmetall −1.7 to −3.2%) on fears a Democratic Congress slows US military spending; ITA +0.7%, Lockheed −0.6% (3 Nov). Trump: ~$4bn/yr Israel aid ends by year-end. (CONFIRMED/REPORTED; intel MAC-A11, ISR-B1)",
-   "verification": "CONFIRMED/REPORTED"
-  },
-  {
-   "date": "2026-11-03",
-   "headline": "ITA +2.4%, Lockheed +1.0% (2 Nov) on a day oil fell 7.6% — the defence bid did not unwind with the oil premium. Congress out; no supplemental movement. (CONFIRMED; markets C8)",
-   "verification": "CONFIRMED"
-  },
-  {
-   "date": "2026-10-31",
-   "headline": "Lockheed ~+26–27% in October ($636.95 on 30 Oct) on a Q3 beat, a 10-year US government F-35 production framework, and Morgan Stanley's upgrade to Overweight (target $835 from $690, 26 Oct); Northrop $557.54 (+17% in October). In the last week defence was flat-to-down (ITA +1.2%, LMT +0.3%, NOC −1.4% since 26 Oct) even as allies were told to prepare for strikes — already priced. No movement on the $200bn supplemental (House in recess). Pentagon war cost >$47bn incl. >$29bn munitions replacement (Reuters, 27 Oct). (CONFIRMED prices; REPORTED analyst actions; intel MAC-A15, KIN-A6)",
-   "verification": "CONFIRMED/REPORTED"
-  },
-  {
-   "date": "2026-10-26",
-   "headline": "**THE PRIMES RE-RATED ON EARNINGS; THE ETF DID NOT.** Lockheed $504.02 → $604.18 (+19.9% since 13 Oct; +7.0% on 22 Oct after raising its 2026 outlook); Northrop +14.6% (Q3 beat, EPS guide raised, 20 Oct); ITA $204.00 → $202.23 (−0.9%), still below $208. ~40% crisis demand (munitions replenishment, post-3-Nov planning) / ~60% earnings. No supplemental movement found ($87.6bn June request). (CONFIRMED; markets B/C9, intel MAC-A14, DIP-A13)",
-   "verification": "CONFIRMED"
-  },
-  {
-   "date": "2026-10-13",
-   "headline": "**Defence fell under an escalating war: ITA $216.14 → $206.03 (−4.7%; four closes below $208, 7–12 Oct), NOC −7.9%, LMT −4.4%.** Why: the end-date narrative (Trump: war ends 'very soon', oil 'will drop like a rock'; pledged no strike before 3 Nov), a $67.1bn supplemental with no congressional action, Bernstein NOC target cut ($653→$620); offset only by Redburn Buy initiations. CRS: 81 US aircraft lost/damaged; Saudi interceptor shortage (WSJ 12 Oct). India defence (HAL +4.6%, BEL +3.2% on 13 Oct). Equity investors price the US exit, not the Gulf war. — CONFIRMED (prices)."
-  },
-  {
-   "date": "2026-09-22",
-   "headline": "**ITA +1.1% to $216.14 / Lockheed +0.4% to $535.40 Mon — barely moved on a $24.3bn/48-jet Saudi F-35 approval (State, 18 Sep), a Pentagon cost print of $43.6bn/18 KIA/830+ WIA (to 3 Sep) and a Lockheed next-gen missile production framework; still −8.9%/−5.7% 1M.** The end-date narrative (Trump 'end soon', Vance 'different phase', House recess) outweighs order flow; a US Houthi campaign that would have been a bid was cancelled with bombs loading. ITA $208 'Branch 3' trigger: not reached (low $213.84 Fri). (yfinance; Fox live 17–19 Sep) — CONFIRMED."
-  },
-  {
-   "date": "2026-09-17",
-   "headline": "**ITA −14.2% / Lockheed −9.0% on the month (vs 17 Aug base) — the political calendar priced — but +0.6%/+0.7% on Fed day as the IG/CBO reports handed the sector a replenishment floor.** Narrative leg (~60%): Trump 'ends after our election' (13 Sep) → Vance 'first phase is done' (15 Sep) → House 220–204 + recess (16 Sep) → Trump–GCC 'postwar strategy' meeting (22 Sep). Offset: DoD IG — $22.3bn munitions expended, 'strategic inventory shortfalls' in solid rocket motors/explosives/propellants; CBO — interceptors one-half to two-thirds depleted, ≥5-year rebuild — a multi-year order book that is LARGER the sooner the war winds down. Industrials led the S&P on 16 Sep. Rates leg (~40%): 10Y from 4.6% to 5.0% compresses long-duration multiples; rotation to tankers/energy. The 14-Sep divergence (equities price the calendar, tankers the battlefield) is intact; the ITA $208 'Branch 3' trigger sits ~3% below $215.27. (yfinance; CBS/Breaking Defense; CNBC/Roll Call) — CONFIRMED."
-  },
-  {
-   "date": "2026-09-14",
-   "headline": "**DEFENSE DE-RATED 12% WHILE THE WAR ESCALATED — the market is pricing the administration's CALENDAR, not the battlefield.** Lockheed $598 (13 Aug) → $524.19 (11 Sep), −12.3% 1M; ITA $249.69 → $219.01, −12.3%. Chain: Rubio 25 Aug 'no major combat operations for the time being' → Trump 9 Sep 'this war will end immediately after our election' → the market reads a DATED end to Iran-driven munitions demand → the +18% post-Q2 spike (record $230bn backlog) gives back — even as the US sinks tankers, extends 50k troops to 2027 and threatens Pickaxe. ~60% crisis-narrative (reverses on a confirmed campaign restart), ~40% hike repricing on a long-duration industrial + Q1 fixed-price/F-35 issues + profit-taking. Structural leg (NATO/Ukraine/backlog) intact — it is the Iran-specific premium that came out. Second big divergence of the month: oil says the war is worsening; defense equities say it ends on a date. (yfinance; Axios; Al Jazeera/CNN; Motley Fool/TIKR — CONFIRMED prices)"
-  },
-  {
-   "date": "2026-06-19",
-   "headline": "PEACE-DIVIDEND DE-RATING: Lockheed -4.0%, ITA -1.6% on the signed deal + Lebanon ceasefire — the war-beneficiary trade unwinding as the conflict formally ends. The war->defense edge REVERSES. ~90% crisis-linked (de-escalation); reverses only if the deal collapses. CONFIRMED (yfinance)."
-  },
-  {
-   "date": "2026-06-18",
-   "headline": "Defense ITA +1.4% (+10.3% 1M) -- defense bid persists on the Lebanon flashpoint even as the broader war de-escalates. ~50% crisis. CONFIRMED."
-  },
-  {
-   "date": "2026-06-17",
-   "headline": "Defense ITA +0.9% (+10.3% 1M) -- defense bid firming on the Lebanon escalation even as the broader war de-escalates; the Israel-Hezbollah axis sustains defense demand. ~50% crisis-linked. CONFIRMED (yfinance)."
-  },
-  {
-   "date": "2026-06-12",
-   "headline": "DEFENSE GAVE BACK THE KINETIC BID — ITA -1.0%, LMT -1.5% — as the strikes were cancelled and the deal advanced. The 11 Jun 'more strikes' bid (LMT +3.6%) reversed on de-escalation; pure positioning, high reversibility. The kinetic-continuation trade fades when the kinetics stop.",
-   "sources": [
-    "market-data.py",
-    "markets.md C7"
-   ],
-   "verification": "CONFIRMED (price)"
-  },
-  {
-   "date": "2026-06-11",
-   "headline": "LMT +3.6%, ITA +2.6% on a -1.6% S&P day -- the first defense bid of this size since the May de-rate, the cleanest within-tape rotation signature of the window. Driver: the US signaling continued/nightly strikes -> kinetic-continuation + munitions-replenishment repricing. This is positioning (HIGH reversibility), not earnings -- fades on any de-escalation headline.",
-   "sources": [
-    "markets.md C3/E2"
-   ],
-   "verification": "CONFIRMED (price)"
-  },
-  {
-   "date": "2026-06-10",
-   "headline": "**MAXIMALLY KINETIC WINDOW, MUTED DEFENSE TAPE — THE MARKET IS NOT PRICING A DEFENSE-SPENDING SURGE FROM PERFORMATIVE-DETERRENCE STRIKES.** The three-day window was maximally kinetic: US strikes on Iran (June 9); Iran strikes on three US-allied capitals (June 10 — Ali Al Salem/Kuwait, Fifth Fleet HQ/Bahrain, and for the first time Azraq/Jordan); an Apache downed. YET the defense trade was muted: ITA (defense ETF) yfinance data was a NaN gap today (re-pull needed — no clean June-10 close); Frontline (tankers) +3.6% was the one genuine war-risk equity bid. The intelligence: the June 10 strikes were performative-deterrence (intercepted, zero-casualty — a US official reported NO injuries/damage; the IRGC '21 targets / 4 destroyed' claim DENIED), so the market is NOT re-rating a structural defense-spending surge off this exchange — the kinetic events bid the war-risk leg (Frontline) but not the defense-OEM leg. Extends the prior complacency split: this window the discrete events were intercepted/zero-casualty, so even the event-bid was muted.",
-   "sources": [
-    "yfinance (ITA NaN data gap 10 June — re-pull needed; Frontline +3.6% 1D)",
-    "Intel dossier 2026-06-10 A5, A9 (US strikes on Iran June 9; Iran strikes on Kuwait/Bahrain/Jordan June 10, intercepted, zero damage per US official; Apache downed; IRGC battle-damage claim DENIED)"
-   ],
-   "verification": "ITA NaN = DATA GAP (yfinance re-pull needed — no confirmed level); Frontline +3.6% = CONFIRMED tape (the one war-risk bid); kinetic escalation (US strikes Iran June 9 + Iran strikes three capitals June 10 + Apache downed) = CONFIRMED ACTION (intel A5/A9); performative-deterrence / muted-defense-bid read = STRUCTURAL ANALYSIS anchored to the intercepted/zero-casualty fact + the absent ITA bid. No trigger to active (no confirmed structural defense-demand shift)."
-  },
-  {
-   "date": "2026-06-04",
-   "headline": "**DEFENSE RIPPED +3.0% ON A FISCAL DRIVER, NOT WAR — TRUMP'S $1.5T DEFENCE-SPEND PLEDGE (+50%, TARIFF-FUNDED).** ITA $231.57 +3.0% (Northrop/Lockheed +7% pre-bell, RTX +4%, GD +5%); Lockheed $519.05 +1.4%. The marginal driver (~70%) is Trump's pledge to raise US defence spending >50% to $1.5T funded by tariff proceeds — part of the Dow's +1.7% record value rotation (with healthcare/financials). The ~30% war component is the active Lebanon front (Capt. Lemberg KIA, UNIFIL peacekeeper killed). THE INTELLIGENCE (markets E2): the bid now has a POLICY FLOOR that persists even if the crisis resolves — structurally bullish defence — whereas the war-bid fades on a signed deal. Tension: a $1.5T budget 'funded by tariffs' links defence strength to the same Section 301 tariff machine that is a headwind for India/EM (one lever, two opposite portfolio effects). New fiscal_driver edge to united-states.",
-   "sources": [
-    "Markets dossier 2026-06-04 C3/D2/E2 (Trump $1.5T (+50%) tariff-funded defence pledge; ITA +3.0% / Northrop-Lockheed +7% pre-bell; fiscal ~70% / war ~30%; new fiscal_driver edge; policy floor persists through resolution)",
-    "Yahoo Finance + Schwab market update (defence move, Dow record)"
-   ],
-   "verification": "ITA +3.0% / Lockheed +1.4% / pre-bell +7% = CONFIRMED operational tape (markets dossier A); Trump $1.5T (+50%) tariff-funded pledge = CONFIRMED (he said it; market reaction confirmed); fiscal ~70% / war ~30% attribution + policy-floor read = STRUCTURAL ANALYSIS (markets C3/E2). The Lockheed +10%-in-5-sessions trigger stays watching (this is a fiscal bid, not an Iran-rejection snap-back). No trigger to active."
-  },
-  {
-   "date": "2026-05-30",
-   "headline": "**DEFENSE BID THE DISCRETE KINETIC EVENTS (ITA +10.5% MoM) EVEN AS THE BROAD TAPE PRICED PEACE — THE COMPLACENCY SPLIT.** ITA $235.44 (-0.1% 1D, +10.5% MoM, still -6.0% 3M). The monthly bid tracks May's discrete kinetic events (28 May missile exchange, Lebanon/Beirut escalation) while VIX sank to a 15.3 cycle low pricing the ceasefire as done. Defense votes the kinetic risk is real while index vol prices de-escalation — both can't be right for long. Lockheed +4.0% MoM but -21.6% 3M (deeply de-rated by the peace-track).",
-   "sources": [
-    "yfinance ITA/LMT",
-    "Market B, C7"
-   ],
-   "verification": "ITA +10.5% MoM / LMT +4.0% MoM = CONFIRMED (data); complacency-split read = assessment grounded in VIX 15.3 + kinetic events."
-  },
-  {
-   "date": "2026-05-28",
-   "headline": "**ITA $235.27 (+2.1% 1D, +8.8% MoM, -6.0% 3M) ON A RE-ESCALATION BID; LOCKHEED $535.11 (+0.7% 1D, -20.9% 3M — DEEPLY DE-RATED FROM THE EARLIER PEACE-TRACK PEAK). THE COMPLACENCY SPLIT VS VIX IS THE DAY'S CLEANEST READ.** (1) **The re-escalation vector**: the IRGC fired one ballistic missile at a US base in Kuwait (intercepted, zero casualty — calibrated) in response to a 2nd US 'defensive' strike, and Israel pressed its expanded Lebanon ground operation — discrete kinetic events that bid defense +2.1% on the day. (2) **Still deeply de-rated**: despite the +2.1% bid, ITA is -6.0% 3M and Lockheed -20.9% 3M — the defense trade remains unwound hard from its crisis peak; the day's bid is event-driven, not a re-rating. (3) **THE COMPLACENCY SPLIT**: defense names price DISCRETE re-escalation events (ITA +2.1% on the missile strike + Lebanon op) while the broad-index VIX printed a FRESH cycle low (15.75) pricing the DE-ESCALATION base case. Both can't be right for long — defense is bidding the kinetic-event tail that VIX is selling. This is the bellwether complex disagreeing with itself on the same crisis. (4) **Reversibility**: defense structural backlog (FY27 budget framing, F-35 program) is NOT vulnerable to the Iran-deal track; an uncalibrated Iranian retaliation or a Beirut strike that breaks the talks re-bids ITA +6-10%; a clean Iran+Lebanon ceasefire compresses the kinetic-window optionality and the +2.1% bid fades.",
-   "sources": [
-    "Markets dossier 2026-05-28 Section A (ITA $235.27 +2.1% 1D / +8.8% MoM / -6.0% 3M; Lockheed $535.11 +0.7% 1D / -20.9% 3M — yfinance), D",
-    "Intel dossier 2026-05-28 A4 (IRGC one calibrated intercepted ballistic missile at US base in Kuwait; Israel expanded Lebanon ground op — discrete re-escalation events bidding defense)",
-    "VIX node 2026-05-28 (VIX 15.75 fresh cycle low — the complacency-split counterparty)"
-   ],
-   "verification": "ITA $235.27 / +2.1% 1D / -6.0% 3M, Lockheed $535.11 / +0.7% 1D / -20.9% 3M = CONFIRMED operational tape (yfinance); IRGC single calibrated intercepted missile at US base in Kuwait + Israel expanded Lebanon ground op = CONFIRMED ACTION (intel A4); complacency-split read (defense prices discrete events vs VIX prices de-escalation) = STRUCTURAL ANALYSIS anchored to confirmed ITA and VIX tape; reversibility = STRUCTURAL ANALYSIS."
-  },
-  {
-   "date": "2026-05-27",
-   "headline": "**ITA $230.31 (+0.4% 1D, +6.6% MoM ON THE LEBANON RE-BID, BUT -5.4% 3M = DE-ESCALATION UNWIND); LOCKHEED $531.47 (-0.3% 1D, +3.5% MoM, -18.8% 3M — DEFENSE TRADE UNWOUND HARD FROM PEAK). FRESH RE-BID VECTOR: ISRAEL LAUNCHED THE EXPANDED LEBANON GROUND OPERATION (CONFIRMED, intel A3).** (1) **The split tape**: the 3M tape is the de-escalation unwind — Lockheed -18.8% 3M (defense trade unwound hard from its crisis peak), ITA -5.4% 3M; the 1M tape diverges UP (ITA +6.6% MoM, LMT +3.5% MoM) on the Lebanon re-bid. (2) **The fresh re-bid vector (CONFIRMED ACTION)**: Israel has LAUNCHED an expanded ground operation beyond the security zone and across the Litani River in southern Lebanon, struck 100+ Hezbollah sites, and the US APPROVED the expansion (intel A3) — a confirmed-action re-bid for defense backlog/munitions. The US warned Israel against striking Beirut (which would break the Iran talks), so the kinetic theatre is Lebanon, calibrated. (3) **Iran-axis deflated**: Iran did NOT retaliate for the May 25 US strikes (intel A2) — the kinetic-Iran tail that drove the defense bid Feb-Apr deflated, which is why defense sits in the de-escalation-unwind camp on the 3M view alongside the broader paper crisis-trade unwind (tankers -3.0%, LNG -10.3% MoM, fertilizer -5.3% MoM). (4) **Reversibility**: defense structural backlog (FY27 budget framing, F-35 program) is NOT vulnerable to the Iran-deal track per se; a Beirut strike that breaks the talks OR an Iranian retaliation re-bids ITA +6-10%; a clean Iran+Lebanon ceasefire compresses the kinetic-window optionality. The investor read: the defense longs that worked Feb-Apr gave back hard (LMT -19% 3M); the Lebanon ground op is the live re-bid catalyst.",
-   "sources": [
-    "Markets dossier 2026-05-27 A (ITA $230.31 +0.4% 1D / +6.6% MoM / -5.4% 3M; Lockheed $531.47 -0.3% 1D / +3.5% MoM / -18.8% 3M — yfinance), C6 (defense de-escalation unwind / Lebanon re-bid)",
-    "Intel dossier 2026-05-27 A3 (Israel LAUNCHED expanded Lebanon ground op across the Litani + 100+ Hezbollah sites struck + US approved; US warned vs Beirut — CONFIRMED ACTION, trigger FIRES)",
-    "Intel dossier 2026-05-27 A2 (Iran non-retaliation — kinetic-Iran axis deflated)"
-   ],
-   "verification": "ITA $230.31 / +6.6% MoM / -5.4% 3M, Lockheed $531.47 / +3.5% MoM / -18.8% 3M = CONFIRMED operational tape (yfinance); Israeli expanded Lebanon ground op launched + US approved = CONFIRMED ACTION (Euronews + Algemeiner + ToI + Lebanon Health Ministry, intel A3); US warned vs Beirut = CONFIRMED; Iran non-retaliation = CONFIRMED NON-EVENT (intel A2); reversibility = STRUCTURAL ANALYSIS."
-  },
-  {
-   "date": "2026-05-19",
-   "headline": "**ITA +1.4% / LOCKHEED +2.4% / FRONTLINE +2.9% / CHENIERE +2.4% — STRUCTURAL-BID TRIO PLUS DEFENSE ALL UP ON A BRENT-DOWN DAY; YESTERDAY'S DEFENSE DE-RATING THESIS SUBSTANTIALLY WEAKENED.** Lockheed +2.4% on $879.1M firm-fixed-price F-35 Lot 18-19 armament contract awarded May 18, stacking on $991M F-35 EW modification May 15 (CONFIRMED, GuruFocus + Pentagon contract docket). Trump's proposed $1T → $1.5T FY27 defense budget (REPORTED — multiple defense-trade outlets). **Korean defense subsector standalone-green inside KOSPI -3.3% confirms global defense bid.** Idiosyncratic catalyst (~70%): contract flow. Crisis catalyst (~30%): Tuesday postponement reframes the kinetic axis as 'package loaded, paused' rather than 'package abandoned.' **Defense is decoupled from spot oil because cash flows are multi-year backlog, not commodity-linked.** **The contract flow says 'Gulf-mediated pause while strike package is still loaded.'**",
-   "sources": [
-    "yfinance ITA",
-    "GuruFocus + Pentagon contract docket (Lockheed $879M F-35)",
-    "Seoul Economic Daily (Korean defense)",
-    "Intel dossier 2026-05-19; Markets dossier C4a"
-   ],
-   "verification": "ITA +1.4% / Lockheed +2.4% = CONFIRMED operational tape; $879M F-35 contract May 18 = CONFIRMED (GuruFocus + Pentagon docket); $991M EW contract May 15 = CONFIRMED; $1T-$1.5T FY27 defense budget = REPORTED multi-defense-trade-outlet; Korean defense subsector green = CONFIRMED."
-  },
-  {
-   "date": "2026-05-14",
-   "headline": "**C3 DEFENSE DE-RATING IN MOTION — Lockheed Martin $519.94 (-0.2% 1D, -15.0% 1M, -19.5% 3M)**: -15% 1M is single largest move in bellwether complex; ITA $225.71 (+0.1% 1D, -4.1% 1M, -5.2% 3M). Market unambiguously pricing crisis maturation, not escalation. Drivers: Q1 EPS miss ($6.44 vs $6.74E) + F-16 delays + FCF -$291M + Iran tensions fading + Trump-Xi summit + HEU door re-opening + sector multiple compression. **Per markets dossier E proposal: defense-bond-complex pricing kinetic probability closer to 15-18% vs graph's 22-27% — leading indicator gap.** Per markets dossier H reversibility map: Lockheed $480-500 if MOU signs by May 21; **Lockheed $620-680 (+19-30% snap-back) if Hormuz remains closed through June** — -15% 1M buys a lot of optionality on resumed kinetic phase. URA $53.31 (-1.9% 1D, +0.9% 1M, +3.9% 3M); URA-ETF -5% past few sessions = positioning unwind, not thesis-falsification.",
-   "sources": [
-    "yfinance (Lockheed $519.94 -0.2% 1D / ITA $225.71 +0.1% 1D / URA $53.31 -1.9% 1D)",
-    "Lockheed Q1 earnings April 23 (EPS $6.44 miss vs $6.74E)",
-    "Markets dossier H reversibility map"
-   ],
-   "verification": "Defense tape = CONFIRMED (yfinance); -15% Lockheed = single largest 1M move in bellwether complex = CONFIRMED tape; reversibility ranges = MARKETS DOSSIER H projection."
-  },
-  {
-   "date": "2026-05-09",
-   "headline": "DEFENSE ROTATION REVERSAL DEEPENS — LOCKHEED $506.51 (-1.2% 1D, -18.8% 1M, -20.2% 3M); ITA $223.49 (+0.4% 1D, -3.6% 1M, -4.8% 3M); URA $55.18 (-1.9% 1D, +8.3% 1M). LMT decline DESPITE MAY 7 IRGC DESTROYER ATTACKS + MAY 8 SECOND TANKER DISABLING + CENTCOM 70-TANKER BLOCKADE SCALE + MOKHBER 'ATOMIC-BOMB' SPEECH. Markets choosing diplomatic-track narrative over trinary-regime operational reality. ~60% crisis-rotation reversal + ~40% Q1 2026 LMT earnings miss (EPS $6.44 vs $7.28 PY, $18B sales zero growth, F-35 supply-chain delays, Morningstar FV cut to $640 from $660). Either (a) right that deal signs by May 14, or (b) setup for sharp reversal if Iran rejects past May 21. **Falsification:** Iran rejects + IRGC non-symbolic kinetic action = LMT back to $620+ within 5 sessions.",
-   "sources": [
-    "yfinance (LMT, ITA, URA)",
-    "intel dossier Section E + market dossier C2",
-    "Yahoo Finance",
-    "Motley Fool (Lockheed -14.3% April)",
-    "Morningstar (FV cut)",
-    "intel dossier D (StanChart $130-145 path)"
-   ],
-   "verification": "CONFIRMED price tape multi-source; rotation reversal mechanism CONFIRMED via cross-asset disambiguation (LMT decline persists despite kinetic events); Q1 LMT earnings = CONFIRMED via company release"
-  },
-  {
-   "date": "2026-05-03",
-   "headline": "LOCKHEED -1.0% (1M -17%) — DEFENSE UNDERPERFORMANCE HARDENS POST-IRAN-PROPOSAL",
-   "sources": [
-    "yfinance",
-    "Lockheed Q1"
-   ],
-   "verification": "CONFIRMED"
-  },
-  {
-   "date": "2026-04-27",
-   "headline": "BRANCH 3 RESOLUTION REMOVES DEFENSE-ROTATION RE-ACTIVATION TAIL; LMT $510-515 STRUCTURAL ENTRY ZONE PRESERVED",
-   "sources": [
-    "Senior Market dossier",
-    "yfinance"
-   ],
-   "verification": "CONFIRMED Branch 3 resolution + LMT entry zone pre"
-  },
-  {
-   "date": "2026-07-01",
-   "headline": "US DEFENSE RE-ARMAMENT WENT CONTRACTUAL: LMT $35.5B 7-YR THAAD ('Arsenal of Freedom' interceptor restocking after 4 months of Iran ops) + $2.9B SENTINEL RADAR; LMT +4.6%/NOC +5.6%/RTX +3.9% THU — LEAST REVERSIBLE CRISIS TRADE ($194B LMT backlog); INDIAN DEFENSE (HAL/BEL) BID ON ORDER BOOKS (HAL 2.54 lakh cr, 7-8 yr visibility) NOT WAR NEWS — REPORTED",
-   "sources": [
-    "CoinCentral",
-    "ts2.tech",
-    "Multibagg (HAL/BEL)"
-   ],
-   "verification": "CONFIRMED (US contracts); REPORTED (Indian order-book stories)"
-  },
-  {
-   "date": "2026-07-17",
-   "headline": "DEFENSE NOT RALLYING ON THE WAR RESTART (ITA -2.5% 1M, LMT $521 vs $546) — RE-ARMAMENT WAS ALREADY CONTRACTUAL (THAAD $35.5B); MORE WAR = NO NEW INFORMATION FOR THE SECTOR; A NON-MOVER SIGNAL",
-   "sources": [
-    "market-data.py"
-   ],
-   "verification": "CONFIRMED tape"
-  },
-  {
-   "date": "2026-07-19",
-   "headline": "**DEFENCE STILL DOES NOT RALLY ON THE WAR — now tested against the first American combat deaths.** ITA -0.1% Friday and -3.7% on the month; Lockheed -0.9% Friday, -5.1% 1M, -11.9% 3M. Eight consecutive nights of US strikes, a naval blockade, a strike on a safeguarded nuclear site and two US service members killed — and the sector is flat to down. The 17 Jul read is confirmed and strengthened: **re-armament was already contractual, so more war carries no new information for these earnings streams.** This is one of the cleanest reversibility findings in the graph: defence is NOT a war-escalation hedge in this cycle, and de-escalation therefore costs it nothing. CONFIRMED."
-  },
-  {
-   "date": "2026-07-21",
-   "headline": "**DEFENCE STILL DOES NOT RALLY — now tested against the first US combat deaths AND a $60bn munitions-replenishment bill.** ITA **-0.6% on the day, -5.6% on the month**; Lockheed +0.2% on the day but -4.3% on the month and -10.3% on three. Ten strike nights, three American dead, ~100 wounded, and **Senate Republicans reportedly drafting a third reconciliation package of ~$95bn including ~$60bn to replenish munitions expended against Iran** — and the sector is flat to down. **Fourth consecutive confirmation: re-armament was already contractual, so more war carries no new information for these earnings streams.** This remains one of the cleanest reversibility findings in the graph — **defence is NOT a war-escalation hedge in this cycle, and de-escalation therefore costs it nothing.** CONFIRMED."
-  },
-  {
-   "date": "2026-07-22",
-   "headline": "**Fifth consecutive confirmation that defence does not rally on this war.** ITA +0.2% on the day, -3.9% on the month — through strike night 11, Hegseth's $37.5bn war-cost disclosure, and a munitions-replenishment fight in Congress. Re-armament is contractual; more war carries no new information for these earnings streams. Defence remains NOT a war-escalation hedge in this cycle, and de-escalation costs it nothing. CONFIRMED."
-  },
-  {
-   "date": "2026-07-23",
-   "headline": "**Sixth consecutive confirmation that defence does not rally on this war.** ITA +0.6% on the day, -1.9% on the month — through strike night 12, a $37.5bn war cost, and the House passing a $1.15 TRILLION defence bill 213-207. Re-armament is contractual; more war carries no new information for these earnings streams. Defence remains NOT a war-escalation hedge in this cycle, and de-escalation costs it nothing. CONFIRMED."
   }
  ],
  "historical_summaries": [
   {
-   "period": "2026-03",
-   "summary": "1 signals. ITA -1",
-   "signal_count": 1,
+   "period": "2026-05",
+   "summary": "7 signals archived. [2026-05-30] **DEFENSE BID THE DISCRETE KINETIC EVENTS (ITA +10.5% MoM) EVEN AS THE BROAD TAPE PRICED PEACE — THE COMPLACENCY SPLIT.** ITA $235.44 (-0.1% 1D, +10.5% MoM, still -6.0% 3M).... | [2026-05-28] **ITA $235.27 (+2.1% 1D, +8.8% MoM, -6.0% 3M) ON A RE-ESCALATION BID; LOCKHEED $535.11 (+0.7% 1D, -20.9% 3M — DEEPLY DE-RATED FROM THE EARLIER PEACE-TRACK PEAK). THE... | [2026-05-27] **ITA $230.31 (+0.4% 1D, +6.6% MoM ON THE LEBANON RE-BID, BUT -5.4% 3M = DE-ESCALATION UNWIND); LOCKHEED $531.47 (-0.3% 1D, +3.5% MoM, -18.8% 3M — DEFENSE TRADE UNWOUND HARD...",
+   "signal_count": 7,
    "auto": true
   },
   {
-   "period": "2026-04",
-   "summary": "17 signals. COUNTER-INTUITIVE: ITA Defense ETF -13 | Defense paradox — ITA $223 | ITA Defense ETF -10",
-   "signal_count": 17,
+   "period": "2026-06",
+   "summary": "7 signals archived. [2026-06-12] DEFENSE GAVE BACK THE KINETIC BID — ITA -1.0%, LMT -1.5% — as the strikes were cancelled and the deal advanced. The 11 Jun 'more strikes' bid (LMT +3.6%) reversed on... | [2026-06-11] LMT +3.6%, ITA +2.6% on a -1.6% S&P day -- the first defense bid of this size since the May de-rate, the cleanest within-tape rotation signature of the window. Driver: the US... | [2026-06-10] **MAXIMALLY KINETIC WINDOW, MUTED DEFENSE TAPE — THE MARKET IS NOT PRICING A DEFENSE-SPENDING SURGE FROM PERFORMATIVE-DETERRENCE STRIKES.** The three-day window was maximally...",
+   "signal_count": 7,
+   "auto": true
+  },
+  {
+   "period": "2026-07",
+   "summary": "6 signals archived. [2026-07-17] DEFENSE NOT RALLYING ON THE WAR RESTART (ITA -2.5% 1M, LMT $521 vs $546) — RE-ARMAMENT WAS ALREADY CONTRACTUAL (THAAD $35.5B); MORE WAR = NO NEW INFORMATION FOR THE SECTOR; A... | [2026-07-01] US DEFENSE RE-ARMAMENT WENT CONTRACTUAL: LMT $35.5B 7-YR THAAD ('Arsenal of Freedom' interceptor restocking after 4 months of Iran ops) + $2.9B SENTINEL RADAR; LMT +4.6%/NOC... | [2026-07-23] **Sixth consecutive confirmation that defence does not rally on this war.** ITA +0.6% on the day, -1.9% on the month — through strike night 12, a $37.5bn war cost, and the...",
+   "signal_count": 6,
+   "auto": true
+  },
+  {
+   "period": "2026-09",
+   "summary": "3 signals archived. [2026-09-22] **ITA +1.1% to $216.14 / Lockheed +0.4% to $535.40 Mon — barely moved on a $24.3bn/48-jet Saudi F-35 approval (State, 18 Sep), a Pentagon cost print of $43.6bn/18 KIA/830+ WIA... | [2026-09-17] **ITA −14.2% / Lockheed −9.0% on the month (vs 17 Aug base) — the political calendar priced — but +0.6%/+0.7% on Fed day as the IG/CBO reports handed the sector a replenishment... | [2026-09-14] **DEFENSE DE-RATED 12% WHILE THE WAR ESCALATED — the market is pricing the administration's CALENDAR, not the battlefield.** Lockheed $598 (13 Aug) → $524.19 (11 Sep), −12.3%...",
+   "signal_count": 3,
+   "auto": true
+  },
+  {
+   "period": "2026-10",
+   "summary": "3 signals archived. [2026-10-31] Lockheed ~+26–27% in October ($636.95 on 30 Oct) on a Q3 beat, a 10-year US government F-35 production framework, and Morgan Stanley's upgrade to Overweight (target $835 from... | [2026-10-26] **THE PRIMES RE-RATED ON EARNINGS; THE ETF DID NOT.** Lockheed $504.02 → $604.18 (+19.9% since 13 Oct; +7.0% on 22 Oct after raising its 2026 outlook); Northrop +14.6% (Q3... | [2026-10-13] **Defence fell under an escalating war: ITA $216.14 → $206.03 (−4.7%; four closes below $208, 7–12 Oct), NOC −7.9%, LMT −4.4%.** Why: the end-date narrative (Trump: war ends...",
+   "signal_count": 3,
+   "auto": true
+  },
+  {
+   "period": "2026-11",
+   "summary": "2 signals archived. [2026-11-08] **LOCKHEED'S THIRD STRAIGHT FALL (6 Nov):** −1.6% to $567.08 (−11.8% since 2 Nov), unattributed; ITA +1.3%. No supplemental vote. (CONFIRMED; intel MAC-A8) | [2026-11-06] **DEFENCE FELL WITH THE MARKET (5 Nov):** Lockheed −3.2% ($576.16; −13.8% from its March peak), ITA −4.0%. Hegseth demands $350B (Fox headline). Rheinmetall −16.5% on its own...",
+   "signal_count": 2,
    "auto": true
   }
  ],

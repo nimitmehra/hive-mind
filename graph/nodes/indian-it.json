@@ -3,10 +3,10 @@
  "name": "Indian IT Sector (TCS/Infosys/Wipro)",
  "type": "sector",
  "created": "2026-03-28",
- "last_updated": "2026-11-20",
+ "last_updated": "2026-11-25",
  "summary": "Indian IT, Day 265. The sector that held the Nifty up in October is now the drag: Nifty IT fell 4.2% in three sessions to ~30,611 (19 Nov), with Infosys and TCS leading the losses, while banks made record highs. The causes are non-war and structural rather than a demand warning: investors rotated back to AI-hardware names after Nvidia's results on the view that AI hardware sales do not become services revenue (and may automate some of it away); the firmer rupee costs an estimated 75–100bp of margin (HSBC); hawkish Fed minutes raise US client-spend worries; and money is positioning for Anthropic's listing. No company has issued a profit warning — the watch has not fired — and Infosys's October guidance cut (1–2%) remains the nearest miss.",
  "current": {
-  "status": "Nifty IT 31,322.65 (20 Nov, +1.30%) after 30,919.45 (19 Nov, −1.10%); no profit warning; rupee through 93 adds margin headwind"
+  "status": "Nifty IT 32,215.45 live (25 Nov, +1.14%) after 31,850.80 (23 Nov); benefiting from reverse AI rotation."
  },
  "active_triggers": [
   {
@@ -19,68 +19,60 @@
    ],
    "added": "2026-03-28",
    "notes": "REVIEWED 2026-10-13 — STAYS WATCHING — NOT FIRED (HCLTech raised guidance); Wipro 15 Oct next test.",
-   "note_2026-10-26": "[reviewed, stays watching] NOT FIRED on the letter — Infosys cut FY27 REVENUE guidance to 1–2% (23 Oct), not a profit warning; noted as the nearest miss.",
-   "note_2026-10-31": "[reviewed, stays watching] NOT FIRED — no new warning (Infosys's 23-Oct guidance cut pre-dates the window).",
-   "note_2026-11-03": "[reviewed, stays watching] NOT FIRED.",
-   "note_2026-11-04": "[reviewed, stays watching] NOT FIRED.",
-   "note_2026-11-05": "[reviewed, stays watching] NOT FIRED — Nifty IT +2.2% Thu. (intel IND-A3)",
-   "note_2026-11-06": "[reviewed, stays watching] NOT FIRED — Nifty IT +2.4% Thu, +0.4% Fri on the 'reverse AI' trade; no warning. (intel IND-B2)",
-   "note_2026-11-08": "[reviewed, stays watching] NOT FIRED — none found; Nifty IT flat in Muhurat. (intel IND)",
-   "note_2026-11-09": "[reviewed, stays watching] NOT FIRED — Nifty IT −1.5% vs Friday on the AI rotation, not guidance. (intel IND-A1)",
-   "note_2026-11-10": "[reviewed, stays watching] NOT FIRED. (intel IND)",
-   "note_2026-11-11": "[reviewed, stays watching] NOT FIRED — Nifty IT flat. (intel IND)",
-   "note_2026-11-12": "[reviewed, stays watching] NOT FIRED — Nifty IT −0.53% Wed. (intel IND-A1)",
-   "note_2026-11-13": "[reviewed, stays watching] NOT FIRED — no profit warning found. (intel IND)",
-   "note_2026-11-15": "[reviewed, stays watching] NOT FIRED — Nifty IT −3.2% on the week; no warning found. (intel IND)",
-   "note_2026-11-16": "[reviewed, stays watching] NOT FIRED — Nifty IT turned negative with the Asian chip rout (timing only); no warning. (intel IND)",
    "note_2026-11-19": "[reviewed, stays watching] NOT FIRED — Nifty IT −4.0% in three sessions (31,941 → ~30,661 live) on an AI-hardware rotation after Nvidia, the firmer rupee (HSBC: 75–100bp margin headwind), US rate fears and Anthropic's listing — broker attributions; no company warning; no source links it to the war. (intel IND-B2)",
    "note_2026-11-20": "[reviewed, stays watching] NOT FIRED — Nifty IT −1.10% (19 Nov) / +1.30% (20 Nov); no company warning; the rupee through 93 adds to the margin headwind (HSBC's 75–100bp). (intel IND-B2)"
   }
  ],
  "top_edges": [
   {
-   "to": "nifty-50",
-   "type": "index_weight",
-   "weight": 7.0,
+   "to": "semiconductors",
+   "type": "ai_flows_bypass_negative_edge_jun5_ai_builders_trade_cracked_smh_-9.2pct_double_edged_for_india_it_services",
+   "weight": 2.8,
    "directness": 1,
-   "last_activated": "2026-05-07",
-   "activation_count": 10
+   "last_activated": "2026-06-06",
+   "activation_count": 0,
+   "context": "E4 from markets.md: AI-cycle decoupling persistent over 30+ days; Apple-Samsung-Intel chip-talks halo continues to rotate flows to Korea/Taiwan/US tech NOT Indian IT services. KOSPI +37.3% / TAIEX +26.2% / SMH +37.5% on month vs Nifty IT structurally underperforming. INVERSE relationship — indian-it loses flow share wh"
+  },
+  {
+   "to": "nifty-50",
+   "type": "related",
+   "weight": 1.8,
+   "directness": 1,
+   "last_activated": "2026-04-27",
+   "activation_count": 0
   },
   {
    "to": "sp-500",
-   "type": "revenue_dependency",
-   "weight": 6.5,
+   "type": "related",
+   "weight": 1.7,
    "directness": 2,
    "last_activated": "2026-04-27",
-   "activation_count": 7
-  },
-  {
-   "to": "semiconductors",
-   "type": "ai_flows_bypass_negative_edge_jun5_ai_builders_trade_cracked_smh_-9.2pct_double_edged_for_india_it_services",
-   "weight": 7.5,
-   "directness": 1,
-   "last_activated": "2026-06-06",
-   "activation_count": 5,
-   "context": "2026-06-06: the AI-builders trade (the engine of the flows-bypass-Indian-services dynamic) took its biggest crack yet (SMH -9.2%, Broadcom AI-guidance miss). Double-edged: marginal relief of the bypass overhang vs a US-demand/recession scare for discretionary IT spend. Weight held at 7.5 (directness-1; strict formula ~5×1.0×3.0 caps at 10 but the read is double-edged/unconfirmed — kept stable)."
-  },
-  {
-   "to": "fed",
-   "type": "rate_sensitivity",
-   "weight": 5.5,
-   "directness": 2,
-   "last_activated": "2026-04-06",
-   "activation_count": 5
+   "activation_count": 0
   },
   {
    "to": "united-states",
-   "type": "trade_tariff_and_demand_channel_NEW_jun3_ustr_proposed_12_5pct_section_301_tariff_on_india_drove_it_stock_shock_inverting_rupee_revenue_tailwind",
-   "weight": 4.0,
+   "type": "trade_tariff_and_demand_channel_NEW_jun3_ustr_proposed_12_5pct_section_301_tariff_drove_it_stock_shock_inverting_rupee_r",
+   "weight": 1.5,
    "directness": 1,
    "last_activated": "2026-06-03",
-   "activation_count": 1
+   "activation_count": 0,
+   "context": "USTR's proposed 12.5% Section 301 tariff on India inverted the prior 'weak rupee = IT exporter tailwind' read into a US tariff/demand-risk headwind (the 'IT stock shock,' markets C4). On top of the structural AI-flows-bypass-India bear case. 1st order; initial weight 4.0."
+  },
+  {
+   "to": "fed",
+   "type": "related",
+   "weight": 1.2,
+   "directness": 2,
+   "last_activated": "2026-04-06",
+   "activation_count": 0
   }
  ],
  "recent_signals": [
+  {
+   "date": "2026-11-25",
+   "headline": "Nifty IT outperformed during Monday's pullback (31,850.80) and extended gains +1.14% live Wed 25 Nov to 32,215.45 as part of India's 'reverse AI trade' rotation. No major IT profit warning. (Source: market-data.json, The Hindu)",
+   "verification": "CONFIRMED"
+  },
   {
    "date": "2026-11-20",
    "headline": "Nifty IT 30,919.45 (Thu 19 Nov, −1.10%) / 31,322.65 (Fri 20 Nov, +1.30%); TCS ₹2,342.7 → ₹2,376.2, Infosys ₹1,091.9 → ₹1,098.0. No company warning; the sector's November slide (AI-hardware rotation, firmer rupee — HSBC's 75–100bp margin headwind) paused on Friday; the rupee's move through 93 adds to the margin headwind. No war link. (Sources: NSE via yfinance; markets.md A; intel IND-B2)",
@@ -90,171 +82,43 @@
    "date": "2026-11-19",
    "headline": "Nifty IT 31,941.05 (Mon 16) → 31,654.10 (−0.9%) → 31,262.30 (−1.24%) → 30,611.35 (−2.1%, 13:16 IST Thu) — −4.2% in three sessions. Infosys ₹1,145.10 → ₹1,074.6; TCS ₹2,405 → ₹2,332.7; Infosys ADR ≈ −2.4% in each of the Tue and Wed US sessions. Attributed drivers (broker/media, no single wire): a rotation back to AI-hardware names after Nvidia (NiftyTrader: Nvidia's AI hardware sales 'do not automatically translate' into services revenue); HSBC (via NDTV Profit, via NiftyTrader) estimates a 'cumulative margin headwind of approximately 75–100 basis points' across Q3–Q4 FY27 from the firmer rupee; US rate fears and client spend after the Fed minutes (HDFC Sky); positioning ahead of Anthropic's listing. No company warning or guidance cut; no visa/tariff story; no source links the fall to the war (~5% indirect, via an energy-driven Fed).",
    "verification": "REPORTED (prices; attributed causes)"
-  },
-  {
-   "date": "2026-11-10",
-   "headline": "Indian ADRs Mon 9 Nov (US close): Infosys −0.9%, Wipro −0.9% on a day the Nasdaq rose ~2.7%; banks up (HDFC Bank +2.7%, ICICI +1.65%) — Monday's India pattern (banks bid, IT lagging) carried over.",
-   "verification": "CONFIRMED (prices, yfinance)"
-  },
-  {
-   "date": "2026-11-09",
-   "headline": "Nifty IT −1.5% vs Friday (−1.22% on the day) — the worst sector, on the global AI rotation (Moneycontrol); HCL Tech −2.4%, Infosys −1.5%. No profit warning.",
-   "verification": "CONFIRMED"
-  },
-  {
-   "date": "2026-11-06",
-   "headline": "**'REVERSE AI' BENEFICIARY (5–6 Nov):** Nifty IT +2.4% Thu, +0.4% Fri (intraday high 33,616) while US/Asian chips crashed; Indian AI-infrastructure stocks fell up to 15% (TD Power, HFCL, Sterlite Tech, Thermax). No profit warning. (CONFIRMED; intel IND-B2)",
-   "verification": "CONFIRMED"
-  },
-  {
-   "date": "2026-11-05",
-   "headline": "Nifty IT +2.2% Thu (32,759.95 at 11:10 IST) after −1.5% Wed; on the other side of the North Asia AI sell-off. (CONFIRMED; intel IND-A3)",
-   "verification": "CONFIRMED"
-  },
-  {
-   "date": "2026-11-04",
-   "headline": "Nifty IT −1.5% (4 Nov): TCS −2.5%, HCLTech −2.4%, Infosys −1.7% on a Democratic sweep 'expected to slow down AI spending' (Business Today) and a Texas data-centre-moratorium risk. First sign the US tech-scrutiny theme reaches Indian IT. (CONFIRMED prices; REPORTED cause; intel IND-A2, MAC-A7)",
-   "verification": "CONFIRMED/REPORTED"
-  },
-  {
-   "date": "2026-11-03",
-   "headline": "Nifty IT 32,606.90 → 32,442.50 (−0.5%, 2 Nov; the only sector down) → ~32,340–32,370 Tue intraday — a muted response to the US tech rout (SOX −3.4%, Intel −8.8%, Oracle −8.8%). No profit warning. (CONFIRMED; intel IND-A7)",
-   "verification": "CONFIRMED"
-  },
-  {
-   "date": "2026-10-31",
-   "headline": "Nifty IT 32,606.90 (30 Oct; +1.0% since 26 Oct, +2.3% on 30 Oct); IT fell −2.0% on 28 Oct (Infosys −4% intraday) on pre-Fed caution, then rebounded with the rupee and US tech before the US Friday selloff (Nasdaq −2.9%, Intel −28.6%, Alphabet −12.6% on 29 Oct). Infosys ₹1,185 (+1.6%), TCS ₹2,502.60 (−1.3%). No new profit warning. The AI-buyer credit scare is a demand risk for Indian IT services as much as a rates story; Monday 2 Nov is the first session to price Friday's US move. (CONFIRMED; intel IND-A7; markets C3/C7)",
-   "verification": "CONFIRMED"
-  },
-  {
-   "date": "2026-10-26",
-   "headline": "Q2 IT: Wipro in line with a soft Q3 guide (15 Oct); Tech Mahindra beat; HCLTech raised guidance and TCS beat (13 Oct); Infosys CUT FY27 revenue guidance to 1–2% (23 Oct; shares −2.7% to −4% on 26 Oct per IND desk, yfinance +1.1%). US Labor Department suspended Infosys/TCS/Wipro/HCL from the PERM green-card programme (8 Oct). Nifty IT +8.2% since 13 Oct (best week since Apr 2008 to 16 Oct). (CONFIRMED results; intel IND-A9)",
-   "verification": "CONFIRMED"
-  },
-  {
-   "date": "2026-10-13",
-   "headline": "**No profit warning — the opposite.** TCS Q2 FY27 (8 Oct): revenue $7,642mn (+0.2% QoQ; CC +0.5% QoQ / +2.8% YoY), margin 24.0%, TCV $9.6bn, annualised AI revenue $3.1bn; shares +5.5% (9 Oct). HCLTech (12 Oct): CC +2.6% YoY, PAT +21.2%, **FY27 CC guidance raised to 2.5–4% (from 1–4%)**; stock +9% to ₹1,326 (13 Oct); Nifty IT +5.2% to 29,830. Rupee does much of the INR growth (TCS INR +11.2% vs CC +2.8%). Wipro 15 Oct (guided −1.5% to +0.5% CC); Infosys 23 Oct. Sector still ~−23% YTD. — CONFIRMED (company releases)."
-  },
-  {
-   "date": "2026-09-17",
-   "headline": "**IT led Tuesday's open (with HDFC Bank) as the 'dollar earner' hedge on ₹96 — then was overwhelmed by oil/yields. Second-order: the Fed hike raises US recession odds (CBO: war +0.5pp PCE), the standing headwind for IT demand. No company-specific news. (HDFC Sky) — REPORTED.**"
-  },
-  {
-   "date": "2026-09-14",
-   "headline": "IT sold with the Nifty on US-rates/recession risk (a Fed hike into an oil shock) — 14 of 16 sectors down w/w; no Tata/TCS succession update found this sweep (the 12-Aug Chandrasekaran resignation thread is UNRESOLVED in the graph, not resolved). (Mint; markets.md)"
-  },
-  {
-   "date": "2026-06-19",
-   "headline": "Indian IT ROUTED — Infosys/TCS led the decline that snapped the Nifty's 5-day streak (19 Jun), on the hawkish Fed's US-recession/IT-spend implications. The fed->indian-it channel is now the dominant India drag, distinct from the (resolved) crisis. ~5% crisis-linked; this is a US-rates story. CONFIRMED."
-  },
-  {
-   "date": "2026-06-11",
-   "headline": "Indian IT the main Nifty drag on 11 Jun (Infosys -2.25%) on US-recession/CPI worry -- the sector most exposed to the US macro deterioration (CPI 4.2%, December-hike repricing, recession framing) rather than to the Gulf kinetics. The transmission to India is via the US demand/rates channel, not the war.",
-   "sources": [
-    "Business Standard 11 Jun"
-   ],
-   "verification": "CONFIRMED (price)"
-  },
-  {
-   "date": "2026-06-06",
-   "headline": "**THE AI-CAPEX DOUBT WENT MAINSTREAM — DOUBLE-EDGED FOR INDIAN IT SERVICES; THE 12.5% SECTION 301 TARIFF REMAINS A CONTESTABLE PROPOSAL INDIA IS NEGOTIATING.** The 5-June US session cracked the crowded AI/semi trade hard (Broadcom AI-guidance miss + hot May jobs 172K vs ~85K -> SMH -9.2%, Nasdaq -4%, VIX +39.7% to ~21.5) — a rates/AI de-risking. For Indian IT services this is DOUBLE-EDGED: the AI-builders trade (the engine of the 'AI-flows-bypass-Indian-services' overhang) is the one cracking, which marginally relieves that overhang; but the same hot-jobs/higher-for-longer rates read carries a US-demand/recession scare that is a headwind for discretionary IT spend. The continued FII/IT/oil drag persists. The US Section 301 12.5% tariff on India remains a PROPOSAL (within a ~54-economy action; comments ~22 Jun, hearings 7 Jul, decision late-Jun/Jul; India negotiating it into the trade pact) — a non-oil headwind that does NOT reverse on a Hormuz deal but is contingent/contestable, not levied. The structural cycle-bear is unchanged; the profit-warning trigger stays watching (no company guidance cut).",
-   "sources": [
-    "Markets dossier 2026-06-06 (5-June AI rout: Broadcom miss + May jobs 172K -> SMH -9.2%, Nasdaq -4%, VIX +39.7% ~21.5; AI-builders trade cracked)",
-    "Intel 2026-06-06 (Section 301 12.5% tariff remains a ~54-economy proposal; comments ~22 Jun, hearings 7 Jul, decision late-Jun/Jul; India negotiating into trade pact)"
-   ],
-   "verification": "5-June AI-builders crack (SMH/Nasdaq/VIX) + May jobs 172K = CONFIRMED (market data + BLS); double-edged read for Indian IT services (bypass-overhang relief vs US-demand scare) = STRUCTURAL ANALYSIS; tariff still a contestable proposal India is negotiating = CONFIRMED status (no new levy). Profit-warning trigger stays watching. No trigger moved to active."
-  },
-  {
-   "date": "2026-06-04",
-   "headline": "**THE 'IT STOCK SHOCK' RESOLVED — 3-JUNE NIFTY IT -5.57% PLUNGE STABILISED; THE 12.5% TARIFF REFINED TO A 54-COUNTRY PROPOSAL INDIA IS NEGOTIATING.** The 3 June IT-led selloff (Nifty IT -5.57% on profit-booking + the US-tariff overhang) resolved into a 4-June India stabilisation (Nifty +0.1%). The Section 301 tariff refined (intel A12): a 54-country action (China also 12.5%, India not singled out), a proposal with comments 22 Jun / hearings 7 Jul / decision late-Jun-Jul, India negotiating it into the trade pact — contingent, not levied. Structural bear unchanged (AI flows bypass Indian services) — but the AI trade took its first crack today (KOSPI -5.3%), a potential medium-term EM/India tailwind. The tariff does NOT reverse on a Hormuz deal.",
-   "sources": [
-    "Intel 2026-06-04 A12 (tariff 54-country, China also, July decision, India negotiating), A7 (3 Jun Nifty IT -5.57%)",
-    "Markets dossier 2026-06-04 C8 (India stabilisation), C1 (AI crack)"
-   ],
-   "verification": "Nifty IT -5.57% (3 Jun) + 4-Jun stabilisation = CONFIRMED (market data); tariff 54-country/China-also/July-decision = CONFIRMED (Business Standard/Business Today); AI-crack-as-potential-tailwind = STRUCTURAL ANALYSIS. Profit-warning trigger stays watching. No trigger to active."
-  },
-  {
-   "date": "2026-06-03",
-   "headline": "**THE RUPEE-REVENUE TAILWIND FLIPPED — A NEW 12.5% US SECTION 301 TARIFF DROVE AN 'IT STOCK SHOCK' COMPONENT OF THE 2-3 JUNE INDIA SELLOFF.** USTR's proposed 12.5% tariff on India (vs 10% for EU/UK/Canada/Mexico) surfaced as a named driver of the 2 June rupee/Nifty weakness; for Indian IT it inverted the prior 'weak rupee = exporter tailwind' read into a US tariff/demand-risk headwind (the 'IT stock shock'). The structural bear (AI flows bypassing Indian services for the Korea/Taiwan/US stack) now carries a tariff/earnings overhang on top. India is seeking bilateral resolution; until then it does NOT reverse on a Hormuz deal. Profit-warning trigger stays watching (price/tariff-driven, not a company guidance cut).",
-   "sources": [
-    "The Week + Bloomberg (12.5% Section 301 tariff on India; 'IT stock shock')",
-    "Markets dossier 2026-06-03 C4, D2; intel A7",
-    "yfinance/markets (SMH +26.1% MoM, KOSPI +31.5% MoM — AI bypass intact)"
-   ],
-   "verification": "12.5% US tariff on India = CONFIRMED (2 sources); 'IT stock shock' as a component of the India selloff = REPORTED/analytical (markets C4); rupee-revenue tailwind inversion = analytical read. No company profit warning yet — trigger stays watching."
-  },
-  {
-   "date": "2026-05-19",
-   "headline": "**INDIAN IT BENEFITS FROM RUPEE WEAKNESS — TCS, INFOSYS, HCL, TECH MAHINDRA, ORACLE, PERSISTENT UP 3.4-4.5% INTRADAY ON ₹96.44 + POSTPONEMENT RELIEF.** Bharti Airtel +1.66%. **Mechanism**: USD-denominated revenue translates better at weaker rupee — IT exporter idiosyncratic positive within structurally bearish India tape. **Classic 'good news for indices, bad news for the underlying economy' Indian-market schizophrenia** — IT exporters catch the postponement-relief while fuel pass-through fires and rupee weakens to fresh record low.",
-   "sources": [
-    "TradingEconomics intraday narrative (single source REPORTED)",
-    "Intel dossier 2026-05-19 A3"
-   ],
-   "verification": "IT stocks +3-4.5% intraday = REPORTED (TradingEconomics single-source); rupee-IT-exporter mechanism = CONFIRMED structural."
-  },
-  {
-   "date": "2026-04-30",
-   "headline": "MAG 7 BEAT-AND-RAISE CAPEX ($630-650B 2026 AI COMMITMENT) STRUCTURALLY VALIDATES INDIAN IT IMPLEMENTATION-SERVICES THESI",
-   "sources": [
-    "CNBC",
-    "24/7 Wall St."
-   ],
-   "verification": "CONFIRMED Mag 7 beat-and-raise capex (filings) + C"
-  },
-  {
-   "date": "2026-04-28",
-   "headline": "SAMSUNG Q1 PRELIM RECORD REINFORCES AI-CAPEX BACKDROP; BRANCH 3 OIL THESIS FALSIFIED",
-   "sources": [
-    "Samsung",
-    "NSDL"
-   ],
-   "verification": "CONFIRMED Samsung Q1 prelim + CONFIRMED Brent corr"
-  },
-  {
-   "date": "2026-04-27",
-   "headline": "Branch 3 confirmation marginal positive for Indian IT via FII flow reversal",
-   "sources": [
-    "Elara Capital",
-    "Business Standard"
-   ],
-   "verification": "REPORTED — Branch 3 marginal effect overlay on dom"
-  },
-  {
-   "date": "2026-07-02",
-   "headline": "IT WAS THE WEEK'S SWING FACTOR — US-DRIVEN BOTH WAYS: -2.7% TUE (US discretionary-spend/rate worry) THEN +4.64% THU (Infosys/TCS/HCLTech/TechM +4.5%+ after weak US NFP revived rate-relief trade); ZERO HORMUZ LINKAGE THIS WEEK",
-   "sources": [
-    "HDFC Sky 30 Jun",
-    "India Infoline 2 Jul",
-    "Kotak Neo"
-   ],
-   "verification": "CONFIRMED tape; attribution REPORTED"
-  },
-  {
-   "date": "2026-07-17",
-   "headline": "INDIAN IT = THE FORTNIGHT'S INDEX ENGINE: TCS Q1 BEAT (10 Jul, PAT 13,349 CR) -> NIFTY IT +1.96%; INFOSYS/TECHM/HCLTECH +3% FRI ON Q1 PRINTS + DEAL WINS; THE RALLY IS EARNINGS-DRIVEN, NOT GEOPOLITICAL — AND SITS INSIDE A GLOBAL TECH ROUT (SOX BEAR MARKET), AN UNUSUAL DIVERGENCE",
-   "sources": [
-    "Business Recorder/Reuters",
-    "India Infoline",
-    "Ascendants"
-   ],
-   "verification": "CONFIRMED"
-  },
-  {
-   "date": "2026-07-19",
-   "headline": "IT is DISPERSING, not re-rating — a correction to the 17 Jul 'decent earnings season' framing. **Wipro MISSED and guided down**: net profit Rs3,356 cr flat YoY and -4.7% QoQ; revenue Rs24,479 cr +10.6% YoY but IT services revenue +1% YoY and **-1.4% QoQ**; margin **-130bps to 16.0%** on wage hikes and AI investment, with management conceding the 17-18% margin aspiration is out of reach 'at least over the next few quarters'; **Q2 FY27 guidance -1.5% to +0.5% QoQ constant currency, i.e. a CONTRACTING midpoint.** Large deal bookings were the one bright spot at $1.63bn, +12.9% QoQ across 13 deals. Stock fell ~2%. Against that, TCS and Tech Mahindra (net profit Rs1,465 cr, +28.4% YoY) beat. LTIMindtree had not reported in-window. The sector is carrying the index on the winners while the laggards guide down. CONFIRMED."
   }
  ],
  "historical_summaries": [
   {
-   "period": "2026-03",
-   "summary": "1 signals. Indian IT index underperforming Nifty",
+   "period": "2026-05",
+   "summary": "1 signals archived. [2026-05-19] **INDIAN IT BENEFITS FROM RUPEE WEAKNESS — TCS, INFOSYS, HCL, TECH MAHINDRA, ORACLE, PERSISTENT UP 3.4-4.5% INTRADAY ON ₹96.44 + POSTPONEMENT RELIEF.** Bharti Airtel +1.66%....",
    "signal_count": 1,
    "auto": true
   },
   {
-   "period": "2026-04",
-   "summary": "6 signals. Indian IT sector faces worsening indirect crisis exposure through US recession risk | Indian IT services sector operating but exposed to (a) US demand slowdown if war drags into Q2 earnings, (b) rupee volatility (Rs 92 | TCS Q4 FY26 ACTUAL RESULTS — AI MATERIALITY THRESHOLD CROSSED",
-   "signal_count": 6,
+   "period": "2026-06",
+   "summary": "5 signals archived. [2026-06-11] Indian IT the main Nifty drag on 11 Jun (Infosys -2.25%) on US-recession/CPI worry -- the sector most exposed to the US macro deterioration (CPI 4.2%, December-hike repricing,... | [2026-06-06] **THE AI-CAPEX DOUBT WENT MAINSTREAM — DOUBLE-EDGED FOR INDIAN IT SERVICES; THE 12.5% SECTION 301 TARIFF REMAINS A CONTESTABLE PROPOSAL INDIA IS NEGOTIATING.** The 5-June US... | [2026-06-04] **THE 'IT STOCK SHOCK' RESOLVED — 3-JUNE NIFTY IT -5.57% PLUNGE STABILISED; THE 12.5% TARIFF REFINED TO A 54-COUNTRY PROPOSAL INDIA IS NEGOTIATING.** The 3 June IT-led selloff...",
+   "signal_count": 5,
+   "auto": true
+  },
+  {
+   "period": "2026-07",
+   "summary": "3 signals archived. [2026-07-17] INDIAN IT = THE FORTNIGHT'S INDEX ENGINE: TCS Q1 BEAT (10 Jul, PAT 13,349 CR) -> NIFTY IT +1.96%; INFOSYS/TECHM/HCLTECH +3% FRI ON Q1 PRINTS + DEAL WINS; THE RALLY IS... | [2026-07-02] IT WAS THE WEEK'S SWING FACTOR — US-DRIVEN BOTH WAYS: -2.7% TUE (US discretionary-spend/rate worry) THEN +4.64% THU (Infosys/TCS/HCLTech/TechM +4.5%+ after weak US NFP revived... | [2026-07-19] IT is DISPERSING, not re-rating — a correction to the 17 Jul 'decent earnings season' framing. **Wipro MISSED and guided down**: net profit Rs3,356 cr flat YoY and -4.7% QoQ;...",
+   "signal_count": 3,
+   "auto": true
+  },
+  {
+   "period": "2026-09",
+   "summary": "2 signals archived. [2026-09-17] **IT led Tuesday's open (with HDFC Bank) as the 'dollar earner' hedge on ₹96 — then was overwhelmed by oil/yields. Second-order: the Fed hike raises US recession odds (CBO: war... | [2026-09-14] IT sold with the Nifty on US-rates/recession risk (a Fed hike into an oil shock) — 14 of 16 sectors down w/w; no Tata/TCS succession update found this sweep (the 12-Aug...",
+   "signal_count": 2,
+   "auto": true
+  },
+  {
+   "period": "2026-10",
+   "summary": "3 signals archived. [2026-10-31] Nifty IT 32,606.90 (30 Oct; +1.0% since 26 Oct, +2.3% on 30 Oct); IT fell −2.0% on 28 Oct (Infosys −4% intraday) on pre-Fed caution, then rebounded with the rupee and US tech... | [2026-10-26] Q2 IT: Wipro in line with a soft Q3 guide (15 Oct); Tech Mahindra beat; HCLTech raised guidance and TCS beat (13 Oct); Infosys CUT FY27 revenue guidance to 1–2% (23 Oct; shares... | [2026-10-13] **No profit warning — the opposite.** TCS Q2 FY27 (8 Oct): revenue $7,642mn (+0.2% QoQ; CC +0.5% QoQ / +2.8% YoY), margin 24.0%, TCV $9.6bn, annualised AI revenue $3.1bn;...",
+   "signal_count": 3,
+   "auto": true
+  },
+  {
+   "period": "2026-11",
+   "summary": "3 signals archived. [2026-11-10] Indian ADRs Mon 9 Nov (US close): Infosys −0.9%, Wipro −0.9% on a day the Nasdaq rose ~2.7%; banks up (HDFC Bank +2.7%, ICICI +1.65%) — Monday's India pattern (banks bid, IT... | [2026-11-09] Nifty IT −1.5% vs Friday (−1.22% on the day) — the worst sector, on the global AI rotation (Moneycontrol); HCL Tech −2.4%, Infosys −1.5%. No profit warning. | [2026-11-06] **'REVERSE AI' BENEFICIARY (5–6 Nov):** Nifty IT +2.4% Thu, +0.4% Fri (intraday high 33,616) while US/Asian chips crashed; Indian AI-infrastructure stocks fell up to 15% (TD...",
+   "signal_count": 3,
    "auto": true
   }
  ]

@@ -3,7 +3,7 @@
  "name": "OPEC+",
  "type": "institution",
  "created": "2026-03-23",
- "last_updated": "2026-11-20",
+ "last_updated": "2026-11-25",
  "summary": "OPEC+, Day 241. No decision in the window; the seven meet on 1 Nov on December output. The IEA sees a deficit through year-end with diesel tight into 2027; OPEC cut its 2026 growth estimate. Saudi Arabia's export capacity is under Houthi fire and tracker estimates of its exports conflict by up to 2.6 mb/d; the UAE, outside OPEC since May, pumped a record in September. The cartel's spare capacity is irrelevant while the constraint is safe passage.",
  "current": {
   "uae_status": "EXITING — effective May 1, 2026 (CONFIRMED Apr 28)",
@@ -11,64 +11,9 @@
   "saudi_position": "carrying more burden post-UAE; MBS publicly silent; needs higher revenue post-Sadara damage",
   "russia_position": "faces normalization",
   "sept_2026": "OPEC+ agreed to raise SEPTEMBER output by +188,000 bpd, COMPLETING the rollback of its 2023 voluntary cuts — a genuine supply addition that, with the Iran strike pause, drove Brent -7.1% to $83.71 / WTI below $80 on 3 Aug. A structural bearish driver: if the war re-escalates, the premium now builds on top of a market ADDING barrels, not the tight-inventory setup of mid-July.",
-  "status": "1 Nov (the seven): December hold expected (Reuters); 29 Nov full meeting on 2027 baselines; quotas non-binding for Gulf members constrained by logistics."
+  "status": "Day 271: 4 days to 29 Nov ministerial meeting; Iraq formally rejected sub-5 mb/d capacity audit, raising 2027 baseline postponement risk."
  },
  "active_triggers": [
-  {
-   "condition": "OPEC+ June ministerial announces production unwind",
-   "status": "expired",
-   "cascade": [
-    "brent-crude",
-    "saudi-arabia",
-    "russia",
-    "fed",
-    "us-10y-yield"
-   ],
-   "added": "2026-04-27",
-   "status_changed": "2026-09-14",
-   "notes": "REVIEWED 2026-09-14 — EXPIRED (June window; unwinds happened Jul/Aug, now irrelevant)."
-  },
-  {
-   "condition": "Saudi Arabia issues formal public response to UAE OPEC exit within 14 days (by 2026-05-12)",
-   "status": "expired",
-   "cascade": [
-    "saudi-arabia",
-    "uae",
-    "opec-plus",
-    "iran"
-   ],
-   "added": "2026-04-29",
-   "status_changed": "2026-09-14",
-   "notes": "REVIEWED 2026-09-14 — EXPIRED (May window)."
-  },
-  {
-   "condition": "Second OPEC member announces departure within 90 days of UAE exit (cartel-disintegration cascade)",
-   "status": "expired",
-   "cascade": [
-    "opec-plus",
-    "saudi-arabia",
-    "brent-crude",
-    "russia"
-   ],
-   "added": "2026-04-29",
-   "notes": "REVIEWED 2026-09-14 — STAYS WATCHING — none.",
-   "status_changed": "2026-10-26",
-   "note_2026-10-26": "[watching → expired] 90-day window from the UAE exit lapsed; no departure. Housekeeping."
-  },
-  {
-   "condition": "1 Nov OPEC+ (seven) decision on December output — hike, pause or cut, with Saudi Arabia's export capacity under Houthi fire",
-   "status": "resolved",
-   "cascade": [
-    "opec-plus",
-    "saudi-arabia",
-    "brent-crude"
-   ],
-   "added": "2026-10-26",
-   "notes": "No decision in the window; December OSPs ~5 Nov.",
-   "note_2026-10-31": "[reviewed, stays watching] PENDING (tomorrow); consensus HOLD. (intel SAU-A11)",
-   "status_changed": "2026-11-03",
-   "note_2026-11-03": "[watching → resolved] RESOLVED — PAUSE (1 Nov): December held at September required levels (31.01 mb/d). Market impact nil; Monday's −7.6% was Iran diplomacy. (intel SAU-A1, MAC-A3)"
-  },
   {
    "condition": "29 Nov full OPEC+ meeting POSTPONES 2027 baselines or adopts them without the capacity-review numbers — OR adopts capacity-based 2027 baselines (Saudi pressing for share as the war premium deflates)",
    "status": "watching",
@@ -80,17 +25,6 @@
    ],
    "added": "2026-11-03",
    "notes": "Capacity review due mid-November (Reuters source); Rystad's Leon expects an 'extremely difficult call for 2027'. Gulf exports near pre-war (Bloomberg) make 2027 share the live question. (intel SAU-A1, MAC-A3)",
-   "note_2026-11-04": "[reviewed, stays watching] PENDING — no news since the 1-Nov hold; capacity review still due 'by mid-November'. (intel SAU-A6)",
-   "note_2026-11-05": "[reviewed, stays watching] PENDING — no OPEC+ signal since the 1-Nov hold. (intel SAU-A10)",
-   "note_2026-11-06": "[reviewed, stays watching] PENDING 29 Nov — no OPEC+ signal; Aramco's deep Asian OSP cut is consistent with share-seeking (inference). (intel SAU)",
-   "note_2026-11-08": "[reviewed, stays watching] PENDING — no OPEC+ statement after 1 Nov. (intel SAU)",
-   "note_2026-11-09": "[reviewed, stays watching] PENDING 29 Nov — no OPEC+ statement; Iraq cut its December Basrah Medium OSP to Asia to −$8.80 (SOMO, 9 Nov). (intel SAU-A6)",
-   "note_2026-11-10": "[reviewed, stays watching] NOT FIRED — no statement; a Reuters survey shows October OPEC output rose (Saudi, Kuwait, Iraq). (intel SAU, MAC-A2)",
-   "note_2026-11-11": "[reviewed, stays watching] PENDING 29 Nov — no statement. (intel SAU-A10)",
-   "note_2026-11-12": "[reviewed, stays watching] PENDING 29 Nov — the MOMR shows OPEC+ October output +2.04 mb/d and Saudi Arabia's self-reported 10.563 mb/d (secondary ~9.19). (intel SAU-A6, MAC-A4)",
-   "note_2026-11-13": "[reviewed, stays watching] PENDING 29 Nov — no member statement found. (intel SAU)",
-   "note_2026-11-15": "[reviewed, stays watching] PENDING 29 Nov — no member statement; IEA puts Saudi crude at 9.99 mb/d vs 10.563 self-reported. (intel SAU-A6, A10)",
-   "note_2026-11-16": "[reviewed, stays watching] PENDING — no member statement before 29 Nov; Goldman sees a ~2 mb/d 2027 surplus. (intel SAU-A7, MAC)",
    "note_2026-11-19": "[reviewed, stays watching] PENDING — OPEC held an online meeting on its maximum-sustainable-capacity review (16 Nov; Al Ghais: 'historic milestone'; DeGolyer & MacNaughton and Shri Chandra assessors) but published no numbers; no member statement on 2027 baselines before 29 Nov. (intel SAU B4)",
    "note_2026-11-20": "[reviewed, stays watching] PENDING — no pre-29-Nov leak on 2027 baselines found; Goldman: Gulf exports 15–16m b/d (19 Nov); Reuters ties Brent's Friday drop to strong Middle East export flows. (intel SAU B3)"
   }
@@ -102,35 +36,40 @@
    "weight": 10.0,
    "directness": 1,
    "last_activated": "2026-11-15",
-   "activation_count": 11,
+   "activation_count": 2,
    "context": "13 Nov: IEA OMR — Q4 surplus, OPEC+ October crude +2.04 mb/d; Brent −$1.25 in 90 minutes"
   },
   {
    "to": "saudi-arabia",
-   "type": "leader",
-   "weight": 10,
+   "type": "related",
+   "weight": 2.6,
    "directness": 1,
-   "last_activated": "2026-05-03",
-   "activation_count": 8
+   "last_activated": "2026-04-27",
+   "activation_count": 0
   },
   {
    "to": "strait-of-hormuz",
-   "type": "export_dependency",
-   "weight": 10,
+   "type": "related",
+   "weight": 2.6,
    "directness": 1,
-   "last_activated": "2026-04-29",
-   "activation_count": 8
+   "last_activated": "2026-04-27",
+   "activation_count": 0
   },
   {
    "to": "uae",
-   "type": "withdrawal_structural_realignment",
-   "weight": 6.0,
+   "type": "related",
+   "weight": 1.8,
    "directness": 1,
-   "last_activated": "2026-05-03",
-   "activation_count": 2
+   "last_activated": "2026-04-29",
+   "activation_count": 0
   }
  ],
  "recent_signals": [
+  {
+   "date": "2026-11-25",
+   "headline": "Four days ahead of the 29 Nov OPEC+ ministerial meeting (42nd ONOMM / 69th JMMC) to set 2027 baselines, Iraqi Oil Minister Basim Mohammed Khudair formally wrote to OPEC rejecting the independent DeGolyer & MacNaughton capacity audit (~4.9 mb/d, below 5 mb/d), claiming 5.2 mb/d and lobbying for ~6 mb/d — raising postponement and quota-friction risk as Brent trades near $90. (Source: Oil & Gas Middle East, Economic Times, OilPrice — reported)",
+   "verification": "REPORTED"
+  },
   {
    "date": "2026-11-20",
    "headline": "OPEC+, 19–20 Nov: no pre-29-Nov leak on 2027 baselines found (SAU); Goldman puts Gulf oil exports at 15–16m b/d (EnergyNow, 19 Nov); Reuters attributes Brent's Friday drop to strong Middle East export flows; the 2027 surplus narrative caps the curve (Dec-27 Brent $76.32; Mirae: $75–85 in 2027). Russian refinery runs −45% since late October on Ukrainian drones (Reuters, Wed). Meeting 29 Nov — PENDING. (intel SAU B3; markets.md C4, D)",
@@ -155,142 +94,43 @@
    "date": "2026-11-12",
    "headline": "OPEC MOMR (11 Nov): OPEC+ crude output 41.23 mb/d in October (+2.04 mb/d m/m; ~97% of February's 42.72 per Al Jazeera/Reuters arithmetic). Saudi Arabia told OPEC 10.563 mb/d (direct communication; 8.372 in September); one secondary-source figure ~9.19 mb/d (AA; single relay) — a 1.37 mb/d gap. Demand growth unchanged: +180 kb/d 2026, +2.55 mb/d 2027. Kpler (via Reuters): Middle East outages down to ~3.8 mb/d; Saudi and Iraqi output back to pre-war. Release minute not found; content bearish.",
    "verification": "REPORTED"
-  },
-  {
-   "date": "2026-11-08",
-   "headline": "**NO SIGNAL (6–8 Nov):** no statement after 1 Nov; other Gulf December OSPs not found. 29 Nov meeting pending. (intel SAU)",
-   "verification": "REPORTED"
-  },
-  {
-   "date": "2026-11-06",
-   "headline": "**NO SIGNAL; ARAMCO SEEKS ASIAN SHARE (5 Nov):** the $2 Asian OSP cut to ~−$7 (REPORTED) is consistent with share-seeking ahead of 29 Nov (inference). No October survey found. (intel SAU)",
-   "verification": "REPORTED"
-  },
-  {
-   "date": "2026-11-05",
-   "headline": "No OPEC+ signal since the 1-Nov hold; Aramco December OSPs not out. No Gulf supply event behind the 4-Nov oil fall. (intel SAU-A1/A6/A10)",
-   "verification": "CONFIRMED"
-  },
-  {
-   "date": "2026-11-03",
-   "headline": "OPEC+ (the seven) held on 1 Nov: 'maintain September 2026 required production for December 2026' (total 31.01 mb/d; Saudi 10.478, Russia 9.949, Iraq 4.431, Kuwait 2.676, Kazakhstan 1.628, Algeria 1.007, Oman 0.841) — third straight pause; no market effect (priced). Capacity review for 2027 baselines due mid-November; all 21 members meet 29 Nov. Rystad's Leon: 'Today's decision was the easy one'. (CONFIRMED; intel SAU-A1, MAC-A3)",
-   "verification": "CONFIRMED"
-  },
-  {
-   "date": "2026-10-31",
-   "headline": "The seven (Saudi Arabia, Russia, Iraq, Kuwait, Algeria, Kazakhstan, Oman) meet online Sun 1 Nov and are 'likely to keep their December oil output targets steady' (Reuters, three sources, 27 Oct; 'no final decision'). Gulf members pump 'well below their targets' (~25 mb/d in August, ~5 mb/d below February); the 2023 1.65 mb/d cut is fully unwound; ~2 mb/d layer runs to end-2026; 2027 baselines (capacity review) are the real agenda, full OPEC+ meets 29 Nov. Rystad: 'OPEC+ currently has very limited power over the physical oil market.' A hold is price-neutral: quotas don't bind members that cannot reach them. (REPORTED; intel SAU-A11, MAC-A5)",
-   "verification": "REPORTED"
-  },
-  {
-   "date": "2026-10-26",
-   "headline": "No OPEC+ meeting or decision 13–26 Oct; the seven meet 1 Nov on December output. IEA (14 Oct): 2026 demand −2.6 mb/d, deficit through year-end, diesel tight into 2027; OPEC (13 Oct) cut 2026 growth to ~0.2 mb/d; IEA members agreed to accelerate stock releases (15 Oct, '>20mb' of diesel). UAE (outside OPEC) record September output (>4.4 mb/d per IEA via aggregator). (REPORTED; intel SAU-A11, MAC-A3)",
-   "verification": "REPORTED"
-  },
-  {
-   "date": "2026-10-13",
-   "headline": "**OPEC+ (now seven: Saudi, Russia, Iraq, Kuwait, Kazakhstan, Algeria, Oman) held November targets on 4 Oct; Saudi target 10.5 mb/d vs ~7.4 mb/d actual (Kpler) — increases 'stayed on paper'.** Next meeting ~1 Nov (date not found); 2027 capacity review pending. UAE (outside OPEC) ~4.2 mb/d (+0.3 vs pre-war). No second departure. — CONFIRMED."
-  },
-  {
-   "date": "2026-09-14",
-   "headline": "No OPEC+ emergency response to the East-West pipeline outage or the >$100 print was found this sweep (NOT FOUND) — nor an SPR release. Saudi cannot readily compensate for a lost export route (Al Jazeera); the August +188k bpd unwind is now irrelevant to a market short a bypass. Spare capacity is 'worn away' (Cahill). (Al Jazeera; markets.md)"
-  },
-  {
-   "date": "2026-05-30",
-   "headline": "**PEACE-DIVIDEND DE-PRICING: BRENT -22% MoM TO ~$92, BIGGEST MONTHLY LOSS SINCE 2020; $90-100 SEEN 'FOR A COUPLE MONTHS.'** The unsigned 60-day MOU + Hormuz-reopen hopes dumped the tail premium; structural ~$30 premium above $73 intact. Analysts (CNBC) see $90-100 until a lasting peace is clear. Asymmetry extreme from a low base — a deal collapse or non-calibrated Iranian act gaps Brent +$8-15. No new OPEC+ policy this window.",
-   "sources": [
-    "CNBC 29 May (Brent biggest monthly loss since 2020); TradingEconomics Brent",
-    "Intel dossier 2026-05-30 A7, D1; Market dossier C1"
-   ],
-   "verification": "Brent -22% MoM to ~$92 = CONFIRMED (data); $90-100 analyst band = analyst take (REPORTED); structural premium intact = carried. No new OPEC+ action = non-event."
-  },
-  {
-   "date": "2026-05-25",
-   "headline": "**BRENT BREAKS $100 (~$100.21 LIVE, INTRADAY SUB-$100, -3.2%); WTI ~$91 LIVE — DEAL-ANTICIPATION RE-PRICING IS NOW THE STRUCTURAL TEST FOR OPEC+ ARITHMETIC.** (1) **Mechanism**: US-Iran deal progress (senior Iranian delegation in Doha working Hormuz + frozen-asset mechanics) dumped the Hormuz tail-risk premium in the LIVE clean-room session (US Memorial Day — WTI/NYMEX frozen). If Brent closes sub-$100 for 3 sessions, Goldman's $120 Q3 base case is mathematically foreclosed and JPM's $60 2026-average case re-enters the band — a direct re-pricing of the price floor OPEC+ supply policy is managing against. (2) **Critical contradiction in the deal framework**: if Iran reopens Hormuz and the US lifts sanctions, eventual Iranian crude return to the global market is a MEDIUM-TERM bearish factor stacked on the UAE OPEC exit (effective May 1, removes ~3M+ bpd theoretical spare from cartel arithmetic — EIA cut OPEC 2027 spare-capacity forecast to 2.5M b/d from 3.8M) and forecast cuts. (3) **Saudi fiscal pressure**: break-even ~$95/bbl is now ABOVE the live Brent print — pressure on the war's primary fiscal beneficiary intensifies as Brent breaks $100. (4) **June 7 OPEC+ ministerial** remains the structural test for substantive Saudi response post-UAE-exit; with UAE out, the architecture rests on Saudi-Russia-Iraq-Kuwait. (Staleness correction: this node had not updated since May 9 — the prior Brent ~$101.73 / Goldman Q2 $90 framing is superseded.)",
-   "sources": [
-    "ICE Brent LIVE ~$100.21 / -3.2% (markets dossier 2026-05-25 C1; thin holiday tape, WTI FROZEN)",
-    "Euronews / Daily Sabah / CNN May 25 (Iranian delegation in Doha — Hormuz + frozen-asset mechanics; intel A3)",
-    "Markets dossier 2026-05-25 C1 (Goldman $120 Q3 foreclosed / JPM $60 re-enters if Brent closes sub-$100 3 sessions)",
-    "Carried: UAE OPEC exit effective May 1 (removes ~3M+ bpd theoretical spare; EIA 2027 spare-capacity 2.5M b/d)",
-    "Intel dossier 2026-05-25 A3, A4, B1"
-   ],
-   "verification": "Brent ~$100.21 / -3.2% LIVE = CONFIRMED MARKET DATA (thin holiday session); WTI ~$91 LIVE vs frozen yfinance = CONFIRMED data-status caveat (US Memorial Day); deal-anticipation re-pricing = CONFIRMED PROCESS (US-Iran progress on record, deal NOT signed); Iranian crude-return bearish-stack = STRUCTURAL ANALYSIS; UAE OPEC exit = CONFIRMED (effective May 1); June 7 ministerial = CONFIRMED scheduled."
-  },
-  {
-   "date": "2026-05-03",
-   "headline": "POST-UAE OPEC+ ARCHITECTURE — JUNE 7 MINISTERIAL FIRST STRUCTURAL TEST",
-   "sources": [
-    "Enerdata",
-    "Atlantic Council"
-   ],
-   "verification": "CONFIRMED"
-  },
-  {
-   "date": "2026-04-30",
-   "headline": "UAE OPEC EXIT TAKES EFFECT TOMORROW MAY 1 — CALENDAR INFLECTION; JEDDAH SUMMIT SAUDI-UAE RIFT VISIBLE; SAUDI 3-DAY CONSP",
-   "sources": [
-    "Al Jazeera",
-    "The National UAE"
-   ],
-   "verification": "CONFIRMED summit attendance + CONFIRMED al-Mazroue"
-  },
-  {
-   "date": "2026-04-29",
-   "headline": "UAE LEAVES OPEC AND OPEC+ EFFECTIVE MAY 1 — BIGGEST STRUCTURAL OPEC DEVELOPMENT IN A DECADE",
-   "sources": [
-    "The National UAE",
-    "Washington Post"
-   ],
-   "verification": "CONFIRMED via UAE state media + 7+ wires + Atlanti"
-  },
-  {
-   "date": "2026-04-28",
-   "headline": "GOLDMAN INSTITUTIONALIZES 'HIGHER FOR LONGER' AT $90 LATE-2026 BASE CASE; BRANCH 3 PRODUCTION-UNWIND THESIS FALSIFIED",
-   "sources": [
-    "TheStreet",
-    "OilPrice"
-   ],
-   "verification": "CONFIRMED Goldman forecast revision + CONFIRMED Br"
-  },
-  {
-   "date": "2026-04-27",
-   "headline": "BRANCH 3 RESOLUTION → JUNE MINISTERIAL PRODUCTION-UNWIND SPECULATION ACCELERATES; ARAMCO MAY OSP +$19.50/BBL PREMIUM SIG",
-   "sources": [
-    "Aramco",
-    "Bloomberg"
-   ],
-   "verification": "CONFIRMED Aramco OSP + structural production data;"
-  },
-  {
-   "date": "2026-07-03",
-   "headline": "OPEC+ AUGUST QUOTA DECISION SUNDAY 5 JUL — +~188K BPD EXPECTED (4TH CONSECUTIVE HIKE; JULY +188K SET 7 JUN; FIRST MEETINGS WITHOUT UAE POST-EXIT) — MORE BARRELS INTO A MARKET CITI CALLS SURPLUS ($60 YE); LANDS THE DAY BEFORE MONDAY'S FIRST FULL SESSION",
-   "sources": [
-    "CNBC 7 Jun",
-    "The National 3 Jul"
-   ],
-   "verification": "CONFIRMED (meeting); REPORTED (August expectation)"
-  },
-  {
-   "date": "2026-07-05",
-   "headline": "OPEC+ APPROVED +188K BPD FOR AUGUST (5 JUL, 5TH CONSECUTIVE HIKE; virtual; right to pause/reverse reaffirmed; one 'cut' mis-report discarded) — BARRELS INTO A MARKET THAT THEN RE-CLOSED: THE AUGUST UNWIND NOW CUSHIONS THE WAR PREMIUM",
-   "sources": [
-    "Yahoo/Reuters",
-    "CNBC 7 Jun baseline",
-    "The National"
-   ],
-   "verification": "CONFIRMED"
   }
  ],
  "historical_summaries": [
   {
-   "period": "2026-03",
-   "summary": "2 signals. OPEC+ agreed to 206K bpd increase for April (debated range 137K-548K bpd)",
+   "period": "2026-04",
+   "summary": "4 signals archived. [2026-04-30] UAE OPEC EXIT TAKES EFFECT TOMORROW MAY 1 — CALENDAR INFLECTION; JEDDAH SUMMIT SAUDI-UAE RIFT VISIBLE; SAUDI 3-DAY CONSP | [2026-04-29] UAE LEAVES OPEC AND OPEC+ EFFECTIVE MAY 1 — BIGGEST STRUCTURAL OPEC DEVELOPMENT IN A DECADE | [2026-04-28] GOLDMAN INSTITUTIONALIZES 'HIGHER FOR LONGER' AT $90 LATE-2026 BASE CASE; BRANCH 3 PRODUCTION-UNWIND THESIS FALSIFIED",
+   "signal_count": 4,
+   "auto": true
+  },
+  {
+   "period": "2026-05",
+   "summary": "3 signals archived. [2026-05-30] **PEACE-DIVIDEND DE-PRICING: BRENT -22% MoM TO ~$92, BIGGEST MONTHLY LOSS SINCE 2020; $90-100 SEEN 'FOR A COUPLE MONTHS.'** The unsigned 60-day MOU + Hormuz-reopen hopes dumped... | [2026-05-25] **BRENT BREAKS $100 (~$100.21 LIVE, INTRADAY SUB-$100, -3.2%); WTI ~$91 LIVE — DEAL-ANTICIPATION RE-PRICING IS NOW THE STRUCTURAL TEST FOR OPEC+ ARITHMETIC.** (1)... | [2026-05-03] POST-UAE OPEC+ ARCHITECTURE — JUNE 7 MINISTERIAL FIRST STRUCTURAL TEST",
+   "signal_count": 3,
+   "auto": true
+  },
+  {
+   "period": "2026-07",
+   "summary": "2 signals archived. [2026-07-05] OPEC+ APPROVED +188K BPD FOR AUGUST (5 JUL, 5TH CONSECUTIVE HIKE; virtual; right to pause/reverse reaffirmed; one 'cut' mis-report discarded) — BARRELS INTO A MARKET THAT THEN... | [2026-07-03] OPEC+ AUGUST QUOTA DECISION SUNDAY 5 JUL — +~188K BPD EXPECTED (4TH CONSECUTIVE HIKE; JULY +188K SET 7 JUN; FIRST MEETINGS WITHOUT UAE POST-EXIT) — MORE BARRELS INTO A MARKET...",
    "signal_count": 2,
    "auto": true
   },
   {
-   "period": "2026-04",
-   "summary": "11 signals. 9 DAYS WITHOUT EMERGENCY MEETING despite Brent at $100-118 — the highest sustained prices since the 2022 Russia shock | CONFIRMED: OPEC+ confirmed 206K bpd increase for April | April 5 meeting 2 DAYS AWAY — described as 'most consequential since formation",
-   "signal_count": 11,
+   "period": "2026-09",
+   "summary": "1 signals archived. [2026-09-14] No OPEC+ emergency response to the East-West pipeline outage or the >$100 print was found this sweep (NOT FOUND) — nor an SPR release. Saudi cannot readily compensate for a...",
+   "signal_count": 1,
+   "auto": true
+  },
+  {
+   "period": "2026-10",
+   "summary": "3 signals archived. [2026-10-31] The seven (Saudi Arabia, Russia, Iraq, Kuwait, Algeria, Kazakhstan, Oman) meet online Sun 1 Nov and are 'likely to keep their December oil output targets steady' (Reuters,... | [2026-10-26] No OPEC+ meeting or decision 13–26 Oct; the seven meet 1 Nov on December output. IEA (14 Oct): 2026 demand −2.6 mb/d, deficit through year-end, diesel tight into 2027; OPEC (13... | [2026-10-13] **OPEC+ (now seven: Saudi, Russia, Iraq, Kuwait, Kazakhstan, Algeria, Oman) held November targets on 4 Oct; Saudi target 10.5 mb/d vs ~7.4 mb/d actual (Kpler) — increases...",
+   "signal_count": 3,
+   "auto": true
+  },
+  {
+   "period": "2026-11",
+   "summary": "2 signals archived. [2026-11-08] **NO SIGNAL (6–8 Nov):** no statement after 1 Nov; other Gulf December OSPs not found. 29 Nov meeting pending. (intel SAU) | [2026-11-06] **NO SIGNAL; ARAMCO SEEKS ASIAN SHARE (5 Nov):** the $2 Asian OSP cut to ~−$7 (REPORTED) is consistent with share-seeking ahead of 29 Nov (inference). No October survey found....",
+   "signal_count": 2,
    "auto": true
   }
  ]

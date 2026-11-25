@@ -3,10 +3,10 @@
  "name": "European Central Bank (ECB)",
  "type": "institution",
  "created": "2026-03-28",
- "last_updated": "2026-11-20",
+ "last_updated": "2026-11-25",
  "summary": "ECB, Day 246. The ECB held its deposit rate at 2.50% on 29 Oct after debating a hike, and Lagarde signalled — conditionally — that December is the next step if the energy shock is confirmed; Reuters' sources call a 17 Dec hike 'all but certain', followed by a pause. Energy inflation is near 19% and TTF crossed €100 the day before, but the bank also noted that the bond-yield rise has tightened financing and France is in recession. In the same hour Lagarde announced she will leave early, on 7 Feb 2027. The war reaches the ECB through gas and oil prices; the constraint is French debt.",
  "current": {
-  "status": "Day 266: Santos Pereira (20 Nov): 'very significant pressures'; gas 'concerns us'; 17-Dec decision pending (leans hawkish); TTF ~€87"
+  "status": "Day 271: Non-monetary meeting 25 Nov (no emergency hike); >90% priced for 25bp hike (DFR 2.75%) on 17 Dec amid 4.0% Oct HICP and €91.67 TTF."
  },
  "active_triggers": [
   {
@@ -19,45 +19,8 @@
    ],
    "added": "2026-03-28",
    "notes": "REVIEWED 2026-10-13 — STAYS WATCHING — no inter-meeting action; 29 Oct hold priced.\n[prior] REVIEWED 2026-09-22 — STAYS WATCHING — Lagarde pushed back; storage 68% and zero Saudi Oct barrels are the winter risk.",
-   "note_2026-10-26": "[reviewed, stays watching] NOT FIRED.",
-   "note_2026-10-31": "[reviewed, stays watching] NOT FIRED — hike debated at a scheduled meeting and rejected.",
-   "note_2026-11-03": "[reviewed, stays watching] NOT FIRED.",
-   "note_2026-11-04": "[reviewed, stays watching] NOT FIRED.",
-   "note_2026-11-05": "[reviewed, stays watching] NOT FIRED — no ECB speaker 4–5 Nov. (intel ISR-A7)",
-   "note_2026-11-06": "[reviewed, stays watching] NOT FIRED — no emergency signal; December framing only. (intel ISR-A7)",
-   "note_2026-11-08": "[reviewed, stays watching] NOT FIRED. (intel ISR)",
-   "note_2026-11-09": "[reviewed, stays watching] NOT FIRED — no ECB speaker Monday. (intel ISR-A7)",
-   "note_2026-11-10": "[reviewed, stays watching] NOT FIRED. (intel ISR)",
-   "note_2026-11-11": "[reviewed, stays watching] NOT FIRED. (intel ISR-B3)",
-   "note_2026-11-12": "[reviewed, stays watching] NOT FIRED. (intel ISR-A13)",
-   "note_2026-11-13": "[reviewed, stays watching] NOT FIRED. (intel ISR)",
-   "note_2026-11-15": "[reviewed, stays watching] NOT FIRED. (intel ISR)",
-   "note_2026-11-16": "[reviewed, stays watching] NOT FIRED. (intel ISR)",
-   "note_2026-11-19": "[reviewed, stays watching] NOT FIRED — no ECB speaker found. (intel ISR B-4)",
-   "note_2026-11-20": "[reviewed, stays watching] NOT FIRED — Santos Pereira (Fri): 'very significant pressures'; gas 'concerns us' — no emergency move signalled; Lagarde gave no energy remarks. (intel ISR B-5)"
-  },
-  {
-   "condition": "The ECB HIKES in September (or explicitly signals a September hike), OR the energy-inflation deferral breaks and it is forced to act sooner — the 'September reckoning' the graph has flagged",
-   "status": "fired",
-   "cascade": [
-    "fed",
-    "european-ttf-gas",
-    "brent-crude",
-    "gold"
-   ],
-   "added": "2026-07-23",
-   "notes": "RETRO-CORRECTED 2026-10-13 → FIRED (10 Sep): the ECB raised the DFR 25bp to 2.50% on 10 Sep 2026. The 22-Sep 'RESOLVED UNFIRED/EXPIRED' status was based on a false premise (the node recorded a hold).\n[prior] REVIEWED 2026-09-22 — RESOLVED UNFIRED/EXPIRED: no September hike and Lagarde explicitly rejected energy-lockstep hiking (18 Sep). The energy-inflation deferral held. Graph Engineer note: meeting date/levels not verified in staging — status set on the hold + quote only.\n[prior] ADDED 23 Jul. The ECB PAUSED on 23 July explicitly citing Middle East/oil risk, with September flagged as the decision po",
-   "status_changed": "2026-10-13"
-  },
-  {
-   "condition": "29 Oct ECB: holds at 2.50% (consensus) — OR hikes; and does Lagarde pre-signal a December hike",
-   "status": "resolved",
-   "cascade": "A hike or a December pre-signal tightens EUR conditions into an LNG-driven winter; a dovish hold with French spread stress is the alternative.",
-   "added": "2026-10-13",
-   "notes": "Added 2026-10-13.",
-   "note_2026-10-26": "[reviewed, stays watching] PENDING 29 Oct — hold ~97% priced; watch for explicit December guidance (Nomura vs ING).",
-   "status_changed": "2026-10-31",
-   "note_2026-10-31": "[watching → resolved] RESOLVED: held at 2.50% (unanimous) after a hike was debated; Lagarde gave a CONDITIONAL pre-signal for December ('the sense of direction is quite clear' if confirmed); Reuters sources: 17 Dec 'all but certain'. (intel ISR-A9, MAC-A16)"
+   "note_2026-11-20": "[reviewed, stays watching] NOT FIRED — Santos Pereira (Fri): 'very significant pressures'; gas 'concerns us' — no emergency move signalled; Lagarde gave no energy remarks. (intel ISR B-5)",
+   "note_2026-11-25": "[reviewed, stays watching] 2026-11-25: NOT FIRED. 25 Nov meeting is scheduled non-monetary policy session."
   },
   {
    "condition": "ECB hikes 25bp (DFR to 2.75%) on 17 Dec — OR holds (likeliest if the 4-Nov flash HICP undershoots or a US–Iran deal sinks energy prices)",
@@ -70,49 +33,42 @@
    ],
    "added": "2026-10-31",
    "notes": "Reuters sources (29 Oct): 'all but certain', then a pause; ING: only 'a sharp worsening of growth' stops it; Bloomberg Economics: December ends the cycle. (intel ISR-A9/D)",
-   "note_2026-11-03": "[reviewed, stays watching] PENDING — first test the 4-Nov flash (consensus 3.9%). (intel ISR-A8)",
-   "note_2026-11-04": "[reviewed, stays watching] PENDING 17 Dec — the flash did NOT undershoot (4.0%, energy 20.8%), so the 'hold' path's main precondition failed; ~84% priced for a hike. (intel ISR-A8)",
-   "note_2026-11-05": "[reviewed, stays watching] PENDING — energy fell after the 4.0% flash (TTF ~€85, Brent $94.62); a December hike still framed 'nearly certain' (Reuters). (intel ISR-A7)",
-   "note_2026-11-06": "[reviewed, stays watching] PENDING 17 Dec, leaning hike — Zigman: 'rather big chance'; Lane hawkish; Lagarde 'data will tell'. BoE hiked to 4% (8–1) on 5 Nov citing the war's energy shock. (intel ISR-A7/B1)",
-   "note_2026-11-08": "[reviewed, stays watching] PENDING, leaning hike, firmer — Lagarde: only 'significant changes' would stop a December hike (ISR). (intel ISR)",
-   "note_2026-11-09": "[reviewed, stays watching] PENDING 17 Dec, leaning hike — no new voice. G7 ministers in Paris (9–10 Nov): Wadephul: 'We certainly cannot afford any military escalation at this point.' (intel ISR-A7/B1)",
-   "note_2026-11-10": "[reviewed, stays watching] PENDING — Lane: 'Prudent to hike in December if data don't shift'; Reuters: investors expect a wait into February. (intel ISR-B4)",
-   "note_2026-11-11": "[reviewed, stays watching] PENDING 17 Dec — pricing conflicts (66% vs mid-80s). (intel ISR-B3)",
-   "note_2026-11-12": "[reviewed, stays watching] PENDING 17 Dec — Reuters: markets price 'at least one quarter-point ECB rate hike by February 2027'. (intel ISR-A11)",
-   "note_2026-11-13": "[reviewed, stays watching] PENDING 17 Dec — no ECB speaker found Thursday. (intel ISR)",
-   "note_2026-11-15": "[reviewed, stays watching] PENDING 17 Dec — no ECB speaker found Friday. (intel ISR)",
-   "note_2026-11-16": "[reviewed, stays watching] PENDING (17 Dec) — no ECB speaker in the window. (intel ISR)",
-   "note_2026-11-19": "[reviewed, stays watching] PENDING (17 Dec) — euro-area October HICP final 4.0% (energy 21.0%; core revised up to 2.6%) firms the hike case while TTF falls; no ECB speaker on energy found 16–19 Nov. (intel ISR B-4)",
-   "note_2026-11-20": "[reviewed, stays watching] PENDING (17 Dec) — leans hawkish: Santos Pereira's 'very significant pressures' and 'the big question is whether it spreads from energy to other parts of the economy'; TTF back up to ~€87 on Norway and cold. (intel ISR B-5; markets.md D)"
+   "note_2026-11-20": "[reviewed, stays watching] PENDING (17 Dec) — leans hawkish: Santos Pereira's 'very significant pressures' and 'the big question is whether it spreads from energy to other parts of the economy'; TTF back up to ~€87 on Norway and cold. (intel ISR B-5; markets.md D)",
+   "note_2026-11-25": "[reviewed, stays watching] 2026-11-25: PENDING (17 Dec). Markets price >90% odds of 25bp hike."
   }
  ],
  "top_edges": [
   {
-   "to": "brent-crude",
-   "type": "inflation_transmission",
-   "weight": 10.0,
+   "to": "european-ttf-gas",
+   "type": "related",
+   "weight": 2.6,
    "directness": 1,
-   "last_activated": "2026-04-07",
-   "activation_count": 6
+   "last_activated": "2026-04-28",
+   "activation_count": 0
   },
   {
-   "to": "european-ttf-gas",
-   "type": "inflation_input",
-   "weight": 10.0,
+   "to": "brent-crude",
+   "type": "related",
+   "weight": 2.2,
    "directness": 1,
    "last_activated": "2026-04-07",
-   "activation_count": 5
+   "activation_count": 0
   },
   {
    "to": "fed",
-   "type": "policy_coordination",
-   "weight": 5.5,
+   "type": "related",
+   "weight": 1.1,
    "directness": 2,
    "last_activated": "2026-03-28",
-   "activation_count": 4
+   "activation_count": 0
   }
  ],
  "recent_signals": [
+  {
+   "date": "2026-11-25",
+   "headline": "ECB Governing Council holds a scheduled non-monetary policy meeting in Frankfurt on 25 Nov (technical agenda: bank minimum reserves/liquidity; no emergency hike signaled). Into the 17 Dec policy meeting, Eurozone Oct headline HICP at 4.0% (core ~2.5%), €91.67 TTF gas, and hawkish Nagel/Lagarde tone leave markets pricing >90% odds of a 25bp hike (DFR 2.50% → 2.75%). (Source: ECB europa.eu, Econostream)",
+   "verification": "CONFIRMED"
+  },
   {
    "date": "2026-11-20",
    "headline": "ECB, Fri 20 Nov: Vice-President Santos Pereira spoke of 'very significant pressures', said gas 'concerns us' and 'the big question is whether it spreads from energy to other parts of the economy'; a cold winter could bring 'storage disruptions' (REPORTED via relays). Lagarde gave no energy remarks; no BoE speaker. TTF +8% in two days to ~€87 on Norway and cold. The 17-Dec decision leans hawkish. (intel ISR B-5; markets.md D)",
@@ -137,80 +93,6 @@
    "date": "2026-11-11",
    "headline": "European closes Tue: STOXX 600 658.32 (+0.27%), DAX 26,347.45 (+0.31%), CAC 8,278.59 (+0.55%), FTSE 10,751.59 (−0.29%) — gains trimmed after the hot US CPI. Bund 10Y ~3.31% (+4bp). December-hike pricing conflicts (66% vs mid-80s, undated). No ECB speaker on Iran.",
    "verification": "CONFIRMED (closes) / REPORTED (pricing)"
-  },
-  {
-   "date": "2026-11-10",
-   "headline": "Lane (Bloomberg TV, 10 Nov): 'Prudent to hike in December if data don't shift'; Reuters: investors expect a wait into February.",
-   "verification": "REPORTED"
-  },
-  {
-   "date": "2026-11-09",
-   "headline": "No ECB speaker Monday; 17-Dec hike still leaning. G7 Paris: Wadephul against escalation.",
-   "verification": "REPORTED"
-  },
-  {
-   "date": "2026-11-08",
-   "headline": "**LAGARDE: ONLY 'SIGNIFICANT CHANGES' STOP DECEMBER (6–7 Nov).** No European government statement on Iran in the window. (REPORTED; intel ISR)",
-   "verification": "REPORTED"
-  },
-  {
-   "date": "2026-11-06",
-   "headline": "**DECEMBER HIKE TALK FIRMS; THE BoE MOVED FIRST (5 Nov).** Bank of England +25bp to 4% (8–1), citing the Middle East energy shock; Bailey: 'unless the conflict in the Middle East is resolved, neither does it seem likely to be the last increase.' ECB: Zigman 'rather big chance' of December; Lane hawkish; Lagarde 'data will tell'. (CONFIRMED; intel ISR-A7/B1)",
-   "verification": "CONFIRMED"
-  },
-  {
-   "date": "2026-11-05",
-   "headline": "No ECB speaker 4–5 Nov; a December hike still framed 'nearly certain' (Reuters) after the 4.0% flash, even as TTF and Brent fell. (REPORTED; intel ISR-A7)",
-   "verification": "REPORTED"
-  },
-  {
-   "date": "2026-11-04",
-   "headline": "Euro-area October flash HICP 4.0% (Sept 3.8%; Reuters-poll consensus 3.9%, FXStreet 4.0%), energy +20.8% y/y, core 2.5% (unchanged), services 3.3% (Eurostat, 4 Nov) — the highest since September 2023. A December ECB hike ~84% priced. No ECB speaker found. (CONFIRMED; intel ISR-A8, MAC-B3)",
-   "verification": "CONFIRMED"
-  },
-  {
-   "date": "2026-11-03",
-   "headline": "No ECB speaker found 30 Oct–3 Nov. Euro-area flash HICP due 4 Nov: Reuters-poll consensus 3.9% headline (core ~2.5%). TTF back below €100 softens the energy input. BoE expected to hike to 4.00% on 5 Nov. (REPORTED consensus; intel ISR-A8)",
-   "verification": "REPORTED"
-  },
-  {
-   "date": "2026-10-31",
-   "headline": "**29 OCT: UNANIMOUS HOLD AT 2.50% AFTER DEBATING A HIKE; DECEMBER CONDITIONALLY SIGNALLED; LAGARDE LEAVING EARLY.** DFR 2.50% / MRO 2.65% / MLF 2.90%. Lagarde: the Council discussed whether 'a rate rise would be appropriate, but decided unanimously to keep rates on hold'; if the situation 'is going to be confirmed… the sense of direction is quite clear'. Statement: energy prices 'have risen above the baseline' and 'have continued to rise, posing upside risks'; energy inflation 18.9% (Sept), headline 3.8%; 'financing conditions have tightened'; on France the solution 'lies at home'. Reuters sources: a 17 Dec hike 'all but certain', then a pause; staff estimates show the yield rise cutting 2027–28 growth by 100bp and inflation by 90bp. Lagarde will step down on 7 Feb 2027 ('I don't think that I can be comfortable in that neutrality'). Euro-area flash HICP due 4 Nov; Q3 GDP +0.4% q/q (France −0.1%). (CONFIRMED decision; REPORTED sources; intel ISR-A9/A10/B1, MAC-A16)",
-   "verification": "CONFIRMED/REPORTED"
-  },
-  {
-   "date": "2026-10-26",
-   "headline": "29 Oct: a hold at DFR 2.50% is ~97% priced; December hike consensus ('a done deal' — Nomura; ING: 'the bond market has taken over the ECB's job'). Euro-area October flash HICP is 4 Nov (not 30 Oct) — the ECB meets without it; September HICP final 3.8%. France is the bigger story: OAT >5%, spread ~150–170bp, riots. Schnabel's early exit reshapes the debate. TTF €97 intraday feeds the December case. (REPORTED pricing; intel ISR-A10/B3)",
-   "verification": "REPORTED"
-  },
-  {
-   "date": "2026-10-13",
-   "headline": "**CORRECTION (HIGH): the ECB HIKED 25bp on 10 Sep 2026 to a 2.50% deposit rate (MRO 2.65%, MLF 2.90%) — its second 2026 hike after 11 June. The 22-Sep node entry 'ECB HELD in September' was WRONG** (Chief-of-Station spot-check: Euronews, CNBC, admiralmarkets, BTA — independent). Lagarde's 'not in lockstep' (18/28 Sep) was about pace after hiking. Euro-area Sept HICP flash 3.8% (energy +18.8% y/y; core 2.5%). French OAT–Bund 154bp (2 Oct, widest since 2011); Spain snap election 29 Nov. Money markets 0.28 hikes for 29 Oct; Reuters poll (8 Oct): hold at 2.50% on 29 Oct (all but 3 of 73), December hike (64 of 73), peak 2.75–3.00%. BoE held 3.75% (6–3) 17 Sep; next 5 Nov. — CONFIRMED."
-  },
-  {
-   "date": "2026-09-22",
-   "headline": "**ECB HELD in September; Lagarde (Bloomberg, 18 Sep): 'Interest rates do not move in lockstep with the price of energy' — pushing back on automatic energy-driven hikes.** Same week Europe's physical exposure rose: Aramco zero October allocations to all European term buyers (Bloomberg), EU gas storage 68% (two-decade low for the date), TTF €73 after −7.9% Mon. The 'September reckoning' trigger resolves UNFIRED. (Bloomberg; investinglive; OilPrice; TE) — hold REPORTED (search summary; rate levels in results appear stale-year — not encoded); Lagarde quote CONFIRMED."
-  },
-  {
-   "date": "2026-04-28",
-   "headline": "MERZ 'HUMILIATING' FRAMING IS FIRST MAJOR EUROPEAN-LEADER TONE SHIFT; ECB APRIL 29-30 MEETING IN <48 HOURS HOLDING AT 2.",
-   "sources": [
-    "Irish Times",
-    "TradingEconomics"
-   ],
-   "verification": "CONFIRMED Merz framing + CONFIRMED TTF data + CONF"
-  },
-  {
-   "date": "2026-07-19",
-   "headline": "**THE ECB MEETS THURSDAY 23 JULY into a gas shock its own projections do not capture.** Markets price ~95.3% hold (3.4% for +25bp). This is a NON-PROJECTION meeting, so June's staff forecasts stand unrevised — and those put 2026 headline inflation at 3.0% with **Q3 energy inflation at 12.5%, a forecast made BEFORE TTF broke EUR57.** The ECB hiked 25bp on 11 June (deposit rate 2.25%, MRO 2.40%, MLF 2.65%, effective 17 Jun) — its first hike in three years, explicitly attributed to the energy path. CNBC's European desk reports an ECB rates rethink amid an 'extremely volatile' outlook. The physical backdrop is worse than the price: EU gas storage 53% full against a 75% five-year norm (lowest in 15 years), July injections at a six-year low, net injections since April covering only 40% of winter need, and **Brussels has already RELAXED the mandatory storage target from 90% to 80% with a further 4% deviation allowed — a regulator conceding the target is unreachable before winter begins.** Germany has passed a two-month, EUR1.6bn fuel-tax relief with petrol above the symbolic EUR2/litre — the political tell that this has stopped being a market story there. CONFIRMED."
-  },
-  {
-   "date": "2026-07-22",
-   "headline": "**The ECB will HOLD Thursday 23 July, with September flagged as the 'reckoning.'** Eurozone CPI is 2.8% (20 Jul); this is a NON-projection meeting, so June's stale Q3 energy-inflation forecast (12.5%, set before TTF broke EUR57) stands unrevised while **TTF is now EUR61.37 (+44.8% 1M, a new cycle high)** on the continued absence of Qatari LNG through Hormuz. Like the Fed, the ECB is treating a genuine supply shock as deferrable — the September meeting, with fresh projections, is where the energy path bites. CONFIRMED."
-  },
-  {
-   "date": "2026-07-23",
-   "headline": "**The ECB PAUSED on 23 July, explicitly citing Middle East/oil risk — the stagflation frame now has central-bank confirmation.** Reuters: 'ECB to pause rate hikes but may signal more is needed'; Anadolu: 'remains cautious amid Middle East risks'; France 24: 'New Mideast fighting puts eurozone rate-setters on alert.' Eurozone CPI 2.8%; a non-projection meeting, so June's stale Q3 energy-inflation forecast (12.5%) stands unrevised while TTF prints a fresh cycle high (EUR63.75). **September is flagged as the decision point, and the debate is a HIKE not a cut** — i.e. the ECB is deferring the energy shock to Q3 exactly as the Fed is. This confirms the 'September reckoning' the graph flagged. CONFIRMED (decision landing just after the data window; well-corroborated)."
   }
  ],
  "historical_summaries": [
@@ -222,8 +104,32 @@
   },
   {
    "period": "2026-04",
-   "summary": "11 signals. Eurostat March flash: Eurozone inflation 2 | ECB at deposit rate 2 | ECB rate hike probability surged to 84% (from 76% on April 2)",
-   "signal_count": 11,
+   "summary": "1 signals archived. [2026-04-28] MERZ 'HUMILIATING' FRAMING IS FIRST MAJOR EUROPEAN-LEADER TONE SHIFT; ECB APRIL 29-30 MEETING IN <48 HOURS HOLDING AT 2.",
+   "signal_count": 1,
+   "auto": true
+  },
+  {
+   "period": "2026-07",
+   "summary": "3 signals archived. [2026-07-23] **The ECB PAUSED on 23 July, explicitly citing Middle East/oil risk — the stagflation frame now has central-bank confirmation.** Reuters: 'ECB to pause rate hikes but may... | [2026-07-22] **The ECB will HOLD Thursday 23 July, with September flagged as the 'reckoning.'** Eurozone CPI is 2.8% (20 Jul); this is a NON-projection meeting, so June's stale Q3... | [2026-07-19] **THE ECB MEETS THURSDAY 23 JULY into a gas shock its own projections do not capture.** Markets price ~95.3% hold (3.4% for +25bp). This is a NON-PROJECTION meeting, so June's...",
+   "signal_count": 3,
+   "auto": true
+  },
+  {
+   "period": "2026-09",
+   "summary": "1 signals archived. [2026-09-22] **ECB HELD in September; Lagarde (Bloomberg, 18 Sep): 'Interest rates do not move in lockstep with the price of energy' — pushing back on automatic energy-driven hikes.** Same...",
+   "signal_count": 1,
+   "auto": true
+  },
+  {
+   "period": "2026-10",
+   "summary": "3 signals archived. [2026-10-31] **29 OCT: UNANIMOUS HOLD AT 2.50% AFTER DEBATING A HIKE; DECEMBER CONDITIONALLY SIGNALLED; LAGARDE LEAVING EARLY.** DFR 2.50% / MRO 2.65% / MLF 2.90%. Lagarde: the Council... | [2026-10-26] 29 Oct: a hold at DFR 2.50% is ~97% priced; December hike consensus ('a done deal' — Nomura; ING: 'the bond market has taken over the ECB's job'). Euro-area October flash HICP... | [2026-10-13] **CORRECTION (HIGH): the ECB HIKED 25bp on 10 Sep 2026 to a 2.50% deposit rate (MRO 2.65%, MLF 2.90%) — its second 2026 hike after 11 June. The 22-Sep node entry 'ECB HELD in...",
+   "signal_count": 3,
+   "auto": true
+  },
+  {
+   "period": "2026-11",
+   "summary": "2 signals archived. [2026-11-10] Lane (Bloomberg TV, 10 Nov): 'Prudent to hike in December if data don't shift'; Reuters: investors expect a wait into February. | [2026-11-09] No ECB speaker Monday; 17-Dec hike still leaning. G7 Paris: Wadephul against escalation.",
+   "signal_count": 2,
    "auto": true
   }
  ]

@@ -3,81 +3,60 @@
  "name": "Samsung Electronics",
  "type": "company",
  "created": "2026-05-15",
- "last_updated": "2026-11-20",
+ "last_updated": "2026-11-25",
  "summary": "Samsung, Day 266. ₩183,100 on 20 Nov, −7.0% on the day and −11% on the week, as the AI/chip sell-off and new US export rules — under which Samsung and TSMC reportedly paused some chip shipments to China (FT) — took KOSPI below 5,000 for a second time. Earnings are not the issue (record Q3 operating profit; a low forward multiple); policy and the AI-valuation unwind are. No memory-pricing guidance cut and no helium-driven production action. War share ~0%.",
  "current": {
-  "price": "₩183,100 (20 Nov close, −7.01%)",
-  "delta_1d": "−3.0% (30 Oct)",
-  "attribution": "AI-ROTATION driver (post-Broadcom June 4 chip repricing), NOT a Gulf signal (~0% crisis). Helium inventory secured defuses the near-term cliff (carry-forward) — the +~6% is sentiment/positioning, not input-supply.",
+  "price": "₩170,800 live (25 Nov, −9.82%)",
+  "delta_1d": "−9.82% (25 Nov)",
+  "attribution": "Wall Street AI/SOX −7.88% spillover; ~0% war share.",
   "kospi_weight": "Samsung + SK Hynix = >50% of KOSPI market cap (~72% of the index's YTD gains)",
   "status": "No memory-pricing guidance cut; China-shipment pause reported (FT, 19 Nov)"
  },
- "active_triggers": [
-  {
-   "condition": "Samsung announces production halt or supply guidance cut within 60 days",
-   "status": "expired",
-   "cascade": [
-    "kospi",
-    "south-korea",
-    "semiconductors",
-    "helium"
-   ],
-   "added": "2026-05-15",
-   "note_2026-06-10": "STAYS watching. No production halt or guidance cut announced; the helium near-term cliff remains defused by secured inventory. Jun 9 +~6% was an AI-rotation rebound, not an input-supply event.",
-   "notes": "REVIEWED 2026-09-22 — STAYS WATCHING — opposite: record exports.",
-   "status_changed": "2026-10-26",
-   "note_2026-10-26": "[watching → expired] 60-day window from 15 May lapsed. Housekeeping."
-  },
-  {
-   "condition": "Samsung 18-day strike triggers KOSPI/SMH drawdown >5% within 5 sessions of May 21 start",
-   "status": "expired",
-   "cascade": [
-    "kospi",
-    "south-korea",
-    "semiconductors"
-   ],
-   "added": "2026-05-15",
-   "note_2026-06-10": "STAYS watching. No fresh strike-driven drawdown this window; the recent KOSPI/Samsung volatility (Jun 8 plunge, Jun 9 rebound) was AI-valuation/positioning, not strike-driven.",
-   "status_changed": "2026-10-26",
-   "note_2026-10-26": "[watching → expired] May window lapsed. Housekeeping."
-  }
- ],
+ "active_triggers": [],
  "top_edges": [
   {
+   "to": "helium",
+   "type": "helium_consumption_dependency_qatar_64_7_percent_hers_recovery_18_6_percent_coverage",
+   "weight": 4.4,
+   "directness": 1,
+   "last_activated": "2026-07-19",
+   "activation_count": 1,
+   "context": "[2026-07-19] Held at 8.0. Conservation protocols active since March (non-critical use cut, high-value lines prioritised, safety stock drawn down, US/Russia sourcing) with NO formal production cut announced — the trigger requires a confirmed halt, and reduced output is not a halt."
+  },
+  {
    "to": "kospi",
-   "type": "index_concentration_largest_weighting_plus6pct_drove_kospi_rebound_jun9_ai_deals",
-   "weight": 9.0,
+   "type": "index_concentration_largest_weighting_minus7pct_drove_kospi_minus5_5pct_circuit_breaker_jun5",
+   "weight": 3.5,
    "directness": 1,
    "last_activated": "2026-06-10",
-   "activation_count": 3,
-   "context": "2026-06-10: Samsung +~6% (with SK Hynix +~6%) helped drive KOSPI's ~4.8% Jun 9 rebound (NVIDIA-Korea AI deals + Lee 'undervalued') after a >8% Jun 8 plunge — the concentration edge fired UP this window after firing DOWN on Jun 5. Weight held at 9.0 (established directness-1 concentration edge)."
-  },
-  {
-   "to": "helium",
-   "type": "consumption_dependency_qatar_64_7_percent",
-   "weight": 8.0,
-   "directness": 1,
-   "last_activated": "2026-05-15",
-   "activation_count": 1
-  },
-  {
-   "to": "south-korea",
-   "type": "national_economic_significance",
-   "weight": 8.5,
-   "directness": 1,
-   "last_activated": "2026-05-15",
-   "activation_count": 1
+   "activation_count": 0,
+   "context": "Samsung + SK Hynix = 42.2% of KOSPI cap-weighted. Samsung -8.6% Friday. JPMorgan loss estimate up to ₩43T ($28.8B) — materially larger than ~₩1T/day public anchor."
   },
   {
    "to": "semiconductors",
-   "type": "global_memory_leader",
-   "weight": 9.0,
+   "type": "18_day_strike_may21_synchronised_with_helium_clock_expiry_window_may16_23_and_sk_hynix_capacity_zero",
+   "weight": 2.9,
+   "directness": 1,
+   "last_activated": "2026-05-16",
+   "activation_count": 0,
+   "context": "April one-day strike caused 18% drop in memory fab output, 58% drop in foundry output on affected shift. JPMorgan ₩43T worst-case. Samsung-SK Hynix-helium triple supply-side stack."
+  },
+  {
+   "to": "south-korea",
+   "type": "national_economic_significance_18_day_strike_may_21",
+   "weight": 2.6,
    "directness": 1,
    "last_activated": "2026-05-15",
-   "activation_count": 1
+   "activation_count": 0,
+   "context": "Samsung 18-day strike planned May 21-June 7 (CONFIRMED — Bloomberg + Korean press). Full-stoppage projection ~1 trillion won/day damage. PM Kim Min-seok emergency ministerial meeting. April one-day strike caused 18% memory fab output drop, 58% foundry output drop per shift."
   }
  ],
  "recent_signals": [
+  {
+   "date": "2026-11-25",
+   "headline": "Samsung Electronics fell −9.53% live Wed 25 Nov (₩170,800, −9.82% in market-data.json) as Asian chipmakers reversed Tuesday's Jensen Huang bounce following Wall Street's SOX −7.88% rout. (Source: yfinance, CNBC)",
+   "verification": "CONFIRMED"
+  },
   {
    "date": "2026-11-20",
    "headline": "Samsung ₩196,900 (19 Nov) → ₩183,100 (20 Nov close, −7.01%; −11.1% w/w) in KOSPI's second break below 5,000 — on the US AI rout and the reported Samsung/TSMC pause of some chip shipments to China under new US rules (FT; SBS). No memory-pricing guidance cut; no helium-driven action. AI/export-policy driver, ~0% war. (yfinance; SBS; markets.md A, C2)",
@@ -87,138 +66,6 @@
    "date": "2026-11-19",
    "headline": "Samsung ₩196,800 (16 Nov) / ₩190,300 (17 Nov) / ₩194,700 (18 Nov) / ₩196,900 (19 Nov close) — through KOSPI's 17-Nov break of 5,000; no memory-pricing guidance cut found. AI-rotation driver, not a Gulf signal.",
    "verification": "CONFIRMED (prices)"
-  },
-  {
-   "date": "2026-11-06",
-   "headline": "**−6.4% FRI (₩188,700) after −7.6% Thu:** AI rout. (CONFIRMED; CoS)",
-   "verification": "CONFIRMED"
-  },
-  {
-   "date": "2026-11-05",
-   "headline": "Samsung ₩201,500 (−7.6%) Thu intraday. (CONFIRMED; intel MAC-A6)",
-   "verification": "CONFIRMED"
-  },
-  {
-   "date": "2026-11-03",
-   "headline": "Samsung ₩229,000 (+1.8%, 2 Nov) → ₩219,500 (−4.15%, 3 Nov) on AI-funding contagion. No helium-driven cut. (CONFIRMED; intel MAC-A8)",
-   "verification": "CONFIRMED"
-  },
-  {
-   "date": "2026-10-31",
-   "headline": "Q3 (29 Oct): operating profit ~KRW 107.4trn — the first-ever >KRW 100trn quarter (Device Solutions KRW 106.5trn); net profit KRW 75.1trn missed; memory shortage seen through 2027, possibly 2028. Shares fell ~5% after the release and −3.0% on 30 Oct to ₩225,000 (+5.6% since 26 Oct). No helium constraint mentioned. (CONFIRMED/REPORTED; intel MAC-A11)",
-   "verification": "CONFIRMED"
-  },
-  {
-   "date": "2026-10-26",
-   "headline": "Samsung −9.48% to ₩210,000 on 15 Oct (KOSPI breaker); ₩213,000 on 26 Oct (−8.2% since 13 Oct). Preliminary Q3 operating profit ~₩107.4trn (8 Oct); final Q3 on 29 Oct. SK Securities: 3.3× forward P/E. No helium-driven production action. (CONFIRMED; markets C5)",
-   "verification": "CONFIRMED"
-  },
-  {
-   "date": "2026-10-13",
-   "headline": "**Samsung −7.39% to ₩232,000 (13 Oct; from ₩272,000 on 6 Oct) on China's CXMT DRAM announcement and AI-capex doubts.** Non-war; no helium-related production notice. — CONFIRMED."
-  },
-  {
-   "date": "2026-09-22",
-   "headline": "**Samsung +5.0% to ₩274,000 Mon 21 Sep (intraday +5.4%) on Korea's record Sept 1–20 chip exports ($34.12bn) — no helium-driven output cut; production intact.** (Korea Times; SED) — CONFIRMED."
-  },
-  {
-   "date": "2026-09-17",
-   "headline": "**Bargain-hunting rally: Samsung +2.0%, SK Hynix +4.1% (Wed), KOSPI ends a 4-day slide; won −1.4% Thu post-Fed. SMH $545.56 (+0.6%; −8.2% 1M) — the monthly drawdown is rates (10Y 5%) + AI-capex debate, not the war; helium (Qatar Helium2 ~25%) remains a structural, not acute, drag. (Korea JoongAng; yfinance) — CONFIRMED prices.**"
-  },
-  {
-   "date": "2026-09-14",
-   "headline": "Samsung −3.4% (14 Sep) with KOSPI −3.4%: Fed-hike fear + ME risk-off + 'AI slowdown' call; a won at 1,346 (+15% since 1 Jul) is a translation drag on earnings (Korea JoongAng). Helium cascade stays cut. (Seoul Economic Daily/Korea JoongAng — CONFIRMED)"
-  },
-  {
-   "date": "2026-06-12",
-   "headline": "Bounced + in the KOSPI risk-on/AI rebound (12 Jun) as North-Asia tech rallied on US-Iran de-escalation relief + the AI/memory valuation rebound (SMH +1.7%) — a whipsaw from the 10 Jun circuit-breaker week. Structural overhang (IDC -13% 2026 smartphones, helium ~6-mo inventories) persists underneath the bounce.",
-   "sources": [
-    "market-data.py",
-    "markets.md D"
-   ],
-   "verification": "CONFIRMED (price)"
-  },
-  {
-   "date": "2026-06-11",
-   "headline": "Samsung -6.1% in the KOSPI circuit-breaker week -- the memory complex hit by IDC's record -13% 2026 smartphone-volume forecast (demand-side, non-war) layered on the post-Broadcom AI unwind and the structural helium overhang (Korean fabs rationing ultra-pure helium, ~6-mo inventories). VKOSPI at a record.",
-   "sources": [
-    "markets.md C4",
-    "IDC"
-   ],
-   "verification": "CONFIRMED (price); REPORTED (IDC)"
-  },
-  {
-   "date": "2026-06-10",
-   "headline": "**SAMSUNG +~6% IN THE JUN 9 CHIP REBOUND — AI-ROTATION DRIVER, NOT A GULF SIGNAL.** Samsung gained +~6% on June 9 in the broad Korean chip rebound (NVIDIA-Korea AI-cooperation deals + President Lee's 'KOSPI is undervalued' remarks + bargain-hunting), as KOSPI rebounded ~4.8% after an >8% June 8 plunge. AI-rotation tape (post-Broadcom June 4 chip repricing), ~0% crisis, NOT a West Asia/Gulf signal. Helium inventory secured defuses the near-term cliff (carry-forward) — the +~6% is sentiment/positioning, not input-supply. Samsung (with SK Hynix) has been the SINK for FII capital leaving India; the bidirectional consecutive-day swings show a two-sided, volatile substitution trade, but the Jun 9 AI-deal rebound reasserts the bid (no confirmed sustained reversal). No production-halt; both triggers stay watching.",
-   "sources": [
-    "Markets dossier 2026-06-10 C7 (Samsung +~6% in Jun 9 chip rebound; NVIDIA-Korea AI deals + Lee 'undervalued'; KOSPI +~4.8% Jun 9 after >8% Jun 8 plunge; Samsung+SK Hynix >50% of cap / ~72% of YTD gains)",
-    "Helium read carry-forward (SK hynix secured inventory — near-term cliff defused)"
-   ],
-   "verification": "Samsung +~6% (Jun 9) = REPORTED (market data); NVIDIA-Korea AI deals + Lee 'undervalued' driver = REPORTED; AI-rotation-not-Gulf attribution + helium-cliff-defused = STRUCTURAL ANALYSIS (markets C7 + carried helium read), ~0% crisis. No production halt; no trigger to active."
-  },
-  {
-   "date": "2026-06-06",
-   "headline": "**SAMSUNG -7% CONFIRMED IN THE 5-JUNE ASIA SESSION — REALISED VALUATION/POSITIONING UNWIND, NOT INPUT-SUPPLY; SAME MOVE PREVIEWED 06-04.** The 5-June session realised the crack: Samsung -7% (SK Hynix -9%, KOSPI -5.5% with a circuit breaker, worst KOSPI day in 19 months) as the crowded, leveraged North-Asia AI-memory trade unwound on the broad rates/AI risk-off (Broadcom AI-guidance miss + hot May jobs 172K vs ~85K). VALUATION/positioning (~0% crisis), NOT input-supply — the helium overhang eased (SK hynix secured/diversified inventory carry-forward), so the -7% is crowded-trade de-risking, not a helium-cliff event. GRAPH HYGIENE: same -7% previewed 06-04 — confirm/refine, do NOT double-count. Samsung (with SK Hynix) has been the SINK for the FII capital leaving India — its realised valuation crack is hard evidence the capital_substitution trade can reverse toward India (markets C1/E1). No production-halt; trigger stays watching.",
-   "sources": [
-    "Markets dossier 2026-06-06 (Samsung -7% in 5-June Asia session; KOSPI -5.5% circuit breaker; valuation/positioning not helium); helium read carry-forward (SK hynix secured inventory)"
-   ],
-   "verification": "Samsung -7% = CONFIRMED (market data); Broadcom guide-miss + hot May jobs driver = CONFIRMED; valuation/positioning-not-input-supply + capital_substitution-reversal = STRUCTURAL ANALYSIS (markets C1/E1). GRAPH HYGIENE: same move previewed 06-04 (confirm/refine, not a fresh leg). No trigger to active."
-  },
-  {
-   "date": "2026-06-04",
-   "headline": "**SAMSUNG -7% ON BROADCOM'S AI-GUIDANCE MISS — THE FIRST VALUATION CRACK IN THE SUPERCYCLE.** Broadcom's after-the-bell guide miss (AVGO -12.6%, SMH -4.4% live) cracked the AI-memory trade: Samsung -7%, SK Hynix -9%, KOSPI -5.3%. VALUATION (~0% crisis), NOT helium — SK Hynix said it secured sufficient inventory (intel A11), easing the near-term Korea cliff; Samsung's position not separately confirmed today. Samsung (with SK Hynix) has been the SINK for the FII capital leaving India — its first valuation crack is the first hard evidence the capital_substitution trade can reverse toward India (markets C1/E1). No production-halt; trigger stays watching.",
-   "sources": [
-    "Markets dossier 2026-06-04 C1/E1 (Samsung -7% on Broadcom; valuation not helium); Intel A11 (helium read)"
-   ],
-   "verification": "Samsung -7% = CONFIRMED (market data); Broadcom guide-miss driver = CONFIRMED; valuation-not-helium + capital_substitution-reversal = STRUCTURAL ANALYSIS (markets C1/E1). No trigger to active."
-  },
-  {
-   "date": "2026-05-19",
-   "headline": "**SAMSUNG LABOR STRIKE RISK MAY 21 — UP TO ₩31T OPERATING PROFIT AT RISK; KOREAN 'AI PROFIT REDISTRIBUTION' POLICY OVERHANG SPOOKING FOREIGN TECH BUYERS.** Samsung Electronics labor negotiations broke down per TradingKey. The Samsung HBM4 mass-production schedule pushed to February 2026 per Digitimes — Samsung leading 12-layer shipments. **The strike risk is an idiosyncratic event riding on top of the helium-clock background overhang** — separable from the Iran cascade but ADDITIVE to memory-sector pressure. The 'AI profit redistribution' policy overhang persists until Korean government clarifies — drove 8th consecutive session of foreign selling in KOSPI on Tuesday.",
-   "sources": [
-    "TradingKey (Samsung labor)",
-    "Seoul Economic Daily",
-    "Digitimes (HBM4)",
-    "Markets dossier C5"
-   ],
-   "verification": "Samsung labor strike May 21 risk = REPORTED (TradingKey); ₩31T operating profit at risk = REPORTED; HBM4 production schedule = REPORTED (Digitimes); foreign selling 8th consecutive session = CONFIRMED."
-  },
-  {
-   "date": "2026-05-15",
-   "headline": "**SAMSUNG 18-DAY STRIKE CONFIRMED MAY 21-JUNE 7** (CONFIRMED — Bloomberg, Tom's Hardware, Korea Herald, Korea Times, Manila Times). Largest labor union failed to reach wage deal May 12-13 after two days of marathon government-mediated talks. Union demands: remove bonus cap, allocate 15% of operating profit to worker bonuses, formalise in employment contracts. **April's one-day strike caused 18% drop in memory fab output, 58% drop in foundry output per shift; full-stoppage projections ~1 trillion won ($700M) per day.** PM Kim Min-seok called emergency ministerial meeting. Samsung Electronics intraday -5.4% May 15 from prior-day all-time high 296,000 won as KOSPI reversed from 8,000 milestone to close -6.1% at 7,493 — single largest equity move of the cycle.",
-   "sources": [
-    "Bloomberg (Samsung labor talks collapse primary)",
-    "Tom's Hardware (Samsung 18-day strike deep-dive)",
-    "Korea Herald + Korea Times (Korean primary press)",
-    "UPI",
-    "Manila Times",
-    "TrendForce May 13 (Samsung strike contained-on-revenue-impact analyst note)"
-   ],
-   "verification": "18-day strike planned May 21-June 7 = CONFIRMED ACTION (Bloomberg + Korean press primary multi-cluster); April 18%/58% output drop = CONFIRMED (Korea Herald primary); KOSPI close 7,493 = CONFIRMED (yfinance/markets dossier); Samsung public statements indicate continued effort to reach agreement."
-  },
-  {
-   "date": "2026-07-02",
-   "headline": "NAMED IN DRAM PRICE-COLLUSION CLASS-ACTION (with Micron) — part of the NON-CRISIS memory selloff (SMH -4.5%, MU -10%; Apple-CXMT China DRAM defection report); memory-complex weakness is legal/demand-driven, NOT the helium/Qatar channel — keep channels separate",
-   "sources": [
-    "TradingKey",
-    "Invezz"
-   ],
-   "verification": "REPORTED (2 sources); explicitly non-crisis"
-  },
-  {
-   "date": "2026-07-17",
-   "headline": "SAMSUNG -8.77% IN THE 16-17 JUL KOSPI CRASH SESSION (circuit breaker); MEMORY COMPLEX IN BEAR MARKET (-20%+ FROM HIGHS) ON THE DRAM COLLUSION SUIT + CXMT THREAT + BoK HIKE + ASML PRICING; HELIUM RATIONING AT KOREAN FABS (64.7% QATAR-DEPENDENT) IS THE WAR'S CONTRIBUTION — REAL BUT MINORITY (~35% of the KOSPI move)",
-   "sources": [
-    "Seoul Economic Daily",
-    "MLQ",
-    "KED Global",
-    "Tom's Hardware (helium)"
-   ],
-   "verification": "CONFIRMED tape; split REPORTED"
-  },
-  {
-   "date": "2026-07-19",
-   "headline": "Running helium conservation protocols since March — non-critical use cut, high-value lines prioritised, safety stock drawn down, alternative sourcing from the US and Russia — but **no formal production cut announced.** Named alongside SK Hynix and Micron in the DRAM price-fixing class action filed 25 June, which is the single largest driver of the KOSPI's -23.1% month and is entirely non-Iranian. Korea imports 64.7% of its helium from Qatar, and the 8-12 week rationing-to-shipment lag means March/April constraints land in July-September prints. CONFIRMED."
   }
  ],
  "price_snapshots": [
@@ -226,6 +73,49 @@
    "date": "2026-11-20",
    "price": "₩183,100 (20 Nov, −7.01%)",
    "trigger": "AI/chip crash + reported China-shipment pause under new US rules"
+  },
+  {
+   "date": "2026-11-25",
+   "price": "₩170,800 live (25 Nov, −9.82%)",
+   "trigger": "Asian AI/chip rout following SOX −7.88%."
+  }
+ ],
+ "historical_summaries": [
+  {
+   "period": "2026-05",
+   "summary": "2 signals archived. [2026-05-19] **SAMSUNG LABOR STRIKE RISK MAY 21 — UP TO ₩31T OPERATING PROFIT AT RISK; KOREAN 'AI PROFIT REDISTRIBUTION' POLICY OVERHANG SPOOKING FOREIGN TECH BUYERS.** Samsung Electronics... | [2026-05-15] **SAMSUNG 18-DAY STRIKE CONFIRMED MAY 21-JUNE 7** (CONFIRMED — Bloomberg, Tom's Hardware, Korea Herald, Korea Times, Manila Times). Largest labor union failed to reach wage...",
+   "signal_count": 2,
+   "auto": true
+  },
+  {
+   "period": "2026-06",
+   "summary": "5 signals archived. [2026-06-12] Bounced + in the KOSPI risk-on/AI rebound (12 Jun) as North-Asia tech rallied on US-Iran de-escalation relief + the AI/memory valuation rebound (SMH +1.7%) — a whipsaw from the... | [2026-06-11] Samsung -6.1% in the KOSPI circuit-breaker week -- the memory complex hit by IDC's record -13% 2026 smartphone-volume forecast (demand-side, non-war) layered on the... | [2026-06-06] **SAMSUNG -7% CONFIRMED IN THE 5-JUNE ASIA SESSION — REALISED VALUATION/POSITIONING UNWIND, NOT INPUT-SUPPLY; SAME MOVE PREVIEWED 06-04.** The 5-June session realised the...",
+   "signal_count": 5,
+   "auto": true
+  },
+  {
+   "period": "2026-07",
+   "summary": "3 signals archived. [2026-07-17] SAMSUNG -8.77% IN THE 16-17 JUL KOSPI CRASH SESSION (circuit breaker); MEMORY COMPLEX IN BEAR MARKET (-20%+ FROM HIGHS) ON THE DRAM COLLUSION SUIT + CXMT THREAT + BoK HIKE +... | [2026-07-19] Running helium conservation protocols since March — non-critical use cut, high-value lines prioritised, safety stock drawn down, alternative sourcing from the US and Russia —... | [2026-07-02] NAMED IN DRAM PRICE-COLLUSION CLASS-ACTION (with Micron) — part of the NON-CRISIS memory selloff (SMH -4.5%, MU -10%; Apple-CXMT China DRAM defection report); memory-complex...",
+   "signal_count": 3,
+   "auto": true
+  },
+  {
+   "period": "2026-09",
+   "summary": "3 signals archived. [2026-09-22] **Samsung +5.0% to ₩274,000 Mon 21 Sep (intraday +5.4%) on Korea's record Sept 1–20 chip exports ($34.12bn) — no helium-driven output cut; production intact.** (Korea Times;... | [2026-09-17] **Bargain-hunting rally: Samsung +2.0%, SK Hynix +4.1% (Wed), KOSPI ends a 4-day slide; won −1.4% Thu post-Fed. SMH $545.56 (+0.6%; −8.2% 1M) — the monthly drawdown is rates... | [2026-09-14] Samsung −3.4% (14 Sep) with KOSPI −3.4%: Fed-hike fear + ME risk-off + 'AI slowdown' call; a won at 1,346 (+15% since 1 Jul) is a translation drag on earnings (Korea JoongAng)....",
+   "signal_count": 3,
+   "auto": true
+  },
+  {
+   "period": "2026-10",
+   "summary": "3 signals archived. [2026-10-31] Q3 (29 Oct): operating profit ~KRW 107.4trn — the first-ever >KRW 100trn quarter (Device Solutions KRW 106.5trn); net profit KRW 75.1trn missed; memory shortage seen through... | [2026-10-26] Samsung −9.48% to ₩210,000 on 15 Oct (KOSPI breaker); ₩213,000 on 26 Oct (−8.2% since 13 Oct). Preliminary Q3 operating profit ~₩107.4trn (8 Oct); final Q3 on 29 Oct. SK... | [2026-10-13] **Samsung −7.39% to ₩232,000 (13 Oct; from ₩272,000 on 6 Oct) on China's CXMT DRAM announcement and AI-capex doubts.** Non-war; no helium-related production notice. — CONFIRMED.",
+   "signal_count": 3,
+   "auto": true
+  },
+  {
+   "period": "2026-11",
+   "summary": "1 signals archived. [2026-11-06] **−6.4% FRI (₩188,700) after −7.6% Thu:** AI rout. (CONFIRMED; CoS)",
+   "signal_count": 1,
+   "auto": true
   }
  ]
 }

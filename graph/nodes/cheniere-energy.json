@@ -28,19 +28,6 @@
  ],
  "active_triggers": [
   {
-   "condition": "Cheniere announces additional EBITDA guide raise within 60 days (by 2026-07-18)",
-   "status": "expired",
-   "cascade": [
-    "natural-gas-lng",
-    "european-ttf-gas",
-    "energy-sector"
-   ],
-   "added": "2026-05-19",
-   "note": "Tuesday's $7.25-7.75B guide raise was off pre-war expectations; if European storage builds slower than expected through summer, another raise within 60 days would confirm structural-bid thesis.",
-   "status_changed": "2026-10-26",
-   "note_2026-10-26": "[watching → expired] Window (by 18 Jul) lapsed. Housekeeping."
-  },
-  {
    "condition": "Hormuz reopens (Baker Hughes 2H26 timeline) — bearish reversal trigger",
    "status": "watching",
    "cascade": [
@@ -51,20 +38,6 @@
    ],
    "added": "2026-05-19",
    "note": "The only structural reverse for the Cheniere long thesis. Baker Hughes call: not until 2H26. Tracker: vessel transit returning toward ~138/day pre-war benchmark.",
-   "note_2026-10-26": "[reviewed, stays watching] NOT FIRED.",
-   "note_2026-10-31": "[reviewed, stays watching] NOT FIRED.",
-   "note_2026-11-03": "[reviewed, stays watching] NOT FIRED — talk only; the −5.6% shows sensitivity. (intel MAC-A10)",
-   "note_2026-11-04": "[reviewed, stays watching] NOT FIRED — LNG −0.2% Tue. (intel MAC-A9)",
-   "note_2026-11-05": "[reviewed, stays watching] NOT FIRED — expectation only (Cheniere −6.2%); no reopening; AIS 17.4/day Nov, −30% vs Oct. (intel MAC-A8, KIN-A8)",
-   "note_2026-11-06": "[reviewed, stays watching] NOT FIRED — no reopening; Cheniere −4.3% Thu with the market. QatarEnergy force majeure 'at least until the end of December 2026' (relay). (intel MAC-A8)",
-   "note_2026-11-08": "[reviewed, stays watching] NOT FIRED — the IRGC says the strait stays closed until its seven conditions are met; Cheniere −0.6%. (intel MAC, KIN)",
-   "note_2026-11-09": "[reviewed, stays watching] NOT FIRED — the Israel Hayom 'reopen the strait' plan is REPORTED and denied; no reopening. LNG +0.4%. (intel DIP-B0, MAC-A9)",
-   "note_2026-11-10": "[reviewed, stays watching] NOT FIRED — no reopening. (intel MAC-A10)",
-   "note_2026-11-11": "[reviewed, stays watching] NOT FIRED. (intel KIN-A5)",
-   "note_2026-11-12": "[reviewed, stays watching] NOT FIRED — Ghalibaf: Hormuz will 'never return' to its pre-war status. (intel DIP-B1)",
-   "note_2026-11-13": "[reviewed, stays watching] NOT FIRED — Hormuz is not reopening (four tanker attacks in the week, JMIC); LNG +1.6%. (intel KIN; markets A)",
-   "note_2026-11-15": "[reviewed, stays watching] NOT FIRED — Hormuz is not reopening (UKMTO: ≥7 tankers attacked in the week to 11 Nov; IRGC 'Hormuz is closed'); LNG −0.2%. (intel KIN; markets A)",
-   "note_2026-11-16": "[reviewed, stays watching] NOT FIRED — Hormuz is not reopening (UKMTO tanker attack 15 Nov; Iranian mine claims); LNG −0.2% (Fri). (intel KIN; markets)",
    "note_2026-11-19": "[reviewed, stays watching] NOT FIRED — Hormuz is not reopening: four projectile hits on ships 16–18 Nov; Bloomberg (19 Nov): 'LNG Exports Through Hormuz Appear to Slow After More Attacks'. LNG $296.49 (−1.8% Wed). (intel KIN A5, MAC A-13)",
    "note_2026-11-20": "[reviewed, stays watching] NOT FIRED — Hormuz is not reopening: flows evidence conflicts (Reuters 'roughly pre-war' crude vs Kpler 'about half'), a listed ADNOC tanker was struck on 17 Nov, Iran keeps claiming mined tankers; Cheniere $295.37 / $297.68 live. (intel KIN A9; markets.md A)"
   }
@@ -73,42 +46,42 @@
   {
    "to": "european-ttf-gas",
    "type": "us_lng_substitution_for_european_storage_under_hormuz_blockade",
-   "weight": 7.5,
+   "weight": 2.4,
    "directness": 1,
    "last_activated": "2026-05-19",
-   "activation_count": 1
+   "activation_count": 0
+  },
+  {
+   "to": "energy-sector",
+   "type": "structural_bid_trio_xle_frontline_cheniere",
+   "weight": 2.2,
+   "directness": 1,
+   "last_activated": "2026-05-19",
+   "activation_count": 0
   },
   {
    "to": "natural-gas-lng",
    "type": "largest_us_lng_exporter_sabine_pass_corpus_christi",
-   "weight": 6.0,
+   "weight": 2.1,
    "directness": 1,
    "last_activated": "2026-05-30",
-   "activation_count": 2
+   "activation_count": 0
   },
   {
    "to": "strait-of-hormuz",
-   "type": "hormuz_lng_dislocation_creates_european_demand_for_us_lng",
-   "weight": 6.0,
+   "type": "hormuz_lng_dislocation_creates_european_demand",
+   "weight": 1.9,
    "directness": 2,
    "last_activated": "2026-05-19",
-   "activation_count": 1
+   "activation_count": 0
   },
   {
    "to": "qatar",
-   "type": "qatar_lng_export_constraint_directly_benefits_us_lng_competitive_position",
-   "weight": 5.0,
+   "type": "qatar_lng_constraint_benefits_us_lng_competitive_position",
+   "weight": 1.6,
    "directness": 2,
    "last_activated": "2026-05-19",
-   "activation_count": 1
-  },
-  {
-   "to": "energy-sector",
-   "type": "structural_bid_trio_member_xle_frontline_cheniere",
-   "weight": 7.0,
-   "directness": 1,
-   "last_activated": "2026-05-19",
-   "activation_count": 1
+   "activation_count": 0
   }
  ],
  "recent_signals": [
@@ -126,99 +99,44 @@
    "date": "2026-11-06",
    "headline": "**−4.3% (5 Nov, $279.57) with the market;** QatarEnergy seeking 3–6 mtpa more US LNG (Bloomberg). (intel MAC-A8, SAU)",
    "verification": "CONFIRMED"
+  }
+ ],
+ "historical_summaries": [
+  {
+   "period": "2026-05",
+   "summary": "3 signals archived. [2026-05-30] **CHENIERE -17% MoM — THE HORMUZ/LNG TAIL UNWINDS HARD ON DEAL-ANTICIPATION.** LNG $224.86 (-2.1% 1D, -17.2% MoM, -9.5% 3M) as the Qatar-disruption/Hormuz-LNG tail premium... | [2026-05-27] **CHENIERE $232.03 (-0.9% 1D, -10.3% 1M, -1.3% 3M) — THE LNG-EQUITY CRISIS TRADE IS UNWINDING DESPITE TIGHT PHYSICAL (C6).** (1) **The unwind**: Cheniere's equity sold -10.3%... | [2026-05-19] **CHENIERE NODE CREATED — +2.4% TO $247.74 ON RAISED 2026 EBITDA GUIDE TO $7.25-7.75B + EU STORAGE 141 CARGOES BELOW 5-YEAR LOW.** Largest US LNG exporter; transmission...",
+   "signal_count": 3,
+   "auto": true
   },
   {
-   "date": "2026-11-05",
-   "headline": "Cheniere −6.15% ($292.02) on 4 Nov: war-end repricing of US LNG spot margins; no reopening. (CONFIRMED; intel MAC-A8)",
-   "verification": "CONFIRMED"
+   "period": "2026-06",
+   "summary": "3 signals archived. [2026-06-04] **CHENIERE +2.4% TO $241.07 ON THE HENRY HUB HEAT-SURGE LNG BID + STRUCTURAL SUBSTITUTION PREMIUM.** LNG +2.4% as the East-Coast-heatwave Henry Hub surge (+22.7% MoM, WEATHER... | [2026-06-17] Cheniere -1.9% to $230.86 -- the blockade lift accelerates the deflation of the US-LNG scarcity premium (Hormuz routes ~1/5 of global LNG). ~75% crisis-linked. CONFIRMED. | [2026-06-16] Cheniere -2.5% to $235.25 — the Hormuz reopening (routes ~1/5 of global LNG) erodes the US-LNG scarcity premium that the blockade had supported. ~80% crisis-linked. CONFIRMED...",
+   "signal_count": 3,
+   "auto": true
   },
   {
-   "date": "2026-11-03",
-   "headline": "Cheniere −5.6% to $311.67 (2 Nov) on Iran-deal headlines after +10% the prior week — the clearest equity read of 'Hormuz reopening' sensitivity. (CONFIRMED; markets C7)",
-   "verification": "CONFIRMED"
+   "period": "2026-07",
+   "summary": "3 signals archived. [2026-07-17] CHENIERE +13% 1M TO $260 — THE QATAR-SUBSTITUTION WINNER: ZERO HORMUZ LNG + TTF >EUR55 + HENRY HUB FEEDSTOCK -11% = WIDENING US LNG EXPORT MARGINS | [2026-07-21] **+14.5% on the month to $264.95** — still the purest and most STRUCTURAL Qatar-substitution trade on the board. Mechanism reinforced this window: **no laden Qatari LNG carrier... | [2026-07-19] Cheniere **+13.7% on the month** (+1.4% Friday to $262.60) — the purest Qatar-substitution trade on the board and, unlike CF Industries, one whose driver is STRUCTURAL rather...",
+   "signal_count": 3,
+   "auto": true
   },
   {
-   "date": "2026-10-31",
-   "headline": "Q3 (29 Oct, 8-K): raised 2026 adjusted EBITDA guidance to $8.75–9.25bn (from $7.90–8.40bn) and DCF to $6.05–6.55bn; dividend +12% to $0.625; 188 cargoes in Q3 (+15% y/y); confirmed the QatarEnergy SPAs (up to 4 Mtpa FOB to 2054). Shares $330.32 (+9.9% since 26 Oct; +3.6% on 30 Oct; +21% in a month). TTF above €100 and Qatar's second US offtake (Woodside, 29 Oct) support the 'Gulf exporter hedging its own plant' channel. (CONFIRMED filing; markets C5, intel MAC-A13)",
-   "verification": "CONFIRMED"
+   "period": "2026-09",
+   "summary": "1 signals archived. [2026-09-22] **Cheniere +2.5% to $274.98 Mon 21 Sep on a day TTF fell 7.9% and XLE fell 2.3% — US LNG as the structural beneficiary of Aramco's zero-October-Europe allocations + Qatar...",
+   "signal_count": 1,
+   "auto": true
   },
   {
-   "date": "2026-10-26",
-   "headline": "QatarEnergy signed a long-term SPA to BUY up to 4 Mtpa of LNG from Cheniere, 2031–2054 (22 Oct) — the world's largest LNG exporter hedging Ras Laffan with US supply. Cheniere +4.1% on 23 Oct to $298.67 (+4.1% since 13 Oct). (CONFIRMED; markets C6/E, intel SAU-A12)",
-   "verification": "CONFIRMED"
+   "period": "2026-10",
+   "summary": "3 signals archived. [2026-10-31] Q3 (29 Oct, 8-K): raised 2026 adjusted EBITDA guidance to $8.75–9.25bn (from $7.90–8.40bn) and DCF to $6.05–6.55bn; dividend +12% to $0.625; 188 cargoes in Q3 (+15% y/y);... | [2026-10-26] QatarEnergy signed a long-term SPA to BUY up to 4 Mtpa of LNG from Cheniere, 2031–2054 (22 Oct) — the world's largest LNG exporter hedging Ras Laffan with US supply. Cheniere... | [2026-10-13] **Cheniere $282.49 (+2.7% since 22 Sep) — US LNG the beneficiary of Qatar's October collapse and TTF €86; Isaias shut 59% of GoM gas briefly.** — CONFIRMED.",
+   "signal_count": 3,
+   "auto": true
   },
   {
-   "date": "2026-10-13",
-   "headline": "**Cheniere $282.49 (+2.7% since 22 Sep) — US LNG the beneficiary of Qatar's October collapse and TTF €86; Isaias shut 59% of GoM gas briefly.** — CONFIRMED."
-  },
-  {
-   "date": "2026-09-22",
-   "headline": "**Cheniere +2.5% to $274.98 Mon 21 Sep on a day TTF fell 7.9% and XLE fell 2.3% — US LNG as the structural beneficiary of Aramco's zero-October-Europe allocations + Qatar constraint + risk-on; +19.4% 3M.** (yfinance; Bloomberg via OilPrice) — CONFIRMED."
-  },
-  {
-   "date": "2026-06-17",
-   "headline": "Cheniere -1.9% to $230.86 -- the blockade lift accelerates the deflation of the US-LNG scarcity premium (Hormuz routes ~1/5 of global LNG). ~75% crisis-linked. CONFIRMED."
-  },
-  {
-   "date": "2026-06-16",
-   "headline": "Cheniere -2.5% to $235.25 — the Hormuz reopening (routes ~1/5 of global LNG) erodes the US-LNG scarcity premium that the blockade had supported. ~80% crisis-linked. CONFIRMED (yfinance)."
-  },
-  {
-   "date": "2026-06-04",
-   "headline": "**CHENIERE +2.4% TO $241.07 ON THE HENRY HUB HEAT-SURGE LNG BID + STRUCTURAL SUBSTITUTION PREMIUM.** LNG +2.4% as the East-Coast-heatwave Henry Hub surge (+22.7% MoM, WEATHER not war, markets C7) flowed into the US gas/LNG complex, layered on the structural LNG-substitution premium (Ras Laffan ~17% force majeure, 3-5yr recovery; US terminals near-max). Do NOT 100%-crisis-code — the Henry Hub leg is weather. The structural LNG-basis bid is the durable component; the crisis-equity component reverses on a deal / Lebanon cap.",
-   "sources": [
-    "Markets dossier 2026-06-04 Section A (Cheniere $241.07 +2.4%), C7 (Henry Hub +22.7% MoM weather partly explains Cheniere)"
-   ],
-   "verification": "Cheniere +2.4% to $241.07 = CONFIRMED (yfinance/markets dossier A); Henry-Hub-heat-surge driver = CONFIRMED (markets C7, weather); structural LNG-basis bid = STRUCTURAL ANALYSIS (Ras Laffan force majeure persists). No trigger to active."
-  },
-  {
-   "date": "2026-05-30",
-   "headline": "**CHENIERE -17% MoM — THE HORMUZ/LNG TAIL UNWINDS HARD ON DEAL-ANTICIPATION.** LNG $224.86 (-2.1% 1D, -17.2% MoM, -9.5% 3M) as the Qatar-disruption/Hormuz-LNG tail premium de-prices — the LNG leg of the same fast-physical unwind cracking fertilizer (urea -35% MoM). Reversible on a deal collapse / Hormuz re-escalation; the slow legs have not unwound.",
-   "sources": [
-    "yfinance Cheniere",
-    "Market C6, B"
-   ],
-   "verification": "Cheniere -17.2% MoM = CONFIRMED (data); driver (Hormuz/LNG tail de-pricing) = analyst assessment."
-  },
-  {
-   "date": "2026-05-27",
-   "headline": "**CHENIERE $232.03 (-0.9% 1D, -10.3% 1M, -1.3% 3M) — THE LNG-EQUITY CRISIS TRADE IS UNWINDING DESPITE TIGHT PHYSICAL (C6).** (1) **The unwind**: Cheniere's equity sold -10.3% MoM as the crisis premium bleeds out of LNG names on deal-anticipation + Iran non-retaliation (the US strikes May 25 went unanswered, intel A2). This is the SAME paper crisis-trade unwind hitting tankers (Frontline -3.0%, BOAT -2.0%), fertilizer (CF -5.3% MoM, Nutrien -4.4% MoM), and defense (Lockheed -18.8% 3M) — paper equities selling the deal. (2) **The bifurcation**: the PHYSICAL backdrop is unchanged — US LNG export terminals run at near-maximum utilization because the Hormuz/Ras Laffan disruption took ~1/5 of global LNG flows offline; Qatar Ras Laffan Trains 4/6 (12.8 mtpa, ~17% Qatar LNG) force majeure is a 3-5yr recovery NOT contingent on the Iran deal. Paper prices the deal; physical prices zero operational change. (3) **Reversibility**: the ~25% crisis-linked equity component reverses on a deal BREAK (an Iranian rejection/retaliation OR a Beirut strike, intel A3); the ~75% structural LNG-basis bid requires durable Hormuz physical REOPENING (Baker Hughes call: not until 2H26), NOT the deal text's freedom-of-navigation clause. Cheniere remains the cleanest non-Iran-conditional structural LNG long, but the equity has given back the crisis premium it carried Feb-Apr.",
-   "sources": [
-    "Markets dossier 2026-05-27 C6 (Cheniere -10.3% MoM — LNG-equity crisis trade unwinding despite tight physical; paper-physical bifurcation)",
-    "Markets dossier 2026-05-27 A (Cheniere $232.03 -0.9% 1D / -10.3% 1M / -1.3% 3M — yfinance)",
-    "Intel dossier 2026-05-27 A1 (US strikes), A2 (Iran non-retaliation), A3 (Lebanon ground op / US warns vs Beirut)",
-    "Markets dossier 2026-05-27 C4 (US LNG terminals near-max utilization; ~1/5 global LNG offline)"
-   ],
-   "verification": "Cheniere $232.03 / -10.3% MoM = CONFIRMED operational tape (yfinance); LNG-equity crisis-trade unwind = CONFIRMED (part of the broader paper crisis-trade unwind, markets C6); physical LNG terminals near-max / ~1/5 global LNG offline = CONFIRMED (markets C4); Qatar Ras Laffan FM 3-5yr structural = CONFIRMED carried-forward; reversibility split = STRUCTURAL ANALYSIS."
-  },
-  {
-   "date": "2026-05-19",
-   "headline": "**CHENIERE NODE CREATED — +2.4% TO $247.74 ON RAISED 2026 EBITDA GUIDE TO $7.25-7.75B + EU STORAGE 141 CARGOES BELOW 5-YEAR LOW.** Largest US LNG exporter; transmission mechanism between European TTF basis ↔ Hormuz LNG dislocation ↔ US LNG export economics. Cheniere management commentary on European storage 141 cargoes below 5-year low gives structural visibility into European emergency-supply needs. Wall Street upgrades post-EBITDA-guide raise. **Tuesday's +2.4% on a Brent -1.6% / WTI -4.7% day is the cleanest demonstration that war premium has migrated out of crude flat-price into LNG basis** — Cheniere is decoupled from spot oil because cash flows are multi-year contracted offtake, not commodity-linked. Inside the structural-bid trio (XLE, Frontline, Cheniere), Cheniere shares the Hormuz-still-closed structural premium with the other two — all three moved UP on Brent-down day. **The Hormuz reopening (Baker Hughes call: not until 2H26) is the only structural reverse** for this trade.",
-   "sources": [
-    "yfinance LNG",
-    "Oilprice / 24/7 Wall St (Cheniere EBITDA guide)",
-    "Cheniere management commentary (European storage 141 cargoes below 5y low)",
-    "Trading Economics (TTF €50.36)",
-    "Markets dossier C4c E1 F"
-   ],
-   "verification": "Cheniere +2.4% = CONFIRMED operational tape; $7.25-7.75B EBITDA guide = CONFIRMED (Cheniere primary + Oilprice + 24/7 Wall St); EU storage 141 cargoes below 5y low = REPORTED (Cheniere management commentary); structural-bid trio inverse-to-Brent move = CONFIRMED operational pattern."
-  },
-  {
-   "date": "2026-07-17",
-   "headline": "CHENIERE +13% 1M TO $260 — THE QATAR-SUBSTITUTION WINNER: ZERO HORMUZ LNG + TTF >EUR55 + HENRY HUB FEEDSTOCK -11% = WIDENING US LNG EXPORT MARGINS",
-   "sources": [
-    "market-data.py",
-    "TradingEconomics"
-   ],
-   "verification": "CONFIRMED tape"
-  },
-  {
-   "date": "2026-07-19",
-   "headline": "Cheniere **+13.7% on the month** (+1.4% Friday to $262.60) — the purest Qatar-substitution trade on the board and, unlike CF Industries, one whose driver is STRUCTURAL rather than cyclical: Qatar's 12.8 mtpa is offline for 3-5 years, not for a quarter. The company raised 2026 guidance on record export volumes. Mechanism: Qatari force majeure (month four) + a paused restart ramp -> European and Asian buyers bid for non-Qatari cargo -> JKM +18.5% in a day and TTF +29-42% on the month -> Cheniere captures the arbitrage on the 10-15% of volume it markets itself. **The read-through for reversibility: a Hormuz ceasefire does NOT close this trade, because Qatari capacity does not return for years.** CONFIRMED."
-  },
-  {
-   "date": "2026-07-21",
-   "headline": "**+14.5% on the month to $264.95** — still the purest and most STRUCTURAL Qatar-substitution trade on the board. Mechanism reinforced this window: **no laden Qatari LNG carrier has transited Hormuz in nearly two weeks**, TTF broke to a new cycle high of EUR58.74, and Qatar's 12.8 mtpa remains offline for 3-5 years. **The reversibility point stands and is the reason this differs from CF Industries: a Hormuz ceasefire does NOT close this trade, because Qatari capacity does not return for years.** CONFIRMED."
+   "period": "2026-11",
+   "summary": "2 signals archived. [2026-11-05] Cheniere −6.15% ($292.02) on 4 Nov: war-end repricing of US LNG spot margins; no reopening. (CONFIRMED; intel MAC-A8) | [2026-11-03] Cheniere −5.6% to $311.67 (2 Nov) on Iran-deal headlines after +10% the prior week — the clearest equity read of 'Hormuz reopening' sensitivity. (CONFIRMED; markets C7)",
+   "signal_count": 2,
+   "auto": true
   }
  ]
 }

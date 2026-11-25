@@ -3,137 +3,19 @@
  "name": "Brent Crude",
  "type": "commodity",
  "created": "2026-03-23",
- "last_updated": "2026-11-20",
+ "last_updated": "2026-11-25",
  "summary": "Brent, Day 266. January Brent settled $91.95 and $91.98 on 18–19 Nov and traded ~$90.9 on Friday 20 Nov after a low of $90.06 — four straight settles (16–19 Nov) below the investor's $95 bar, with the physical premium about zero, so deployment condition 1 is met. The fall is a war premium unwinding on supply evidence rather than on peace: Reuters attributes Friday's oil-specific drop to strong Middle East export flows and Hormuz crude shipments 'roughly pre-war' (Kpler's 'about half' conflicts), and the front of the curve is falling faster than 2027. War headlines add a dollar or so intraday and fade — Thursday's Houthi hit on Riyadh's PIF Tower lifted Asian hours to ~$93.5 — and the market did not price the Houthi threat to Saudi Red Sea ports (Yanbu, the Hormuz-bypass outlet) after the coalition struck Hodeidah. Repricing would come from an actual hit on a Saudi Red Sea port or a stall in Gulf flows; the surplus narrative (2027 at ~$76) caps the rest. OPEC+ meets 29 Nov. Watches: settle above $100 or below $85 (5–30 Nov) — not fired, $85 closer; $130 on a Houthi Red Sea entry — not fired.",
  "current": {
-  "price": "$90.89 Jan-27 live (20:37 IST 20 Nov); settles $91.95 (18 Nov) / $91.98 (19 Nov); Fri low $90.06",
+  "price": "Jan $90.41 live (25 Nov, −1.08%); $91.40 settle (24 Nov, +2.27%); Feb $87.80; WTI Jan $80.96",
   "delta_1d": "−1.19% live (20 Nov); +0.03% (19 Nov settle)",
   "delta_1m": "+1.7% (script, front-month continuous)",
   "delta_vs_4jul": "n/a",
   "regime": "EXPORT RECOVERY + SURPLUS OUTWEIGH WAR HEADLINES (19–20 Nov): Friday's drop oil-specific on 'export flows' (Reuters); Houthi Saudi-port threat not priced; condition 1 MET; Jan–Dec27 spread $14.57",
   "roll_note": "BZ=F = January since 2 Nov. January expires ~30 Nov: count only the contract front on the settle date.",
-  "physical_gap": "No new EFP print; Flynn 'roughly zero' (17–18 Nov); FRED spot $92.94 (17 Nov)"
+  "physical_gap": "No new EFP print; Flynn 'roughly zero' (17–18 Nov); FRED spot $92.94 (17 Nov)",
+  "driver": "Tue Hormuz tanker-strike rally fading Wed on IEA surplus outlook + API +126k bbl build despite IRGC mine claims."
  },
  "price_snapshots": [
-  {
-   "date": "2026-08-03",
-   "price": "$83.71 (-7.1% 1D) — WTI below $80",
-   "trigger": "WAR PREMIUM DEFLATION. Brent -7.1% to $83.71 (WTI $79.61, below $80) on the Iran strike pause (Trump called off the weekend attack, claims Monday talks) + OPEC+ +188k bpd Sept completing the cut rollback. ~65% de-escalation / ~35% supply. Bloomberg: 'Oil Slumps as Trump Holds Off Iran Attack.'",
-   "delta_context": "-26.9% 3M — the re-arm off a low base fully unwound. REVERSIBLE: Iran disputes Trump's talks account (Oman-only, sovereignty preserved), third pause; a collapse snaps Brent back toward $90+. Physical ALSO easing (first Qatar LNG through Hormuz in >3 weeks; TTF off highs). The 'Brent <$85 sustained' watch is TESTING (one session below $85, not yet sustained). JPM ~$86 Q3."
-  },
-  {
-   "date": "2026-07-30",
-   "price": "$91.84 (+1.2% 1D, -19.4% 3M) — rebuilt from $88.36 (27 Jul)",
-   "trigger": "PAUSE-DIP-THEN-REBUILD. Brent fell to $88.36 (27 Jul, -8.7%) as a ~4-day US-Iran strike pause took ~14% off the late-July highs, then rebuilt to $91.84 on the 28-29 Jul Iranian missile attack + US 'heavy wave'. Premium re-entered off a low base; -19.4% on 3 months. Hormuz already collapsed (~10 transits/day), so war news moves the premium not the barrels.",
-   "delta_context": "Sustained-$100 trigger nowhere near (fell to $88 then rebuilt to $92). The binary is the pause: durable ceasefire fades toward Goldman's $80; widening restrike puts $100 back in play. Kpler shifted to a 'prolonged Hormuz crisis' base case."
-  },
-  {
-   "date": "2026-07-24",
-   "price": "$92.71 (-7.9% 1D) — after topping $100 overnight",
-   "trigger": "DE-ESCALATION REVERSAL. Brent topped $100 overnight (23 Jul, on night-13 + Houthi tanker strikes + Hormuz at 1 transit/day) then crashed ~8% intraday to $92.71 on a REPORTED de-escalation: Qatari mediators in Tehran reported 'breakthroughs,' a 15-point US proposal circulated via Pakistan (sanctions relief, nuclear rollback, IAEA, a Hormuz 'middle corridor'), and reports that Trump PAUSED planned strikes — even as Trump publicly demanded 'unconditional surrender.' TradingEconomics attributes the move to 'ceasefire hopes.' The war premium deflated far faster than it built.",
-   "delta_context": "The sustained-$100 trigger did NOT fire — $100 was a touch, not 5 sustained sessions. REPORTED (not signed) de-escalation; the June-17 MoU also produced 'breakthroughs' then collapsed. Reversibility symmetric and violent: hollow reports snap Brent back through $100; a signed ceasefire fades it toward Goldman's $80 base case. CRITICAL: the physical market did NOT relax — VLCC rates at an all-time high $423,736/day (LSEG), insurers scrapping Gulf cover, Hormuz ~1 transit/day. Futures price resolution; physical prices realized disruption."
-  },
-  {
-   "date": "2026-06-05",
-   "price": "Brent $93.09 (-2.0% 1D, -8.1% 1M, +0.4% 3M); WTI $90.54 (-2.7% 1D)",
-   "trigger": "DEMAND-SIDE DOWN DAY. Brent fell ~2% on WEAKER global demand — Chinese crude imports at a ~10-YEAR LOW (soft refinery activity) — plus the lack of a US-Iran breakthrough; still +~4% on the WEEK because the renewed 5-6 June Gulf clashes (7-missile salvo at Kuwait/Bahrain, 4 drones toward Hormuz, US Goruk/Qeshm strike) kept a thin tail premium. The 'Brent $100 sustained 3+ sessions' trigger STAYS RESOLVED — no clean >=$100 close.",
-   "delta_context": "Caught between supply-tail (war) and demand-destruction (China/global slowdown). Cleanest read of 5 June: oil DOWN + gold DOWN + VIX UP = a US-MACRO/AI event, NOT a Middle-East event. Hormuz throughput unchanged (~10 ships/day); the ~$20-30 structural premium above $73 intact."
-  },
-  {
-   "date": "2026-06-01",
-   "price": "Brent +7.3% intraday to ~$97 (WTI +8.5% to ~$95), settled ~+3.2% to ~$94; ~$94.3-94.6 on 2 June",
-   "trigger": "THE ASYMMETRY FIRED — Iran SUSPENDED the US talks (1 June) + threatened to 'completely close' Hormuz + the real kinetic exchange (US strikes Goruk/Qeshm, MQ-1 shootdown, 2 intercepted Kuwait missiles) → the ~$7-8 tail premium the May de-pricing stripped out got bid straight back in. The exact 'deal-collapse gaps Brent +$8-15 from a low base' asymmetry the 30 May node flagged, PARTIALLY realised.",
-   "delta_context": "RISK-PREMIUM re-pricing, NOT supply disruption (Hormuz throughput unchanged ~4 ships/day). FADED to a +3.2% close / ~$94.5 on 2 June on the calibration discount (the kinetic exchange read as managed-escalation, no casualties) + Trump dismissal + the Beirut cap. 10Y to ~4.5%. The premium re-prices on the THREAT but won't gap to $110+ without a non-calibrated casualty-producing act or an operational closure."
-  },
-  {
-   "date": "2026-05-29",
-   "price": "Brent $92.05 (-1.8% 1D, -22.0% MoM); WTI $87.36",
-   "trigger": "PEACE-DIVIDEND DE-PRICING CONFIRMED. Unsigned 60-day MOU + Hormuz-reopen hopes drove Brent's biggest monthly loss since 2020. The 'Brent breaks $100 sustained 3+ sessions' trigger resolves on clean multi-session sub-$100 closes — Goldman $120 Q3 foreclosed; JPM $60 re-enters the band.",
-   "delta_context": "Tail-risk de-pricing, NOT structural normalization — Hormuz physically still contested (new Oman mine alert; Lian Star interdiction). Asymmetry violent from a low base: deal collapse / non-calibrated Iranian strike / Lebanon break gaps Brent +$8-15 toward $105-115; a signature grinds toward high-$80s."
-  },
-  {
-   "date": "2026-05-28",
-   "price": "Brent intraday +2.1-2.4% to ~$96.29, then faded to ~$93.36; WTI back above $90 then ~$88.61",
-   "trigger": "THE CONVEXITY TEST. IRGC fired a ballistic missile at a US airbase in Kuwait (Iran's first kinetic act) → war-risk premium snapped back (+2.4%) → then FADED as the market priced the strike as telegraphed/intercepted/zero-casualty (Ain al-Assad mode). The node's standing 'an Iranian kinetic act gaps Brent +$8-15' warning fired on the correct condition but the magnitude was ABSORBED (calibrated act + MOU framework holds).",
-   "delta_context": "Decisively sub-$100 (~$93-96), down >10% since May 18, ~-14% MoM. Refines the convexity edge: only a NON-calibrated Iranian act gaps oil. yfinance Brent $92.48/-1.9% same date is an INVERTED artifact (live was +2.4%). Asymmetry now extreme from a low-premium base — a deal collapse or non-calibrated strike gaps Brent +$8-15."
-  },
-  {
-   "date": "2026-05-27",
-   "price": "Brent ~$99 (May 26 close $99.58 after +3.58%, then ~$99 May 27; intraday range ~$94-107)",
-   "trigger": "Strikes-bounce-then-fade whipsaw. US self-defense strikes inside southern Iran Mon May 25 → Tue May 26 war premium snapped back, Brent +3.58% to $99.58 (CNBC 'jumps >3% after Iran vows to retaliate') → Wed May 27 Iran VOWED but did NOT act + Trump 'deal largely negotiated' → the ABSENCE of an Iranian kinetic response collapsed the upside-shock branch → Brent faded back toward/through $99. The node's convexity warning fired intraday on the strikes then FADED — confirming the upside-shock is conditional on an IRANIAN kinetic response, not a US one.",
-   "delta_context": "Net DE-pricing trend (~-14% MoM); the +3.58% bounce was a war-premium snap-back that did not hold. yfinance $92.78/-6.8% same date is a ROLL ARTIFACT, NOT this move. Reversibility STILL skewed to upside-shock (premium gone) but now requires an Iranian rejection/retaliation/Beirut-strike — a formal Iranian act gaps Brent +$8-15 toward $110-115. ~$30 structural premium above $73 intact."
-  },
-  {
-   "date": "2026-05-25",
-   "price": "ICE Brent ~$100.21 (intraday sub-$100 ~$98); WTI ~$91 LIVE",
-   "trigger": "Sub-$100 trigger FIRES Day 1 — US-Iran deal progress (Doha delegation working Hormuz + frozen-asset mechanics) dumps the Hormuz tail-risk premium; Brent breaks $100 in a thin holiday LIVE session while NYMEX/WTI sits frozen at Friday's print.",
-   "delta_context": "-3.2% LIVE (>-5%+ intraday from Friday $103.54). Tail-risk DE-pricing, not structural de-pricing — physical (insurance 8x, VLCC volumes -36%, TTF +25% YoY) NOT unwinding. Convexity skewed to upside-shock: a kinetic event or formal Iranian rejection gaps Brent +$8-15 toward $112-120."
-  },
-  {
-   "date": "2026-07-19",
-   "price": "$88.10 (+4.6% 1D, +14% on the week)",
-   "trigger": "Iran struck Kuwaiti power/desalination plants and al-Ahmadi oil facilities (host-confirmed) — first sustained Iranian targeting of GULF PRODUCER energy infrastructure, repricing risk from transit disruption to production/export-infrastructure disruption. Best week since April. US casualties announced AFTER the close and therefore NOT in this price."
-  },
-  {
-   "date": "2026-07-21",
-   "price": "$90.37 (+1.3%); Monday $89.22 (+1.27%)",
-   "trigger": "Three merchant vessels struck 20 Jul (two simultaneously inside the US-escorted corridor) plus a Houthi maritime blockade declaration against Saudi Arabia — and Brent moved ~$1 while VIX fell 4.8%. The offsetting force is the Qatar/Pakistan 10-day ceasefire proposal, receipt of which Iran confirmed on the record."
-  },
-  {
-   "date": "2026-07-22",
-   "price": "$93.84 (+3.1%) — war-restart high",
-   "trigger": "The escalation tilt won the session: Trump 'We're not done in Iran' + declined the Iraqi channel + Axios 'eyes all-out war'; strike night 11 (Bushehr province); a 4th tanker struck; the Houthi Saudi-crude embargo turned three tankers back. First time this cycle the FLAT PRICE, not just cracks, priced the war. Still -7.9% over 3M."
-  },
-  {
-   "date": "2026-07-23",
-   "price": "$96.93 (->$97.32) (+3.0%) — 2nd straight +3% day",
-   "trigger": "Escalation vector broke open: strike night 12, B-1 bombers surging, Rubio declared the ceasefire 'killed,' IRGC declared Hormuz 'completely closed,' and the Houthis went KINETIC on two Saudi tankers. +25.8% 1M. Knocking on the sustained-$100 trigger and ~half-way to Goldman's $120 conditional. Still -7.7% 3M."
-  },
-  {
-   "date": "2026-09-14",
-   "price": "$106.95–107.21 (14 Sep intraday; high $108.46); Fri 11 Sep high $110.19 / settle $104.61; $107.63 10 Sep settle",
-   "trigger": "DOUBLE PHYSICAL OUTAGE: Saudi East-West pipeline shut (11 Sep) + Houthis hold Bab el-Mandeb (11 Sep) on top of Hormuz at 7 transits/day; first >$100 since July (9 Sep); +22.8% 1M."
-  },
-  {
-   "date": "2026-09-17",
-   "price": "$105.83 settle 16 Sep (−2.7%); Tue $108.75; six settles >$100",
-   "trigger": "5-session >$100 trigger FIRED; guidance-driven retrace on pipeline restart headlines"
-  },
-  {
-   "date": "2026-09-22",
-   "price": "$100.34 Nov settle 21 Sep (−3.4%); 4 straight declines from $108.75; sub-$100 intraday",
-   "trigger": "The $100 floor tested: de-escalation rhetoric + Saudi Hormuz rerouting + Cooper 'six-month-high flows' — no Yanbu restart, five Hormuz tanker strikes, physical >$130"
-  },
-  {
-   "date": "2026-10-13",
-   "price": "$106.65 Dec settle 12 Oct (highest since 15 Sep); 14th straight front-month settle >$100",
-   "trigger": "Houthi mass-casualty strike on Riyadh airport (10 Oct) + six Hormuz tanker strikes (11 Oct) — 2-week >$100 trigger fires on the front-month convention"
-  },
-  {
-   "date": "2026-10-26",
-   "price": "$116.72 Dec settle Fri 23 Oct (+3.1%; +10.4% since 13 Oct) — highest settle since late April; 23 straight settles >$100",
-   "trigger": "Houthi strikes on Saudi energy/airports + US ordered departure + NYT post-midterm plans; physical premium collapsed the same fortnight"
-  },
-  {
-   "date": "2026-10-31",
-   "price": "$117.64 Dec final settle at expiry, Fri 30 Oct (+2.4%) — six-month high; Jan $113.43",
-   "trigger": "First successful limpet-mine attack in Hormuz (Louise 1) + 4–5-hull burst 29–30 Oct; Gulf allies warned of post-midterm strikes"
-  },
-  {
-   "date": "2026-11-03",
-   "price": "$104.77 (Jan-27 settle, 2 Nov); Mar-27 $99.04; Dec-27 $84.98",
-   "trigger": "−7.6% one-day fall on US–Iran talk headlines on the eve of the midterms; the post-midterm strike premium priced out"
-  },
-  {
-   "date": "2026-11-04",
-   "price": "$103.60 (Jan-27 settle, 3 Nov); ~$102.3 Wed intraday; Feb-27 ~$99.85",
-   "trigger": "Flash drop to $100.80 on an unconfirmed 'draft approved' report; strike window opens quietly"
-  },
-  {
-   "date": "2026-11-05",
-   "price": "Jan-27 $94.62 settle (4 Nov)",
-   "trigger": "event-premium unwind trigger FIRED"
-  },
   {
    "date": "2026-11-06",
    "price": "Jan-27 $98.29 settle (5 Nov)",
@@ -177,138 +59,6 @@
  ],
  "active_triggers": [
   {
-   "condition": "Brent <$105 sustained 5+ sessions (post-MOU peace-dividend confirmation)",
-   "status": "failed",
-   "cascade": [
-    "india",
-    "inr-usd",
-    "rbi",
-    "nifty-50",
-    "energy-sector"
-   ],
-   "added": "2026-05-07",
-   "failed": "2026-05-12",
-   "failure_note": "Brent broke above $105 on May 12 ($105.58) following Trump rejection of Iran counter-proposal; peace-dividend thesis falsified for this window."
-  },
-  {
-   "condition": "Brent breaks $108-110 sustained 2 sessions — would activate StanChart $130-145 path",
-   "status": "falsified_one_session_positive_only",
-   "cascade": [
-    "india",
-    "inr-usd",
-    "rbi",
-    "nifty-50",
-    "sp-500",
-    "marine-war-risk-insurance"
-   ],
-   "added": "2026-05-12",
-   "fired": "2026-05-18",
-   "resolved": "2026-05-22",
-   "resolution_note": "Friday May 15 close $109.26 + Monday May 18 close $111.47 + May 19 close $110.32 = 3-session 'positive' run above $108. However, May 21 settled at $103.00-$105 region and May 22 settled at $104.52. The 2-session sustain rule fire from May 18-19 IS NOW MATHEMATICALLY FALSIFIED as a durable signal because the subsequent 2 closes are decisively below $108. The Croft 'Tuesday close vs $112' binary resolves toward the FALSE-POSITIVE SUSTAIN-RULE FIRE path her May 19 framing anticipated. The StanChart $130-145 escalation path momentum is materially extinguished; Goldman base case ($120 Q3 / $115 Q4 with Hormuz mostly shut) is ITSELF re-pricing because Brent below $105 is below their conditional Hormuz-shut base. Drivers of the reversal: Pakistan-mediated draft text leaked via Al Arabiya May 21-22; Trump 'in no hurry' + 'whatever I want him to do'; Gabbard resignation; structural premium ($30 above $73 baseline) intact even after tail-risk de-pricing $7-8."
-  },
-  {
-   "condition": "Brent breaks $100 sustained 3+ sessions (intra-cycle psychological + Iranian-pricing floor)",
-   "status": "resolved",
-   "cascade": [
-    "energy-sector",
-    "frontline",
-    "inr-usd",
-    "nifty-50",
-    "marine-war-risk-insurance"
-   ],
-   "added": "2026-05-22",
-   "firing_began": "2026-05-25",
-   "note": "Markets dossier E6 proposed. FIRING-BUT-UNCONFIRMED on a STRADDLE — Day ~2-3 of 3, NOT a clean break, NOT resolved. 2026-05-27 update: the live tape STRADDLED $100 across the window — sub-$100 Mon May 25, $99.58 Tue May 26 close (after the US strikes re-bounced it +3.58%), ~$99 Wed May 27 as Iran did NOT retaliate. Because the Mon May 25 US strikes re-bounced Brent intraday, this is a straddle, not the 3 clean sub-$100 closes the threshold requires — do NOT mark resolved. If Brent closes sub-$100 cleanly for 3 sessions, Goldman's $120 Q3 / $115 Q4 base case is mathematically foreclosed and JPM's $60 2026 average re-enters the band. Cascade if confirmed: XLE -3-5%, Frontline -5-8%, INR ₹93-94 retrace, Nifty +2-4% bounce. CAVEAT (REFINED per markets E3): convexity skewed to upside-shock — reversibility HIGH — but the upside-shock branch is conditional on an IRANIAN act: a formal Iranian deal REJECTION, an actual Iranian RETALIATORY strike, OR a Beirut strike breaking talks — NOT merely a US self-defense strike (the May 25 US strikes fired the branch intraday May 26 to $99.58, then it FADED on Iran non-retaliation). Any of those Iranian-act conditions gaps Brent +$8-15 toward $110-115 and ends the firing.",
-   "note_2026-05-30": "RESOLVED 2026-05-30 (confirmed). Brent printed sub-$100 cleanly across multiple sessions: sub-$100 May 25, ~$94 May 27, ~$93 May 28, $92.05 May 29 close (-22% MoM, biggest monthly loss since 2020). Goldman's $120 Q3 base case is mathematically foreclosed; JPM's $60 2026-average re-enters the band. The de-pricing is TAIL-RISK on deal-anticipation, not structural (Hormuz physically still contested — new Oman mine alert, Lian Star interdiction). Convexity now skewed violently to the upside-shock side from a low-premium base, conditional on an Iranian act / deal break.",
-   "note_2026-06-06": "STAYS RESOLVED. Despite the 1-3 June re-escalation bid and the renewed 5-6 June Gulf clashes, Brent closed $93.09 on 5 June (-2.0%) — no clean >=$100 close at any point this window. The 5 June fall was DEMAND-side (Chinese crude imports at a ~10-yr low + no US-Iran breakthrough), not a supply event; oil-down/gold-down/VIX-up = a US-macro event, not a ME shock. Trigger does NOT re-fire.",
-   "note_2026-06-10": "STAYS RESOLVED — and the failure to re-fire is now the headline. Across the post-April war's MAXIMUM kinetic escalation (state-on-state missile exchanges, a downed US aircraft, US strikes on Iran, Iranian strikes on three US-allied capitals), Brent peaked at only ~$92.29 intraday on 10 June (+0.9%) after FALLING to $91.08 on 9 June. A three-country strike on US installations drew a sub-1% 'war bid.' There is no war premium left to unwind — the trigger is now far out of reach not on de-escalation but on the COLLAPSE of the war-risk pricing channel itself; spot is now driven by the Fed path (Dec-hike ~70%) + China demand. The convexity has migrated entirely to the uncalibrated tail (US deaths, Hormuz mining).",
-   "resolved": "2026-05-30"
-  },
-  {
-   "condition": "VLCC TD3C tanker rate sustained above $200K/day for 5+ sessions — paper-physical divergence terminal escalation",
-   "status": "fired",
-   "cascade": [
-    "marine-war-risk-insurance",
-    "shipping-tankers",
-    "brent-crude",
-    "strait-of-hormuz"
-   ],
-   "added": "2026-05-14",
-   "note": "Lloyd's List May 11 reports VLCC TD3C 'in unchartered territory' at $420-462K/day vs graph's last-recorded ~$100K (markets dossier May 13). MAJOR escalation signal — paper-Brent at $105 vs spot VLCC at $420K is the cleanest paper-physical divergence indicator we have. If sustained 5+ sessions, terminal escalation of physical-disruption regime. Source verification: Lloyd's List primary + Baltic Exchange data. Trigger added at ACTIVE not WATCHING because the $420K figure is operationally massive and 4x the prior recorded peak; if Lloyd's $420K is accurate, the threshold is already breached. Tomorrow's pipeline should explicitly cross-check Baltic Exchange WS prints for verification. | 2026-05-14 fact-check: demoted from active → watching. Basis is single Lloyd's List May 11 print at $420-462K/day pending Baltic Exchange WS cross-verification; the 5-session-sustain requirement is not established from a single data point.",
-   "note_2026-06-16": "2026-06-16: Divergence now NARROWING from the physical side — TTF -5%, VLCC rates easing, insurer premiums signalled to decline alongside Brent -5%. Stays active but convergence underway; the physical complex is starting to validate the paper move.",
-   "note_2026-06-17": "2026-06-17: Divergence resolving -- blockade lift + tanker transits mean physical now confirming the paper move. Convergence near-complete.",
-   "status_changed": "2026-09-14",
-   "notes": "REVIEWED 2026-09-14 — FIRED — TD3C ~$982k/day (Fri 11 Sep; Clarksons >$1m), doubled in a month from ~$498k; corroborated by Frontline +24.4% 1M and BOAT +17.2%. 2 sources (Baltic/Clarksons via Time.news/Hellenic; equity prices). Caveat: assessed index, few fixtures — direction unimpeachable. CONFIRMED."
-  },
-  {
-   "condition": "Brent gaps -$8-12 to $93-97 within 5 sessions on Trump-Xi deliverable",
-   "status": "expired",
-   "cascade": [
-    "india",
-    "inr-usd",
-    "nifty-50",
-    "defense-sector",
-    "fertilizer-urea"
-   ],
-   "added": "2026-05-14",
-   "note": "Markets dossier C1 scenario A: Paper proven right — Trump-Xi delivers HEU-custodian framework, MOU signs by May 17-20, Hormuz transit ramps back, Brent gaps -$8-12. If this trigger fires, crisis-trade unwind completes (defense bid further, gold under more pressure, India equities rally toward Nifty 24,500-25,000).",
-   "status_changed": "2026-09-14",
-   "notes": "REVIEWED 2026-09-14 — EXPIRED (May scenario)."
-  },
-  {
-   "condition": "Brent sustained above $100 for 4+ weeks",
-   "status": "fired",
-   "cascade": [
-    "india",
-    "inr-usd",
-    "rbi",
-    "nifty-50"
-   ],
-   "added": "2026-03-23",
-   "note_2026-07-04": "2026-07-04: OBSOLETE-DIRECTION — Brent is $72; retain as dormant tail-risk marker only.",
-   "note_2026-07-17": "2026-07-17: DORMANT-BUT-LIVE AGAIN — $86 with the Goldman >$100 scenario clock running from the closure declaration. Watch mid-Aug.",
-   "notes": "REVIEWED 2026-10-13 — carried ACTIVE from the earlier cycle; the NEW run is 3 weeks (since 23 Sep) and reaches 4 weeks ~21 Oct.\n[prior] REVIEWED 2026-09-22 — REMAINS ACTIVE (carried from earlier cycle); the current run is ~2 weeks and under test at $100.34.\n[prior] REVIEWED 2026-09-17 — legacy active; current run = 6 sessions.\n[prior] REVIEWED 2026-09-14 — Legacy 'active' status (March) retained; the current run is 3 sessions — see ",
-   "status_changed": "2026-10-26",
-   "note_2026-10-26": "[active → fired] RE-MET 21 Oct on the front-month convention: 23 consecutive settles ≥$100.20 (23 Sep–23 Oct), four calendar weeks complete 21 Oct. Like-for-like December completes four weeks ~29 Oct. CONFIRMED exchange settles. (markets C1)"
-  },
-  {
-   "condition": "Brent crosses $100/barrel sustained for 2+ weeks",
-   "status": "fired",
-   "cascade": [
-    "india",
-    "inr-usd",
-    "rbi",
-    "nifty-50"
-   ],
-   "added": "2026-03-23",
-   "notes": "FIRED 2026-10-13 on the graph's front-month convention: 14 consecutive settles ≥$100.20, 23 Sep–12 Oct (Nov to 30 Sep, Dec from 1 Oct). Contract caveat: on Dec like-for-like the run starts 1 Oct (8 settles to 12 Oct) and completes two weeks ~14 Oct if Dec holds $100. The earlier 9–21 Sep run died on the 22-Sep $99.25 settle.\n[prior] REVIEWED 2026-09-22 — STAYS WATCHING — TESTED, NOT RESOLVED. Nov Brent settled >$100 on every session 9–21 Sep (9 settles) but momentum broke: $108.75→$100.34 in four sessions, intraday <$100 Mon. 'Sustained' is not met in spirit; 'below $100' is not met on the settle. A Tuesday settle <$100 resolves it UNFIRED; a hold >$100 through ~23 Sep resolves it FIRED. Do not pre-judge either way.\n[prior] R",
-   "status_changed": "2026-10-13"
-  },
-  {
-   "condition": "Brent drops below $85 sustained",
-   "status": "reversed_unfired",
-   "cascade": [
-    "india",
-    "inr-usd",
-    "nifty-50",
-    "rbi"
-   ],
-   "added": "2026-03-23",
-   "note_2026-06-10": "STAYS watching — NOT crossed (Brent low ~$91, close $91.08 on 9 June, ~$92.10 on 10 June). This is the live downside watch now that the war premium has collapsed: with no tail bid left, a fuller China/global-demand crack (Chinese crude imports already at a ~10-yr low) is the path that takes Brent to the high-$80s and then toward $85. Counter-balanced by the standing uncalibrated-ME-shock tail that would gap it the other way.",
-   "note_2026-06-12": "APPROACHING but STAYS WATCHING. WTI below $85, Brent $86.71 on deal-driven de-escalation -- the closest of the war, but not crossed (Brent >$85) and not 'sustained.' Watch if the deal signs and reopening prices in further.",
-   "note_2026-06-13": "STAYS WATCHING (markets closed Sat). WTI $84.88 below $85, Brent $87.33 above — carried from Friday, not crossed/sustained. A Sunday signing could test it Monday; do not pre-fire.",
-   "note_2026-06-16": "2026-06-16: Brent $82.92 (Mon close) is below $85, but Friday close was $87.33 and Tuesday is reversing up on Lebanon — NOT yet 'sustained'. STAYS watching; testing the threshold, not confirmed.",
-   "note_2026-06-17": "2026-06-17: MOVED watching->active. Brent sub-$85 for 2 decisive sessions ($82.92 Mon, $78.65 Tue) and falling toward pre-war ~$73 as the blockade lifts. Data-confirmed (yfinance), structurally driven -- not a one-day spike.",
-   "note_2026-06-18": "2026-06-18: Stays active -- Brent sub-$80 for multiple sessions ($82.92->$78.65->$78.35). Confirmed sustained.",
-   "note_2026-06-22": "2026-06-22: Sustained sub-$80 ($76.99). War premium spent; floor ~$73-77.",
-   "note_2026-06-26": "2026-06-26: At $73.57 — pre-war baseline reached. War premium fully out.",
-   "note_2026-07-04": "2026-07-04: FIRED/ACTIVE — Brent has printed sub-$85 EVERY session since ~17 Jun ($78.65 on 17 Jun -> $73.57 26 Jun -> $71.57 settle 1 Jul): 12+ consecutive sessions, unambiguous 'sustained'. The India importer-dividend cascade is live (OMC rally, 10Y at 15-week lows).",
-   "note_2026-07-17": "2026-07-17: REVERSED/UN-FIRED — the 4-Jul fired_active state ended 14 Jul when Brent settled $84.73 and broke above $85 intraday; now $86. The importer-dividend cascade this tracked is DEAD (see india). Status back to watching-the-other-way.",
-   "fired_2026-08-07": "FIRED 2026-08-07 — Brent below $85 for 5+ consecutive sessions ($83.71 on 3 Aug -> $83.24 on 7 Aug; WTI $77.92) on the sustained de-escalation (third pause holding + Iran-Oman route agreement + OPEC+ supply). Confirmed sustained, not a one-day dip. The India importer-dividend cascade (OMC margins, lower CAD/import bill, rupee support, disinflation) is LIVE — reinforcing the strongest India setup of the cycle. Reverses only on a pause collapse that re-arms the war premium.",
-   "reversed_2026-08-13": "REVERSED 2026-08-13 — Brent back ABOVE $85 ($87.31; +2.8% 1M) after the fire on 7 Aug. The US blockade near-halting Iranian oil exports + the IEA 1.8 mb/d shortfall + the EIA raised shut-in estimate + the deadlock re-armed the premium. The India importer-dividend cascade this tracked is fading. Status back to watching-the-other-way; fires again on a sustained sub-$85 (needs a Hormuz deal lifting the blockade).",
-   "notes": "REVIEWED 2026-10-13 — reversed_unfired carried; window low $97.06."
-  },
-  {
    "condition": "Brent spikes above $130 on Houthi Red Sea entry",
    "status": "watching",
    "cascade": [
@@ -319,71 +69,10 @@
     "shipping-tankers"
    ],
    "added": "2026-03-24",
-   "note_2026-07-17": "2026-07-17: WATCHING, MECHANISM ARMED — Houthis sank Eternity C 9 Jul then paused; Iranian instruction to close Bab el-Mandeb if US hits energy infrastructure is REPORTED. The trigger's exact scenario is now the named next rung.",
    "status_changed": "2026-07-19",
    "notes": "REVIEWED 2026-10-13 — STAYS WATCHING — physical leg met (Dated ~$125–135) but futures peaked $107.33 intraday (12 Oct); not 'Houthi Red Sea entry' (Houthis still spare neutral hulls).\n[prior] REVIEWED 2026-09-22 — STAYS WATCHING — futures $100–102; Houthis have not attacked a non-Saudi hull (day 11/14 of the Krieg test). Physical Oman/Dated >$130 is NOT the trigger (written on futures).\n[prior] REVIEWED 2026-09-17 — STAYS WATCHING — futures $105–109; DATED Brent did print >$130 (Bloomber",
-   "note_2026-10-26": "[reviewed, stays watching] NOT FIRED — futures high $117.45 (23 Oct); no Houthi attack on a non-Saudi hull; physical back below $130.",
-   "note_2026-10-31": "[reviewed, stays watching] NOT FIRED — high ~$118; no Houthi attack on a non-Saudi hull.",
-   "note_2026-11-03": "[reviewed, stays watching] NOT FIRED — Jan $104.77; no Houthi attack on a non-Saudi hull (~53 days).",
-   "note_2026-11-04": "[reviewed, stays watching] NOT FIRED — ~$102; no Houthi attack on a non-Saudi hull.",
-   "note_2026-11-05": "[reviewed, stays watching] NOT FIRED — January $94.62; no Houthi attack on a non-Saudi hull (~55 days). (intel SAU-A4, MAC-A1)",
-   "note_2026-11-06": "[reviewed, stays watching] NOT FIRED — January $98.29 (5 Nov); no Houthi attack on a non-Saudi hull (~56 days). (intel SAU-A4, MAC-A1)",
-   "note_2026-11-08": "[reviewed, stays watching] NOT FIRED — $98.32; no Houthi attack on a non-Saudi hull (~58 days). (intel SAU, MAC-A3)",
-   "note_2026-11-09": "[reviewed, stays watching] NOT FIRED — ~$94; no Houthi attack on a non-Saudi hull (~59 days). (intel SAU-A4, MAC-A1)",
-   "note_2026-11-10": "[reviewed, stays watching] NOT FIRED — no Houthi attack on neutral Red Sea shipping (~60 days); Brent ~$89.5. (intel SAU, MAC)",
-   "note_2026-11-11": "[reviewed, stays watching] NOT FIRED. (markets)",
-   "note_2026-11-12": "[reviewed, stays watching] NOT FIRED. (markets)",
-   "note_2026-11-13": "[reviewed, stays watching] NOT FIRED — the Houthi claims were Saudi land sites, not Red Sea shipping. (intel MAC, SAU)",
-   "note_2026-11-15": "[reviewed, stays watching] NOT FIRED — no Red Sea ship attack; the Houthi fire is at Saudi land targets. (intel MAC, SAU)",
-   "note_2026-11-16": "[reviewed, stays watching] NOT FIRED — the Houthis advanced on land at Bab el-Mandeb; no ship attack; Brent ~$96.4 live. (intel SAU, MAC)",
    "note_2026-11-19": "[reviewed, stays watching] NOT FIRED — no Houthi ship attack; Brent Jan settled $92.44 / $93.14 / $91.95 (16–18 Nov). (intel SAU A4, MAC A-1)",
    "note_2026-11-20": "[reviewed, stays watching] NOT FIRED — no Houthi Red Sea ship attack (70 days); the 20-Nov threat to Saudi Red Sea ports is RHETORIC and Brent did not price it (91.52 → 91.38 over 19:00–19:30 IST). Settles $91.95 / $91.98 (18–19 Nov); ~$90.9 live Fri. (intel SAU A4, B1; markets.md B)"
-  },
-  {
-   "condition": "Brent-Hormuz paper-physical divergence >$10/bbl in EITHER direction sustained 3 sessions",
-   "status": "resolved",
-   "cascade": [
-    "brent-crude",
-    "strait-of-hormuz",
-    "marine-war-risk-insurance"
-   ],
-   "added": "2026-04-22",
-   "notes": "REVIEWED 2026-10-13 — REMAINS ACTIVE, RE-CONFIRMED: >$10 on every EIA print in the window; ~$25–28 from 5 Oct.\n[prior] REVIEWED 2026-09-22 — REMAINS ACTIVE and WIDER: Nov futures $100–102 vs Oman/Dated >$130 reported (oprep 19 Sep; OilPrice 18 Sep) = ~$30 — widest of the cycle. Physical over paper. No fresh Platts/Argus print retrieved — REPORTED.\n[prior] REVIEWED 2026-09-17 — REMAINS ACTIVE — gap widened to >$20 (D",
-   "status_changed": "2026-10-26",
-   "note_2026-10-26": "[active → resolved] LAPSED: the gap fell below $10 for 3+ sessions on the EIA proxy ($9.5/$9.3/$6.4 on 16/19/20 Oct; ~$10 indicative 23 Oct). Physical fell while futures rose. Proxies only — no Platts/Argus print. Re-add if the gap re-opens >$10 for 3 sessions. (markets C2)"
-  },
-  {
-   "condition": "Brent sustained above $100 for 5+ sessions by ~18 August — the falsification test for Goldman's 'another month of closure' scenario",
-   "status": "fired",
-   "cascade": [
-    "india",
-    "fed",
-    "gold",
-    "strait-of-hormuz",
-    "energy-sector"
-   ],
-   "added": "2026-07-19",
-   "notes": "REVIEWED 2026-09-17 — FIRED. Six consecutive settles >$100 (9, 10, 11, 14, 15, 16 Sep; CNBC/Trading Economics/Fortune, 3 independent price sources). Goldman's 'severe restriction' scenario is vindicated for now; ING's $80 Q4 call is the one under pressure. Re-armed past its August date; the condition is met on hard data.\n[prior] REVIEWED 2026-09-14 — STAYS WATCHING but RE-ARMED past its date: 3 settles >$100 (9/10/11 Sep) + 14 Sep live; fires on Tuesday's settle if held. Goldman's scenario is now being tested in September, not August.\n[prior] REVIEWED 23 Jul — REMAINS AT WATCHING, and this is the closest approach yet. Brent $96.93 (->$97.32 intraday), a SECOND straight +3% day, +25.8% 1M — knocking on $100 but not sustain",
-   "status_changed": "2026-09-17"
-  },
-  {
-   "condition": "Brent front-month settles below $100 on any day 4–30 Nov with NO US strike meeting the amended `united-states` resume definition (legs a–d: on-record acknowledgment other than a single response to fire on US assets; 3+ consecutive nights; several sites in one night or targets beyond the air-defence/launcher pattern; nuclear/energy/leadership targets) — the event-premium unwind test — OR above $130 (premium becomes a supply event)",
-   "status": "fired",
-   "cascade": [
-    "brent-crude",
-    "india",
-    "inr-usd",
-    "fii-flows",
-    "nifty-50"
-   ],
-   "added": "2026-10-26",
-   "notes": "Dec-26/Dec-27 spread $30 with the back flat = event premium; Goldman 'nearly $25' over fair value. Front month from 2 Nov is January (settled $111.70 on 23 Oct).",
-   "note_2026-10-31": "[reviewed, stays watching] Window not yet open. January starts the window at $113.43 — needs −11.8% to reach $100; +14.6% to reach $130. (markets C1)",
-   "condition_original": "Brent front-month settles below $100 on any day 4–30 Nov with NO US strike on Iranian territory (the event-premium unwind test) — OR above $130 (premium becomes a supply event)",
-   "note_2026-11-03": "[amended, stays watching] Amended 3 Nov: the WSJ/NBC report quiet 'defensive' US strikes for weeks (Qeshm 2 Nov, REPORTED); counting those would void the test on routine. Position at the window's open: Jan $104.77 (4.6% above $100, vs 11.8% on 30 Oct); Mar-27 already $99.04. $130 leg not near. (intel MAC-A1, DIP-A6; CoS reconciliation)",
-   "note_2026-11-04": "[reviewed, stays watching] NOT FIRED — window day 1: January ~$102.3 intraday (2.3% above $100; 3.6% at Tuesday's $103.60 settle). Nearest test Tuesday's $100.80 intraday low. No US strike meeting legs a–d. ANNOTATE: (1) a sub-$100 settle driven mainly by the Russia–Ukraine track fires the letter for a non-war reason — log the cause; (2) January expires ~30 Nov — count only the contract front on the settle date. $130 leg not near. (intel MAC-A1/B2)",
-   "status_changed": "2026-11-05",
-   "note_2026-11-05": "[watching → fired] FIRED (4 Nov). January BZF27 — the contract front on the settle date — settled $94.62 (CoS explicit-contract pull; no roll). Strike leg met: KIN and DIP found no US strike meeting legs a–d on 4 Nov or night two (English and Persian searches). Per this trigger's 4-Nov annotations: (1) CAUSE LOGGED — a crisis-linked US political signal (election read, Trump's FT line, and above all Vance's 21:08 IST post 'The reason we lost is the war'); NOT the Russia–Ukraine track (no news timed to the break) and NOT expiry. (2) Counted on the front on the date. CAVEAT: an event-premium unwind on rhetoric, not on a deal or a reopened strait; if a qualifying strike follows, record the reversal against this fire. Successor watch added (above $100 again / below $85). (intel MAC-A1, KIN-A1, DIP-A1/A4; CoS R1)"
   },
   {
    "condition": "Front-month Brent settles back ABOVE $100 on any day 5–30 Nov (the war premium re-enters: a qualifying US strike, or the deal track visibly collapsing) — OR settles BELOW $85 (Goldman's relayed fair value; a deal or Hormuz volumes reprice fundamentals)",
@@ -397,124 +86,89 @@
    ],
    "added": "2026-11-05",
    "notes": "Set 5 Nov after the event-premium unwind test fired on the 4-Nov settle ($94.62). The fall came on rhetoric (Vance's post), not on a deal; CIBC calls it 'overdone'. Count only the contract front on the settle date (January expires ~30 Nov). (intel MAC-A1; CoS R1)",
-   "note_2026-11-06": "[reviewed, stays watching] NOT FIRED — January settled $98.29 on Thu 5 Nov (+3.88%), $1.71 short. Fri 6 Nov traded $100.92 intraday (~09:15–09:45 IST) — intraday does not count; ~$98.2 at 16:37 IST; tonight's settle (~01:00 IST Sat) is the next test. If it fires, LOG THE CAUSE: Thursday's rise was attributed (Reuters) to tanker attacks, Iran's unchanged terms and Citi's escalation view — NOT a qualifying US strike or a visible deal collapse. Only the prompt moved (Dec-27 +$0.15). $85 leg not near. (intel MAC-A1; CoS)",
-   "note_2026-11-08": "[reviewed, stays watching] NOT FIRED — January settled $98.32 on Fri 6 Nov (+$0.03; CNBC and yfinance), $1.68 short; Friday range $96.65–100.92 (intraday does not count). Every weekend war event (Qeshm strike 03:08 IST Sat, Trump's 'minor strikes', *Huda*, night-five blasts, the Riyadh Aramco-tower hit) came AFTER the settle — Monday's open (~04:30 IST) is the first test. If it fires, LOG THE CAUSE and whether it is the owned Qeshm strike (united-states fired leg a, 8 Nov) or the Riyadh hit. $85 leg not near. (intel MAC-A3/B-1; CoS)",
-   "note_2026-11-09": "[reviewed, stays watching] NOT FIRED to date — Monday intraday $97.53 open, $98.42 high, $92.80 low, ~$93.9 at ~20:19 IST; settle after this brief. $85 leg not near (~$9 away). (intel MAC-A1; CoS)",
-   "note_2026-11-10": "[reviewed, stays watching] NOT FIRED — 9-Nov settle $92.57 (the lowest front-month settle since 31 Aug). The $85 leg is now the nearer: ~$4.5 below Tuesday's $89.54 (19:15 IST); first sub-$90 print since 31 Aug at 14:15 IST Tue. (intel MAC-A1/A2)",
-   "note_2026-11-11": "[reviewed, stays watching] NOT FIRED — 10-Nov settle $91.49; the $85 leg is $6.49 below; $100 is ~+8% from Wednesday's $92.47. (intel MAC-A1)",
-   "note_2026-11-12": "[reviewed, stays watching] NOT FIRED — 11-Nov settle $92.76; $100 needs +7.8%; the $85 leg is $7.76 below (further than Tuesday). (intel MAC-A1/A5)",
-   "note_2026-11-13": "[reviewed, stays watching] NOT FIRED — CLOSER: 12-Nov settle $95.82 (+3.3%; Reuters, CNBC, yfinance); $100 needs +4.4%; the $85 leg is $10.82 below (further). Driver: Trump's 'no deal' post, Houthi claims (unconfirmed), Iranian tanker claims — not a qualifying US strike. (intel MAC-A1; CoS R1/R2)",
-   "note_2026-11-15": "[reviewed, stays watching] NOT FIRED — 13-Nov settle $95.84 (+$0.02; Reuters, CNBC, yfinance); $100 needs +4.3%; $85 is $10.84 below. The IEA's Q4-surplus call was the named bearish driver. (intel MAC-A1/A2)",
-   "note_2026-11-16": "[reviewed, stays watching] NOT FIRED — CLOSER: last settle $95.84 (13 Nov); live $96.73 high (12:10 IST 16 Nov), $96.40 at 12:35 — +3.7% needed. Below-$85 leg: further. (markets A)",
-   "note_2026-11-19": "[reviewed, stays watching] NOT FIRED. $100 leg FURTHER (needs +8.8% from Wed's $91.95; the window's high was $96.62 at 14:00 IST Mon). $85 leg CLOSER (−7.6% needed; window low $90.35 at 22:34 IST Wed). Settles: $92.44 (Mon, −3.5%) / $93.14 (Tue) / $91.95 (Wed); $92.43 live 12:50 IST Thu. (intel MAC A-1; CoS canonical numbers)",
-   "note_2026-11-20": "[reviewed, stays watching] NOT FIRED. $100 leg FURTHER: needs +8.7% from Thursday's $91.98 settle; the window's high was $93.48 (19:30 IST bar Thu). $85 leg CLOSER: −7.6% from $91.98, −6.5% from $90.89 live (20:37 IST Fri); the window low was $90.06 (~15:15 IST Fri). Settles: $91.95 (Wed 18) / $91.98 (Thu 19; yfinance — no wire settle found); Friday's settle comes after this run. Friday's drop was oil-specific on 'export flows' (Reuters), not a deal. (markets.md A, G; intel MAC A-1; CoS R7, R8)"
-  },
-  {
-   "condition": "Front-month Brent opens Monday 9 Nov above $100, OR settles 9–11 Nov more than 5% above Friday's $98.32 (>$103.24) — the weekend's owned Qeshm strike and the Riyadh Aramco-tower hit get priced as escalation",
-   "status": "expired",
-   "cascade": [
-    "inr-usd",
-    "nifty-50",
-    "fii-flows",
-    "india"
-   ],
-   "added": "2026-11-08",
-   "notes": "Every weekend war event came after Friday's settle. If neither leg is met by the 11-Nov settle, log that the market treated the owned 'minor' strike as routine. (intel MAC B-1; CoS)",
-   "note_2026-11-09": "[reviewed, stays watching] OPEN LEG NOT MET — January opened $97.53 (04:30 IST, first 30-min bar), high $98.42 (08:30 IST): the weekend's owned Qeshm strike, night-six hit and Riyadh tower were worth ~+$0.10 at most (Reuters 04:27 GMT: Brent 'up 3 cents to $98.35', supported by 'ship hits near Hormuz reported by both sides' and the Houthi claim on Aramco's Riyadh offices). SETTLE LEG PENDING — three settles (9, 10, 11 Nov); ~$93.9 at ~20:19 IST, ~$9.3 below $103.24; the 9-Nov settle comes ~01:00 IST Tue, after this brief. The watch's premise (escalation priced) is contradicted by the first session: Reuters/AA/CNBC attribute the early fall to Trump's CNN 'highly unlikely'; Bloomberg/Capital Brief/CoinDesk tie the 16:46–16:51 IST drop to the Israel Hayom $8bn Hormuz report (denied by Qatari officials). (intel MAC-A1; CoS)",
-   "note_2026-11-10": "[reviewed, stays watching] NOT FIRED on 9 Nov — open leg failed ($97.53); 9-Nov settle $92.57, $10.67 below $103.24. Tue ~$89.5 (19:15 IST): the settle leg needs ~+15% across the 10- and 11-Nov settles — effectively dead; formally expires after the 11-Nov settle (~01:00 IST Thu). The premise (escalation priced) is contradicted: two sessions −9%. (intel MAC-A1/A2)",
-   "note_2026-11-11": "[reviewed, stays watching] NOT FIRED — the 10-Nov leg failed ($91.49 vs >$103.24); only tonight's 11-Nov settle (~01:00 IST Thu) remains, needing ~+12% — effectively dead; expires then. (intel MAC-A1)",
-   "status_changed": "2026-11-12",
-   "note_2026-11-12": "[watching → expired] EXPIRED — NOT FIRED. Settles 9–11 Nov: $92.57, $91.49, $92.76 (11-Nov settle: Reuters relay, Kitco, yfinance) — none above $103.24; no Monday open above $100. (intel MAC-A1/A5)"
+   "note_2026-11-20": "[reviewed, stays watching] NOT FIRED. $100 leg FURTHER: needs +8.7% from Thursday's $91.98 settle; the window's high was $93.48 (19:30 IST bar Thu). $85 leg CLOSER: −7.6% from $91.98, −6.5% from $90.89 live (20:37 IST Fri); the window low was $90.06 (~15:15 IST Fri). Settles: $91.95 (Wed 18) / $91.98 (Thu 19; yfinance — no wire settle found); Friday's settle comes after this run. Friday's drop was oil-specific on 'export flows' (Reuters), not a deal. (markets.md A, G; intel MAC A-1; CoS R7, R8)",
+   "note_2026-11-25": "[reviewed, stays watching] 2026-11-25: NOT FIRED. Jan Brent $90.41 live (Tue settle $91.40) — +10.6% below $100 and −6.0% above $85."
   }
  ],
  "top_edges": [
   {
-   "to": "strait-of-hormuz",
-   "type": "supply_dependency_jun10_war_premium_channel_collapsed_brent_did_not_bid_three_country_strike_on_us_installations_sub_1pct_no_premium_left_to_unwind",
-   "weight": 10.0,
-   "directness": 1,
-   "last_activated": "2026-06-10",
-   "activation_count": 60,
-   "context": "2026-06-10: the war-premium channel COLLAPSED — Brent absorbed state-on-state missile exchanges, a downed US aircraft, US strikes on Iran, and Iranian strikes on three US-allied capitals with a sub-1% bid (peak ~$92.29 intraday, after FALLING to $91.08 on 9 June). Hormuz throughput unchanged (no operational disruption); the edge's transmission is now latent — it re-fires violently ONLY on an uncalibrated event (US deaths, Hormuz mining). Weight held at 10.0 (saturated)."
-  },
-  {
-   "to": "trump",
-   "type": "clock_is_ticking_nsc_meeting_tuesday_may19_binary_first_order_rhetorical_driver",
-   "weight": 10,
-   "directness": 1,
-   "last_activated": "2026-05-18",
-   "activation_count": 27
-  },
-  {
-   "to": "india",
-   "type": "relief_leg_jun4_brent_softened_to_95_on_de_escalation_crisis_component_of_india_weakness_fading_nifty_stabilised",
-   "weight": 10.0,
-   "directness": 1,
-   "last_activated": "2026-11-16",
-   "activation_count": 37,
-   "context": "16 Nov: WPI 12.29% — fuel & power 32.84%, crude & gas 70.80%: the oil pass-through in wholesale prices."
-  },
-  {
    "to": "inr-usd",
-   "type": "relief_leg_jun4_oil_softened_to_95_rupee_firmed_to_9540_sub_96_import_bill_relief",
+   "type": "relief_leg_fired_oil_down_rupee_firmer_inr9522_minus1pct_import_bill_relief",
    "weight": 10.0,
    "directness": 1,
    "last_activated": "2026-11-20",
-   "activation_count": 25,
+   "activation_count": 14,
    "context": "19–20 Nov: lower crude (Brent ~$90.9) named by BS among the rupee's supports through 93. [formula 10.0; CONFIRMED → max(old, formula)]"
   },
   {
    "to": "fed",
-   "type": "inflation_input_ppi_pass_through",
+   "type": "related",
    "weight": 10.0,
    "directness": 1,
    "last_activated": "2026-11-19",
-   "activation_count": 19,
+   "activation_count": 6,
    "context": "FOMC minutes (released 19 Nov 00:30 IST): inflation 'largely reflecting rises in energy prices this year due to the Middle East conflict'; 'high energy prices continued to contribute to current inflation pressures' — the Fed's own text. [formula 10.0; CONFIRMED → max(old, formula)]"
   },
   {
+   "to": "india",
+   "type": "relief_leg_fired_clean_oil_down_india_up_nifty_plus132_clean_room_session",
+   "weight": 10.0,
+   "directness": 1,
+   "last_activated": "2026-11-16",
+   "activation_count": 12,
+   "context": "16 Nov: WPI 12.29% — fuel & power 32.84%, crude & gas 70.80%: the oil pass-through in wholesale prices."
+  },
+  {
    "to": "sp-500",
-   "type": "earnings_risk_stanchart_path_active",
-   "weight": 10,
+   "type": "related",
+   "weight": 9.4,
    "directness": 1,
-   "last_activated": "2026-05-18",
-   "activation_count": 17
+   "last_activated": "2026-09-14",
+   "activation_count": 2
   },
   {
-   "to": "opec-plus",
-   "type": "deal_anticipation_brent_sub100_repricing_forecloses_goldman_120_jpm60_reenters",
-   "weight": 10.0,
+   "to": "strait-of-hormuz",
+   "type": "supply_dependency_may28_convexity_fired_on_iranian_kinetic_act_then_absorbed_brent_plus2.4pct_intraday_faded_to_93_96_su",
+   "weight": 9.4,
    "directness": 1,
-   "last_activated": "2026-05-25",
-   "activation_count": 7
+   "last_activated": "2026-09-14",
+   "activation_count": 2,
+   "context": "2026-06-10: the war-premium channel COLLAPSED — Brent absorbed state-on-state missile exchanges, a downed US aircraft, US strikes on Iran, and Iranian strikes on three US-allied capitals with a sub-1% bid (peak ~$92.29 intraday, after FALLING to $91.08 on 9 June). Hormuz throughput unchanged (no operational disruption)"
   },
   {
-   "to": "rbi",
-   "type": "policy_pressure",
-   "weight": 10.0,
-   "directness": 2,
-   "last_activated": "2026-04-07",
-   "activation_count": 12
-  },
-  {
-   "to": "natural-gas-lng",
-   "type": "linked_pricing",
+   "to": "indian-oil-marketing",
+   "type": "cost_pressure",
    "weight": 6.0,
-   "directness": 2,
-   "last_activated": "2026-03-19",
-   "activation_count": 5
+   "directness": 1,
+   "last_activated": "2026-11-20",
+   "activation_count": 3,
+   "context": "20 Nov: OMCs +1.6–1.9% as Brent fell to ~$90.9 — pairing is our observation; no OMC-specific story (IND). [activation at unchanged weight: reported/preparation/rhetoric or tangential]"
+  },
+  {
+   "to": "us-10y-yield",
+   "type": "energy_cpi_passthrough_gasoline_27pct_fueloil_52pct_10y_4_97",
+   "weight": 6.0,
+   "directness": 1,
+   "last_activated": "2026-11-03",
+   "activation_count": 7,
+   "context": "2026-11-03: activation, weight HELD at 6.0. On 2 Nov oil moved the long end DOWN via breakevens (T10YIE 2.34→2.29%; real +2bp; 10Y 4.94→4.91%) — the first oil-led long-end move of this run after two AI-led episodes. One session is not a regime; no re-raise after the 31-Oct cut. (markets C3)"
   },
   {
    "to": "marine-war-risk-insurance",
    "type": "deal_anticipation_depricing_vs_physical_floor_nonconfirmation_paper_dumps_insurance_holds_8x",
-   "weight": 10,
+   "weight": 3.4,
    "directness": 1,
    "last_activated": "2026-05-27",
-   "activation_count": 5,
-   "context": "2026-05-27: paper Brent whipsawed around a net DE-pricing trend (~$99, ~-14% MoM) while war-risk insurance held ~0.8-1% of hull (peaks 5%+) vs 0.2% pre-war (NOT unwinding) — the insurance complex is the SLOW-unwinding physical floor. Croft thesis validated in real time: the May 25 US strikes on IRGC mine-laying boats show physical risk is active even inside the ceasefire, which is precisely why insurers/shippers won't rush back. Non-confirmation/divergence signal, not co-movement: physical takes 6-12 weeks to unwind even on a clean deal."
+   "activation_count": 0,
+   "context": "2026-05-27: paper Brent whipsawed around a net DE-pricing trend (~$99, ~-14% MoM) while war-risk insurance held ~0.8-1% of hull (peaks 5%+) vs 0.2% pre-war (NOT unwinding) — the insurance complex is the SLOW-unwinding physical floor. Croft thesis validated in real time: the May 25 US strikes on IRGC mine-laying boats s"
   }
  ],
  "recent_signals": [
+  {
+   "date": "2026-11-25",
+   "headline": "Brent Jan (BZF27.NYM) rallied +2.27% to $91.40 on Tue 24 Nov on Hormuz tanker attack reports (5m peak $91.41 at 00:55 IST Wed), then slid −1.08% to $90.41 live Wed (low $89.87 at 11:05 IST, matching ES=F's Asian trough) despite IRGC Navy mine-hit claims — as IEA Q4 surplus forecasts, Gulf flows, and an API +126k bbl US crude build overpowered war headlines. Brent Feb $87.80 (−1.10%; BZ=F −3.94% is a roll mismatch); Jan–Dec27 backwardation $14.88; WTI Jan $80.96. War share: ~75–85% Tue; ~30–40% Wed. (Source: yfinance BZF27.NYM, OilPrice, Reuters)",
+   "verification": "CONFIRMED"
+  },
   {
    "date": "2026-11-20",
    "headline": "Brent Jan (BZF27), 19–20 Nov: Thu settled $91.98 (+$0.03; yfinance; no wire settle found) after a $93.48 intraday high (19:30 IST bar) — the Asian-hours lift on the Houthi PIF Tower hit and IRGC mine claims ('Oil prices gain as Houthi attacks on Riyadh raise supply concerns', Business Times/Reuters headline) faded as US equities fell. Fri: $92.2 (13:30 IST) → $90.06 low (~15:15 IST) → ~$92.0 (18:15 bar) → $90.89 live 20:37 IST (−1.19%; −5.16% w/w). Friday's drop was OIL-SPECIFIC on 1-minute bars — a grind from the London open ($91.89 at 13:49 → $90.59 at 14:12 IST) while ES was flat, gold rose ~$17 and yields fell; Reuters (via CNBC) attributes it to 'relatively strong export flows out of the Middle East' (BNP's Spanjer) and Hormuz crude shipments 'returned to roughly pre-war levels' (no data source named), with oil heading for a 'third straight weekly decline' — ATTRIBUTED; flows evidence conflicts (Kpler 'about half'). Engine and Quantum tie it to Trump's 'no rush' remark — the timing argues against (~14 h old; Brent held $91.83–92.88 overnight). The 17:30 IST uptick lines up with CBS's 17:32 IST story but the rebound began ~16:05 IST — 'partly' at most. NON-MOVER: Brent did not price the Houthi threat to 'all Saudi ports along the Red Sea coast' (Yanbu included by geography) once the coalition struck Hodeidah (15-min bars 91.52 → 91.38, 19:00–19:30 IST). Curve: Jan–Dec27 spread $14.57 (from $15.86 on 13 Nov) — the front (war premium) is falling faster than the back. War share of Friday's fall ~40% (premium unwinding as exports recover; markets.md estimate). DEPLOYMENT CONDITION 1 MET (Brent futures below $95 with the physical premium ~0: no new EFP print; Flynn 'roughly zero' 17–18 Nov; FRED spot last $92.94 on 17 Nov). (Sources: yfinance BZF27 bars; Reuters via CNBC; Saxo; markets.md A, B, C4, G; intel MAC A-1, B-4; CoS R7, R12)",
@@ -544,570 +198,44 @@
    "date": "2026-11-13",
    "headline": "12-Nov January settle $95.82 (+$3.06, +3.3%; Reuters via Investing.com, CNBC, yfinance) — the largest daily rise on BZF27 since 5 Nov. Sequence (1-minute bars): Trump's Truth Social post at 13:07:34 UTC (18:37:34 IST; decoded ID) 'We don't need a deal with Iran… we've got their Strait!' — Brent volume 611 lots in that minute vs 3–26 before, $92.09 → $94.10 in six minutes (CNBC, Bloomberg, Reuters, Rigzone attribute the jump to it); EIA dip at 22:30 IST (crude +4.7m bbl vs −1.1m expected, bearish); +$0.41 in one minute at 23:28 IST amid Houthi claims (CLAIMED; Riyadh confirmed none); a settle-hour climb 00:00–00:55 IST that overlaps the first Sirik relays (00:15 IST; IRNA ~00:40 IST) — timing overlap only; no outlet ties the move to Sirik. Reuters' settle headline: 'Oil settles $3 higher on attacks on Saudi energy sites, Strait of Hormuz disruptions'. Curve: Jan–Dec27 $15.38 (from $13.83) — the premium is at the front. Friday ~$95.5. FRED spot resumed: $92.14 (11 Nov), $0.62 under futures. Deployment condition 1 (futures below $95) FAILS on this settle.",
    "verification": "CONFIRMED (prices, post timing) / REPORTED (attribution)"
-  },
-  {
-   "date": "2026-11-12",
-   "headline": "11-Nov January settle $92.76 (+$1.27, +1.39%; Reuters relay, Kitco, yfinance); range $91.48 (14:30 IST) – $94.73 (20:54 IST). Two oil-only jumps on 1-minute bars (S&P futures flat/down, gold falling, DXY flat): 14:44–14:49 IST $91.58 → $92.71; 20:45–20:54 IST $93.42 → $94.70 (Treasury futures fell in the same minutes). Reuters credits the day to Rezaei's line that enriched material will not leave Iran and UBS's 'fading hopes of an imminent de-escalation'; the first jump began in the minute Tasnim first published the uranium line (12:44 Tehran = 14:44 IST); nothing was first published inside the second. Thursday ~$91.5 (−1.2–1.4%, 10:30–10:40 IST): Russia–Ukraine prisoner-exchange deal, API +9m build, peace-talk hopes (Reuters relays); the WSJ Vance report (Investing.com). CIBC's 'above $100 by 11 Nov' FAILED; the 8-Nov >$103.24 leg EXPIRED; Brew's $90 floor held (low $91.48). Jan–Dec27 spread $13.83.",
-   "verification": "CONFIRMED (prices) / REPORTED (attribution)"
-  },
-  {
-   "date": "2026-11-11",
-   "headline": "10-Nov January settle $91.49 (−$1.08, −1.17%; CNBC, AP, Rigzone relay, yfinance) — the lowest close since 31 Aug; Eurasia's (Brew) '$90' held on the settle after the $89.15 intraday low (19:10 IST). The rebound came in nine minutes, 21:45–21:54 IST ($90.86 → $92.07, ~20× volume, oil only: S&P flat, gold down, DXY up). Reuters attributes it to Rezaei's 'no talks'; the first publication of the interview we found was Tasnim at 21:52 IST, after the move began; Al-Mayadeen's airtime not found — timing not established. Netanyahu's regime line (~21:31 IST) and the UKMTO 201-26 relay (21:29 IST) preceded it; no outlet links them. Wed $92.47 (11:20 IST, +1.1%): Reuters, 'Hormuz shipping attacks offset Iran truce hopes', despite a reported API build (sources conflict). Jan–Dec27 spread $13.85. EIA STEO: ~$100 November–December average (leaning wrong: needs ~$102 for the rest of November).",
-   "verification": "CONFIRMED (settle, bars) / REPORTED (attribution)"
-  },
-  {
-   "date": "2026-11-10",
-   "headline": "Tue 10 Nov: first sub-$90 since 31 Aug (14:15 IST bar); low $89.21 (15:15 IST), post-CPI low $89.15 (19:10 IST), $89.54 at 19:15 IST (−3.3%). Attributed to Trump's 'more conciliatory tone' (KCM's Waterer via Reuters), ING's 'unwind', JPMorgan's ~1.4m b/d October surplus and higher OPEC output (Reuters survey); Dated at a discount (Morgan Stanley). Jan–Dec27 spread ~$13.0 ($25.32 on 30 Oct); heating-oil crack ~$84.5 → ~$79.5. Offset ignored: China's crude imports at a seven-month high. Eurasia's Brew ('unlikely to fall below US$90' without a deal) breached intraday.",
-   "verification": "CONFIRMED (prices) / REPORTED (attribution)"
-  },
-  {
-   "date": "2026-11-10",
-   "headline": "9-Nov January settle $92.57 (−$5.75, −5.85%; Reuters + yfinance) — the lowest front-month settle since 31 Aug. The Oval Office window was flat ($93.3–94.1); the sharpest minutes were 00:53–01:12 IST ($93.39 → $92.42 into the settle; $92.85 → $90.63 after it), before the first publication we found of every post-meeting Trump statement on Iran (Reuters interview first relayed 02:02 IST, conducted time unknown; Truth Social 02:59 IST, post ID decoded 21:29:28 UTC; 'effectively over' ~04:02 IST). A non-Iran Trump Truth Social video went up at 00:53 IST. Reuters' 'signals restraint' headline ran while Brent was >$7 down (~01:08–01:20 IST). Reuters: 'Trump downplayed the likelihood of renewed strikes' (citing Sunday's CNN line) and 'Trump signals restraint'. What traders reacted to at that minute is not established. A confirmed East-West pipeline hit was public by 23:13 IST Mon.",
-   "verification": "CONFIRMED (settle, bars) / REPORTED (attribution)"
-  },
-  {
-   "date": "2026-11-09",
-   "headline": "Mon 9 Nov, the first session after the owned Qeshm strike, night six and the Riyadh tower hit: January opened $97.53 (04:30 IST), high $98.42 (08:30 IST), ~$93.9 at ~20:19 IST (−4.5%), low $92.80 (19:45 IST bar); settle after this brief. Drivers named by outlets: Trump's CNN 'highly unlikely' (Reuters, AA, CNBC); the Israel Hayom $8bn Hormuz report at 16:46–16:51 IST (Bloomberg, Capital Brief, CoinDesk) — oil fell further after Qatar's denials (18:39/18:45 IST); physical weakness (Morgan Stanley via Reuters: Dated at a discount to futures, one source). Jan–Dec27 spread $14.96 (from $25.32 on 30 Oct). WTI Dec below $90 ($87.43).",
-   "verification": "CONFIRMED (prices) / REPORTED (attribution)"
-  },
-  {
-   "date": "2026-11-08",
-   "headline": "**FLAT INTO A WAR WEEKEND (Fri 6 Nov).** January BZF27 settled $98.32 (+$0.03; CNBC and yfinance), $1.68 short of $100; range $96.65–100.92 — Asia high on tanker attacks (CNBC), midday slide as Qatar read out the Trump–emir call, evening dip as the dollar firmed on payrolls (desk timing), recovery into the settle unattributed. The back rose (Dec-27 +$1.32 to $80.59); Jan–Dec27 spread $19.02 → $17.73. Week like for like −13.3% (CNBC's '>16%' compares with the expired December). Funds cut 78.5k lots of WTI+Brent longs in the week to 3 Nov (Bloomberg). EVERY weekend war event — the owned Qeshm strike (03:08 IST Sat), *Huda*, night-five blasts, the Riyadh Aramco-tower hit — came after the settle; Monday's open (~04:30 IST) is the first price. (CONFIRMED prices; REPORTED attribution; intel MAC-A3/A9/B-1)",
-   "verification": "CONFIRMED/REPORTED"
-  },
-  {
-   "date": "2026-11-06",
-   "headline": "**THE PREMIUM CAME BACK $3.67 IN A DAY — ON SHIP ATTACKS, NOT ON A STRIKE (Thu 5 Nov).** January BZF27 (front; no roll) settled **$98.29 (+3.88%)**, recovering ~40% of Wednesday's $8.98 fall; range $93.44–99.25. Feb $94.91; **Dec-27 $79.27 (+$0.15)** — only the prompt moved; Jan–Dec27 spread $15.50 → $19.02. WTI Dec $90.52. Reuters attribution: tanker attacks (UKMTO ≥5 incidents since Sunday, near-record pace, incl. the fatal 196-26 hit north of Qatar), Iran's unchanged terms (Rezaei: no Hormuz, no talks until seven conditions met), Citi's escalation warning. Desk split ~60% crisis / ~40% non-crisis (short-covering after a 16.6% three-day fall; Ukrainian strikes on Russian refineries). Trump's 'decision soon' remarks came AFTER the settle. Fri: $100.92 high (~09:15–09:45 IST), $96.65 low (~15:15–15:30 IST), after the Qatari readout of the Trump–Tamim call (~13:30 IST), ~$98.2 at 16:37 IST. Oil rose while US stocks fell 4.4% — the first decoupling from equity risk this week. Reuters' '16% weekly fall, steepest since COVID' compares with the expired December contract; like-for-like January is −13.4%. (CONFIRMED prices; REPORTED attribution; intel MAC-A1, KIN, SAU-A1, ISR, DIP)",
-   "verification": "CONFIRMED/REPORTED"
-  },
-  {
-   "date": "2026-11-05",
-   "headline": "**JANUARY BRENT BROKE $100 ON WASHINGTON'S POLITICS: SETTLED $94.62 (−8.7%) ON WED 4 NOV.** Explicit BZF27, the contract front on the date (no roll). Lowest January close since 29 Sep; −16.6% in three sessions from $113.43. Feb $92.17, Dec-27 $79.12; Jan–Dec27 spread $18.72 → $15.50. WTI Dec $88.12. Tape (5-min bars): −$2.4 by 21:08 IST on the election read and Trump's FT line; then Vance's X post (21:08 IST, 10:38 ET, CoS-decoded): 'The reason we lost is the war' → $101.2 to $93.40 by 23:05 IST. Bullish EIA (crude −0.87mb, distillates −3.57mb) ignored; a 300k-bbl heating-oil loan landed at 21:19 IST. Nothing physical changed: no Iranian answer, no reopening, no transit jump (AIS 17.4/day Nov, −30% vs Oct), no OPEC+/Saudi signal. Split ~75% crisis-linked (US political signal) / ~25% non-crisis (stop-loss/trend selling, heating-oil loan, Russia–Ukraine). Front now at JPMorgan's ~$94 fair value; ~$10 above Goldman's relayed ~$85 fair value (Goldman's December FORECAST is $105). EIA spot premium $3.43 (3 Nov). Thu ~$93.9 at 11:00 IST. (CONFIRMED prices; REPORTED attribution; intel MAC-A1/A2, KIN-CoS, DIP-A1, SAU-A1)",
-   "verification": "CONFIRMED/REPORTED"
-  },
-  {
-   "date": "2026-11-04",
-   "headline": "**DRIFTING TO $100 WITHOUT BREAKING IT (3–4 Nov).** January Brent (BZF27) $104.77 → $103.60 Tue (−1.1%) after a $6.4 intraday flash drop to $100.80 on an Al Jazeera 'Washington approved a draft' report that Iran and Qatar walked back; ~$102.3 Wed ~17:00 IST (low $101.54) on Trump's 'no immediate plans' (FT) and a Democratic Congress read as a constraint. February ~$99.85 intraday — below $100. Curve still flattening (Jan–Dec27 $19.79 → $18.72 → ~$17.9). Physical: Dated Brent's premium to futures ~$3.70 on 2 Nov from ~$30 in early October (Bloomberg via ZeroHedge, REPORTED); Djeno $25 under Dated; Dubai contango. Volumes disputed: Vortexa 17.1 vs 18.9 mb/d (Oct vs Sep), Kpler 16.1 vs 17.09 — both say October FELL, against Bloomberg's '+10%, near pre-war'. API crude −5.27 mb. Russia–Ukraine talks (Abu Dhabi 10–11 Nov) a non-Iran bearish driver. (CONFIRMED prices; REPORTED physical; intel MAC-A1/A2/B2)",
-   "verification": "CONFIRMED/REPORTED"
-  },
-  {
-   "date": "2026-11-03",
-   "headline": "**PHYSICAL CRUDE NOW POINTS TO PLENTY; PRODUCTS DO NOT.** Bloomberg tanker tracking (3 Nov): Saudi/UAE/Iraq/Kuwait exported 15.53 mb/d in October (+~10%), 'nearly back to pre-conflict' (Saudi 7.0, UAE 3.74, Iraq 3.35, Kuwait 1.44); Iran ZERO seaborne for a second month; Dubai's nearest spread in CONTANGO for the first time since July. (REPORTED, single origin.) No Dated/EIA spot print after 27 Oct ($123.10) — spot–futures gap cannot be updated. Diesel: HO Dec −5.4% but crack still ~$81/bbl; US retail diesel $6.29. Forecasts: Goldman Dec-26 $90 → $105, 2027 $80 → $88, upside $140 (1 Nov); UBS ~$110 year-end; ANZ $105; MS Q4 Dated $105; JPM fair value ~$94 (premium now ~$11). (intel MAC-A2/A4/A11; markets C2)",
-   "verification": "REPORTED/CONFIRMED"
-  },
-  {
-   "date": "2026-11-03",
-   "headline": "**THE 'AFTER THE MIDTERMS' PREMIUM CAME OUT IN ONE SESSION (2 Nov).** January Brent (BZF27, front since the Dec expiry) $113.43 → $104.77 (−7.6%, −$8.66; biggest one-day % fall since 27 Jul); Feb $101.70; MARCH $99.04 (now the nearest contract below $100; June was on 30 Oct; March last settled below $100 on 21 Oct); Dec-27 $88.11 → $84.98 (−3.6%). Jan–Dec27 spread $25.32 → $19.79 — ~$5.5 of near-dated premium out. WTI Dec $96.46 (−7.4%). Drivers: Pezeshkian's 'powers for talks' (CLAIMED as to the Leader), Trump 'It could happen!', Rubio 'prefer peacefully', Qatar's draft (~70%); Bloomberg's Gulf-export and Dubai-contango data (~15–20%); non-crisis profit-taking after October's +13.6% and election squaring (~10–15%). OPEC+ hold neutral. Tue 3 Nov Asia ~$106.5 (+1.7%) on the reported Qeshm strike — the market priced a reported 'defensive' strike at ~$1.8 vs ~$8.7 for talk. Roll trap: 'Brent −10.9%/−11%' (CNBC-TV18 and free feeds) compares Jan with Dec's $117.64 expiry. (CONFIRMED contract data — yfinance explicit tickers + CNBC/NBC settles; REPORTED drivers; markets C1; intel MAC-A1/B1)",
-   "verification": "CONFIRMED/REPORTED"
-  },
-  {
-   "date": "2026-10-31",
-   "headline": "**PHYSICAL GAP RE-MEASURED; PRODUCTS SOFTER; BANKS RAISED.** EIA Brent spot vs Dec futures: $8.55 (21 Oct), $12.22 (22), $11.58 (23), $12.31 (26), $9.22 (27) — the $6–10 of 16–21 Oct RE-WIDENED to $11.6–12.3 on 22–26 Oct before $9.2 on 27 Oct — ~$9–12, oscillating around $10 (MUFG: Dated 'about $10' over futures). NYH ULSD crack ~$100 (23 Oct) → ~$83 (27 Oct) as refiners absorbed the mediation optimism, but diesel stays the tight product (US distillates ~10% below 5-yr average; retail diesel $6.352; a fire at Ras Tanura (Houthi-claimed hit, unestablished); India raised its diesel export levy to ₹11.5/l on 31 Oct). Forecasts: UBS $110 end-2026 (from $100), ANZ ~$105 (+$10); Goldman keeps $90 for December but puts the premium at ~$27 (from 'nearly $25'). Flows: Kpler Hormuz crude 7.3 mb/d week to 28 Oct (narrower definition); Saudi October exports 6.5 mb/d (Vortexa). OPEC+ (the seven) expected to hold December targets on 1 Nov. (CONFIRMED FRED; REPORTED forecasts/trackers; markets C2, intel MAC-A2/A4/A5)",
-   "verification": "CONFIRMED/REPORTED"
-  },
-  {
-   "date": "2026-10-31",
-   "headline": "**DECEMBER BRENT EXPIRED AT A SIX-MONTH HIGH, $117.64 (30 Oct) — ON ONE LIMPET MINE, AFTER FIVE DAYS OF MEDIATION.** Dec settles: $115.81 (26), $113.88 (27), $115.32 (28), $114.88 (29), $117.64 (30, +2.4%, high ~$118) — above 23 Oct's $116.72, highest since end-April; 28 straight front-month settles above $100. Down-leg 26–27 Oct (−$2.84) on Qatari mediation and the Tehran meeting; up on 28 Oct (WSJ: Gulf allies told to prepare for a 'short but intense' campaign; EIA crude −1.89 mb, distillates −1.5 mb) and 30 Oct (the first successful limpet-mine strike, Louise 1, and a 4–5-hull burst; Houthi claims on Ras Tanura/Abqaiq/Rabigh; Libya's Hamada valve ~15 kb/d). January (front from 2 Nov) $113.43; Feb $109.56; Dec-27 $88.11 (+$1.4 in a week); Dec–Jan $4.21 at expiry — MUFG: the prompt spread is in the 99th percentile since 1990. Crisis share ~90%. (CONFIRMED settles, explicit tickers; drivers REPORTED; markets C1, intel MAC-A1/A3)",
-   "verification": "CONFIRMED"
-  },
-  {
-   "date": "2026-10-26",
-   "headline": "**THE PHYSICAL PREMIUM COLLAPSED — THE WAR PREMIUM MOVED FROM BARREL TO SCREEN.** EIA Brent spot (Dated proxy) fell $125.78 (13 Oct) → $115.22 (20 Oct) while December futures rose to $108.79 → gap ~$6 (from ~$25); CommodityScope indicative $126.69 vs $116.72 on 23 Oct (~$10). Oman–Dubai $4.22 (lowest since July); Urals ~$80 FOB (a ~$31 discount to Dated; it was above Brent on 13 Oct). Gulf exports near pre-war (IEA Sept 13.9 mb/d; Morgan Stanley ~17 mb/d). Curve: Dec-26/Dec-27 spread $19.4 → $30.0 with Dec-27 flat ~$86.7 — a front-loaded EVENT premium (post-3-Nov strikes; Houthi reach into Saudi export infrastructure), not lost supply. Goldman: 'nearly $25' above fair value. Diesel the tight barrel (cracks >$90). (REPORTED proxies; CONFIRMED curve; markets C2)",
-   "verification": "REPORTED/CONFIRMED"
-  },
-  {
-   "date": "2026-10-26",
-   "headline": "**SIX-MONTH HIGH ON THE SCREEN, EASING IN THE BARREL.** December Brent (front until 30 Oct) settled $116.72 on Fri 23 Oct — highest settle since late April; +10.4% from $105.69 (13 Oct) in three up-legs: 16 Oct +3.7% (Yanbu missile intercepted, Hormuz intensification, Ryazan), 22 Oct +4.0% (Dammam deaths, Aramco Dhahran evacuation, NYT post-midterm plans), 23 Oct +3.1% (US ordered departure from Saudi Arabia, Libya cut). 23 straight front-month settles >$100 (23 Sep–23 Oct). Live 26 Oct ~$115.20 (−1.3%) after 'not today' and Qatari mediators in Tehran. Attribution ~80% crisis (Saudi theatre ~40%, US–Iran strike risk ~25%, Hormuz ~15%) / ~20% non-crisis (US crude draws, SPR ~283mb, Ryazan, Libya). (CONFIRMED settles; REPORTED drivers; markets C1)",
-   "verification": "CONFIRMED"
-  },
-  {
-   "date": "2026-10-13",
-   "headline": "**Physical premium re-widened: EIA Dated-type spot $125.44 (6 Oct) vs futures $100.58 = ~$25; CommodityScope indicative Dated $134.25 (12 Oct, +$27.6); EIA 2-Oct $135.51 (+$33) possibly a window artefact. Late September it had briefly narrowed to $11–15.** Dubai $11.46 over Brent (vs $2.44 a month earlier); **Urals at a +$3.30 premium to Brent** (normal discount $20–35). Indian basket $116.1 Sept avg (RBI), ~$121 around 10–11 Oct (BusinessToday). Aramco Nov OSP −$5 vs Oman/Dubai but delivered spot ~$20 over (Reuters 12 Oct). EIA STEO (6 Oct): Q4 Brent $104.69 (+$14), 2026 $96.32, 2027 $83.74, ME shut-ins 4.5 mb/d, Q3 draw 1.9 mb/d. Goldman (11–12 Oct): Dec-26 $90 (from $85), 2027 $80, $125 risk case. Analyst scoring: JPM '$90 fair value' NOT vindicated (never below ~$96.5); Eurasia $90–110 INTACT; Kpler Yanbu call too slow. — REPORTED (EIA spot is official but not Platts/Argus)."
-  },
-  {
-   "date": "2026-10-13",
-   "headline": "**Back above $100 — 14 straight front-month settles ≥$100.20 (23 Sep–12 Oct); the 2-week trigger FIRES on the front-month convention.** Nov settled $99.25 on 22 Sep (low of the window; killed the earlier test) → 23 Sep $103.08 (Pezeshkian 'did not bend the knee') → 24 Sep $106.60 (Houthi missiles at Riyadh/Yanbu) → Nov expired $103.53 (30 Sep); **Dec**: 1 Oct $102.31 (TR CSG/Makin Island ordered), intraday lows $96.56 (1 Oct, Dec's first front-month day) and **$97.08** (6 Oct; JPM/Goldman 'flows ~98% of pre-war'), 8 Oct $104.28 (+4.1%; ~12 tanker attacks + Axios/NBC strike planning + Hurricane Isaias shutting 63–72% of GoM output), **12 Oct $106.65** (+1.8%; Riyadh airport massacre + six Hormuz strikes; highest settle since 15 Sep), 13 Oct $104.50 (−2.0%; wires cite Russian supply prospects). Like-for-like Dec: $95.41 (22 Sep) → $104.50 (+9.5%). WTI Nov $91.86 (Brent–WTI ~$12.6 — Isaias/SPR/G7 barrels on WTI). Every de-escalation catalyst (G7 100mb release 2 Oct, Trump pledge 8 Oct, Russian diesel 9–12 Oct) took $2–5 off intraday, mostly recovered by the settle; floor ~$97. Split: ~80% crisis / ~10% Isaias / ~10% Russia (negative). (yfinance BZ=F/BZZ26/BZF27; AP; Bloomberg via The Nation; NBC; CNBC) — CONFIRMED."
-  },
-  {
-   "date": "2026-09-22",
-   "headline": "**FOUR STRAIGHT DECLINES — Nov Brent $108.75 (15 Sep) → $105.83 → $104.82 → $103.87 → $100.34 (Mon 21 Sep, −3.4%; −7.7% from the high); intraday ~$100.17 and both Brent and WTI 'temporarily dipped below $100' (Fox/Reuters) — first sub-$100 print since ~9 Sep; live Tue $101.55 (+1.2%).** Oct WTI expired at $95.78; Nov WTI $92.37 → $93.23. **Contract-roll warning: BZ=F/CL=F/RB=F/HO=F rolled overnight — the Dec Brent $97.35 and the −7.5% RBOB are artefacts, not moves; like-for-like Nov RBOB +0.3%, Nov HO +0.2%.** Drivers in the order the market cited them: (i) Trump 'probably open' to meeting Pezeshkian at UNGA + 'deciding mode' (Fox, Sun 20 Sep) — RHETORIC; (ii) Trump cancelled a Houthi air campaign with bombs loading (NYT, Sun) — a non-action; (iii) CENTCOM's Cooper (video, Sat 19 Sep): Hormuz oil/LNG flows a six-month high, primary lanes mine-cleared, '>1 billion barrels' out 'in the last couple months', 2,000+ escorted transits; (iv) Aramco loaded ~14mb onto seven VLCCs at Ras Tanura on Sun 20 Sep; satellite/JPM: Saudi 2.8–2.9 mb/d THROUGH Hormuz over six days vs ~0.7 in Aug; (v) JPMorgan (17–18 Sep): Sept 'fair value' ~$90, ~$16 premium; ~10 mb/d offline masked by demand 4.4 mb/d below year-ago and a 555mb inventory draw — 'we simply don't know how to model the endgame.' **Nothing physical improved at the source: Yanbu ZERO since 11 Sep (Kpler: half of exports back 'within a month', not 'days'); Aramco told all European term buyers October allocations are ZERO (Bloomberg 18 Sep); UKMTO logged FIVE tanker strikes in the Strait since 16 Sep (two Mon 21 Sep, crew injured), unattributed; Oman/Dated >$130 reported (oprep 19 Sep; OilPrice 18 Sep) = ~$30 paper-physical gap.** Eurasia Group: $90–110 through year-end. Weekly: −1.4%, first weekly loss in three. (yfinance settles; TE; Fox live; Kpler; Bloomberg via OilPrice; Pembroke/TheStreet for JPM) — price action CONFIRMED; driver split ~85% premium-unwind on rhetoric+rerouting / ~15% JPM fundamentals."
-  },
-  {
-   "date": "2026-09-17",
-   "headline": "**SIX CONSECUTIVE SETTLES ABOVE $100 — the 5-session Goldman-falsification trigger FIRED — then a −2.7% guidance-driven retrace.** Brent settled $108.75 on Tue 15 Sep (+2.9%, highest close in ~4 months; intraday ~$109.25) on the Yanbu suspension, Aramco's cancellation of late-Sept European cargoes, Houthi fire on Saudi targets, the Gulf–Iran meeting postponement and a Libyan field shutdown (Reuters' driver list); then $105.83 on Wed 16 Sep (−2.7%; WTI $102.43, −3.2%) after Bloomberg (company sources) reported Aramco targets ~HALF East-West capacity 'within days' via a bypass and US Energy Sec Wright told CNBC the outage 'will be measured in days' — plus API +7.1mb crude and EIA product builds. Live Thu ~$104–106. Settles >$100: 9, 10, 11, 14, 15, 16 Sep. **The screen hides the physical: Dated Brent >$130 (Bloomberg, first since April) / ~$122 (Reuters) — a >$20 premium to futures, the widest of the cycle; Shanghai INE crude record $138; diesel futures a record Tuesday; US retail diesel record $6.27.** Nothing has restarted: Yanbu loadings ZERO since 11 Sep (Vortexa). Goldman (Grigsby): attacks 'increase the probability of the price upside scenario where Brent exceeds $120.' (CNBC settles; Fortune; Trading Economics; Morgan Downey/Energy Intelligence for Dated; Bloomberg via Investing.com) — CONFIRMED."
-  },
-  {
-   "date": "2026-09-14",
-   "headline": "**Trigger arithmetic.** Sessions with a settle >$100: 9, 10, 11 Sep (3) + 14 Sep live. The Goldman-falsification trigger ('5+ sessions') fires on Tuesday's settle if held; the 'sustained 2+ weeks' trigger needs ~10 sessions; the 'above $130 on Houthi Red Sea entry' trigger now has its precondition (Houthis hold the strait) but not its price. VLCC TD3C ~$982k/day (>$1m Clarksons) — the '>$200k for 5+ sessions' paper-physical divergence trigger is 5x through; physical leads paper. The 13-Aug 'oil back below $85' re-green-light tell is $22 away."
-  },
-  {
-   "date": "2026-09-14",
-   "headline": "**BRENT $107 (+22.8% 1M; $108 TOUCHED 14 SEP) — from risk premium to a DOUBLE PHYSICAL OUTAGE.** Path: $87 (13 Aug) → $89 (28 Aug) → $94.65 (1 Sep, US–Iran strikes resume) → $101.21 (9 Sep, first >$100 since July) → $107.63 (10 Sep) → $104.61 Fri settle (−2.8% on the Salalah-talks headline) → $108 Mon 00:37 CDT after Oman POSTPONED the talks; WTI $102.3. Three stacked supply facts: (1) Hormuz transits 7/day, crude flows ~4.9 mb/d vs 21.6 pre-war, US air cover rationed, tanker-for-tanker; (2) Saudi's 4–5 mb/d East-West bypass SHUT 11 Sep (repairs partial → 5–6 wks; Yanbu 5–7 days of stock); (3) the Houthis hold the Bab el-Mandeb through which Yanbu cargoes to Asia (8.1 mb/d in Q2) must pass. Cahill (Atlantic Council): 'the key buffers that got us through the last six months have basically been worn away.' Distillate is the tight leg: heating oil +48% 3M, US diesel record $6.05 → >$6.20; RBOB only +1.4% 1M. Bank dispersion = nobody's model has two chokepoints + a bypass outage: Goldman >$120 Q4 if Hormuz stays restricted (+$25 if Bab el-Mandeb/Suez), ING $80 Q4 base ('sizeable volumes still moving'), JPM ~$60, HSBC $90. ~95% crisis-linked; reversibility LOW near-term (pipeline weeks, Perim territorial, no US–Iran channel). The Friday −2.8% on a talks HEADLINE shows the diplomatic option still embedded — and Monday's $108 shows it decays within a session. (yfinance; Reuters/FinanceFeeds; OilPrice 14 Sep; Al Jazeera; Kpler/Reuters; EIA — CONFIRMED)"
-  },
-  {
-   "date": "2026-06-27",
-   "headline": "ESCALATION — re-arm risk now live. The US strike on Iran (27 Jun) + the cargo-ship drone attack hit while markets were closed (Brent last $73.57, pre-war). Expect a war-premium re-arm at the next open; magnitude depends on Iran's response. NOTE: circulating 'Brent +3%/$80-82' figures are STALE (May strikes), not 27 Jun. Live data pending the next session. REPORTED (expectation) — not yet priced."
-  },
-  {
-   "date": "2026-06-26",
-   "headline": "Brent $73.57 / WTI $70.24 — AT the pre-war baseline; the war premium is FULLY unwound. The tell: oil fell even on the IRGC turn-back day (25 Jun), as 43 transits still occurred. De-escalation oil trade is ~complete; further downside needs demand, not geopolitics. Risk now asymmetric to the UPSIDE (IRGC enforcement + Oman-coast attack the re-arm channel). CONFIRMED (yfinance)."
-  },
-  {
-   "date": "2026-06-23",
-   "headline": "Brent $76.99 — Iran's closure declaration did not spike oil (market priced rhetoric), but with transits falling to 12 (Sun) and vessels going dark, the chilling effect is a live UPSIDE re-arm risk. War premium spent; floor ~$73-77; 60-day free passage then Iran-Oman fee. CONFIRMED."
-  },
-  {
-   "date": "2026-06-22",
-   "headline": "Brent -1.2% to $76.99 / WTI -2.3% to $73.13 — the decisive tell: oil FELL on the day Iran (IRGC) DECLARED Hormuz closed, because CENTCOM data (55 ships, 17M bbl) showed no enforcement. A real closure spikes Brent $20+; instead it fell toward the pre-war baseline. The market priced the reopening as real and the closure as theatre. ~70% crisis (de-escalation continuing). CONFIRMED (yfinance)."
-  },
-  {
-   "date": "2026-06-19",
-   "headline": "Brent $79.64 / WTI $75.83 — war premium SPENT (signed deal + first transits). Now a supply/demand story. Published MoU gives free Hormuz passage 60 days, then an Iran-Oman fee structure resumes — a structural cost-floor capping downside. Energy equities de-rated (XLE -1.6%, Exxon -2.1%). CBA sees ~$80 year-end if the strait stays open. ~80% crisis (residual). CONFIRMED (yfinance)."
-  },
-  {
-   "date": "2026-06-18",
-   "headline": "Brent $78.35 / WTI $74.76 -- ~$5 above pre-war; war premium ~fully out in paper. BUT physical Hormuz reopening has NOT occurred (AIS unchanged), so the last leg of normalisation awaits post-signing foreign-flag transit. Crisis-linked oil move is ~spent; further direction is supply/demand + the reopening binary. ~85% crisis (residual). CONFIRMED (yfinance)."
-  },
-  {
-   "date": "2026-06-17",
-   "headline": "Brent $78.65 / WTI $74.98 -- now only ~$5 above the ~$73 pre-war baseline. No longer just a risk-premium discharge: the market is pricing ACTUAL barrels returning as the US blockade lifts and tankers transit Hormuz (~118 stuck tankers to exit ~15d). Critically, oil fell FURTHER despite the Israel-Lebanon strikes -- supply-recovery dominance over the Lebanon re-arm risk. ~90% crisis-linked. CONFIRMED (yfinance)."
-  },
-  {
-   "date": "2026-06-16",
-   "headline": "Brent -5.0% to $82.92 / WTI -4.9% to $80.71 (lowest since mid-April) on the 14 Jun US-Iran framework — a RISK-PREMIUM DISCHARGE, not a supply-glut collapse. Did NOT break below the ~$73 pre-war baseline; the structural floor (Pentagon ~6-month demining of 20+ mines, persistent Iranian ~$1/bbl Hormuz service fee, idled-field restarts) held. ~95% crisis-linked (de-escalation). REVERSIBILITY now skewed to the UPSIDE: Tuesday 16 Jun oil already ticking back up on the Israel-Lebanon escalation. CONFIRMED (yfinance)."
-  },
-  {
-   "date": "2026-06-13",
-   "headline": "WEEKEND (markets closed) — Friday levels carry (Brent ~$87.33, -6% on the week). FORWARD: a Sunday signing extends the deflation but the DOWNSIDE IS CAPPED — Hormuz demining, idled-field restart, facility repairs and a persistent ~$1/bbl Iranian 'service fee' keep the floor structurally above the ~$73 pre-war baseline. Paper (Brent -6% wk) has run ahead of physical (VLCC/insurance never unwound). 'Sub-$85 sustained' watch: WTI $84.88 below, Brent $87.33 above — not crossed; Monday prices the signing.",
-   "sources": [
-    "market-data.py (Fri carried)",
-    "CNBC (demining)",
-    "The National (service fee)"
-   ],
-   "verification": "CONFIRMED (Fri levels); forward-looking structural read"
-  },
-  {
-   "date": "2026-06-12",
-   "headline": "BRENT -4.1% TO $86.71 (WTI -3.9% to $84.29; WTI fell ~4% in 15 min on the cancelled-strikes headline). THE PREMIUM FINALLY DEFLATED DOWN. The risk-premium that REFUSED to bid up through state-on-state strikes, the Hormuz closure and US attacks collapsed on the first credible de-escalation signal (deal hopes + cancelled third round) — confirming the market was positioned for choreography, with oil's convexity on the DOWNSIDE. Down ~6% on the week, -17.9% 1M. WTI now below $85; Brent approaching the 'sub-$85 sustained' watch (not crossed). $100-sustained trigger deeply resolved.",
-   "sources": [
-    "CNBC",
-    "TradingEconomics",
-    "Bloomberg",
-    "markets.md C2"
-   ],
-   "verification": "CONFIRMED (market data)"
-  },
-  {
-   "date": "2026-06-11",
-   "headline": "BRENT ~$93.78 (+0.7%) / WTI ~$91.21 (+1.3%) -- a sub-1.5% move on renewed US strikes on Iran AND Iran's formal 'complete closure' declaration AND a US strike on a South Pars petrochemical plant. THE NON-BID, AGAIN: the marginal barrel was already priced for a near-shut strait, so the formal closure mostly converts an operational reality into a declared one. TTF EUR50.26 (+0.5%). $100-sustained trigger stays resolved; sub-$85 watch uncrossed (low ~$91). The un-priced tail is enforcement-at-scale or a Kharg move.",
-   "sources": [
-    "TradingEconomics",
-    "markets.md C2",
-    "MS NOW"
-   ],
-   "verification": "CONFIRMED (market data)"
-  },
-  {
-   "date": "2026-06-10",
-   "headline": "**BRENT DID NOT BID THROUGH THE MAXIMUM KINETIC ESCALATION OF THE WAR — $92.10 (+0.7% 1D, -11.6% 1M, +4.9% 3M); A THREE-COUNTRY STRIKE ON US INSTALLATIONS DREW A SUB-1% 'WAR BID.'** The market absorbed state-on-state missile exchanges, a downed US aircraft, US strikes on Iran, and Iranian strikes on three US-allied capitals — and crude barely moved. June 9 closed $91.08 (-0.4%, BELOW Friday's $93.09) DURING the state-on-state exchange + US-Iran kinetic opening; June 10 traded only +0.9% intraday to ~$92.29 on the IRGC base attacks. The mechanism: there is NO war premium left to unwind — the ~$20-30 structural premium that defined the cycle has compressed, and Brent is now pricing the FED PATH (a December hike repriced to ~70% on hot May jobs + oil-fed inflation -> DXY 99.9, 10Y 4.52%) + China demand softness, genuinely two-sided at ~$92. CRITICAL COROLLARY: the convexity has migrated entirely to the tail — an UNCALIBRATED event (confirmed US deaths, Hormuz mining, a Beirut-scale strike on Tehran) would hit a market positioned for choreography and gap Brent violently. Hormuz throughput unchanged (no operational disruption). TRIGGER DECISIONS: 'Brent $100 sustained 3+ sessions' STAYS RESOLVED (peak ~$92.29 intraday); 'Brent <$85 sustained' STAYS watching (low ~$91) — neither crossed.",
-   "sources": [
-    "Market data 2026-06-09/10 (Brent $91.08 close 9 June -0.4%; $92.10 / +0.7% 1D, intraday +0.9% to ~$92.29 on the IRGC base attacks; -11.6% 1M, +4.9% 3M); DXY 99.91, 10Y 4.52%",
-    "Intel 2026-06-10 (state-on-state missile exchanges, downed US aircraft, US strikes on Iran, Iranian strikes on three US-allied capitals; Hormuz throughput unchanged)",
-    "Cross-asset read: Brent flat / gold falling / VIX below trigger through the escalation = war-risk channel did not bid; Fed-hike repricing (~70% Dec) is the active driver"
-   ],
-   "verification": "Brent $91.08 (9 June close) / $92.10 (10 June, +0.7%, intraday +0.9% to ~$92.29) / -11.6% 1M / +4.9% 3M = CONFIRMED market data; the failure to bid a three-country strike on US installations = CONFIRMED (observed sub-1% move against confirmed kinetic events); 'no war premium left to unwind / Fed-path-priced' = STRUCTURAL ANALYSIS anchored to the confirmed non-bid + DXY 99.9 / 10Y 4.52% / ~70% Dec-hike odds; Hormuz throughput unchanged = CONFIRMED (no operational disruption). $100 trigger STAYS RESOLVED; $85 trigger STAYS watching. No trigger to active."
-  },
-  {
-   "date": "2026-06-06",
-   "headline": "**BRENT $93.09 (-2.0%) ON WEAK CHINA DEMAND + NO BREAKTHROUGH — BUT STILL +~4% ON THE WEEK ON THE RENEWED GULF CLASHES; THE ~$20-30 STRUCTURAL PREMIUM HELD.** Brent fell ~2% to $93.09 on 5 June (WTI $90.54, -2.7%), weighed by WEAKER global demand — Chinese crude imports at a ~10-YEAR LOW on soft refinery activity — plus the lack of a US-Iran breakthrough; it nonetheless held +~4% on the WEEK because the renewed 5-6 June Gulf clashes (7-missile salvo at Kuwait/Bahrain, 4 drones toward Hormuz, US Goruk/Qeshm strike) kept a thin tail premium. Hormuz throughput did NOT change (~10 ships/day); the structural premium over the ~$73 Feb baseline is intact. Oil is caught between a supply-tail (war) and demand-destruction (China/global slowdown). **The cleanest read of 5 June: oil DOWN + gold DOWN + VIX UP together = a US-MACRO/AI event, NOT a Middle-East event.** No clean >=$100 close — the 'Brent $100 sustained 3+ sessions' trigger stays RESOLVED.",
-   "sources": [
-    "Market data 2026-06-05 (Brent $93.09 -2.0%, WTI $90.54 -2.7%); China customs crude-imports data (~10-yr low)",
-    "Intel dossier 2026-06-06 A10 (oil -2% on weak demand + no breakthrough, +~4% on week on Gulf clashes), A6 (Hormuz unchanged ~10 ships/day), A3 (Gulf exchange)",
-    "Markets read: oil down + gold down + VIX up = US-macro/AI event, not a ME event"
-   ],
-   "verification": "Brent $93.09 / -2.0% + Chinese crude imports at ~10-yr low = CONFIRMED market data; driver = weak global/China DEMAND + no US-Iran breakthrough (NOT a supply change — Hormuz throughput unchanged); +~4% on the week on the renewed Gulf clashes = CONFIRMED; oil-down/gold-down/VIX-up macro-not-ME read = analytical (data-driven). $100-sustained trigger STAYS RESOLVED (no >=$100 close). No trigger to active."
-  },
-  {
-   "date": "2026-06-04",
-   "headline": "**THE RE-ESCALATION LEG REVERSED — BRENT FELL ~1% BELOW $97 (SETTLING ~$95) ON DIPLOMACY HOPES + GULF DE-ESCALATION; THE THIN TAIL PREMIUM RE-PRICED OUT.** Brent fell ~1% to below $97 (settling ~$95.20), weighed by hopes the US and Iran could still reach a deal and reopen Hormuz, the Lebanon-ceasefire-within-24h framing, and the absence of a new Iranian Gulf barrage on 4 June (intel A4). This partly unwinds the 1-3 June re-escalation bid. The structural read is unchanged: the ~$30 war premium over the ~$73 Feb baseline is intact; what moved is the thin TAIL premium re-pricing the THREAT, since Hormuz throughput did NOT change (~10 ships/day vs ~95 normal, intel A9). Paper-physical bifurcation intact: paper-Brent prices the diplomacy; physical refuses to unwind (war-risk insurance +340% since 28 Feb; VLCC TD3C ~$474K/day). The 'Brent $100 sustained 3+ sessions' trigger stays resolved (no >=$100 close). Asymmetry: a non-calibrated casualty-producing act or operational Hormuz closure gaps to $110+; a signed deal grinds to high-$80s. (Separate note: Henry Hub +22.7% MoM is WEATHER, ~zero crisis content — do not conflate with the energy-crisis read.)",
-   "sources": [
-    "Markets dossier 2026-06-04 C4 (Brent flat sub-$95 / -1% on diplomacy; tail premium deflating; physical refuses to unwind), C7 (Henry Hub weather)",
-    "Intel 2026-06-04 A8 (Brent <$97 on diplomacy), A4 (no new Iran barrage), A9 (Hormuz unchanged ~10 ships/day); Trading Economics / CNBC"
-   ],
-   "verification": "Brent ~$95.20 / -1% intraday = CONFIRMED (market data, Trading Economics/CNBC); driver = diplomacy hope + Gulf de-escalation (sentiment), NOT a supply change (Hormuz throughput unchanged, intel A9). $100-sustained trigger STAYS RESOLVED (no >=$100 close). Henry Hub +22.7% MoM = WEATHER (markets C7), explicitly separated from the crisis read. No trigger to active."
-  },
-  {
-   "date": "2026-06-03",
-   "headline": "**BRENT TO ~$98 (+2.2%), HEATING OIL +4.1% ON THE 3 JUNE BARRAGE + HARDENED SUSPENSION — BUT THE MARKET PRICED THE CRISIS AS AN INFLATION EVENT, NOT RISK-OFF.** Brent rose to $98.09 (live ~$97-101, intraday tag ~$101), WTI $96.18 (+2.6%), Heating Oil +4.1% on distillate tightness — RISK-PREMIUM re-pricing, not supply disruption (Hormuz throughput unchanged ~4-5 ships/day). The regime tell: oil -> inflation -> Fed-hike-before-year-end repricing -> US 10Y 4.49% + DXY +0.3% -> the entire metals complex sold off on a crisis-escalation day (Platinum -3.5%, Palladium -3.0%, Silver -2.4%, Copper -2.3%, Gold -0.5%). The $100 trigger STAYS RESOLVED (intraday $101 tag is not a close). Asymmetry stays violent to a non-calibrated act or operational Hormuz closure ($110+); a Lebanon-driven Iran re-engagement retraces the ~+$5-8 tail premium.",
-   "sources": [
-    "yfinance ($98.09 +2.2%, WTI $96.18 +2.6%, Heating Oil +4.1%); Fortune (intraday ~$101 tag)",
-    "Markets dossier 2026-06-03 C1, C2; INN/FXEmpire (Fed-hike repricing); intel A1 (barrage), A2 (suspension)",
-    "10Y 4.49% / DXY 99.53 confirm the inflation-regime channel"
-   ],
-   "verification": "Brent +2.2% to $98.09 = CONFIRMED (yfinance); risk-premium (not supply) re-pricing = CONFIRMED analytical read (Hormuz throughput unchanged); inflation-regime metals selloff = CONFIRMED market data. $100-sustained-3-session trigger STAYS RESOLVED (intraday $101 tag ≠ close)."
-  },
-  {
-   "date": "2026-06-02",
-   "headline": "**THE ASYMMETRY FIRED, THEN FADED — BRENT +7.3% INTRADAY TO ~$97 ON 1 JUNE (WTI +8.5% TO ~$95), SETTLED ~+3.2% (~$94), ~$94.5 ON 2 JUNE.** Iran's 1 June suspension of the US talks + the threat to 'completely close' Hormuz + the real kinetic exchange (US strikes Goruk/Qeshm, MQ-1 shootdown, two intercepted Iranian missiles at Kuwait) bid the ~$7-8 tail premium straight back in — the exact 'deal-collapse gaps Brent +$8-15 from a low base' asymmetry the 30 May node flagged, PARTIALLY realised. It FADED on the calibration discount (the exchange read as managed-escalation, no casualties; Ain al-Assad template), Trump's dismissal ('started to get very boring') and the Beirut cap. RISK-PREMIUM re-pricing, NOT supply disruption — Hormuz throughput unchanged at ~4 ships/day. 10Y to ~4.5% on the energy-cost/inflation read. Structural floor intact (~$30 premium above $73; war-risk insurance ~60x NOT unwinding). The sub-$100 trigger stays RESOLVED (intraday gap, closes sub-$100); the premium won't gap to $110+ without a non-calibrated casualty-producing act or an operational Hormuz closure.",
-   "sources": [
-    "IBTimes UK (Brent +7.3%/~$97, WTI +8.5%/~$95, 10Y 4.5%) — independent",
-    "Goodreturns / Trading Economics (2 June ~$94.3-94.6) — independent",
-    "CNN (2 June) ~4 ships/day Hormuz; sell-side desks via CNBC (premium persists)",
-    "Intel dossier 2026-06-02 A1, A4, B1; Market dossier 2026-06-02 C1, D4"
-   ],
-   "verification": "Brent +7.3% intraday / settled ~+3.2% / ~$94.5 = CONFIRMED (price action); the geopolitical trigger (suspension + closure threat + kinetic exchange) = CONFIRMED; risk-premium re-pricing not supply disruption (throughput unchanged) = data-driven assessment; physical floor (insurance ~60x) = CONFIRMED (Lloyd's/Howden). The asymmetry PARTIALLY fired — do NOT write 'surged to $97 and held.'"
-  },
-  {
-   "date": "2026-05-30",
-   "headline": "**PEACE-DIVIDEND DE-PRICING CONFIRMED — BRENT $92.05, -22% MoM, BIGGEST MONTHLY LOSS SINCE 2020; SUB-$100 TRIGGER RESOLVES.** Brent closed $92.05 (Fri 29 May; -1.8% 1D, -22.0% MoM, still +26% vs the ~$73 Feb-28 baseline); WTI $87.36. The unsigned 60-day MOU + Hormuz-reopen hopes dumped the ~$7-8 tail premium; the ~$30 structural premium is intact. Desks (CNBC) see $90-100 'for a couple of months.' The 'breaks $100 sustained 3+ sessions' trigger resolves on clean multi-session sub-$100 closes — Goldman $120 Q3 foreclosed, JPM $60 re-enters. Tail-risk de-pricing, NOT structural (Hormuz still contested: new Oman mine, Lian Star). Asymmetry violent from a low base — a deal collapse / non-calibrated Iranian strike / Lebanon break gaps Brent +$8-15.",
-   "sources": [
-    "CNBC 29 May (biggest monthly loss since 2020); TradingEconomics; Fortune 29 May",
-    "Intel 2026-05-30 A7, D1, A1, A8; Market C1"
-   ],
-   "verification": "Brent $92.05 / -22% MoM = CONFIRMED (data); $90-100 band = analyst (REPORTED); trigger resolution = data-driven; physical floor (Oman mine, Lian Star) = CONFIRMED/REPORTED-to-CONFIRMED."
-  },
-  {
-   "date": "2026-05-28",
-   "headline": "**THE CONVEXITY FIRED ON THE CORRECT CONDITION (AN IRANIAN KINETIC ACT) — THEN WAS ABSORBED; OPERATIVE BRENT ~$93-96, WTI ~$88-90, DECISIVELY SUB-$100, DOWN >10% SINCE MAY 18. DATA-VINTAGE FLAG: yfinance Brent $92.48 / -1.9% 1D is SIGN-INVERTED (live Brent rose +2.4% intraday); do NOT encode -1.9%.** (1) **The cleanest convexity test of the cycle (~90% crisis-linked)**: the IRGC fired a ballistic missile at a US airbase in Kuwait at 04:50 local — Iran's FIRST kinetic act of the window (intel A1) → war-risk premium snapped back, Brent +2.1-2.4% intraday to ~$96.29, WTI back above $90 → but FADED to Brent ~$93.36 / WTI ~$88.61 as the market priced the strike as telegraphed/intercepted/zero-casualty (the 2020 Ain al-Assad template). The node's standing warning — 'an IRANIAN kinetic act (not a US one) gaps Brent +$8-15 toward $110-115' — FIRED ON THE CORRECT TRIGGER CONDITION but the magnitude was ABSORBED because (a) the act was calibrated AND (b) the 60-day-ceasefire MOU framework still holds. **This REFINES the edge (markets E1): not every Iranian kinetic act gaps oil — only a *non-calibrated* one.** (2) **Price-vintage reconciliation**: the May 27 'operative ~$99 / yfinance roll artifact' read is superseded — independent web prints (CNBC, GlobalSecurity) now put Brent firmly in the low-to-mid $90s; the 'Brent breaks $100 sustained 3+ sessions' trigger is decisively SUB-$100 (sub-$100 May 25, ~$94 May 27, ~$93-96 May 28) on the de-pricing side. (3) **Trend**: ~-14% MoM; ~$30 structural premium above $73 intact; ~$7-8 tail premium de-priced. (4) **Asymmetry now EXTREME from a low-premium base**: a DEAL COLLAPSE (Trump 'no sanctions, no money, no nothing' + WH 'complete fabrication' of Iran's draft + Araghchi 'deadlock') or a NON-calibrated Iranian strike gaps Brent +$8-15. CNBC (May 28) warns 'investors may regret' pricing a swift end. (5) **C4 paper-physical non-confirmation intact**: war-risk insurance 8x (3-8% of hull) NOT unwinding; VLCC volumes -36%; urea +50%; TTF +30% YoY — physical stack unaffected by the paper whipsaw.",
-   "sources": [
-    "CNBC ('Oil prices pull back...US-Iran agreement to extend ceasefire awaits Trump approval'; intraday +2-3% then fade to Brent $93.36 / WTI $88.61) — markets dossier C1, intel A1/A4",
-    "GlobalSecurity Day 90 (Brent ~$94.11 / WTI ~$88.30 May 27) — operational aggregator",
-    "CNBC ('Oil markets are betting on a swift end to the Iran war — investors may regret it')",
-    "Markets dossier 2026-05-28 DATA-VINTAGE WARNING (yfinance Brent $92.48 / -1.9% = INVERTED artifact; live +2.4%)",
-    "Intel dossier 2026-05-28 A1 (IRGC missile CONFIRMED ACTION, calibrated), A4 (Brent fade + sub-$100), A2 (deal hardened/MOU awaits signature)"
-   ],
-   "verification": "Brent +2.4% intraday on the IRGC Kuwait missile then fade to ~$93.36 = CONFIRMED (CNBC live + GlobalSecurity); yfinance $92.48/-1.9% = INVERTED data-vintage artifact (do not encode); convexity fired on correct condition (Iranian act) but absorbed due to calibration + MOU = CONFIRMED market read; physical stack (insurance 8x, VLCC -36%, urea +50%, TTF +30% YoY) NOT unwinding = CONFIRMED (web-searched, not on yfinance)."
-  },
-  {
-   "date": "2026-05-27",
-   "headline": "**WHIPSAW AROUND A NET DE-PRICING TREND — OPERATIVE BRENT ~$99; THE CONVEXITY RESOLVED NET-DOWN BECAUSE IRAN DID NOT ANSWER THE US STRIKES. DATA-VINTAGE ARTIFACT: yfinance prints Brent $92.78/-6.8% + WTI $89.53/-4.6% — BOTH a ROLL/SETTLEMENT ARTIFACT (uniformly ~$6-7 light), NOT a real one-day crash; operative tape Brent ~$99 (CNBC May 26 close $99.58), WTI ~$93-94.** (1) **The sequence (~80% crisis-linked)**: US CONFIRMED self-defense strikes inside southern Iran Mon May 25 (IRGC mine-laying boats + Bandar Abbas SAM, intel A1) → Tue May 26 (US desks reopen) war premium snapped back, Brent +3.58% to $99.58 (CNBC 'oil jumps more than 3% after Iran vows to retaliate') → Wed May 27 Iran VOWED but did NOT act — rhetoric only, the IRGC's 'graveyard from Chabahar to Mahshahr' line plus Akbarzadeh's own 'full war is remote' tell (intel A2, the confirmed non-event) — alongside Trump 'deal largely negotiated, Hormuz reopened with no tolls' (A5) → the ABSENCE of an Iranian kinetic response collapsed the upside-shock branch → Brent faded back toward/through $99 (intraday ~$94-107 on headline risk). (2) **The convexity RESOLVED NET-DOWN**: the node's standing warning ('a kinetic event gaps Brent +$8-15') fired intraday on the US strikes May 26, then FADED — confirming the upside-shock is conditional on an IRANIAN kinetic response, not a US one. (3) **Trend**: ~-14% MoM (tail premium de-priced ~$7-8 over the past week); ~$30 structural premium above the $73 pre-crisis baseline intact; net DE-pricing dominates. (4) **REVERSIBILITY STILL skewed to upside-shock precisely because so much premium is gone — but now conditional on an IRANIAN act (markets E3): a formal Iranian deal REJECTION, an actual Iranian RETALIATORY strike, OR a Beirut strike breaking talks (US warned Israel vs Beirut, intel A3) gaps Brent +$8-15 toward $110-115 within a session. The deal is NOT signed (Bagheri Kani: blockade-lifting not yet agreed; Shamkhani: US nuclear control a 'fantasy'; Araghchi unsure signing is imminent).** (5) **C4 paper-physical non-confirmation intact**: paper whipsaws/de-prices while physical prices ZERO operational change — war-risk insurance ~0.8-1% of hull (peaks 5%+) vs 0.2% pre-war NOT unwinding (Croft thesis validated: the May 25 strikes on mine-laying boats show physical risk is active even inside the ceasefire); VLCC volumes -36%; urea >$700/t (+40%); TTF +30% YoY. (6) **TRIGGER**: 'Brent breaks $100 sustained 3+ sessions' is firing-but-UNCONFIRMED on a STRADDLE (sub-$100 Mon, $99.58 Tue close, ~$99 Wed) — Day ~2-3 of 3, NOT a clean break (the US strikes re-bounced it intraday) — do NOT mark resolved.",
-   "sources": [
-    "CNBC ('Brent oil jumps more than 3% after Iran vows to retaliate'; May 26 close $99.58) — markets dossier C1, intel B1",
-    "TradingEconomics (Brent 'hovered above $99' May 27; WTI ~$93-94) — operative live tape",
-    "Markets dossier 2026-05-27 CRITICAL DATA-VINTAGE FLAG (yfinance $92.78/-6.8% + WTI $89.53/-4.6% = uniform ROLL/SETTLEMENT ARTIFACT, not a real coordinated crash)",
-    "Intel dossier 2026-05-27 A1 (US strikes CONFIRMED ACTION), A2 (Iran retaliation RHETORIC/non-event, Euronews confirms no action), A3 (Israel Lebanon ground op + US warns vs Beirut), A5 (deal 'largely negotiated'; Bagheri Kani / Shamkhani / Araghchi hard lines)",
-    "Markets dossier 2026-05-27 C1, C6, E3, Bottom Line"
-   ],
-   "verification": "Brent ~$99 operative / +3.58% to $99.58 May 26 then faded = CONFIRMED MARKET DATA (CNBC + TradingEconomics multi-source); yfinance $92.78/-6.8% + WTI $89.53/-4.6% = CONFIRMED DATA ARTIFACT (uniform ~$6-7 offset across both benchmarks = roll/settlement, not a real move); US strikes inside Iran = CONFIRMED ACTION (CENTCOM + multi-outlet, intel A1); Iran retaliation = RHETORIC/CONFIRMED NON-EVENT (Euronews explicit no action taken, intel A2); deal 'largely negotiated' = CONFIRMED PROCESS / NOT SIGNED (Trump on record; Iranian hard lines confirmed); convexity resolved net-down conditional on Iranian act = CONFIRMED analytical reading; sub-$100 trigger = FIRING-BUT-UNCONFIRMED on a straddle (not 3 clean closes)."
-  },
-  {
-   "date": "2026-05-25",
-   "headline": "**THE SUB-$100 TRIGGER FIRES — DAY 1. ICE Brent ~$100.21 LIVE (intraday sub-$100 ~$98), -3.2% (>-5%+ intraday from Friday $103.54); WTI ~$91 LIVE (yfinance $96.60/+0.0% is the FROZEN Friday print — US Memorial Day, NYMEX did NOT settle). TAIL-RISK DE-PRICING ON US-IRAN DEAL PROGRESS — NOT STRUCTURAL DE-PRICING. CONVEXITY NOW SKEWED TO THE UPSIDE-SHOCK SIDE.** (1) **Mechanism (~90% crisis-linked)**: US-Iran mediated talks show progress (Rubio 'work in progress / solid thing on the table' on Hormuz; Trump 'proceeding nicely'); a senior Iranian delegation — Speaker Ghalibaf, FM Araghchi, and Central Bank governor Hemmati — flew to Doha to work Hormuz + HEU + frozen-asset mechanics, with the central-bank governor's presence confirming the frozen-asset money track is now live (intel A3). Paper re-prices a partial Hormuz reopen within 1-2 months at high probability → Hormuz tail-risk premium dumped → Brent gapped from Friday $103.54 toward ~$98-100 intraday, WTI ~$91. (2) **TRIGGER STATUS**: 'Brent breaks $100 sustained 3+ sessions' (added May 22) is NOW FIRING — Day 1 of 3. If Brent closes sub-$100 for 3 sessions, Goldman's $120 Q3 base case is mathematically foreclosed and JPM's $60 2026-average case re-enters the band. Not yet active-complete — the half-lit Monday tape (US holiday) means the confirming sequence of closes starts properly Tuesday May 26. (3) **C4 — PAPER vs PHYSICAL NON-CONFIRMATION (the key bifurcation)**: paper prices the deal (Brent <$100, TTF -4.2%, urea -7.4%, India equities +1.3%); physical prices ZERO operational change — war-risk insurance still 3-8% of hull value ($3-8M/transit) vs 0.25% pre-war = 8x+ elevated and NOT unwinding (Khaleej Times: 'Hormuz reopening won't mean cheaper shipping as insurance premiums surge'); VLCC volumes still -36% through Hormuz (Lloyd's List, ~$100K/day stabilized); TTF still +25% YoY; urea ~$500/t vs ~$300 pre-war. Physical takes 6-12 weeks to unwind even on a clean deal — the equity-relief bounce front-runs real relief by weeks. (4) **RELIEF-LEG fired clean in the clean-room session** (US engine off): oil down → India up (Nifty +1.32% to 24,031.70, Sensex +1.42%, Bank Nifty +2.3%), rupee firmer (USD/INR ₹95.22, -1.0%), India VIX -7.9% to ~16.5, India 10Y eased to 7.03% (-6bps). This is the cleanest single-session confirmation of the relief (downside) leg of the brent→india / brent→inr-usd edges. (5) **REVERSIBILITY HIGH for paper, LOW for physical**: the asymmetry is now skewed to an upside oil-shock precisely because so much premium has been removed — a single kinetic event or formal Iranian rejection gaps Brent +$8-15 toward $112-120. The deal is NOT done: Iran's uranium-stays-home directive forecloses the nuclear track, the Lebanon front is hot, and Baghaei said 'no one can claim signing is imminent.' (6) **B1 context**: the EU formally adopted a Hormuz-disruption sanctions framework May 22 (CONFIRMED, no designations yet) — transatlantic divergence risk if a US-Iran deal reopens the strait and waives US oil sanctions at the moment the EU is building Hormuz-sanctions architecture.",
-   "sources": [
-    "ICE Brent LIVE ~$100.21 (markets dossier 2026-05-25 Section A/B/C1; thin holiday tape)",
-    "Markets dossier 2026-05-25 STRUCTURAL NOTE (US Memorial Day + UK bank holiday — WTI/NYMEX FROZEN at Friday close)",
-    "CNN liveblog May 25 (Rubio 'work in progress / solid thing on the table' on Hormuz; Trump 'proceeding nicely')",
-    "Euronews / Daily Sabah / Detroit News-AP / CNN May 25 (Iranian delegation Ghalibaf/Araghchi/Hemmati in Doha — Hormuz + HEU + frozen assets)",
-    "Khaleej Times (war-risk insurance 3-8% hull NOT unwinding); Lloyd's List May 22 (VLCC volumes -36%)",
-    "TradingEconomics/ICE (TTF €46.63 -4.2%); Argus/TradingEconomics (urea ~$502/t -7.4%)",
-    "Business Standard May 25 (Nifty +1.32% / Sensex +1.42%); markets dossier C2",
-    "Brussels Signal / Marine Insight May 22 (EU Hormuz sanctions framework — intel B1)",
-    "Intel dossier 2026-05-25 A2, A3, A4, B1, B2; Markets dossier 2026-05-25 C1, C4, F, Bottom Line"
-   ],
-   "verification": "Brent ICE ~$100.21 / -3.2% LIVE = CONFIRMED MARKET DATA (thin holiday session, ICE traded); WTI ~$91 LIVE vs yfinance $96.60 FROZEN = CONFIRMED data-status caveat (US Memorial Day — NYMEX did not settle); sub-$100 trigger FIRING Day 1 = CONFIRMED (LIVE print, requires 3-session sustain for completion); US-Iran deal progress = CONFIRMED PROCESS / REPORTED on text (Rubio + Trump on record, deal NOT signed); Doha delegation = CONFIRMED ACTION (multi-outlet, named officials); war-risk insurance 8x NOT unwinding + VLCC -36% = CONFIRMED (Khaleej Times + Lloyd's List); India relief rally = CONFIRMED (Business Standard, Indian close); EU Hormuz sanctions framework = CONFIRMED (multi-source European), no designations yet."
-  },
-  {
-   "date": "2026-05-23",
-   "headline": "**BRENT $103.54 FRIDAY MAY 22 CLOSE (+0.9% 1D, -1.5% MoM, +44.8% vs $73 baseline) — FLAT INTO WEEKEND DESPITE HORMUZ DAY 85 + IRGC 25-VESSEL CLAIM. DEAL-ANTICIPATION TAPE FULLY MATURED. WTI $96.60 (+0.3% 1D, +0.8% MoM). MARKET EXPLICITLY NOT PRICING MAY 24 STRIKE-WINDOW. SATURDAY DIPLOMATIC TAPE BEARISH FOR TAIL-RISK: TRUMP 'EVERY DAY BETTER' + 'SATISFACTORILY HANDLED' URANIUM + MUNIR COAS IN TEHRAN.** (1) **Friday tape flat-into-weekend**: Brent $103.54 (+0.9% 1D), VIX 16.70 cycle low (-13.5% MoM), defense ITA +1.0%, Lockheed +2.0% — only crisis-axis bid left is kinetic-window optionality on Lockheed. Markets pricing the deal as DONE. (2) **Saturday diplomatic tape (Trump 'every day better,' Munir COAS visit Tehran, Baghaei 30-60 day MOU timeline anchor, Saudi FM Faisal bin Farhan publicly endorsing Trump+Pakistan) is dominantly bearish for tail risk**: longer-horizon Iranian-side timeline + verbal US accommodation of Mojtaba directive substance ('satisfactorily handled' uranium) + Pakistan COAS escalation of mediation track = deal-architecture-bifurcation regime maturing. (3) **CBS Memorial Day weekend US military/intel cancellation (REPORTED Pentagon-source channel)** is the bullish counter-vector but markets discounted: gold flat at $4,521 (-0.4% 1D, -3.9% MoM), VIX cycle low. **Gold's failure to bid the May 23-25 Memorial Day weekend kinetic window IS the cleanest cross-asset signal that markets do NOT believe Trump pulls the trigger.** (4) **IRGC May 23 claim 25 vessels transited Hormuz** (CLAIMED — contradicted by Bloomberg/Lloyd's/UKMTO continued 'largely frozen' framing; AWRP ~1% holding inconsistent with claim of 25 daily safe transits). Propaganda lock-in for Iran-Oman 'permanent toll mechanism' Rubio's May 21 red line rejected. (5) **India fuel pass-through cascade live**: third petrol/diesel hike May 23 in 8 days (cumulative ₹4.74 petrol, ₹4.82 diesel); petrol > ₹99.51 Delhi, > ₹110 Kolkata, > ₹108 Mumbai. Indian crude basket averaging $113-114/bbl post-war vs $69 pre-war; OMC pass-through now durable. **April 27 fuel-pass-through trigger that fired May 19 is now in confirmed cascade mode Day 4 of 30**. (6) **Frontline Q1 2026 earnings released May 22**: record VLCC TCE $103,500/day, suezmax $72,400, LR2/Aframax $50,700; TCE earnings $424.5M +71% QoQ. **But Q2 booked at 82% of VLCC days at $181,700/day** = physical book structurally bid above current spot. Q2 guidance flagged ballast-day weakness → paper sold the stock -3.4% 1D, BOAT -2.6%. **Physical book is bid, paper is being sold** — cleanest structural-vs-tactical divergence in cycle. (7) **Baltic Exchange Week 21**: VLCC TD3C WS402.5 (-45 pts vs prior Friday); TCE round-trip ~$397,753/day; TD22 (US Gulf → China) TCE ~$106,000/day (fell ~$160K voyage WoW). Atlantic basin softening. **Lloyd's List 'Hormuz crisis slashes VLCC volumes by 36% but voyages are longer'** — re-prices freight market structurally. **Sunday-night Asia open + Monday Indian reaction are the next operational binaries**: kinetic event = Brent +$10-15 to $115-120, VIX +5-8 pts, gold +$200-500 in single overnight session; deal-acceptance = Brent -$5-8 to $96-99, breaks sub-$100 trigger 3+ session test starts. **Trigger 'Brent breaks $100 sustained 3+ sessions' watching Day 0 of 3** — Croft framing: if fired, Goldman $120 Q3 base case is mathematically foreclosed.",
-   "sources": [
-    "yfinance + Trading Economics (Brent $103.54 May 22 close)",
-    "CBS News May 23 liveblog (Trump quotes + Memorial Day cancellation)",
-    "Times of Israel May 23 liveblog (Trump '50/50' framing)",
-    "Haaretz May 23 liveblog",
-    "Al Jazeera May 22-23 (Munir Tehran + Iranian counter-signal)",
-    "Baltic Exchange Week 21 (VLCC TD3C WS402.5 + TD22 TCE)",
-    "Frontline plc 2026 Q1 release May 22 (Globe Newswire primary)",
-    "Lloyd's List May 22 (Hormuz VLCC volumes -36%)",
-    "Sunday Guardian Live + Goodreturns + Business Today May 23 (India third fuel hike)",
-    "Wikipedia 2026 Strait of Hormuz crisis (IRGC 25-vessel claim)",
-    "Markets dossier 2026-05-23 A, B, C4; Intel dossier 2026-05-23 A1-B6"
-   ],
-   "verification": "Brent $103.54 May 22 close = CONFIRMED MARKET DATA (yfinance); WTI $96.60 = CONFIRMED; Trump 'every day better' + 'satisfactorily handled' = CONFIRMED RHETORIC (CBS+ToI+Haaretz multi-source); Munir COAS Tehran visit = CONFIRMED ACTION (multi-source); CBS Memorial Day cancellation = REPORTED (CBS Pentagon-source); IRGC 25-vessel claim = CLAIMED (IRGC primary, contradicted by independent maritime trackers); India third fuel hike = CONFIRMED ACTION (multi-source primary); Frontline Q1 release = CONFIRMED CORPORATE DISCLOSURE (Globe Newswire 8-K equivalent); VLCC TD3C WS402.5 = CONFIRMED MARKET DATA (Baltic Exchange Week 21)."
-  },
-  {
-   "date": "2026-05-22",
-   "headline": "**BRENT $104.52 MAY 22 (-5.3% CUMULATIVE WINDOW); WTI BROKE $100 TO $99.50 (-6% TWO SESSIONS). CROFT 'TUESDAY CLOSE VS $112' BINARY RESOLVES TO FALSE-POSITIVE SUSTAIN-RULE FIRE — MAY 21-22 CLOSES DECISIVELY BELOW $108 MATHEMATICALLY FALSIFY MAY 18-19 2-SESSION SUSTAIN RULE. STANCHART $130-145 PATH MOMENTUM EXTINGUISHED. STRUCTURAL PREMIUM $30+ ABOVE $73 BASELINE INTACT.** Brent settled $104.52 May 22 (-5.25% vs $110.32 May 19; -6% cumulative two-session move per Energy Intelligence, Fortune, CNBC); WTI broke $100 to ~$99.50 May 21 (Energy Intelligence). **The Brent breaks $108-110 sustained 2 sessions trigger fire from May 18-19 closes IS NOW MATHEMATICALLY FALSIFIED as a sustain-rule positive**: May 21-22 closes decisively below $108 → revert to one-session positive. The Croft binary resolves toward the FALSE-POSITIVE fire path her May 19 framing anticipated. **Goldman's $120 Q3 / $115 Q4 base case (if Hormuz remains mostly shut) is ALSO re-pricing** because Brent below $105 is below their conditional Hormuz-shut base; market pricing toward 'Hormuz partially reopens within 1-2 months' optionality. **But Brent at $104.52 is still 43% above the $73 pre-crisis baseline** — deal-anticipation re-price compressed tail premium ~$7-8 while preserving structural premium ~$30 above baseline. **Primary chain (~80% crisis-linked)**: Pakistan-mediated draft text leaked via Al Arabiya late May 21 (REPORTED — Saudi state-influenced primary) with ceasefire/Hormuz freedom-of-navigation/sanctions architecture → Trump publicly pivoted from 'an hour away' (May 18) to 'in no hurry' + Netanyahu 'will do whatever I want him to do' → DNI Gabbard resigned May 22 (second senior Iran-skeptic IC departure of cycle) → markets price elevated probability of Hormuz partial reopen within 1-2 months → tail-risk premium compresses ~$7-8/bbl → Brent settles below $108 trigger threshold on May 21-22 closes. **Counter-vector (~20% structural)**: Mojtaba Khamenei's first policy directive (leaked May 21, REPORTED) — enriched uranium stays in Iran — forecloses Trump's May 16 letter nuclear basis; leaked text addresses Hormuz/ceasefire/sanctions but NOT uranium dismantlement; asymmetric path: ceasefire deliverable in days, nuclear deliverable foreclosed. **WTI broke $100 to $99.50 is a meaningful psychological breach**; May 8-9 OPEC+ quota increase to 188K bpd June implementation not formally reversed even as Iranian/OPEC member capacity remains offline; UAE LEAVING OPEC May 1 removes 3M+ bpd theoretical spare capacity (EIA cut OPEC 2027 spare capacity forecast to 2.5M b/d from 3.8M b/d). **Physical-vs-paper bifurcation persists**: paper-crude re-prices the postponement-plus-deal-anticipation tail; physical-shipping rates (Frontline Q2 contracted TCE $181,700/day +75% sequential) confirm physical premium intact; Lloyd's List May 22 'Hormuz crisis slashes VLCC volumes by 36% but voyages are longer' — 36% volume cut at extended distances re-prices freight market structurally. **TTF gas €47.69/MWh** (-3.48% 1D, +7.38% 1M, +30.7% YoY) — shallow retracement despite Brent -5.3% = European energy market pricing nuclear-track unresolved + Qatar Ras Laffan 17% force majeure as structural. **WTI-Brent spread compresses to ~$5** (vs ~$6.75 May 19) — consistent with tail-risk-de-pricing dominating. **If Pakistan deal text holds and partial Hormuz reopens, Brent gaps -$10-15 to $89-94.** **If Israel-unilateral kinetic action surfaces (Bibi 'hair on fire' framing per Axios May 20), Brent gaps +$8-15 toward $112-120.** **New trigger added**: 'Brent breaks $100 sustained 3+ sessions' watching Day 0 of 3.",
-   "sources": [
-    "Trading Economics (Brent $104.52 May 22)",
-    "Fortune (oil price May 22 $104.68)",
-    "CNBC May 21 ('oil prices fall as investors hope for U.S.-Iran deal')",
-    "Energy Intelligence May 21 ($99.5 WTI)",
-    "Trading Economics TTF €49.20",
-    "Trading Economics TTF €47.69 May 22 (yfinance)",
-    "Lloyd's List May 22 ('Hormuz crisis slashes VLCC volumes by 36% but voyages are longer')",
-    "Al Arabiya English May 22 (Pakistan-mediated draft text leak)",
-    "Intel dossier 2026-05-22 A1, A2, B1, B7; Markets dossier C1"
-   ],
-   "verification": "Brent $104.52 May 22 close = CONFIRMED MARKET ACTION (Trading Economics + Fortune + CNBC multi-source); WTI broke $100 to $99.50 = CONFIRMED MARKET ACTION (Energy Intelligence + Fortune + CNBC); sustain-rule false-positive fire = CONFIRMED mathematical falsification; Pakistan deal text leak driver = REPORTED (Al Arabiya primary); Mojtaba directive counter-vector = REPORTED (Reuters wire); TTF €47.69 May 22 = CONFIRMED operational data; Frontline Q2 TCE $181,700/day = CONFIRMED corporate data (GlobeNewswire primary)."
-  },
-  {
-   "date": "2026-05-19",
-   "headline": "**BRENT -1.6% TO $110.32 ON TRUMP POSTPONEMENT POST — TAIL-RISK DE-PRICING, STRUCTURAL PREMIUM INTACT; CROFT 'TUESDAY CLOSE VS $112' BINARY RESOLVES TOWARD FALSE-POSITIVE SUSTAIN-RULE FIRE.** Brent for July delivery fell more than 2% to ~$109.15/barrel Tuesday after Trump's postponement post (CNBC primary, NDTV Profit primary); settled $110.32 (yfinance close-equivalent). WTI -4.7% to $103.57. **This partially inverts the May 18 gap to $111.47 that had triggered the 2-session sustain rule** on Friday-Monday closes. **Croft's 'Tuesday close versus $112' binary now resolves toward the false-positive read**: Brent did not sustain above $112, and the StanChart $130-145 path that activated on Monday's print loses its momentum. Whether the May 18 trigger fire is durable depends on the Tuesday CLOSE — if Brent settles above $108 the 2-session sustain rule mathematically holds; below $108, the sustain-rule fire becomes a 1-session positive and reverts to the trinary $100-110 band. **At $110.32, Brent is still 51.1% above the $73 pre-crisis baseline and 13-18% above the prior trinary $93-97 stabilization band — the postponement re-prices the TAIL, not the structural premium.** Hormuz remains effectively closed (~1-30 vessels/day vs 138 pre-war); AWRP 4-6x pre-crisis; Iran IRGC defense systems reportedly activated on Qeshm Island late Monday (REPORTED single-source). OPEC+ 188K bpd June quota increase landing against this tape is symbolic — 30% of OPEC production (~9.7M bpd) is offline due to Hormuz. **WTI moved more on postponement (closer correlation to Hormuz risk-off than to USGC supply); Brent-WTI spread compressed from ~$7 to ~$6.75 = tail-risk-de-pricing reading confirmed.** **Reversibility: HIGH for the postponement component** (the -1.4% reverses if Trump publishes a strike order within 6 days remaining in the NYT May 24 window); **PERMANENT for the structural premium** ($73 → $110 = $37/bbl Hormuz embedded; only Hormuz reopening reverses, not until 2H26 per Baker Hughes). **The defense-derating thesis flagged in yesterday's brief is substantially weakened**: structural-bid trio (XLE +1.9%, Frontline +2.9%, Cheniere +2.4%, Lockheed +2.4% on $879M F-35 contract) all UP on a Brent-down day — premium has migrated out of crude flat-price into ton-miles, LNG basis, and defense backlog.",
-   "sources": [
-    "CNBC (Brent intraday)",
-    "NDTV Profit (intraday)",
-    "yfinance ALI=F",
-    "Trump Truth Social",
-    "Baker Hughes / shipping community",
-    "Intel dossier 2026-05-19 A1, A2; Markets dossier C1, C2, C4"
-   ],
-   "verification": "Brent $110.32 / -1.6% 1D = CONFIRMED operational tape; postponement-driven = CONFIRMED (Trump primary timing); StanChart $130-145 path loses momentum = CONFIRMED analytical reading; structural premium math intact = CONFIRMED ($110.32 vs $73 baseline); structural-bid trio inverse moves = CONFIRMED operational."
-  },
-  {
-   "date": "2026-05-18",
-   "headline": "**BRENT $111.47 MONDAY MAY 18 (+2.0% 1D, +23.3% 1M, +58.5% 3M vs Feb 28 ~$73) — STANCHART $130-145 PATH ACTIVATES.** Monday intraday range $110.13-$111.99 per Investing.com/Barchart live tape; combined with Friday May 15 confirmed close $109.26, the strict 2-session sustain rule for the May 12-added '$108-110 sustained 2 sessions' trigger is MET. Trigger moves watching → active_fired. **WTI live $108.20 +2.6% per OilPrice.com/Investing.com (yfinance $103.41 -1.9% is stale-comparator artifact — same artifact as aluminum); Brent-WTI spread COMPRESSED to $3-4, not widened.** Drivers (~95% crisis-linked): (i) Sunday May 17 UAE Ministry of Defence — 3 drones entered UAE from western border, 2 intercepted, **1 caused fire at electrical generator outside the inner perimeter of Barakah Nuclear Energy Plant in Al Dhafra** (IAEA expressed 'grave concern'; radiation levels normal; all units operating) — first nuclear-infrastructure-adjacent kinetic incident of cycle; (ii) Saudi defense ministry spokesman Brigadier Turki al-Maliki confirmed Sunday morning **3 drones launched from Iraqi airspace intercepted over Saudi airspace** — ministry 'reserves the right to respond at the appropriate time and place' — first confirmed Saudi territorial breach of cycle; (iii) **Trump-Netanyahu phone call Sunday + Israeli security cabinet meeting + Trump 'clock is ticking' Truth Social post**; (iv) Trump expected to convene NSC Tuesday May 19 (REPORTED via Haaretz May 18 'As Trump Hesitates, Israel Prepares for Renewed Iran Strikes') — Tuesday is Day 1 of 6 remaining in NYT 'as soon as next week' window. **CASCADE FIRING SAME DAY**: inr-usd ₹96.29 record low (May 12 trigger fires Day 6 of 5-7 window); Sensex/Nifty open -1.30%/-1.04%; energy-sector XLE +2.4%; defense-sector ITA -3.2% (NOT bidding on prep news = peace-pricing structural de-rating); MSCI EM -3.4%. **The defense vs oil bifurcation is the cleanest contradiction in today's tape — will resolve violently within 5 trading sessions on Tuesday NSC binary.** Goldman Q3 $120 / Q4 $115 path-dependent case now the active scenario, not the tail; JPM $60 2026 forecast retained, widest bulge-bracket spread of cycle. **Hormuz physical still constrained**: Aramco CEO Nasser line ~30 vessels/day vs 138 pre-war; AWRP 3-8% of vessel value vs 0.1-0.15% pre-war (20-50x). **Naqvi-Pezeshkian 90-min Tehran meeting Sunday is the counter-vector** — diplomatic Pakistan-mediation channel Day 2 of 14 framework-deliverable trigger window. **Branch re-pricing**: Branch 1 (kinetic) ~30% (UP from 25-30% on Sunday's dual drone events + Trump NSC meeting); Branch 2 (extended-economic-warfare) ~50% (HOLDS); Branch 3 (de-escalation) ~20% (DOWN — Naqvi mediation real but needs deliverable). **Reversibility ASYMMETRIC**: Tuesday strike order → Brent +$8-15 to $120-130; Tuesday back-off → Brent -$5-8 to $103-106 (but NOT below $103 absent Hormuz reopening).",
-   "sources": [
-    "Investing.com Brent live tape May 18 ($111.47, range $110.13-$111.99)",
-    "Barchart Brent BZ=F live (operational, independent)",
-    "Yahoo Finance BZ=F historical (corroborator)",
-    "OilPrice.com WTI $108.20 (Monday live, corrects yfinance stale comparator)",
-    "Saudi Gazette 'Al-Maliki: Three drones from Iraq intercepted' — Saudi state primary",
-    "Times of Israel May 17 liveblog (Trump-Netanyahu call + drone events)",
-    "Haaretz May 18 'As Trump Hesitates, Israel Prepares for Renewed Iran Strikes'",
-    "IAEA primary statement on Barakah",
-    "Markets dossier 2026-05-18 Section A + C1",
-    "Intel dossier 2026-05-18 Sections A1, A3, B1, B3",
-    "Goldman Sachs Q3/Q4 path-dependent framework",
-    "JPMorgan Global Research (bear contradiction $60 2026)",
-    "StanChart $130-145 cascade path (Business Standard May 6)"
-   ],
-   "verification": "Brent $111.47 + Monday range = CONFIRMED operational market data (Investing/Barchart multi-source); Friday $109.26 close = CONFIRMED yfinance; 2-session sustain rule met = CONFIRMED on operational tape; UAE Barakah drone strike = CONFIRMED (UAE MoD primary + IAEA statement + 6+ outlets); Saudi drone intercept = CONFIRMED ACTION (Saudi MoD primary + UAE MoFA condemnation + multi-outlet); Trump-Netanyahu call + 'clock is ticking' post = CONFIRMED ACTION + CONFIRMED RHETORIC; Tuesday NSC meeting = REPORTED (single Israeli sourcing chain via Haaretz; no White House public confirmation through Monday morning IST); WTI $108.20 = CONFIRMED (OilPrice/Investing live; yfinance $103.41 is stale-comparator artifact flagged for Tuesday cross-check)."
-  },
-  {
-   "date": "2026-05-14",
-   "headline": "**A3 BRENT $105.68/$105.87 MAY 14 MORNING (+0.0%/+0.22% 1D, +11.3% 1M, +56.7% 3M) — RETRACED from May 13 close $108.05 (SINGLE-SESSION breach of $108-110 trigger zone)**. The 2-session sustain rule for StanChart $130-145 cascade UNMET — trigger remains watching, path remains DORMANT. Trinary band ($100-110) has held through SIX sessions of news escalation = structural durability signal. **C1 PARADOX OF THE DAY: Brent REFUSING TO FALL despite Trump-Xi opening + crisis-trade unwind** — Lockheed -15% MoM, ITA -4.1% MoM, CF Industries -3.8% 1D, Frontline -3.5% 1D, Cheniere -2.0% 1D, Aluminum -5.6%, RBOB -4.5%, VIX 17.87 (sub-18 on 1-week-clock-day). Paper says peace; Physical says blockade. Drivers of paper-Brent anchored above $105: (i) Hormuz throughput physically at 2-5 ships/day (Aramco CEO Nasser May 11 unchanged); (ii) **VLCC TD3C ~$420-462K/day per Lloyd's List May 11 'in unchartered territory'** (vs graph's last-recorded ~$100K — MAJOR escalation signal); (iii) AWRP ~1% (8x pre-war 0.1-0.15%); (iv) helium 30% global supply disrupted; (v) **Bloomberg May 13 satellite: Kharg Island Oil Jetties Empty Again** = operational confirmation of Iranian export collapse; (vi) **EIA confirmed Hormuz oil flows fell nearly 30% in Q1 2026** (Bloomberg May 13). **B3 EIA MAY STEO MAY 12 (CONFIRMED PRIMARY): Brent ~$106 May-June 2026, $89 4Q26, $79 2027 average** (corrects yesterday's TASS-reported $94.85 = calendar-year 2026 average — both correct on different metrics). EIA: Iraq+Saudi+Kuwait+UAE+Qatar+Bahrain collectively shut in 10.5 MMbpd in April; assumption Hormuz effectively closed until late May, shipping picks up June. EIA $89 4Q26 cuts Goldman-JPM divergence ($85 vs $60) more by trimming Goldman than validating JPM. **EIA-Goldman-JPM range ($79-$89-$60) for late-2026/2027 = most divergent bulge-bracket-plus-official-forecaster spread of cycle.** WTI $101.06 May 14 (+0.0% 1D, +10.7% 1M, +62.1% 3M); Brent-WTI spread $4.6 (compressed sustained). **Trump publicly opened HEU-via-China custodian door** at Trump-Xi summit Day 1 (CONFIRMED RHETORIC ToI May 14 liveblog primary) = NEW de-escalation pathway in different jurisdiction. Vance softer line. Pentagon Sledgehammer naming (REPORTED). **Either Brent gaps -$8-12 to $93-97 Friday on Trump-Xi deliverable, OR risk assets reverse Friday-Monday on no-deal — bifurcation will not last another full week.**",
-   "sources": [
-    "Trading Economics Brent ($105.87/$105.68 May 14, +0.22%/+0.0% 1D)",
-    "EIA May STEO PDF + landing page (primary): Brent $106 May/June, $89 4Q26, $79 2027",
-    "Bloomberg 'Iran's Kharg Island Oil Jetties Empty Again, Satellite Shows' May 13 primary",
-    "Bloomberg 'Hormuz Oil Shipments Drop Nearly 30% in First Quarter, EIA Reports' May 13 primary",
-    "World Oil 'Aramco, ADNOC quietly resume limited Hormuz crude exports'",
-    "Lloyd's List May 11 (VLCC TD3C 'in unchartered territory' $420-462K/day) — primary",
-    "Baltic Exchange data (corroborator)",
-    "S&P Global / Strauss Center (AWRP ~1%)",
-    "Times of Israel May 14 liveblog (Trump HEU-via-China statement)",
-    "CNBC + Al Jazeera summit live blogs",
-    "Discovery Alert (Urea / helium spot prices)",
-    "Freightos FBX13 (container freight)",
-    "yfinance (Brent / WTI / Frontline / Lockheed / SMH / KOSPI / VIX)"
-   ],
-   "verification": "Brent $105.68/$105.87 May 14 morning = CONFIRMED tape (Trading Economics + yfinance); May 13 close $108.05 single-session breach = CONFIRMED tape; EIA May STEO = CONFIRMED (EIA primary); Bloomberg Kharg jetties + Hormuz Q1 -30% = CONFIRMED (Bloomberg + EIA primary); VLCC TD3C $420-462K/day = REPORTED (Lloyd's List primary; figure is operationally large — flagged for cross-verification with Baltic Exchange); Trump HEU-via-China statement = CONFIRMED RHETORIC (ToI primary)."
-  },
-  {
-   "date": "2026-05-13",
-   "headline": "BRENT $106.29 MAY 13 (-1.4% 1D, +12.1% 1M, +56.9% vs Feb 28 ~$73) AFTER INTRADAY $107.05 PRINT (implied May 12 close ~$107.77 = +2% rally on Trump-rejection + April CPI energy + Aramco 2-5 ships/day + Saudi-strikes disclosure). $108-110 TRIGGER ZONE TESTED AND FAILED — Brent BACK BELOW threshold added to graph May 12. StanChart $130-145 path remains DORMANT. WTI $100.75 (-1.4% 1D), spread ~$5.5. Drivers of retracement: Trump-in-Beijing summit-pause ceiling (May 14-16 = kinetic strike order operationally impossible); EIA cut 2026 forecast to $94.85 (TASS, official forecaster moving DOWN, away from Goldman $85); Aramco Q1 +25% on East-West rerouting + Yanbu exports 3.66-4 MMbpd through mid-May + ADNOC quietly resumed limited Hormuz crude exports (World Oil May 8); Iran missile fire rate -92% (JPost + CNN intel) = capability ≠ willingness ≠ logistics. **April CPI 3.8% YoY (BLS May 12, three-year high since May 2023, +0.6% MoM; CORE +2.8% YoY / +0.4% MoM; energy contributed >40% of headline gain, +17.9% YoY; gasoline +28.4% YoY; shelter +0.6%; BLS itself flagged inflation 'a problem beyond Iran war impacts')** — first cycle inflation print to fully reflect oil pass-through; closes near-term Fed easing door; US 10Y bid at 4.46% (+5bps). Trinary band $100-110 has now held through FIVE rounds of escalation (Trump rejection May 11 → Aramco 2-5 ships → Sit-Room weighing → Litani crossing → 90% rhetoric → Saudi-strikes disclosure) = structural durability not transient. Spot $40+ above JPM's $60 2026 average = either JPM decisively wrong or market in fear-premium regime that reverses only on genuine de-escalation. Paper-physical bifurcation deepened: EIA confirmed non-Iranian Hormuz crude exports avg ~500,000 bpd since early March vs ~13.6 MMbpd pre-war (-96%). VIX FELL to 17.99 (-2.1% 1D) — markets pricing Trump-in-Beijing = forced kinetic pause; gold +0.8% only (real-yield channel competing with safe-haven bid). Goldman-JPM $25/bbl 2026 average gap intact; EIA $94.85 pulled official-forecaster median DOWN. Reversibility: upside break >$110 sustained 2 sessions = StanChart $130-145 activates; downside break <$95 sustained 3+ sessions = peace-dividend re-emerges.",
-   "sources": [
-    "yfinance / TradingEconomics (Brent $106.29 May 13, intraday $107.05)",
-    "Markets dossier 2026-05-13 Section A + B + C2",
-    "Fortune May 11/12 oil price reports",
-    "EIA Strait of Hormuz factsheet (official)",
-    "TASS 'EIA lowered 2026 Brent forecast to $94.85'",
-    "CNBC Aramco Nasser interview",
-    "Discovery Alert 'Aramco ADNOC Hormuz adapting'",
-    "World Oil 'Aramco ADNOC quietly resume limited Hormuz crude exports'",
-    "BLS CPI release April 2026 (primary)",
-    "CNBC inflation breakdown",
-    "CNN Business 'US inflation rose to 3.8% in April'",
-    "Jerusalem Post 'Iran missile fire rate collapsed 92%'",
-    "CNN 'US intelligence assesses Iran maintains significant missile launching capability'",
-    "Wikipedia 2026 Iranian strikes timeline (aggregator)"
-   ],
-   "verification": "Brent $106.29 May 13 + WTI $100.75 = CONFIRMED multi-source tape (yfinance/TradingEconomics); EIA $94.85 2026 forecast cut = CONFIRMED (EIA primary via TASS); Aramco Q1 +25% + East-West rerouting + ADNOC quiet Hormuz resume = CONFIRMED (CNBC primary + Discovery Alert + World Oil industry); CPI 3.8% = CONFIRMED (BLS primary); Iran missile fire rate -92% = REPORTED (JPost + CNN intel assessment); trigger 'Brent breaks $108-110 sustained 2 sessions' = TESTED AND FAILED on May 13 retrace (one session $107 intraday print is necessary but not sufficient — needs 2 sustained sessions, Brent settled back $106.29)."
-  },
-  {
-   "date": "2026-05-12",
-   "headline": "BRENT $105.58 MAY 12 (+1.3% 1D, +6.3% 1M, +56.4% vs Feb 28 ~$73); intel A11 cites $104.97 May 12 intraday print after $101.73 May 8 close. TRINARY-REGIME HARD FLOOR $100-105 ESTABLISHED THROUGH 5 SESSIONS OF NEWS ESCALATION. WTI $99.65 (+1.6% 1D). Drivers: Trump REJECTED Iran counter-proposal ('TOTALLY UNACCEPTABLE'/'garbage') + WH Sit-Room May 11 weighing renewed strikes (NO ORDERS) + Aramco CEO Nasser May 11 Hormuz 2-5 ships/day DETERIORATED from May 10 ~6/day + Goldman raised 2026 average $77→$85 (+$8) on extended-disruption thesis + JPM stays $60 (Natasha Kaneva — 'oil surplus visible January, likely persists'; markets $10/bbl above fair value on Iran fear premium) = LARGEST BULGE-BRACKET DIVERGENCE OF CYCLE; VLCC Agios Fanourios I U-turn at Gulf of Oman (Iraqi Basra crude bound Vietnam Nghi Son) without crossing US blockade = confidence-collapse signature even for compliant non-Iranian VLCCs; NEW OFAC SANCTIONS WAVE (12 entities + 3 individuals Iran→China oil); SECOND KHARG SLICK MAY 11-12 (~12-20 sq km); UAE LAVAN APRIL 8 RETROACTIVELY CONFIRMED (55,000 bpd offline months); TTF Gas €46.23 May 11 (+4.74% d/d, +5% from May 8 €44 baseline); AWRP unchanged ~1% H&M (8x pre-war); CHAIN 'Brent <$105 sustained 5+ sessions' FAILED on May 12 break above $105. Trump China summit May 14-15 = forced pause window. Goldman Q4 2026 base case $71 = bullish-case requires 'back half of year' retrace; StanChart $130-145 path activated only if Brent breaks $108-110 sustained. Spot $40+ above JPM's 2026 average means market NOT pricing JPM $60 case; either JPM decisively wrong OR market is in fear-premium regime that reverses on any genuine de-escalation.",
-   "sources": [
-    "yfinance / TradingEconomics (Brent $105.58)",
-    "Markets dossier 2026-05-12 Section A",
-    "CNBC (Aramco CEO Nasser quotes + JPM Kaneva)",
-    "EnergyNow (Goldman $85)",
-    "Yahoo Finance",
-    "Bloomberg + gCaptain (Agios Fanourios)",
-    "Lloyd's List Intelligence (Hormuz throughput)",
-    "S&P Global / Strauss Center (AWRP)",
-    "Treasury primary (OFAC May 11-12)",
-    "WSJ primary (UAE Lavan + Iran HEU terms)",
-    "Fox News (second Kharg slick)",
-    "Intel dossier sections A11, B3, B4, B6, B7, B12, B14, B17"
-   ],
-   "verification": "Brent price = CONFIRMED multi-source yfinance/TradingEconomics; Goldman $85 target = CONFIRMED bank-research note primary; JPM $60 = CONFIRMED CNBC (Kaneva); Aramco CEO Nasser quotes = CONFIRMED industry-CEO authority multi-source; Agios Fanourios = CONFIRMED Bloomberg primary; OFAC = CONFIRMED Treasury primary; UAE Lavan retroactive = REPORTED WSJ primary; Second Kharg slick = PARTIALLY CONFIRMED (Fox primary, mainstream lagging, satellite verification pending); Chain 'Brent <$105 sustained 5+ sessions' = FAILED on May 12 break"
-  },
-  {
-   "date": "2026-05-10",
-   "headline": "SUNDAY HOLIDAY (US, India, most W Europe markets CLOSED) — FRIDAY MAY 8 CLOSE $101.29-$101.73 STILL OPERATIVE. Two days of unsettled news flow accumulated against frozen prices: bulk-carrier-near-Doha strike (NEW — first commercial vessel attack since CMA CGM May 5; first inside Qatari EEZ; UKMTO Warning notice; NO claim of responsibility); CENTCOM precision tally 58 redirected + 4 disabled since April 13 (UPDATED — refines yesterday's >70-tankers-held framing); Qatar PM al-Thani Miami meeting Saturday + Axios scoop on Qatar-IRGC channel (UPDATED-MAJOR); Bahrain 41 IRGC-linked detentions (NEW); KHARG ISLAND SATELLITE-CONFIRMED OIL SLICK (NEW — first hard-data signal blockade biting at production-export interface; CAUSE CONTESTED — Iran blames European tanker waste, Fox-quoted experts suggest storage-overflow dumping); UAE air defense engagement scale refined (UPDATED — 2 ballistic + 3 drones, 3 wounded). Monday May 11 Asian open is first repricing event. Expect Brent gap-up of $2-4 if no countervailing diplomatic news Sunday. AWRP unchanged at ~1% H&M / 7-day baseline; trigger 'AWRP normalization toward 0.5% by May 16' Day 4 of 10 — failing harder. Goldman Q2 $90 target stretched against zero-transit + 1,500-vessel data + Sunday Doha strike — likely revises higher Monday morning if trinary regime persists.",
-   "sources": [
-    "yfinance via market-data.py (Friday May 8 close)",
-    "Intel dossier Section A1, A2, A3, A5, A11, B1, B2, B4",
-    "UKMTO Warning notice (bulk carrier near Doha)",
-    "AP / Boston Globe",
-    "US CENTCOM official statement May 9",
-    "Axios primary scoop (Qatar back channels)",
-    "Khaleej Times (Bahrain MoI)",
-    "Copernicus Sentinel-1/2/3 imagery (Kharg slick)",
-    "UAE Defense Ministry (May 8 engagement)",
-    "Lloyd's List Intelligence",
-    "Goldman Sachs Q2 research note",
-    "Standard Chartered (Business Standard May 6)"
-   ],
-   "verification": "Friday May 8 close = CONFIRMED yfinance multi-source ($101.29-$101.73 settlement vs intraday); Sunday-morning Doha strike = CONFIRMED ACTION (UKMTO primary, multi-source); perpetrator UNKNOWN; CENTCOM 58/4 = CONFIRMED ACTION; Qatar back-channel = REPORTED via Axios primary scoop; Kharg slick = CONFIRMED imagery, CONTESTED on cause; UAE engagement = CONFIRMED multi-source; AWRP unchanged = CONFIRMED multi-source"
-  },
-  {
-   "date": "2026-05-09",
-   "headline": "BRENT CLOSE $101.73 MAY 8 (+1.66% 1D); FRIDAY RANGE $96.07 → $103.96 = TRINARY-REGIME SIGNATURE OSCILLATION; SUB-$105 CHAIN DAY 3 INTACT BUT OSCILLATING. The Friday tape low → high → close sequence ($96 → $104 → $101) is the cleanest signature of a market not believing either binary side (deal signs OR full kinetic) and pricing the trinary middle. The $96 intraday low reflects MOU-progress hopes (May 7); the $104 May 8 intraday high reflects second day of US tanker strikes (M/T Sea Star III, M/T Sevda) + CENTCOM disclosure of 70-tanker blockade scale + Mokhber 'atomic-bomb' Hormuz speech. Goldman Q2 $90 target now stretched against Lloyd's List zero-transit print May 7 + 1,500-vessel Persian Gulf standstill — likely revises higher if trinary regime extends past May 21. Standard Chartered $130-145 path remains conditional on MOU collapse. AWRP unchanged ~1% H&M / 7-day, 6-8x pre-war norm — insurers have NOT bought peace story; physical-paper bifurcation deepened.",
-   "sources": [
-    "Intel dossier Section E (May 8 close)",
-    "yfinance via market-data.py",
-    "Lloyd's List Intelligence",
-    "CNN (1,500-vessel figure)",
-    "Goldman Sachs Q2 research note (institutional anchor)",
-    "Standard Chartered (Business Standard, May 6)",
-    "Strauss Center insurance market tracker",
-    "S&P Global"
-   ],
-   "verification": "CONFIRMED price tape multi-source ($101.73 settlement vs $101.29 yfinance snapshot — same signal); intraday range $96.07-$103.96 = CONFIRMED Friday tape; trinary-regime mechanism = CONFIRMED via concurrent CENTCOM blockade scale + Mokhber speech + Hormuz operational data"
-  },
-  {
-   "date": "2026-05-07",
-   "headline": "BRENT COLLAPSED -7% MAY 6 ON AXIOS MOU SCOOP TO ~$103; TRADING $101.95 MAY 7 MORNING (+0.5% MODEST STABILIZATION); SUB-$115 CHAIN COMPLETED; SUB-$105 CHAIN DAY 1. World Bank April 28 forecasts Brent averaging $86/bbl in 2026 vs $69 in 2025 — 'largest energy price surge since 2022.' Goldman Q2 cut to $90 (from $99); JPMorgan $150 retained ONLY in kinetic-restart scenario. May 4 kinetic pop + pre-May-4 baseline both broken. 48-hour Iran response window closes ~May 8 evening — binary test for further leg down to $86-90 (MOU signs) vs +$8-15 bounce to $115+ (Iran rejects).",
-   "sources": [
-    "CNBC May 6 (-7% headline)",
-    "CNBC May 7 (Asian session)",
-    "Yahoo Finance",
-    "TradingEconomics",
-    "Goldman Sachs Q2 research note",
-    "World Bank report April 28 (via Euronews)"
-   ],
-   "verification": "CONFIRMED price tape multi-source; Goldman/World Bank forecasts = primary research, treat as forecast revision NOT a forecast hit (conditional on MOU signature)"
-  },
-  {
-   "date": "2026-05-06",
-   "headline": "BRENT -1.7% TO $107.96 (May 6) AFTER -4% TO $109.87 (May 5) ON TRUMP PAUSE — DAY 5/5 SUB-$115 CHAIN COMPLETE; GOLDMAN CUT Q2 FORECAST TO $90/BBL FROM $99 ('REDUCED GEOPOLITICAL RISK PREMIUM, EARLY SIGNS OF IMPROVING HORMUZ FLOWS'); MAY 4 KINETIC $6 POP FULLY UNWOUND",
-   "sources": [
-    "CNBC oil prices May 5",
-    "Yahoo Finance",
-    "Fortune",
-    "TradingEconomics",
-    "Goldman Sachs Q2 research note",
-    "Reuters",
-    "Investing.com",
-    "TheStreet"
-   ],
-   "verification": "CONFIRMED price tape multi-source; Goldman forecast revision = primary research; treat as forecast adjustment, NOT a forecast hit (conditional on diplomatic track holding through May)"
-  },
-  {
-   "date": "2026-05-05",
-   "headline": "BRENT 3-DAY ROUND-TRIP: $108.17 (May 1) → $114.44 (May 4 +5.80%, kinetic restart) → $113.48 (Tue intraday -0.8%); SUB-$115 CHAIN DAY 3/5 BUT MOMENTUM REVERSED",
-   "sources": [
-    "TradingEconomics",
-    "Fortune",
-    "CNBC",
-    "Yahoo Finance live blog",
-    "market-data.py 11:23 IST"
-   ],
-   "verification": "CONFIRMED price tape multi-source"
-  },
-  {
-   "date": "2026-05-03",
-   "headline": "BRENT -5.1% TO $108.17 ON IRAN 14-POINT PROPOSAL; $115-SUSTAINED-2-SESSION TRIGGER RESOLVED-NO",
-   "sources": [
-    "CNBC",
-    "TradingEconomics"
-   ],
-   "verification": "CONFIRMED price tape"
-  },
-  {
-   "date": "2026-04-30",
-   "headline": "BRENT CLOSES $118-120 (+6-8% 1D) — DAY 1 OF $115-SUSTAINED-2-SESSION TRIGGER CONFIRMED",
-   "sources": [
-    "Axios",
-    "Bloomberg"
-   ],
-   "verification": "CONFIRMED close via 6+ independent operational sou"
-  },
-  {
-   "date": "2026-06-29",
-   "headline": "WAR-PREMIUM RE-ARM FALSIFIED: +0.9% MONDAY BLIP AFTER THE WEEKEND US-IRAN EXCHANGE (market already trading the stand-down by the open), THEN FOUR STRAIGHT DOWN DAYS",
-   "sources": [
-    "Al Jazeera 29 Jun",
-    "CNBC 29 Jun/1 Jul/2 Jul",
-    "TradingEconomics"
-   ],
-   "verification": "CONFIRMED price tape"
-  },
-  {
-   "date": "2026-07-03",
-   "headline": "BRENT ENDS WEEK ~$71.9-72.1 (4TH CONSECUTIVE WEEKLY LOSS; JUNE -21% M/M, WORST SINCE MAR 2020); CITI $60 YE CALL vs GOLDMAN RISK-SKEWED-UP (Q4 cut $90->$80; 'Hormuz may never fully reopen') — CARRY BOTH; OPEC+ AUG DECISION SUNDAY 5 JUL (+~188K EXPECTED); US CRUDE INVENTORIES 7.75-YR LOW (12 straight draws) = NO CUSHION UNDER RE-ESCALATION",
-   "sources": [
-    "CNBC",
-    "The National 3 Jul",
-    "Capital.com (Citi)",
-    "Goldman Exchanges",
-    "EIA via Yahoo/Barchart"
-   ],
-   "verification": "CONFIRMED tape; analyst calls REPORTED"
-  },
-  {
-   "date": "2026-07-17",
-   "headline": "BRENT $86 (+19% FORTNIGHT, +11% WK — BEST SINCE APRIL) ON MoU COLLAPSE + CLOSURE + BLOCKADE; STILL << FEB-MAY PEAKS = CONTAINED-ENFORCEMENT-WAR PRICING; IMF: INVENTORIES TO 5-YR LOW IN JULY; CITI $60 DEAD, GOLDMAN >$100 SCENARIO CLOCK RUNNING FROM 11-12 JUL; DIESEL CRACKS RECORD (IEA)",
-   "sources": [
-    "CNBC settlements",
-    "TradingEconomics",
-    "IEA OMR 10 Jul",
-    "IMF via IndexBox",
-    "Al Jazeera 13-14 Jul"
-   ],
-   "verification": "CONFIRMED tape + agency data"
-  },
-  {
-   "date": "2026-07-19",
-   "headline": "**BRENT +4.6% TO $88.10 — AND THE TRIGGER WAS KUWAIT'S INFRASTRUCTURE, NOT THE AMERICAN DEATHS.** Best week since April, +14% on the week. Chain: Iran struck Kuwait's power-and-desalination plant and al-Ahmadi oil facilities (host-confirmed 17 Jul) -> first sustained Iranian targeting of GULF PRODUCER energy/utility infrastructure rather than shipping -> risk repriced from 'transit disruption' to 'production-and-export-infrastructure disruption', a categorically larger tail -> compounded by blockade enforcement maturing (Hellfire disabling of the Belma 15 Jul, 11th MEU boarding the Wen Yao 16 Jul). ~85% crisis-linked; ~0.7pp of the move is weekend short-covering plus the IEA's July OMR. **CRITICAL ATTRIBUTION POINT: the two US service members died on the night of 17 Jul and CENTCOM announced it on 18 Jul, AFTER THE CLOSE. Friday's price contains ZERO pricing of American casualties — the market is pricing GULF INFRASTRUCTURE, NOT AMERICAN BLOOD. That is diagnostic of what this market actually fears, and it means the casualty news is UNPRICED into Monday.** THE DISCIPLINE CHECK: **Brent is -7.7% over THREE MONTHS** and far below the $110-120 Feb-May peaks despite a formally declared closure, a naval blockade and eight nights of bombing. Still an ENFORCEMENT-WAR price, not a CLOSURE price. CONFIRMED."
-  },
-  {
-   "date": "2026-07-19",
-   "headline": "**THE IEA'S JULY OMR KILLED THE 'INVENTORIES ARE REBUILDING' COMFORT.** Global observed inventories rose in June for the first time since the war began — **but ENTIRELY as oil on water (+117 mb) while ONSHORE stocks FELL ~96 mb.** The apparent build is STRANDED CARGO, not usable supply, and the onshore runway is still burning down. Corroborating: Vortexa puts ~63m bbl at sea with no designated destination or buyer. **And the reserve buffer is spent: the US SPR is at ~316.5 mn bbl, the LOWEST SINCE APRIL 1983 — 56% empty — and the IEA's 400 mn bbl March collective release (the sixth and largest ever) was fired at a crisis that has since RESTARTED and worsened; the US portion is legally an EXCHANGE requiring repurchase with interest. There is no second bullet.** Bypass arithmetic is structurally insufficient: Saudi East-West (3-5 mb/d spare, but exits into the RED SEA with its own war-risk premium) plus UAE ADCOP-Fujairah (~700 kb/d spare, genuinely clean) = 3.5-5.5 mb/d against Hormuz's ~20 mb/d, i.e. **18-28% coverage**; the UAE's capacity-doubling second line is 2027. If Hormuz stays shut through Q4 the policy response set is DEMAND DESTRUCTION, not supply — which is what makes the Fed's problem non-transitory. CONFIRMED."
-  },
-  {
-   "date": "2026-07-19",
-   "headline": "**PRODUCTS FELL WHILE CRUDE ROSE — a record crack spread mean-reverting, NOT demand destruction.** Friday: Brent +4.6% and WTI +3.6%, but heating oil **-2.3%** and RBOB **-2.8%** — a ~7pp divergence. Explanation: on Thursday 16 Jul the matched-month US **diesel crack settled above $91/bbl, an ALL-TIME RECORD**; the benchmark **3-2-1 crack closed at a record $69.66/bbl**; and the gasoline crack settled near $59, last seen in the 2022 energy shock. Friday was profit-taking in the most stretched refining margin in history. **Do NOT read Friday's product weakness as demand destruction or de-escalation — the monthly picture is intact (heating oil +24.2% 1M, RBOB +10.8% 1M).** Diesel remains the hidden inflation channel and the single most important price for the Fed's problem: it transmits into freight, agriculture and core goods, and into India's WPI fuel at +27.4%. The crack is a refining-capacity story compounded by the loss of Gulf product exports — it reverses more slowly than crude. CONFIRMED."
-  },
-  {
-   "date": "2026-07-21",
-   "headline": "**THE MARKET PRICED THE BIGGEST ESCALATION OF THE WAR AT ABOUT ONE DOLLAR.** Between Friday's close and Tuesday: the first US combat deaths were announced (Saturday, unpriced Friday), a third American died in Iraq, strike nights 9 and 10 ran, **three merchant vessels were struck on 20 July** — two simultaneously inside the US-escorted corridor — and the Houthis declared a maritime blockade of Saudi Arabia. **Brent rose 1.27% Monday to $89.22, then to $90.37 Tuesday. VIX FELL 4.8% to 17.76. The S&P fell 0.19%. Fed hike odds sit at 15.5%.** Gold, silver, copper, platinum and the entire Asian tech complex rallied hard. **Chain: escalation headlines -> offset by the Qatar/Pakistan 10-day ceasefire proposal, which Iran's MFA confirmed receiving on the record and which a US official matched with 'talks between our countries are continuing' -> risk premium RELEASED rather than added.** **THE DISCIPLINE CHECK: Brent is -8.2% over THREE MONTHS** through a declared closure, a naval blockade, ten strike nights and US combat deaths. The market's revealed view is a contained enforcement war with an active off-ramp. **THE RISK IN THAT: the same market has now twice been surprised, and positioning is short war-premium into an unresolved binary that Axios says resolves within days.** CONFIRMED."
-  },
-  {
-   "date": "2026-07-21",
-   "headline": "**WATCH CRACKS, NOT BRENT — crude is not scarce, refined distillate is.** Monday settles: **diesel crack $89.77 and 3-2-1 $69.33, each within 0.6% of the ALL-TIME RECORDS set on 16 July** ($90.34 and $69.45). Tuesday's computed prints ease to $83.11 and $62.11. Heating oil is **-3.5% on the day but +27.1% ON THE MONTH**; RBOB -5.1% on the day. **⚠️ FLAG: RBOB fell 5.1% in one session while heating oil fell only 3.5%, collapsing the computed gasoline crack to $51.61 — treat that as a likely contract-roll/spec artifact pending confirmation, NOT a demand signal.** The distillate story is the real one and it is intact on the month. **The underlying reason crude cannot run: ~63m bbl float unsold, and June's global inventory build was ENTIRELY oil-on-water (+117 mb) while ONSHORE stocks FELL ~96 mb** — the apparent cushion is stranded cargo, not usable supply. **Diesel is the channel into freight, agriculture, core goods and India's WPI fuel.** CONFIRMED (computed from front-month settles)."
-  },
-  {
-   "date": "2026-07-22",
-   "headline": "**CRUDE FINALLY COUPLED — the flat price, not just cracks, did the work.** Brent +3.1% to $93.84, the war-restart high, +20.5% over 30 days; WTI +2.8% to $87.28. For the whole cycle Brent held -8% over three months despite the war; that decoupling broke on the month. **Chain: the ceasefire optimism that suppressed volatility Monday REVERSED — Trump 'We're not done in Iran,' declined the Iraqi channel, Axios 'eyes all-out war'; strike night 11 hit Bushehr province; a FOURTH tanker was struck; and the Houthi Saudi-crude embargo turned three tankers back. Risk premium was ADDED, not released.** The discipline check now cuts the OTHER way from Monday: the +20.5% 1M print says the market is re-pricing the escalation tilt in flat price for the first time this cycle, rather than confining the war to cracks, gas, fertiliser and the rupee — BUT the 3-month column is still -7.9%, so this is a re-arming TOWARD, not through, the Feb-May peaks. Distillate still dominates underneath: heating oil +32.4% 1M; cracks hit all-time records 16-20 July and eased this week only because CRUDE CAUGHT UP to products. Watch the binary — a joint-campaign decision plausibly gaps this to triple digits; a ceasefire acceptance collapses it. CONFIRMED."
-  },
-  {
-   "date": "2026-07-23",
-   "headline": "**OIL IS CHARGING TOWARD $100 — a SECOND straight ~3% day, Brent $96.93 (->$97.32 intraday), +25.8% over 30 days.** WTI $88.87. The escalation vector broke open overnight and every input added premium: strike night 12, B-1 bombers surging, Rubio declaring the ceasefire 'killed,' Trump 'Iran not ready,' the IRGC declaring Hormuz 'completely closed,' and the Houthis going KINETIC on two Saudi tankers. Goldman's $120 conditional is back in headlines. **The discipline check: Brent is still -7.7% over 3 MONTHS — a re-arm TOWARD not through the Feb-May peaks — but at $97 the market is ~half-way to Goldman's $120 conditional and knocking on the graph's sustained-$100 trigger.** THE BINARY IS NOW SHARPLY ASYMMETRIC: a formal joint-campaign decision plausibly gaps this through $100; only a ceasefire acceptance — which Rubio just pronounced dead — collapses it. Distillate still the tightest leg (heating oil +31.3% 1M). Cracks holding roughly flat as crude rises. CONFIRMED."
   }
  ],
  "historical_summaries": [
   {
-   "period": "2026-03",
-   "summary": "11 signals. Oil surged faster than during any other conflict in recent history following US-Israel strikes on Iran and Iranian retaliation across Gulf s | Brent crossed $100/bbl for first time in four years as Hormuz closure entered second week with no resolution in sight | Crude topped $112 after Iraq declared force majeure on all foreign-operated oilfields and drones struck two Kuwaiti refineries",
-   "signal_count": 11,
+   "period": "2026-05",
+   "summary": "17 signals archived. [2026-05-30] **PEACE-DIVIDEND DE-PRICING CONFIRMED — BRENT $92.05, -22% MoM, BIGGEST MONTHLY LOSS SINCE 2020; SUB-$100 TRIGGER RESOLVES.** Brent closed $92.05 (Fri 29 May; -1.8% 1D, -22.0%... | [2026-05-28] **THE CONVEXITY FIRED ON THE CORRECT CONDITION (AN IRANIAN KINETIC ACT) — THEN WAS ABSORBED; OPERATIVE BRENT ~$93-96, WTI ~$88-90, DECISIVELY SUB-$100, DOWN >10% SINCE MAY 18.... | [2026-05-27] **WHIPSAW AROUND A NET DE-PRICING TREND — OPERATIVE BRENT ~$99; THE CONVEXITY RESOLVED NET-DOWN BECAUSE IRAN DID NOT ANSWER THE US STRIKES. DATA-VINTAGE ARTIFACT: yfinance...",
+   "signal_count": 17,
    "auto": true
   },
   {
-   "period": "2026-04",
-   "summary": "45 signals. Brent crashed -14 | Brent continued sliding to $101 | Brent-WTI spread collapsed from $18-20 to ~$2-3 — market saying 'we no longer believe Gulf supply permanently disrupted",
-   "signal_count": 45,
+   "period": "2026-06",
+   "summary": "17 signals archived. [2026-06-29] WAR-PREMIUM RE-ARM FALSIFIED: +0.9% MONDAY BLIP AFTER THE WEEKEND US-IRAN EXCHANGE (market already trading the stand-down by the open), THEN FOUR STRAIGHT DOWN DAYS | [2026-06-13] WEEKEND (markets closed) — Friday levels carry (Brent ~$87.33, -6% on the week). FORWARD: a Sunday signing extends the deflation but the DOWNSIDE IS CAPPED — Hormuz demining,... | [2026-06-12] BRENT -4.1% TO $86.71 (WTI -3.9% to $84.29; WTI fell ~4% in 15 min on the cancelled-strikes headline). THE PREMIUM FINALLY DEFLATED DOWN. The risk-premium that REFUSED to bid...",
+   "signal_count": 17,
    "auto": true
   },
   {
-   "as_of": "2026-06-27",
-   "summary": "Day 103 / 2026-06-10 (Wednesday; covers the 7 June cutoff -> early 10 June; 8/9 June runs empty). **THE HEADLINE MARKET FACT: BRENT DID NOT BID THROUGH THE MAXIMUM KINETIC ESCALATION OF THE POST-APRIL WAR. Brent $92.10 (+0.7% 1D, -11.6% 1M, +4.9% 3M); the war-risk complex (gold, Brent, VIX) absorbed state-on-state missile exchanges, a downed US aircraft, US strikes on Iran, and Iranian strikes on three US-allied capitals — and crude barely moved.** June 9 closed $91.08 (-0.4%, below Friday's $93.09) — Brent FELL during a state-on-state exchange + the US-Iran kinetic opening; June 10 traded +0.9% intraday to ~$92.29 on the IRGC base attacks — UNDER a 1% 'war bid' for a three-country strike on US installations. The regime read is decisive: there is NO war premium left to unwind — the ~$20-30 structural premium over the ~$73 Feb baseline that defined the cycle has compressed; the market is now pricing the FED PATH (a December hike repriced to ~70% odds on hot May jobs + oil-fed inflation -> DXY ~99.9, 10Y pinned at 4.52%) and China demand softness, genuinely TWO-SIDED at ~$92. CRITICAL COROLLARY: an UNCALIBRATED event (confirmed US deaths, Hormuz mining, a Beirut-scale strike on Tehran) would hit a market positioned for choreography — the convexity is now maximally asymmetric BECAUSE the premium is gone. **TRIGGER DECISIONS (June 10)**: 'Brent $100 sustained 3+ sessions' STAYS RESOLVED — no clean >=$100 close (peak ~$92.29 intraday). 'Brent drops below $85 sustained' STAYS watching — not crossed (low ~$91). NEITHER crossed; both stay watching. PRIOR — Day 99 (Saturday June 6; covers 4 June afternoon -> 5 June US session -> 5-6 June overnight Gulf exchange). **BRENT FELL ~2% TO ~$93 ON 5 JUNE ON WEAKER GLOBAL DEMAND (CHINESE CRUDE IMPORTS AT A ~10-YEAR LOW) + NO US-IRAN BREAKTHROUGH — YET STILL +~4% ON THE WEEK ON THE RENEWED GULF CLASHES; THE STRUCTURAL ~$20-30 WAR PREMIUM HELD.** Brent settled $93.09 (-2.0% 1D; WTI $90.54, -2.7%), weighed by WEAKER global demand — Chinese crude imports fell to a ~10-YEAR LOW on soft refinery activity — plus the lack of a US-Iran breakthrough; it nonetheless stayed +~4% on the WEEK because the renewed 5-6 June Gulf clashes (7-missile salvo at Kuwait/Bahrain, 4 drones toward Hormuz, US Goruk/Qeshm strike) kept a thin tail premium bid. Hormuz throughput did NOT change (~10 ships/day vs ~95 normal); the structural ~$20-30 war premium over the ~$73 Feb baseline is intact. The cross-current is the regime tell: oil is caught between a supply-tail (war) and demand-destruction (China/global slowdown). **The cleanest read of 5 June: oil DOWN + gold DOWN + VIX UP together = a US-MACRO/AI event, NOT a Middle-East event** — had this been a ME-shock, oil and gold would have risen and VIX with them. **TRIGGER DECISIONS (June 6)**: 'Brent breaks $100 sustained 3+ sessions' STAYS RESOLVED — no clean >=$100 close. Asymmetry stays violent: a non-calibrated casualty-producing act or an OPERATIONAL Hormuz closure gaps Brent toward $110+; a signed deal / fuller global-demand crack grinds it to the high-$80s; the ~$20-30 structural premium is the floor between. PRIOR — Day 97 (Thursday June 4; covers 3 June afternoon -> 4 June US day / 5 June IST). **THE RE-ESCALATION LEG REVERSED — BRENT FELL ~1% BELOW $97 (SETTLING ~$95.20) ON DIPLOMACY HOPES + GULF DE-ESCALATION; THE THIN TAIL PREMIUM RE-PRICED OUT, THE ~$30 STRUCTURAL PREMIUM HELD.** Brent fell ~1% to below $97 (settling ~$95.20, +0.2% on the snapshot; WTI $92.90), weighed by hopes the US and Iran could still reach a deal and reopen Hormuz, the Lebanon-ceasefire-within-24h framing, and the ABSENCE of a new Iranian Gulf barrage on 4 June (intel A4). This partly UNWINDS the 1-3 June re-escalation bid. The structural read is unchanged: the ~$30 war premium over the ~$73 Feb baseline is intact; what moved is the THIN TAIL premium re-pricing the THREAT, since Hormuz throughput did NOT change (~10 ships/day vs ~95 normal, still effectively closed, intel A9). Paper-physical bifurcation INTACT: paper-Brent prices the diplomacy; physical refuses to unwind — war-risk insurance +340% since 28 Feb ($10-14M/transit), VLCC TD3C last hard print ~WS467 / ~$474K/day (~4x normal). **TRIGGER DECISIONS (June 4)**: 'Brent breaks $100 sustained 3+ sessions' STAYS RESOLVED — no clean >=$100 close. Asymmetry stays violent: a non-calibrated casualty-producing act or an OPERATIONAL Hormuz closure gaps Brent toward $110+; a signed deal grinds it to the high-$80s (the ~$30 structural premium is the floor either way). PRIOR — Day 96 (Wednesday June 3; covers 2 June afternoon -> 3 June morning). **THE RE-ESCALATION LEG KEPT BUILDING — BRENT TO ~$98 (+2.2%), HEATING OIL +4.1% — BUT THE DAY'S CLEANEST SIGNAL IS THAT THE MARKET PRICED THE CRISIS AS AN INFLATION EVENT, NOT A RISK-OFF EVENT.** Brent rose to $98.09 (+2.2%, yfinance; live tape ~$97-101, intraday tagging ~$101 on a Fortune print), WTI $96.18 (+2.6%), Heating Oil +4.1% on distillate tightness — driven by the casualty-producing 3 June Iranian barrage + the hardened talks suspension + Hormuz still shut. This is RISK-PREMIUM re-pricing, NOT supply-disruption re-pricing — Hormuz throughput is unchanged at ~4-5 ships/day; the move re-prices the THREAT and the calibration-break (first casualties). The ~$30 structural premium above the ~$73 Feb-28 baseline is intact; the tail premium has re-entered ~$5-8 over three sessions. The knock-on is the regime tell: oil → inflation → markets now pricing a Fed HIKE before year-end → US 10Y to 4.49% + DXY +0.3% → real-yield/dollar competition CRUSHED the metals complex (Platinum -3.5%, Palladium -3.0%, Silver -2.4%, Copper -2.3%, Gold only -0.5%) on a crisis-escalation day. **TRIGGER DECISIONS (June 3)**: 'Brent breaks $100 sustained 3+ sessions' STAYS RESOLVED — closes remain sub-$100; the intraday ~$101 tag is NOT a close and does NOT re-fire the trigger. Watch for 3 clean closes >=$100. Asymmetry stays violent: a NON-calibrated casualty-producing act (US/allied-military deaths) or an OPERATIONAL Hormuz closure gaps Brent toward $110+; a Lebanon-driven Iran re-engagement retraces the ~+$5-8 tail premium toward the high-$80s. PRIOR — Day 95 (Monday June 2; covers 30 May afternoon -> 2 June morning). **THE ASYMMETRY FIRED — THEN FADED. THE TAIL PREMIUM THE MAY DE-PRICING STRIPPED OUT CAME BACK IN ONE SESSION ON IRAN'S SUSPENSION + HORMUZ 'COMPLETE CLOSURE' THREAT, THEN HALF-RETRACED ON THE CALIBRATION DISCOUNT. On the first trading day of June, Brent gapped +7.3% intraday to ~$97 (WTI +8.5% to ~$95) on Iran's 1 June suspension of the US talks (intel A1) + the threat to 'completely close' Hormuz + the real kinetic exchange (US strikes on Goruk/Qeshm, MQ-1 shootdown, two intercepted Iranian missiles at Kuwait). It then settled ~+3.2% (~$94) and eased to ~$94.3-94.6 on 2 June as Trump shrugged off the suspension ('started to get very boring') and capped the Beirut strike — net cumulative ~+3-5% off the $92.05 May-29 close. This is the EXACT 'deal-collapse / escalation gaps Brent +$8-15 from a low base' asymmetry the 30 May node flagged, PARTIALLY fired — vindicating the sell-side 'premium persists, no fast return to pre-war pricing' call. **It is RISK-PREMIUM re-pricing, NOT supply-disruption re-pricing** — Hormuz throughput is unchanged at ~4 ships/day either way; the move re-priced the THREAT, and faded because the kinetic exchange was read as managed-escalation-for-leverage (calibrated, no casualties; the Sadjadpour/Ain al-Assad template), not war. Knock-on: US 10Y to ~4.5% on the energy-cost/inflation read ('higher-for-longer'). **The structural floor is intact**: even at the May lows the ~$30 premium above the ~$73 Feb-28 baseline never left, and the physical leg never unwound (war-risk insurance ~60x pre-crisis, VLCC AG ~3x). **TRIGGER DECISIONS (June 2)**: the 'Brent breaks $100 sustained 3+ sessions' trigger STAYS RESOLVED — the gap was intraday to ~$97, closes stayed sub-$100; this is tail-premium re-entry, not a structural break to $100+. No trigger moves to active on the closure THREAT (Hormuz throughput unchanged). Asymmetry stays violent: a NON-calibrated casualty-producing Iranian act or a genuine OPERATIONAL Hormuz closure gaps Brent toward $110+; a signed deal / Lebanon-driven Iran re-engagement retraces the ~+$3-4 crisis component, leaving the ~$30 structural premium. PRIOR — Day 92 (Saturday May 30; Friday 29 May close). **THE PEACE-DIVIDEND DE-PRICING IS NOW CONFIRMED — BRENT $92.05, -22% MoM, ITS BIGGEST MONTHLY LOSS SINCE 2020; THE SUB-$100 TRIGGER RESOLVES. Brent closed ~$92.05 (-1.8% 1D, -22.0% MoM, +18.4% 3M, still +26% vs the ~$73 Feb-28 baseline); WTI $87.36 (-18.3% MoM). The unsigned 60-day MOU + Hormuz-reopen hopes dumped the ~$7-8 tail premium over the month; the ~$30 structural premium above $73 is intact. Sell-side desks (CNBC) see $90-100 'for at least the next couple of months' — a real war-risk premium persists even sub-$100 because Iran retains Hormuz-disruption capacity and the blockade is still active (Lian Star interdiction; new Oman mine alert, intel A1/A8). **The 'Brent breaks $100 sustained 3+ sessions' trigger (firing-day1 straddle on May 27) now RESOLVES: Brent printed sub-$100 cleanly across multiple sessions (sub-$100 May 25, ~$94 May 27, ~$93 May 28, $92.05 May 29) — Goldman's $120 Q3 base case is mathematically foreclosed; JPM's $60 2026-average case re-enters the band. This is TAIL-RISK de-pricing on deal-anticipation, NOT structural normalization — Hormuz is physically still contested.** Asymmetry is now violent from a low-premium base: a deal collapse (the Trump-vs-Fars HEU-destruction contradiction + the $12bn frozen-asset demand, intel A2) OR a NON-calibrated Iranian strike OR a Lebanon-driven break of the talks gaps Brent +$8-15 toward $105-115 in a session; a Trump SIGNATURE grinds Brent toward the high-$80s. The physical stack's fast legs de-priced (urea -35% MoM, Cheniere -17% MoM) but the slow legs lag: war-risk insurance ~8x, VLCC volumes -36% (carried, unverified this window). DATA NOTE: yfinance/web prints now agree (Brent low-$90s) — the late-May roll/sign artifacts have cleared.** Day 90 (Thursday May 28). **THE CONVEXITY FIRED ON THE CORRECT TRIGGER CONDITION (AN IRANIAN KINETIC ACT) — THEN WAS ABSORBED. OPERATIVE BRENT ~$93-96, WTI ~$88-90, DECISIVELY SUB-$100, DOWN >10% SINCE MAY 18. DATA-VINTAGE FLAG: yfinance prints Brent $92.48 / -1.9% 1D — the SIGN IS INVERTED (live Brent ROSE +2.4% intraday); do NOT encode -1.9%.** The sequence: the IRGC fired a ballistic missile at a US airbase in Kuwait at 04:50 local — Iran's first kinetic ACTION of the window (intel A1) → war-risk premium snapped back, Brent +2.1-2.4% intraday to ~$96.29 and WTI back above $90 → but the move FADED to Brent ~$93.36 / WTI ~$88.61 later in the session as the market priced the strike's character: telegraphed, intercepted, zero-casualty (the 2020 Ain al-Assad template). **THIS IS THE CLEANEST TEST OF THE NODE'S CONVEXITY THESIS IN THE CYCLE: the standing warning — 'an IRANIAN kinetic act (not a US one) gaps Brent +$8-15 toward $110-115' — FIRED ON THE CORRECT CONDITION but the magnitude was ABSORBED because (a) the act was calibrated AND (b) the 60-day-ceasefire MOU framework still holds (MOU reached, awaiting Trump's signature). This REFINES the edge: not every Iranian kinetic act gaps oil — only a *non-calibrated* one.** The May 27 'operative ~$99 / yfinance $92.78 is a roll artifact' read is now SUPERSEDED — independent web prints (CNBC, GlobalSecurity) put Brent firmly in the low-to-mid $90s. The 'Brent breaks $100 sustained 3+ sessions' trigger is now decisively SUB-$100 (sub-$100 May 25, ~$94 May 27, ~$93-96 May 28) — the peace-dividend/de-pricing side, NOT the upside-shock side. ~$30 structural premium above the $73 baseline intact; ~$7-8 of tail premium de-priced. **Asymmetry now EXTREME from a low-premium base: a DEAL COLLAPSE (Trump 'no sanctions, no money, no nothing' + WH 'complete fabrication' of Iran's draft + Araghchi 'deadlock' on nuclear) or a NON-calibrated Iranian strike gaps Brent +$8-15.** CNBC (May 28) explicitly warns 'investors may regret' pricing a swift end. Physical stack NOT unwinding: war-risk insurance 8x, VLCC volumes -36%, urea +50%, TTF +30% YoY. PRIOR (May 27): Day 89 (Wednesday May 27 — ~48h since the May 25 brief; no brief ran May 26). **WHIPSAW AROUND A NET DE-PRICING TREND — OPERATIVE BRENT ~$99 LIVE, ~-14% MoM. DATA-VINTAGE FLAG: yfinance prints Brent $92.78 / -6.8% 1D and WTI $89.53 / -4.6% 1D — BOTH ARE A ROLL/SETTLEMENT ARTIFACT (uniformly ~$6-7 light); do NOT encode a -6.8% one-day crash. The operative live tape is Brent ~$99 (CNBC May 26 close $99.58; TradingEconomics 'hovered above $99' May 27), WTI ~$93-94.** The sequence: US CONFIRMED self-defense strikes inside southern Iran Mon May 25 (IRGC mine-laying boats + Bandar Abbas SAM, intel A1) → Tue May 26 the war premium snapped back, Brent +3.58% to $99.58 (CNBC 'jumps >3% after Iran vows to retaliate') → Wed May 27 Iran VOWED but did NOT act (rhetoric only, intel A2 — the confirmed non-event) + Trump 'deal largely negotiated, Hormuz reopened no tolls' (A5) → the ABSENCE of an Iranian kinetic response collapsed the upside-shock branch → Brent faded back toward/through $99 (intraday ~$94-107 on headline risk). **The convexity the node flagged RESOLVED NET-DOWN because the kinetic event (US strikes) was NOT answered by Iran.** ~$30 structural premium above the $73 pre-crisis baseline intact; ~-14% MoM = ~$7-8 of tail premium de-priced over the past week. **Reversibility is STILL skewed to the upside-shock side precisely because so much premium is gone — but the trigger is now conditional on an IRANIAN act, not a US one: a formal Iranian deal REJECTION, an actual Iranian RETALIATORY strike, OR a Beirut strike breaking talks (US warned Israel vs Beirut, intel A3) gaps Brent +$8-15 toward $110-115 within a session. The deal is NOT signed (Bagheri Kani: blockade-lifting not yet agreed; Shamkhani: US nuclear control a 'fantasy').** The 'Brent breaks $100 sustained 3+ sessions' trigger is firing-but-UNCONFIRMED on a STRADDLE (sub-$100 Mon, $99.58 Tue close, ~$99 Wed) — Day ~2-3 of 3, NOT a clean break, because the strikes re-bounced it intraday. C4 paper-physical non-confirmation intact: insurance 8x+ NOT unwinding, VLCC volumes -36%, urea >$700/t, TTF +30% YoY. PRIOR (May 25): **C1 — THE SUB-$100 TRIGGER FIRES, DAY 1. ICE Brent ~$100.21 print (intraday sub-$100 ~$98), -3.2% LIVE (>-5% intraday from Friday $103.54); WTI ~$91 LIVE (the yfinance $96.60 +0.0% is the FROZEN Friday print — NOT a Monday move, do NOT read WTI as flat). Driver (~90% crisis-linked): US-Iran deal progress → Hormuz-reopen hopes → tail-risk premium dumped; Iranian delegation (Ghalibaf/Araghchi/Hemmati) in Doha working Hormuz + frozen-asset mechanics, rial firmer (B2). This is TAIL-RISK DE-PRICING, not structural de-pricing — physical prices ZERO operational change (C4: war-risk insurance still 3-8% of hull = 8x+ pre-war NOT unwinding; VLCC volumes -36%; TTF +25% YoY; urea ~$500/t vs ~$300 pre-war). The 'Brent breaks $100 sustained 3+ sessions' trigger (added May 22) is NOW FIRING — Day 1 of 3. If Brent closes sub-$100 for 3 sessions, Goldman's $120 Q3 base case is mathematically foreclosed and JPM's $60 2026-average case re-enters the band. CONVEXITY NOW SKEWED TO THE UPSIDE-SHOCK SIDE precisely because so much premium has been removed: reversibility HIGH for paper — a single kinetic event or formal Iranian rejection gaps Brent +$8-15 toward $112-120 (the deal is NOT done: Iran's uranium-stays-home directive forecloses the nuclear track, Lebanon front hot, 'no one can claim signing is imminent'). RELIEF-LEG cascade fired cleanly in the clean-room session (US engine off): oil down → India up (Nifty +1.32%, Sensex +1.42%), rupee firmer (₹95.22, -1.0%), India VIX -7.9%. B1 context: EU adopted a Hormuz-disruption sanctions framework May 22 (CONFIRMED, no designations yet) — transatlantic divergence risk if the deal reopens the strait while the EU builds sanctions architecture.** PRIOR (May 24): **BRENT $103.54 FRIDAY MAY 22 CLOSE (-5%+ ON THE WEEK) IS THE CLEANEST PAPER-SIDE DEAL-ANTICIPATION PRINT OF THE CYCLE. WTI $96.60 (-8%+ ON THE WEEK). INTRADAY BRENT TRADED AS HIGH AS $106 BEFORE FADING ON RUBIO + TRUMP DEAL-PROGRESS REMARKS. THE STRUCTURAL PHYSICAL PREMIUM (-36% HORMUZ VOLUME, AWRP 1%, VLCC $100K/DAY) IS INTACT, BUT FUTURES ARE PRICING THE DEAL TRACK AT INCREASINGLY HIGH PROBABILITY. THE ASYMMETRIC SET-UP INTO MONDAY: IF DEAL TEXT EMERGES WITH IRAN'S HORMUZ-MANAGEMENT LANGUAGE INTACT (PER FARS REBUTTAL), BRENT COULD GAP +$5-8 ON DEAL-FADE; IF A CLEAN DISMANTLEMENT FRAMEWORK IS ANNOUNCED, BRENT COULD GAP -$8-15 TOWARD THE $93-97 TRUMP-XI-DELIVERABLE TRIGGER BAND. SUNDAY TRUMP 'TIME IS ON OUR SIDE' PIVOT HAS LIKELY ALREADY REMOVED THE GAP-DOWN CASE FOR MONDAY'S ASIA OPEN — DEAL-FAST PATH IS NOW STRUCTURALLY LESS LIKELY.** Per markets dossier C1 + intel B6: paper market is pricing the deal at high probability; physical market is pricing zero operational change — textbook 'paper-physical divergence' trade. **Reversibility**: HIGH for paper component if deal fails; LOW for physical premium (insurance/shipping/TTF/helium take 6-12 weeks to unwind even on clean deal). **Helima Croft framing dominant in oil-strategist commentary**: 'The fine print of the agreement will matter. If Iran continues to have the final say on passage, some insurers and shippers may be reluctant to rush back in.' Brent +56% above $73 baseline → tail-risk de-priced ~$7-8 in last week; structural premium ~$30 intact. **Trigger watch**: 'Brent breaks $100 sustained 3+ sessions' = Goldman $120 Q3 base case mathematically foreclosed (Day 0 of 3, BELOW threshold via paper-side; physical-side test pending). PRIOR (May 23): BRENT $103.54 MAY 22 CLOSE (+0.9% 1D, -1.5% 1M, +44.8% vs $73 baseline) — FLAT INTO WEEKEND DESPITE HORMUZ DAY 85 + IRGC 25-VESSEL CLAIM. DEAL-ANTICIPATION TAPE FULLY MATURED. THE COMBINED MAY 23 INPUT SET (TRUMP 'EVERY DAY BETTER' + 'SATISFACTORILY HANDLED' URANIUM + MUNIR COAS IN TEHRAN + CBS MILITARY MEMORIAL-DAY CANCELLATION + IRANIAN INSTITUTIONAL COUNTER-SIGNAL FANOUT) RESOLVES INTO A MARKET THAT IS EXPLICITLY NOT PRICING MAY 24 STRIKE-WINDOW.** Brent is now FLAT at $103-104 across the weekend; WTI $96.60 +0.3% 1D, +0.8% MoM; structural premium ~$30+ intact above $73 baseline; tail premium compressed ~$7-8 vs May 18-19 peak. **Croft 'Tuesday close vs $112' sustain-rule binary remains FALSE-POSITIVE SUSTAIN-RULE FIRE confirmed**; StanChart $130-145 path momentum extinguished; Goldman $120 Q3 base case mathematically foreclosed if Brent closes below $100 sustained 3+ sessions (Day 0 of 3). **Saturday's diplomatic input is dominantly bearish for tail-risk**: Trump's 'every day better,' Munir COAS escalation, Baghaei 30-60 day timeline anchor longer-horizon deal; CBS Memorial Day weekend US military cancellation is the bullish counter-vector but markets discounted it (gold flat at $4,521, VIX cycle low 16.70). **Iranian counter-signal at maximum amplitude** (Ghalibaf 'US not honest' + UN mission 'excessive demands' + Tasnim 'Iran preparing for resuming fighting') reads as institutional posturing inside Munir window, not as pre-kinetic positioning. **The May 24 strike-window operational binary tomorrow**: any Sunday-night kinetic event would put Brent +$10-15 toward $115-120, VIX +5-8 pts, gold +$200-500; deal-acceptance announcement would put Brent -$5-8 toward $96-99 and break sub-$100 trigger. **Trigger: 'Brent breaks $100 sustained 3+ sessions' — Day 0 of 3**, watching. **India fuel pass-through cascade live**: third petrol/diesel hike May 23 in 8 days (cumulative ₹4.74 petrol, ₹4.82 diesel) — Indian crude basket averaging $113-114/bbl post-war vs $69 pre-war; OMC pass-through now durable. **Physical-paper bifurcation persists**: Frontline Q2 contracted TCE $181,700/day on 82% of VLCC days = physical book locked regardless of spot; paper market sold the Q2 ballast-day guide (-3.4% 1D). **WTI broke $100 to $96.60** is meaningful psychological breach. PRIOR (May 22): **CROFT 'TUESDAY CLOSE VS $112' BINARY RESOLVES TO FALSE-POSITIVE SUSTAIN-RULE FIRE — BRENT $104.52 MAY 22 (-5.3% CUMULATIVE WINDOW VS $110.32 MAY 19); WTI BROKE $100 TO $99.50 (-6% TWO SESSIONS). MAY 21-22 CLOSES DECISIVELY BELOW $108 MATHEMATICALLY FALSIFY THE MAY 18-19 2-SESSION SUSTAIN RULE. STANCHART $130-145 PATH MOMENTUM EXTINGUISHED. GOLDMAN $120 Q3 BASE ITSELF RE-PRICING. STRUCTURAL PREMIUM INTACT AT $30+ ABOVE $73 BASELINE — TAIL-RISK DE-PRICING ~$7-8, NOT STRUCTURAL DE-PRICING.** Brent settled $104.52 May 22 (-5.25% vs $110.32 May 19, -6% cumulative two-session move per Energy Intelligence, Fortune, CNBC); WTI broke $100 to ~$99.50 May 21 (Energy Intelligence). **The Brent breaks $108-110 sustained 2 sessions trigger fire from May 18-19 closes IS NOW MATHEMATICALLY FALSIFIED as a sustain-rule positive**: May 21-22 closes decisively below $108 → revert to one-session positive. **The Croft binary resolves toward the FALSE-POSITIVE fire path her May 19 framing anticipated**; StanChart $130-145 escalation path loses durable momentum. **Goldman's $120 Q3 / $115 Q4 base case (if Hormuz remains mostly shut) is ALSO re-pricing** because Brent below $105 is below their conditional Hormuz-shut base; market is pricing toward 'Hormuz partially reopens within 1-2 months' optionality. **But Brent at $104.52 is still 43% above the $73 pre-crisis baseline** — the deal-anticipation re-price has compressed the tail premium ~$7-8 while preserving the structural premium ~$30 above baseline. **Primary chain (crisis-linked ~80%)**: Pakistan-mediated draft text leaked via Al Arabiya late May 21 (REPORTED) → Trump publicly pivoted from 'an hour away' (May 18) to 'in no hurry' + Netanyahu 'will do whatever I want him to do' → DNI Gabbard resigned May 22 (second senior Iran-skeptic IC departure of cycle) → markets price elevated probability of Hormuz partial reopen within 1-2 months → tail-risk premium compresses ~$7-8/bbl. **Counter-vector (~20% structural)**: Mojtaba Khamenei's first policy directive (leaked May 21) — enriched uranium stays in Iran — forecloses Trump's May 16 letter nuclear basis; leaked Al Arabiya text addresses Hormuz/ceasefire/sanctions but NOT uranium dismantlement; asymmetric path: ceasefire deliverable in days, nuclear deliverable foreclosed; Brent at $104.52 still 43% above baseline → structural premium $30+ intact. **TTF gas €47.69/MWh (-3.48% 1D / +7.38% 1M / +30.7% YoY)** — Norway Troll maintenance eased; GCC LNG halt persists; shallow retracement despite Brent -5.3% = European energy market pricing nuclear-track unresolved + Qatar Ras Laffan 17% force majeure as structural. **WTI-Brent spread compresses to ~$5** (vs ~$6.75 May 19) — consistent with tail-risk-de-pricing dominating. **Assessment**: TAIL-RISK DE-PRICING dominant, STRUCTURAL DE-PRICING NOT YET PRICED. If Pakistan deal text holds and partial Hormuz reopens, Brent gaps -$10-15 to $89-94. If Israel-unilateral kinetic action surfaces (Bibi 'hair on fire' framing per Axios May 20), Brent gaps +$8-15 toward $112-120. **WTI broke $100 to $99.50 is a meaningful psychological breach** — May 8-9 OPEC+ quota increase to 188K bpd June implementation not formally reversed even as Iranian/OPEC member capacity remains offline; UAE LEAVING OPEC May 1 (encoded May 19) removes 3M+ bpd theoretical spare capacity from cartel's spare-capacity arithmetic (EIA cut OPEC 2027 spare capacity forecast to 2.5M b/d from 3.8M b/d). **Physical-vs-paper bifurcation persists**: paper-crude re-prices the postponement-plus-deal-anticipation tail; physical-shipping rates (Frontline Q2 TCE $181.7k/day) confirm physical premium intact. **NEW TRIGGER added: 'Brent breaks $100 sustained 3+ sessions (intra-cycle psychological + Iranian-pricing floor)'** — watching Day 0 of 3; if fired, Goldman's Q3 $120 base case is mathematically foreclosed; JPM's $60 2026 average comes back into the band. PRIOR (May 19): **STANCHART $130-145 PATH ACTIVATES — 2-SESSION SUSTAIN RULE FIRES.** Brent $111.47 +2.0% Monday May 18 (intraday range $110.13-$111.99 per Investing/Barchart) + Friday May 15 confirmed close $109.26 = **two consecutive closes above $108 trigger threshold met.** Trigger added May 12 ('Brent breaks $108-110 sustained 2 sessions') moves from watching → ACTIVE_FIRED. Cascade now activates to inr-usd (₹96 trigger fires same day — see below), nifty-50, sp-500, marine-war-risk-insurance, energy-sector. WTI live Monday $108.20 +2.6% per OilPrice/Investing (yfinance $103.41 -1.9% is stale-comparator artifact; Brent-WTI spread COMPRESSED to ~$3-4, not widened). **MONDAY MAY 18 CLOSE ABOVE $108 = 2-SESSION-SUSTAIN RULE MET = STANCHART $130-145 PATH ACTIVATES.** Per yfinance closes (BZ=F): May 12 $107.77 / May 13 $105.63 / May 14 $105.72 / May 15 $109.26 — only May 15 is a confirmed close above $108. **Monday May 18 close is the binary test**: above $108 = rule met → StanChart $130-145 path activates → cascade to inr-usd, nifty-50, sp-500, marine-war-risk-insurance. Below $108 = trinary $100-110 band holds against the strongest escalation signal of the cycle. **NEW WEEKEND OVERLAY**: NYT reported Israel + US 'most intense preparations yet to renew attacks on Iran possibly as early as next week' (REPORTED) including commando operation for nuclear material and Kharg Island ground option; Trump posted 'Calm Before the Storm' Truth Social image (CONFIRMED RHETORIC); Iran REPORTEDLY moved additional air defenses to Kharg Island; Pakistan-Naqvi mediation trip to Tehran simultaneously running (CONFIRMED ACTION). **REVERSIBILITY ASYMMETRIC**: Iran has 2 months under Trump letter. If Shamkhani-frame materializes (sanctions-for-dismantling), Brent gaps -$8-12 to $93-97 within 5 sessions. If Iran rejects formally and NYT preparation operationalizes into kinetic action, Brent gaps +$8-15 toward $130-145. **PRIOR (May 16):** BRENT $109.26 +3.3% 1D / +9.9% 1M / +62.1% 3M; WTI $105.42 +4.2% 1D / +11.3% 1M / +69.1% 3M (WTI booked +11% weekly gain — cleanest week of physical-tightness reflection in cycle)**. **PAPER-PHYSICAL BIFURCATION RESOLVED VIOLENTLY INTO PHYSICAL CONFIRMATION on May 15**: yesterday's paper-Brent $107.42 close + crisis-trade unwind has reversed cleanly — paper-equity capitulated, yields surged, oil ripped. **First close above $108 since the trigger was added — May 15 $109.26 (single-session). Per yfinance closes, May 12 $107.77, May 13 $105.63, May 14 $105.72 were all below $108; the 2-session-of-closes sustain rule is NOT yet met. Trigger stays WATCHING; StanChart $130-145 path stays DORMANT pending Monday May 18 close.** Primary chain (~85% crisis-linked): (1) **Trump-Xi summit produced joint statement only, no HEU-custodian operational deliverable**; (2) **Trump immediately reverted to escalatory rhetoric via Fox/Hannity/Truth Social** ('decimation to be continued' + 'not patient'); (3) **Trump on May 16 sent Iran a new nuclear ultimatum letter demanding full dismantling + halt all enrichment + end proxy support within 2 months** (CONFIRMED letter sent; CLAIMED contents); (4) **Iran denied receiving any new proposal** but Khamenei-advisor Shamkhani offered conditional acceptance on full sanctions removal; FM Araghchi told Tasnim enrichment 'not on the agenda' but 'addressed in later stages'; (5) **Hormuz transit per Iran's own claim ~30 vessels/day vs 140 pre-war** — Iran allowed 30+ Chinese ships since May 13 night under 'Iranian management protocols,' partially explaining the Aramco ~30/day benchmark; (6) **TTF Gas €49.86/MWh +4.63% to highest since April** = physical confirmation LNG complex feels the squeeze. Secondary contributor (~15%): refinery utilization seasonal ramp + RBOB rallying on summer driving prep ($3.70 +2.7% 1D, +17% 1M); EIA STEO May 12 confirmed $89 4Q26 / $79 2027 — official forecaster still below spot. **REVERSIBILITY ASYMMETRIC**: Iran has 2 months. If Shamkhani-Trump frame materializes (sanctions-for-dismantling), Brent gaps -$8-12 to $93-97 within 5 sessions. If Iran rejects formally and ceasefire collapses, Brent gaps +$8-15 toward StanChart $130-145 path. **MARKET REGIME SHIFT — three-force stagflation collision on May 15**: April PPI +1.4% m/m (biggest since Dec 2022, May 13 release) + Warsh Fed-Chair-transition (54-45 May 13, effective May 16) + Trump-Iran reversal = 10Y +14bp to 4.595% (highest since Feb 2025), 30Y +11bp to 5.121%, S&P -1.24%, NASDAQ -1.54%, Dow lost 50K, gold -1.83%, silver -10.6% one-day. **Crisis component of the day's S&P -1.2% is ~0.5%; rates/Fed is ~0.5%; sympathy with KOSPI/EM is ~0.2%.** Crisis component reverses if Iran responds within 2-month window; rates component does not. **EIA confirmed Hormuz crude/fuel flows dropped ~4 mbpd in March-April**; **Baltic Exchange Week 18 partial print WS408.13 = ~9x pre-war; Week 19 data not yet released through May 16 morning.** Goldman-JPM divergence persists ($85 vs $60). PRIOR (May 15): **C4 BRENT $107.42 / WTI $103.26 — REFUSING TO DEFLATE ON TRUMP-XI JOINT STATEMENT**: Brent +1.6% 1D / +8.1% 1M / +59.3% 3M; WTI +2.1% 1D / +9.1% 1M / +65.7% 3M. **Diplomatic words don't reopen shipping lanes that IRGC mines and small-boat attacks are physically closing.** The Trump-Xi joint statement that Hormuz 'must remain open' is the third repetition of this language since February — strait has remained largely blocked. Primary chain (crisis-linked, ~70%): Hormuz still physically closed at ~30 vessels/day vs 140 pre-war (Aramco CEO Nasser line unchanged); two new kinetic incidents May 14 (Hui Chuan seized off Fujairah, MSV Haj Ali sunk off Oman); Iran proactively cutting production because storage tanks are filling (blockade is binding); EIA May 13 weekly: crude -4.306 Mbbl draw vs -2.1 expected + Cushing -1.702 Mbbl + gasoline -4.084 Mbbl (13th straight); OPEC+ May 3 meeting confirmed only symbolic +206 kbd (most members physically cannot ship); Russian seaborne exports -24% in April from Ukrainian drone strikes; Druzhba flows to Germany halted May 1. Secondary contributor (~30%): refinery utilization +0.5pp to 90.7% (seasonal ramp), distillate slate shift; Trump 172M-barrel SPR emergency exchange actively executing (53.3 Mbbl awarded to Exxon/Trafigura/Marathon). **C5 RBOB GASOLINE -3.2% 1D IS NOT A DEMAND COLLAPSE — IT'S A REFINER SLATE UNWIND**: refiners shifting capacity from gasoline to distillates to chase Europe/Asia diesel-jet shortages; SPR exchange cushioning gasoline feedstock. RBOB-WTI divergence today (-3.2% vs +2.1%) = canary for refinery slate shift. **The paper-physical bifurcation is at cycle extreme**: Brent +1.6% refusing to fall on summit while VIX cycle-low 17.26, S&P/NASDAQ/Dow all at record closes, gold -2.2% (regime-shift unwind), aluminum -8.9% (premium unwind). **One side resolves violently within 5-10 sessions.** **Reversibility**: If Hormuz physically reopens with throughput >50 vessels/day sustained 3+ sessions, Brent could retrace $5-8 to $99-102. If joint statement produces no operational follow-up by May 20 and Brent breaks $108 sustained 2 sessions, StanChart $130-145 path activates. **VLCC TD3C NOW CONFIRMED AT WS459.28 / $467,408/day via Baltic Exchange Week 17** — ~4.2x late-January reading and ~12-15x pre-war ~$30-40K range. Week 18 partial shows WS408.13 (Lloyd's: 'steepest one-day plunge in over half-decade') — still ~9x pre-war. **EIA May STEO: Brent ~$106 May/June 2026, $89 4Q26, $79 2027 average**; EIA-Goldman-JPM range ($79-$89-$60) = most divergent bulge-bracket-plus-official-forecaster spread of cycle. Heating Oil $3.95 (+1.2% 1D, +65.3% 3M); European TTF Gas ~€47/MWh +1.47%; AWRP ~1% (8x pre-war). **Trinary band ($100-110) has now held through SEVEN sessions of news escalation**; structural durability signal. PRIOR (May 14): Brent $105.68/$105.87 morning; $108-110 single-session breach not sustained; HEU-via-China door opened by Trump pre-summit. **A3 BRENT $105.68/105.87 MAY 14 MORNING (+0.0%/+0.22% 1D, +11.3% 1M, +56.7% vs Feb 28 pre-crisis ~$73)** — RETRACED from May 13 close $108.05 (single-session breach of $108-110 trigger zone). **$108-110 TRIGGER ZONE BREACH WAS SINGLE-SESSION, NOT SUSTAINED — the StanChart $130-145 cascade path therefore remains DORMANT** (per CRITICAL TAG-DISCIPLINE FLAG 2: trigger remains 'watching', NOT activated). The trinary band ($100-110) has now held through SIX sessions of news escalation (Trump rejection → Aramco 2-5 ships → Sit-Room → Litani → 90% rhetoric → Saudi-strikes-Reuters-amplify → Sledgehammer naming) = meaningful structural durability signal. **C1 PARADOX OF THE DAY: Brent REFUSING TO FALL despite Trump-Xi opening + crisis-trade unwind in defense/tankers/fertilizers** — Lockheed -15% MoM, ITA -4.1% MoM, CF Industries -3.8% 1D, Frontline -3.5% 1D, Cheniere -2.0% 1D, Aluminum -5.6%, RBOB -4.5%, VIX 17.87 (sub-18 on a 1-week-clock-day). **Paper says peace; Physical says blockade. One will resolve violently.** Why disconnect: Hormuz throughput physically at 2-5 ships/day (Aramco CEO Nasser May 11 line unchanged); **VLCC TD3C ~$420-462K/day per Lloyd's List May 11 'in unchartered territory'** (vs graph's last-recorded ~$100K — MAJOR ESCALATION SIGNAL); AWRP ~1% H&M / 7-day = 8x pre-war 0.1-0.15%, some transits paying up to 10%; TTF €46.63 May 13 (-0.11% 1D); helium 30% global supply disrupted; Aramco Q1 +25% via East-West reroute carries forward; ADNOC quietly resumed limited Hormuz crude exports (World Oil May 8). **B3 EIA MAY STEO PUBLISHED MAY 12 — Brent ~$106 May/June 2026, $89 4Q26, $79 2027 average** (CONFIRMED EIA primary; corrects yesterday's TASS-reported $94.85 = calendar-year 2026 average — both correct on different metrics). EIA: Iraq+Saudi+Kuwait+UAE+Qatar+Bahrain collectively shut in 10.5 MMbpd in April; assumption Hormuz effectively closed until late May, shipping picks up June. EIA $89 4Q26 cuts Goldman-JPM divergence ($85 vs $60) more by trimming Goldman than validating JPM. **EIA-Goldman-JPM range ($79-$89-$60) for late-2026/2027 is now the most divergent bulge-bracket-plus-official-forecaster spread of the cycle.** **BLOOMBERG MAY 13 SATELLITE: Iran's Kharg Island Oil Jetties Empty Again — second satellite snapshot of empty jetties this cycle, operational confirmation of Iranian export collapse without kinetic premium**. EIA additionally reported (Bloomberg May 13): Hormuz oil flows fell nearly 30% in Q1 2026 = official-data confirmation of Lloyd's List operational tracker series. **WTI $101.06 May 14 (+0.0% 1D, +10.7% 1M, +62.1% 3M); Brent-WTI spread $4.6 (compressed sustained).** Trump publicly opened HEU-via-China custodian door at Trump-Xi summit Day 1 (CONFIRMED RHETORIC — ToI May 14 liveblog primary) = NEW de-escalation pathway. Vance softer line. Pentagon Sledgehammer naming. Combined picture: Vance keeps diplomatic, Pentagon prepares kinetic, Trump positions in middle with HEU-via-China lever. Reversibility within band symmetric; asymmetric outside. Branch re-pricing: kinetic ~20-25% (DOWN — clock close without strike + Vance softer + HEU-via-China door); extended-economic-warfare ~52-57% (UP modestly — Sledgehammer + IRGC exercise bilateral kinetic-preparedness); negotiated-resolution ~22-27% (UP — China-custodian path explicitly opened). PRIOR (May 13): WTI $100.75 (-1.4% 1D). **THE $108-110 TRIGGER ZONE WAS TESTED AND FAILED — Brent settled at $106.29, BACK BELOW the threshold added to the graph May 12. StanChart $130-145 path therefore remains DORMANT.** The trinary band ($100-110) has now held through FIVE rounds of escalation (Trump rejection → Aramco 2-5 ships → Sit-Room weighing → Litani crossing → 90% rhetoric → Saudi-strikes disclosure) = structural durability, not a transient. Drivers of the retracement: (i) Trump-in-Beijing structural ceiling = summit makes kinetic strike order operationally impossible May 14-16; (ii) EIA cut 2026 Brent forecast to $94.85 (TASS) — official forecaster moved DOWN, pulled away from Goldman's $85 toward JPM's $60; (iii) Aramco Q1 +25% via East-West routing + 'quiet limited Hormuz crude exports resumed' (World Oil May 8) confirms physical supply ~90% preserved through East-West pipeline + UAE bypasses + quiet Hormuz transits — explains why Brent has not gone parabolic despite headline 96% non-Iranian Hormuz collapse; (iv) Iran missile fire rate -92% per JPost + CNN = capability vs willingness gap publicly quantified. **A2 APRIL CPI 3.8% YoY (BLS MAY 12) — three-year high; energy contributed >40% of headline gain (+17.9% YoY, gasoline +28.4% YoY)** — first cycle inflation print to fully reflect oil pass-through; closes near-term Fed easing door; US 10Y bid at 4.46% (+5bps); gold +0.8% only on real-yield channel competition. **GOLDMAN $85 vs JPM $60 = STILL $25/BBL DIVERGENCE; EIA $94.85 PULLED OFFICIAL-FORECASTER MEDIAN DOWN — spot $40+ above JPM's 2026 average means market NOT pricing JPM $60 case; either JPM decisively wrong or market in fear-premium regime that reverses on genuine de-escalation.** Aramco CEO Nasser May 11 'market won't normalise until 2027 if Hormuz disruption persists past mid-June' (CNBC primary); Q1 +25% profit + East-West pipeline pushed to 7 MMbpd capacity with Yanbu exports 3.66-4 MMbpd; ADNOC quietly resumed limited Hormuz crude exports (World Oil May 8). **EIA also confirmed non-Iranian Hormuz crude exports avg ~500,000 bpd since early March vs ~13.6 MMbpd pre-war (-96%).** PAPER-PHYSICAL BIFURCATION DEEPENED: physical (transit collapsed) signals extended disruption; paper-Brent hesitating at $108 threshold partly because of compensating Saudi/UAE non-Hormuz routing + Trump-Xi summit forced pause. Reversibility WITHIN BAND symmetric; asymmetric outside: upside break >$110 sustained 2 sessions = StanChart $130-145 path activates (cascade to inr-usd, nifty-50, sp-500, marine-war-risk-insurance); downside break <$95 sustained 3+ sessions = peace-dividend thesis re-emerges, CF/Nutrien fertilizer trade reverses violently. **TTF Gas ~€46/MWh range (May 11 last live print €46.23, flat-to-slight up into May 13 with no fresh European Council action); AWRP unchanged ~1% (8x pre-war); VLCC TD3C ~$100K/day, Frontline (+1.0% 1D, +10.6% 1M, +28.6% 3M) — insurers + tanker market have NOT bought de-escalation.** Branch read remains: kinetic ~22-27%, extended-economic-warfare ~50-55%, negotiated-resolution ~18-23%. **TRINARY-REGIME HARD FLOOR ESTABLISHED AT $100-105 THROUGH FIVE SESSIONS OF NEWS ESCALATION.** Brent has been pushed up by: Trump rejection of Iran counter-proposal ('TOTALLY UNACCEPTABLE') + WH Sit-Room weighing renewed strikes + Hormuz transit DETERIORATED to 2-5 ships/day per Aramco CEO Nasser (vs ~6/day May 10) + Goldman Sachs raised 2026 average forecast to **$85/bbl from $77** (+$8) on extended-Hormuz-disruption thesis + VLCC Agios Fanourios I U-turn confidence-collapse signature + new OFAC sanctions wave (12 entities + 3 individuals, Iran→China oil) + second Kharg slick May 11-12 + UAE-Lavan revelation (April 8 strike confirmed retroactive). **GOLDMAN VS JPM $25/BBL 2026 AVERAGE GAP IS THE LARGEST BULGE-BRACKET DIVERGENCE OF CYCLE:** Goldman $85 (with Q2 trimmed to $90 on prior ceasefire optics now stale, Q4 base $71); JPM stays $60 (Natasha Kaneva — bearish base case, 'oil surplus visible in January, likely to persist,' expects voluntary + involuntary production cuts to clear surplus, argues markets are $10/bbl above fair value on Iran fear premium). Spot is $40+ above JPM's 2026 average — market NOT pricing JPM $60 case; either JPM decisively wrong OR market is in fear-premium regime that reverses on any genuine de-escalation. **TTF Gas €46.23 May 11 (+4.74% d/d, +5% from May 8 €44 baseline).** AWRP unchanged ~1% H&M / 7-day, 8x pre-war 0.1-0.15% baseline; VLCC TD3C ~$100K/day, Frontline +11.1% 1M / +32.6% 3M though Frontline -3.4% 1D today on Evercore ISI downgrade citing 2027-28 orderbook oversupply. **BRENT $108-110 BREAK WOULD ACTIVATE STANCHART $130-145 PATH.** Trump China summit May 14-15 forces pause window over 1-week clock close. If Trump returns from Beijing May 15-16 without ordering strikes, Brent could retrace $5-8 toward $97-100; if he orders strikes, Brent +$8-15 within 24h toward StanChart path. **PAPER-PHYSICAL BIFURCATION DEEPENED**: physical (Hormuz throughput, AWRP, VLCC rates) all signal extended disruption; paper futures still in oscillating trinary band reflecting Goldman-JPM divergence."
+   "period": "2026-07",
+   "summary": "9 signals archived. [2026-07-17] BRENT $86 (+19% FORTNIGHT, +11% WK — BEST SINCE APRIL) ON MoU COLLAPSE + CLOSURE + BLOCKADE; STILL << FEB-MAY PEAKS = CONTAINED-ENFORCEMENT-WAR PRICING; IMF: INVENTORIES TO... | [2026-07-03] BRENT ENDS WEEK ~$71.9-72.1 (4TH CONSECUTIVE WEEKLY LOSS; JUNE -21% M/M, WORST SINCE MAR 2020); CITI $60 YE CALL vs GOLDMAN RISK-SKEWED-UP (Q4 cut $90->$80; 'Hormuz may never... | [2026-07-23] **OIL IS CHARGING TOWARD $100 — a SECOND straight ~3% day, Brent $96.93 (->$97.32 intraday), +25.8% over 30 days.** WTI $88.87. The escalation vector broke open overnight and...",
+   "signal_count": 9,
+   "auto": true
   },
   {
-   "as_of": "2026-07-04",
-   "summary": "Day 127 / 2026-07-04. **THE WEEK THE WAR PREMIUM DIED — A US-IRAN MISSILE EXCHANGE BOUGHT ONE +0.9% SESSION; FOUR STRAIGHT DOWN DAYS FOLLOWED; FOURTH CONSECUTIVE WEEKLY LOSS.** Tape: Mon 29 Jun +0.9% ($73.21 intraday) -> Tue ~$72.4 -> Wed 1 Jul SETTLED $71.57 (-1.9%) -> Thu $70.57-71.8 (contract-roll print conflict) -> Fri 3 Jul ~$71.90-72.13 (holiday half-session; CME closed 12pm CT). June closed -21% m/m — worst month since Mar 2020. Brent is AT/BELOW the pre-war baseline ($73.57 briefs-continuity; The National uses $72.48). Mechanism: stand-down + Hormuz count recovery + SURPLUS (Iran export surge ~40M bbl post-blockade, record Russian shipments, SPR releases) + OPEC+ unwind (Aug +~188k bpd decision Sunday 5 Jul). The asymmetry FLIPPED: 27-Jun setup was 'asymmetric to the upside'; the market called the bluff and won. Now: remaining downside is FUNDAMENTALS (Citi $60 YE on surplus; Julius Baer 'magnet in the sub-70s'; hedge funds flipping short) and does NOT reverse on a final deal — while re-escalation upside is violent (US crude inventories at 7.75-yr lows, 12 straight draws, no cushion; Goldman risk-skewed-up: low inventories + 'Hormuz may never fully reopen'). Next catalysts stack: OPEC+ Sunday -> first full session Monday 6 Jul -> funeral ends 9 Jul -> talks resume ~10 Jul."
+   "period": "2026-09",
+   "summary": "4 signals archived. [2026-09-22] **FOUR STRAIGHT DECLINES — Nov Brent $108.75 (15 Sep) → $105.83 → $104.82 → $103.87 → $100.34 (Mon 21 Sep, −3.4%; −7.7% from the high); intraday ~$100.17 and both Brent and WTI... | [2026-09-17] **SIX CONSECUTIVE SETTLES ABOVE $100 — the 5-session Goldman-falsification trigger FIRED — then a −2.7% guidance-driven retrace.** Brent settled $108.75 on Tue 15 Sep (+2.9%,... | [2026-09-14] **Trigger arithmetic.** Sessions with a settle >$100: 9, 10, 11 Sep (3) + 14 Sep live. The Goldman-falsification trigger ('5+ sessions') fires on Tuesday's settle if held; the...",
+   "signal_count": 4,
+   "auto": true
+  },
+  {
+   "period": "2026-10",
+   "summary": "6 signals archived. [2026-10-31] **PHYSICAL GAP RE-MEASURED; PRODUCTS SOFTER; BANKS RAISED.** EIA Brent spot vs Dec futures: $8.55 (21 Oct), $12.22 (22), $11.58 (23), $12.31 (26), $9.22 (27) — the $6–10 of... | [2026-10-31] **DECEMBER BRENT EXPIRED AT A SIX-MONTH HIGH, $117.64 (30 Oct) — ON ONE LIMPET MINE, AFTER FIVE DAYS OF MEDIATION.** Dec settles: $115.81 (26), $113.88 (27), $115.32 (28),... | [2026-10-26] **THE PHYSICAL PREMIUM COLLAPSED — THE WAR PREMIUM MOVED FROM BARREL TO SCREEN.** EIA Brent spot (Dated proxy) fell $125.78 (13 Oct) → $115.22 (20 Oct) while December futures...",
+   "signal_count": 6,
+   "auto": true
+  },
+  {
+   "period": "2026-11",
+   "summary": "1 signals archived. [2026-11-12] 11-Nov January settle $92.76 (+$1.27, +1.39%; Reuters relay, Kitco, yfinance); range $91.48 (14:30 IST) – $94.73 (20:54 IST). Two oil-only jumps on 1-minute bars (S&P futures...",
+   "signal_count": 1,
+   "auto": true
   }
  ]
 }

@@ -3,39 +3,12 @@
  "name": "France",
  "type": "country",
  "created": "2026-05-07",
- "last_updated": "2026-11-20",
+ "last_updated": "2026-11-25",
  "summary": "France, Day 241. Diplomacy abroad, crisis at home. Foreign Minister Barrot joined the R4+E3+Italy meeting in Istanbul (23 Oct) that opposed a new strike on Iran. At home, riots (17 and 24 Oct), a 10Y OAT above 5% and a ~150–170bp spread to Bunds make France the euro area's main market risk before the 3-Nov budget vote. No direct France–Iran channel; the French carrier has not entered Hormuz.",
- "current": {},
+ "current": {
+  "status": "Day 271: No CSG Hormuz transit; weighing post-UNIFIL (31 Dec expiry) European verification mechanism in southern Lebanon."
+ },
  "active_triggers": [
-  {
-   "condition": "France-Iran (Macron-Pezeshkian) channel emerges as parallel diplomatic track within 14 days (by 2026-05-21)",
-   "status": "expired",
-   "cascade": [
-    "france",
-    "iran",
-    "trump",
-    "strait-of-hormuz",
-    "brent-crude"
-   ],
-   "added": "2026-05-07",
-   "status_changed": "2026-10-26",
-   "note_2026-10-26": "[watching → expired] Window (by 21 May) lapsed. Housekeeping."
-  },
-  {
-   "condition": "Iran or IRGC attacks European-flagged vessel in Hormuz within 14 days (by 2026-05-21) — direct France-Iran kinetic confrontation activation",
-   "status": "expired",
-   "cascade": [
-    "france",
-    "iran",
-    "irgc",
-    "strait-of-hormuz",
-    "shipping-tankers",
-    "marine-war-risk-insurance"
-   ],
-   "added": "2026-05-07",
-   "status_changed": "2026-10-26",
-   "note_2026-10-26": "[watching → expired] Window (by 21 May) lapsed. (A Netherlands-flag tug was hit 18 Oct off Khor Fakkan — unattributed — outside the window.) Housekeeping."
-  },
   {
    "condition": "French CSG enters Hormuz proper (transit through Strait, not just Red Sea/Gulf of Aden)",
    "status": "watching",
@@ -47,66 +20,63 @@
    ],
    "added": "2026-05-07",
    "notes": "REVIEWED 2026-10-13 — STAYS WATCHING — no October position found.",
-   "note_2026-10-31": "[reviewed, stays watching] NOT FIRED — no carrier movement found since May.",
-   "note_2026-11-03": "[reviewed, stays watching] NOT FIRED — no data.",
-   "note_2026-11-04": "[reviewed, stays watching] No evidence in the 3 Nov (~14:00 IST)–4 Nov (~17:45 IST) window bearing on this condition (six-desk sweep); unchanged.",
-   "note_2026-11-05": "[reviewed, stays watching] NOT FIRED — CSG position unknown. (intel ISR-A8)",
-   "note_2026-11-06": "[reviewed, stays watching] NO DATA — CSG position unknown. (intel ISR-A9)",
-   "note_2026-11-08": "[reviewed, stays watching] NO DATA — CSG position not found. (intel ISR, KIN)",
-   "note_2026-11-09": "[reviewed, stays watching] NOT FIRED — no data. (intel ISR)",
-   "note_2026-11-10": "[reviewed, stays watching] NO DATA. (intel ISR)",
-   "note_2026-11-11": "[reviewed, stays watching] NO DATA — Rubio: his Hormuz ask got no response. (intel ISR-A4)",
-   "note_2026-11-12": "[reviewed, stays watching] NO DATA — the G7 'recognises' a France–UK defensive initiative; no transit. (intel ISR-A9/A10)",
-   "note_2026-11-13": "[reviewed, stays watching] NOT FIRED — no French CSG Hormuz transit reported. (intel ISR)",
-   "note_2026-11-15": "[reviewed, stays watching] NOT FIRED — nothing found. (intel ISR)",
-   "note_2026-11-16": "[reviewed, stays watching] NOT FIRED — no French CSG movement reported. (intel ISR)",
    "note_2026-11-19": "[reviewed, stays watching] NOT FIRED — no French CSG movement reported; Kallas (16 Nov) cites recent Iranian-linked cyber-attacks in France, not naval moves. (intel ISR B-1)",
    "note_2026-11-20": "[reviewed, stays watching] NOT FIRED — no French CSG movement reported 19–20 Nov (not searched in depth); France's role in the window was diplomatic — it read the E3+US 'stonewalling' statement at the IAEA Board (19 Nov). (intel ISR B-2, trigger summary)"
   }
  ],
  "top_edges": [
   {
-   "to": "strait-of-hormuz",
-   "type": "naval_deployment",
-   "weight": 5.0,
-   "directness": 1,
-   "last_activated": "2026-05-07",
-   "activation_count": 1
-  },
-  {
    "to": "iran",
    "type": "diplomatic_engagement_with_naval_pressure",
-   "weight": 4.0,
+   "weight": 1.5,
    "directness": 1,
    "last_activated": "2026-05-07",
-   "activation_count": 1
-  },
-  {
-   "to": "shipping-tankers",
-   "type": "national_shipping_industry_target",
-   "weight": 4.0,
-   "directness": 1,
-   "last_activated": "2026-05-07",
-   "activation_count": 1
+   "activation_count": 0,
+   "context": "Macron-Pezeshkian call confirmed; CMA CGM strike (CBS-attributed to Iran, IRGC has NOT claimed) is implicit France-Iran kinetic exchange even though Macron leveraged Maltese-flag technicality."
   },
   {
    "to": "marine-war-risk-insurance",
    "type": "naval_presence_risk_perception",
-   "weight": 3.0,
+   "weight": 1.5,
    "directness": 1,
    "last_activated": "2026-05-07",
-   "activation_count": 1
+   "activation_count": 0,
+   "context": "French CSG deployment could over time depress AWRP if European naval presence reduces transit risk perception."
+  },
+  {
+   "to": "shipping-tankers",
+   "type": "national_shipping_industry_target",
+   "weight": 1.5,
+   "directness": 1,
+   "last_activated": "2026-05-07",
+   "activation_count": 0,
+   "context": "CMA CGM (world's third-largest container line, French-owned) vessel struck May 5 in Hormuz."
+  },
+  {
+   "to": "strait-of-hormuz",
+   "type": "naval_deployment",
+   "weight": 1.5,
+   "directness": 1,
+   "last_activated": "2026-05-07",
+   "activation_count": 0,
+   "context": "France's Charles de Gaulle CSG transited Suez to Red Sea/Gulf of Aden following CMA CGM San Antonio strike — first European naval-presence shift of cycle. Macron called for Hormuz reopening."
   },
   {
    "to": "united-states",
    "type": "allied_naval_coordination_with_independence",
-   "weight": 3.5,
+   "weight": 1.5,
    "directness": 1,
    "last_activated": "2026-05-07",
-   "activation_count": 1
+   "activation_count": 0,
+   "context": "France's bifurcated posture — CSG deployment + Macron-Pezeshkian call — is European autonomy-positioning rather than US-tail-wagging; UK-French conditional Hormuz mission separate but parallel."
   }
  ],
  "recent_signals": [
+  {
+   "date": "2026-11-25",
+   "headline": "No French CSG (Charles de Gaulle) transit into Hormuz proper reported 21–25 Nov. Ahead of UNIFIL's 31 Dec 2026 mandate expiration (UNSC Res. 2790), France and European partners are weighing a multinational verification mechanism for southern Lebanon despite Israeli opposition. (Source: UN Missions, L'Orient-Le Jour)",
+   "verification": "REPORTED"
+  },
   {
    "date": "2026-11-19",
    "headline": "EU High Representative Kallas after the Foreign Affairs Council (Mon 16 Nov; EEAS text): Iran's and the Houthis' Sunday attacks on Bahrain and Saudi Arabia 'are unacceptable and increase the risk of reigniting the war'; 'The threat posed by Iran increasingly extends to Europe. Recent cyber-attacks in France have shown that European countries are not beyond Tehran's reach'; 'We are now preparing further sanctions' (no type or date). No French CSG movement reported.",
@@ -121,65 +91,32 @@
    "date": "2026-11-11",
    "headline": "G7 Paris closed with no Iran or Hormuz text found; Rubio on his Hormuz-help ask: 'I raised it. I didn't get a response, no.' Barrot on post-UNIFIL Lebanon: 'the need to avoid a security void'. Wadephul warned Tehran over hybrid attacks after France attributed fridge-system cyberattacks to the IRGC.",
    "verification": "REPORTED"
-  },
-  {
-   "date": "2026-11-09",
-   "headline": "G7 foreign ministers meet in Paris (9–10 Nov) with Saudi Arabia and Egypt at the table; Europeans press Rubio on Iran and Hormuz. Wadephul: 'We certainly cannot afford any military escalation at this point.' Ends the run of 'no European government statement on Iran'.",
-   "verification": "REPORTED (Reuters relay)"
-  },
-  {
-   "date": "2026-11-05",
-   "headline": "National strike and protest day 5 Nov; French CSG position unknown; a French blood-bank cyberattack remains unattributed. (intel ISR-A8/A10)",
-   "verification": "REPORTED"
-  },
-  {
-   "date": "2026-11-04",
-   "headline": "France: the budget's revenue vote slipped past 3 Nov; a national strike and protest day Thu 5 Nov; OAT–Bund ~156–162bp; CAC +1.5% Wed. A cyberattack raised temperatures at three French plasma-storage sites (single relay, ToI; unattributed). (REPORTED; intel ISR-A9/B4)",
-   "verification": "REPORTED"
-  },
-  {
-   "date": "2026-11-03",
-   "headline": "Fitch cut France's outlook to negative (A+ affirmed, 30 Oct); third weekend of protests drew 320,000 by the government count (31 Oct, falling) over fuel prices and inflation; the budget still has no majority. No French naval move into Hormuz reported. (CONFIRMED; intel ISR-A9)",
-   "verification": "CONFIRMED"
-  },
-  {
-   "date": "2026-10-31",
-   "headline": "France confirmed (27 Oct) that a French frigate shot down a ballistic missile on 13 Oct while escorting the Belgian minehunter Primula through Bab el-Mandeb ('purely defensive'; launcher unconfirmed, initial assessments point to the Houthis). At home: Q3 GDP −0.1%; OAT 10Y 4.97% (30 Oct), spread to Bunds ~155–157bp after ~170–176bp on 22–23 Oct; no majority for the 2027 budget (49.3 not ruled out); cost-of-living protests 31 Oct. The ECB (29 Oct) said France's solution 'lies at home'. No French carrier movement toward Hormuz found. (CONFIRMED; intel SAU-A9, ISR-A11/A9)",
-   "verification": "CONFIRMED"
-  },
-  {
-   "date": "2026-10-26",
-   "headline": "France: domestic crisis is now a market event — riots 17 and 24 Oct, 70,000 police, 10Y OAT >5% (24-year high), OAT–Bund ~150–170bp; Moody's affirmed Aa3 (23 Oct); budget vote 3 Nov. Barrot in Istanbul (23 Oct, R4+E3+Italy): escalation 'would create nothing but losers… very serious consequences for hydrocarbon prices'. Macron plans a post-election LAF conference. (CONFIRMED; intel ISR-B3, DIP-B2)",
-   "verification": "CONFIRMED"
-  },
-  {
-   "date": "2026-10-13",
-   "headline": "**France: Macron pledged 'soldiers, radars and defence systems' for Yanbu (24–25 Sep); as G7 president announced the 100mb stock release (2 Oct) after Trump threatened to halt US diesel exports to Europe; condemned the 'heinous' Riyadh attack (11 Oct); says no Russian 'energy truce' seen (12 Oct).** French OAT–Bund spread 154bp (2 Oct, widest since 2011). No French CSG position reported in October; no French-flag vessel hit. — CONFIRMED."
-  },
-  {
-   "date": "2026-09-22",
-   "headline": "**France threatened to summon Iran's ambassador after Tehran closed a French-embassy-affiliated language centre (Reuters, 21 Sep).** Minor bilateral friction; no operational content. — REPORTED."
-  },
-  {
-   "date": "2026-05-07",
-   "headline": "FRANCE CHARLES DE GAULLE CSG TRANSITED SUEZ TO RED SEA / GULF OF ADEN FOLLOWING CMA CGM SAN ANTONIO STRIKE — FIRST EUROPEAN NAVAL SHIFT OF CYCLE; MACRON CALLED FOR HORMUZ REOPENING AND SPOKE WITH IRANIAN PRESIDENT PEZESHKIAN. CMA CGM San Antonio (Maltese-flagged, Philippine crew, French-owned shipping group) struck by cruise missile in Hormuz May 5; multiple crew injured. CBS attribution to Iran (single-source US officials, IRGC has NOT claimed). Macron: 'France is in no way under attack' (leveraged Maltese-flag technicality) while deploying CSG. The simultaneity (deploying force while denying attack) mirrors Iranian 'negotiate while bombing' pattern. The National UAE frames as Hormuz-reopening tailwind supportive of UAE position. ABC: French CSG specifically moved south of Suez 'ahead of conditional UK-French Hormuz mission.'",
-   "sources": [
-    "French armed forces statement",
-    "Naval News",
-    "ABC News",
-    "NBC News",
-    "Washington Times",
-    "US News",
-    "The Hill (Macron-Pezeshkian call)",
-    "CMA CGM company statement",
-    "CBS News (Iran attribution)",
-    "JPost",
-    "Arab News",
-    "FreightWaves",
-    "The National UAE"
-   ],
-   "verification": "CONFIRMED — French CSG redeployment multi-source (French armed forces primary + Naval News + ABC + NBC + Washington Times + US News); CMA CGM San Antonio strike = CONFIRMED ACTION (CMA CGM company statement primary); CLAIMED Iran attribution (CBS single-source US officials, IRGC has NOT claimed, no independent corroboration); Macron-Pezeshkian call = CONFIRMED (The Hill primary)"
   }
  ],
- "historical_summaries": []
+ "historical_summaries": [
+  {
+   "period": "2026-05",
+   "summary": "1 signals archived. [2026-05-07] FRANCE CHARLES DE GAULLE CSG TRANSITED SUEZ TO RED SEA / GULF OF ADEN FOLLOWING CMA CGM SAN ANTONIO STRIKE — FIRST EUROPEAN NAVAL SHIFT OF CYCLE; MACRON CALLED FOR HORMUZ...",
+   "signal_count": 1,
+   "auto": true
+  },
+  {
+   "period": "2026-09",
+   "summary": "1 signals archived. [2026-09-22] **France threatened to summon Iran's ambassador after Tehran closed a French-embassy-affiliated language centre (Reuters, 21 Sep).** Minor bilateral friction; no operational...",
+   "signal_count": 1,
+   "auto": true
+  },
+  {
+   "period": "2026-10",
+   "summary": "3 signals archived. [2026-10-31] France confirmed (27 Oct) that a French frigate shot down a ballistic missile on 13 Oct while escorting the Belgian minehunter Primula through Bab el-Mandeb ('purely... | [2026-10-26] France: domestic crisis is now a market event — riots 17 and 24 Oct, 70,000 police, 10Y OAT >5% (24-year high), OAT–Bund ~150–170bp; Moody's affirmed Aa3 (23 Oct); budget vote... | [2026-10-13] **France: Macron pledged 'soldiers, radars and defence systems' for Yanbu (24–25 Sep); as G7 president announced the 100mb stock release (2 Oct) after Trump threatened to halt...",
+   "signal_count": 3,
+   "auto": true
+  },
+  {
+   "period": "2026-11",
+   "summary": "1 signals archived. [2026-11-09] G7 foreign ministers meet in Paris (9–10 Nov) with Saudi Arabia and Egypt at the table; Europeans press Rubio on Iran and Hormuz. Wadephul: 'We certainly cannot afford any...",
+   "signal_count": 1,
+   "auto": true
+  }
+ ]
 }

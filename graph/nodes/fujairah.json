@@ -22,20 +22,6 @@
     "brent-crude"
    ],
    "added": "2026-05-15",
-   "note_2026-10-26": "[reviewed, stays watching] Not assessable on a throughput basis; STS hub role grew then fell 2.2 mb/d.",
-   "note_2026-10-31": "[reviewed, stays watching] NO DATA in window; 6-month window runs to ~15 Nov.",
-   "note_2026-11-03": "[reviewed, stays watching] No Fujairah figure; window to ~15 Nov. (intel MAC-A2)",
-   "note_2026-11-04": "[reviewed, stays watching] NOT FIRED — no throughput figure; UAE exports fell most in October (Vortexa, REPORTED); window ends ~15 Nov.",
-   "note_2026-11-05": "[reviewed, stays watching] NO DATA. (intel SAU-A10)",
-   "note_2026-11-06": "[reviewed, stays watching] NOT FIRED — one-day bypass estimate ~11% (tracker). (intel KIN)",
-   "note_2026-11-08": "[reviewed, stays watching] NOT FIRED (~8%, tracker). (intel KIN)",
-   "note_2026-11-09": "[reviewed, stays watching] NOT FIRED (~12%). (intel KIN)",
-   "note_2026-11-10": "[reviewed, stays watching] NOT FIRED (~9%). (intel KIN)",
-   "note_2026-11-11": "[reviewed, stays watching] NOT FIRED — ~2.35 mb/d 7-day average on one tracker (~12% of pre-war Hormuz). (intel KIN-A5)",
-   "note_2026-11-12": "[reviewed, stays watching] NOT FIRED — no new throughput figure. (intel KIN-A7)",
-   "note_2026-11-13": "[reviewed, stays watching] NO DATA — no Fujairah throughput or pipeline news in the window. (intel KIN)",
-   "note_2026-11-15": "[reviewed, stays watching] NO DATA — no Fujairah throughput or pipeline news in the window; JMIC ~165 ships stationary at Fujairah/Khor Fakkan (12 Nov). (intel KIN-A7)",
-   "note_2026-11-16": "[reviewed, stays watching] NO DATA — no Fujairah throughput or pipeline news in the window. (intel KIN, SAU)",
    "note_2026-11-19": "[reviewed, stays watching] NO DATA — no Fujairah throughput, pipeline or anchorage news 16–19 Nov; the window's ship hits were north of Khasab, not off Fujairah; Iraq's Kirkuk–Ceyhan restart is a different bypass. (intel KIN A5, SAU B4)",
    "note_2026-11-20": "[reviewed, stays watching] NO DATA — no Fujairah throughput, pipeline or anchorage news 19–20 Nov; no Gulf of Oman hit in the window (the last logged hits, 16–18 Nov, were north of Khasab); JMIC's 227 vessels at anchor are 'east of the strait', not a Fujairah figure. (intel KIN A9, SAU A6)"
   },
@@ -49,67 +35,40 @@
     "brent-crude"
    ],
    "added": "2026-05-15",
-   "note_2026-10-31": "[reviewed, stays watching] NO DATA.",
-   "note_2026-11-03": "[reviewed, stays watching] NOT FIRED.",
-   "note_2026-11-04": "[reviewed, stays watching] No evidence in the 3 Nov (~14:00 IST)–4 Nov (~17:45 IST) window bearing on this condition (six-desk sweep); unchanged.",
-   "note_2026-11-05": "[reviewed, stays watching] NO DATA. (intel SAU-A10)",
-   "note_2026-11-06": "[reviewed, stays watching] NO DATA. (intel SAU)",
-   "note_2026-11-08": "[reviewed, stays watching] NO DATA. (intel KIN)",
-   "note_2026-11-09": "[reviewed, stays watching] NOT FIRED — no news. (intel KIN)",
-   "note_2026-11-10": "[reviewed, stays watching] NOT FIRED — nothing announced. (intel KIN)",
-   "note_2026-11-11": "[reviewed, stays watching] NOT FIRED. (intel)",
-   "note_2026-11-12": "[reviewed, stays watching] NOT FIRED. (intel)",
-   "note_2026-11-13": "[reviewed, stays watching] NO DATA — no Fujairah throughput or pipeline news in the window. (intel KIN)",
-   "note_2026-11-15": "[reviewed, stays watching] NO DATA — no Fujairah throughput or pipeline news in the window; JMIC ~165 ships stationary at Fujairah/Khor Fakkan (12 Nov). (intel KIN-A7)",
-   "note_2026-11-16": "[reviewed, stays watching] NO DATA — no Fujairah throughput or pipeline news in the window. (intel KIN, SAU)",
    "note_2026-11-19": "[reviewed, stays watching] NO DATA — no Fujairah throughput, pipeline or anchorage news 16–19 Nov; the window's ship hits were north of Khasab, not off Fujairah; Iraq's Kirkuk–Ceyhan restart is a different bypass. (intel KIN A5, SAU B4)",
    "note_2026-11-20": "[reviewed, stays watching] NO DATA — no Fujairah throughput, pipeline or anchorage news 19–20 Nov; no Gulf of Oman hit in the window (the last logged hits, 16–18 Nov, were north of Khasab); JMIC's 227 vessels at anchor are 'east of the strait', not a Fujairah figure. (intel KIN A9, SAU A6)"
-  },
-  {
-   "condition": "Second vessel seizure at Fujairah anchorage within 30 days of Hui Chuan (May 14) — confirms targeting pattern",
-   "status": "expired",
-   "cascade": [
-    "fujairah",
-    "iran",
-    "uae",
-    "strait-of-hormuz",
-    "shipping-tankers"
-   ],
-   "added": "2026-05-15",
-   "notes": "REVIEWED 2026-10-13 — window long expired; no seizure; anchorage strikes (Gem No. 2, 9 Oct) are the new pattern.",
-   "status_changed": "2026-10-26",
-   "note_2026-10-26": "[watching → expired] 30-day window from 14 May lapsed. Housekeeping."
   }
  ],
  "top_edges": [
   {
-   "to": "uae",
-   "type": "national_port_complex",
-   "weight": 9.0,
+   "to": "strait-of-hormuz",
+   "type": "bypass_alternative_route_pipeline_planned_habshan_fujairah_1_8_mbpd_existing",
+   "weight": 2.7,
    "directness": 1,
    "last_activated": "2026-05-15",
-   "activation_count": 1
+   "activation_count": 0
+  },
+  {
+   "to": "uae",
+   "type": "national_port_complex_east_of_hormuz",
+   "weight": 2.7,
+   "directness": 1,
+   "last_activated": "2026-05-15",
+   "activation_count": 0
   },
   {
    "to": "india",
-   "type": "bilateral_lpg_spr_mou_target_hormuz_bypass",
-   "weight": 8.5,
+   "type": "bilateral_lpg_spr_mou_target_hormuz_bypass_modi_mbz_may_15",
+   "weight": 2.6,
    "directness": 1,
    "last_activated": "2026-05-15",
-   "activation_count": 1
-  },
-  {
-   "to": "strait-of-hormuz",
-   "type": "bypass_alternative_route_pipeline_planned",
-   "weight": 9.0,
-   "directness": 1,
-   "last_activated": "2026-05-15",
-   "activation_count": 1
+   "activation_count": 0,
+   "context": "Modi-MBZ Abu Dhabi meeting May 15: LPG + Strategic Petroleum Reserve MoUs to be signed; Fujairah expansion alternative-route plan publicly disclosed for first time. India and UAE explored (a) Indian vessels loading more oil and LPG from Fujairah, (b) expansion of Fujairah oil terminal capacity, (c) UAE laying additiona"
   },
   {
    "to": "brent-crude",
    "type": "alternative_export_route_pricing_relief_optional",
-   "weight": 7.0,
+   "weight": 2.1,
    "directness": 2,
    "last_activated": "2026-05-15",
    "activation_count": 1
@@ -117,10 +76,11 @@
   {
    "to": "iran",
    "type": "vessel_seizure_target_anchorage_hui_chuan_may_14",
-   "weight": 7.0,
+   "weight": 2.1,
    "directness": 1,
    "last_activated": "2026-05-15",
-   "activation_count": 1
+   "activation_count": 0,
+   "context": "Hui Chuan seized 38nm NE of Fujairah May 14 (Honduras-flagged, bound for Iranian waters per UKMTO advisory; perpetrator unattributed; NO claim of responsibility). Cycle's second confirmed Iranian-direction seizure on a vessel previously at anchor in UAE waters."
   }
  ],
  "recent_signals": [
@@ -138,34 +98,26 @@
    "date": "2026-10-31",
    "headline": "No Fujairah throughput, turn-back or anchorage-incident report found 26–31 Oct. New risk: the first limpet attack (Louise 1, 29 Oct) — EOS warns ships at anchor face 'particular risk'; Louise 1 reportedly moved to an anchorage off Khor Fakkan; ~490 vessels wait outside the strait (JMIC 108, 25 Oct). The Gulf of Oman transfer trade (TD34 WS659) keeps Kpler's barrels moving. (REPORTED; intel KIN-B1/A4)",
    "verification": "REPORTED"
+  }
+ ],
+ "historical_summaries": [
+  {
+   "period": "2026-05",
+   "summary": "1 signals archived. [2026-05-15] **B3 MODI-MBZ FUJAIRAH EXPANSION ALTERNATIVE-ROUTE PLAN PUBLICLY DISCLOSED** (CONFIRMED — Business Standard, The Tribune, India TV, Khaleej Times, The National, DD News). India...",
+   "signal_count": 1,
+   "auto": true
   },
   {
-   "date": "2026-10-26",
-   "headline": "~180–217 ships at anchor off Fujairah/Khor Fakkan (JMIC, 15–18 Oct); a tug hit ~20 nm NE of Khor Fakkan (18 Oct) — the Gulf of Oman side; Khor Fakkan/Fujairah/Sohar STS ~3.97 mb/d (12–14 Oct, Windward), about half of Gulf of Oman crude, now Iran's stated target. No new VLCC turn-back report after Bloomberg's 12 Oct story. (REPORTED; intel KIN-A3/A5)",
-   "verification": "REPORTED"
+   "period": "2026-09",
+   "summary": "1 signals archived. [2026-09-14] Hercules Star: one crew member killed and one missing after an incident off Dubai (9 Sep, Haaretz/Reuters); UAE trade with Iran halted since 18 Aug. Fujairah/UAE-side waters...",
+   "signal_count": 1,
+   "auto": true
   },
   {
-   "date": "2026-10-13",
-   "headline": "**Bypass hub under threat: ≥10 VLCCs and several Suezmaxes approaching Fujairah stopped or reversed course 'in recent days' as attacks reached UAE anchorages (Bloomberg, 12 Oct); JMIC warns of further strikes at UAE anchorages and in the southern Omani corridor.** Fujairah line at capacity ~1.8 mb/d (Argus). Gulf of Oman STS volumes ~12 mb/d (Clarksons). — REPORTED (Bloomberg tracking)."
-  },
-  {
-   "date": "2026-09-14",
-   "headline": "Hercules Star: one crew member killed and one missing after an incident off Dubai (9 Sep, Haaretz/Reuters); UAE trade with Iran halted since 18 Aug. Fujairah/UAE-side waters are inside Iran's declared 'restricted zone' (7 Sep). (Reuters; Sputnik — CONFIRMED incident)"
-  },
-  {
-   "date": "2026-05-15",
-   "headline": "**B3 MODI-MBZ FUJAIRAH EXPANSION ALTERNATIVE-ROUTE PLAN PUBLICLY DISCLOSED** (CONFIRMED — Business Standard, The Tribune, India TV, Khaleej Times, The National, DD News). India and UAE expected to sign two MoUs on LPG supplies and Strategic Petroleum Reserves. Alternatives explored: (a) Indian vessels loading more oil and LPG shipments from Port of Fujairah in Gulf of Oman, (b) expansion of Fujairah oil terminal capacity, (c) UAE laying additional cross-peninsula pipeline. **UAE Minister Sultan Al Jaber: 'energy has been weaponised by Hormuz being taken hostage effectively' = cleanest Gulf-state public language framing Hormuz situation as weaponisation by Iran.** **B1 HUI CHUAN SEIZED 38NM NE OF FUJAIRAH MAY 14** — Honduras-flagged, 'unauthorised personnel whilst at anchor,' reportedly bound for Iranian territorial waters (UKMTO primary CONFIRMED on event; REPORTED on destination; NO claim of responsibility).",
-   "sources": [
-    "Business Standard (Modi-MBZ primary)",
-    "The Tribune India",
-    "India TV (live updates)",
-    "The National (Abu Dhabi) — UAE Minister Al Jaber direct quote",
-    "Khaleej Times (Dubai business community)",
-    "DD News (Doordarshan)",
-    "UKMTO advisory primary (Hui Chuan)",
-    "BBC (Hui Chuan vessel identification)"
-   ],
-   "verification": "Modi-MBZ Fujairah expansion plan disclosed = CONFIRMED multi-cluster (Business Standard + The Tribune + Khaleej Times + The National + Discovery Alert); Al Jaber 'weaponised' framing = CONFIRMED RHETORIC (direct UAE government primary); LPG + SPR MoUs to be signed = CONFIRMED RHETORIC + REPORTED (expected today, not yet signed); Hui Chuan seizure 38nm NE of Fujairah = CONFIRMED ACTION (UKMTO primary), REPORTED on Iranian destination, NO claim of responsibility."
+   "period": "2026-10",
+   "summary": "2 signals archived. [2026-10-26] ~180–217 ships at anchor off Fujairah/Khor Fakkan (JMIC, 15–18 Oct); a tug hit ~20 nm NE of Khor Fakkan (18 Oct) — the Gulf of Oman side; Khor Fakkan/Fujairah/Sohar STS ~3.97... | [2026-10-13] **Bypass hub under threat: ≥10 VLCCs and several Suezmaxes approaching Fujairah stopped or reversed course 'in recent days' as attacks reached UAE anchorages (Bloomberg, 12...",
+   "signal_count": 2,
+   "auto": true
   }
  ]
 }

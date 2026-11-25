@@ -3,27 +3,15 @@
  "name": "Iranian Army (Artesh)",
  "type": "institution",
  "created": "2026-05-15",
- "last_updated": "2026-11-20",
+ "last_updated": "2026-11-25",
  "summary": "Artesh (Iran's regular army), Day 241. More visible this window: its Navy announced new units in the Sea of Oman and Arabian Sea (13 Oct), its chief of staff said US warships will not be allowed in the Gulf 'under any circumstances' (24 Oct), and it claims to have shot down a US LUCAS drone over Bandar Abbas (25 Oct; unverified). In October Artesh chief Sayyari spoke of having 'struck blows against enemy vessels'. No joint Artesh–IRGC operational statement.",
  "current": {
   "institutional_position": "Conventional regular military; reports through MoD to President; institutionally distinct from IRGC (which reports directly to Supreme Leader)",
   "spokesperson": "Brig. Gen. Mohammad Akraminia (May 14-15 IRNA interview)",
-  "tone_signal": "Akraminia 'surprising options if miscalculation recurs' — fresh kinetic-preparation rhetoric, no operational deployment named or observed (RHETORIC/THREAT, NOT ACTION)"
+  "tone_signal": "Akraminia 'surprising options if miscalculation recurs' — fresh kinetic-preparation rhetoric, no operational deployment named or observed (RHETORIC/THREAT, NOT ACTION)",
+  "status": "Day 271: Claimed downing of US MQ-9 drone over Strait of Hormuz on 25 Nov (unconfirmed by CENTCOM)."
  },
  "active_triggers": [
-  {
-   "condition": "Akraminia or any uniformed Artesh spokesperson announces specific operational deployment within 14 days",
-   "status": "expired",
-   "cascade": [
-    "iran",
-    "strait-of-hormuz",
-    "brent-crude",
-    "united-states"
-   ],
-   "added": "2026-05-15",
-   "status_changed": "2026-10-26",
-   "note_2026-10-26": "[watching → expired] Window (14 days from 15 May) long lapsed; met in substance by the Navy's 13-Oct Sea of Oman deployment announcement, too late to count. Housekeeping."
-  },
   {
    "condition": "Artesh and IRGC issue joint operational statement (institutional convergence signal)",
    "status": "watching",
@@ -35,40 +23,11 @@
    ],
    "added": "2026-05-15",
    "notes": "REVIEWED 2026-10-13 — STAYS WATCHING — convergence of line (Sayyari 11 Oct + IRGC claims) but no joint statement.",
-   "note_2026-10-31": "[reviewed, stays watching] NOT FIRED — separate, partly contradictory navy claims; the leader's 31-Oct statement with Hatami and Vahidi is a convergence signal, not a joint Artesh–IRGC statement. (intel KIN-A3/B2)",
-   "note_2026-11-03": "[reviewed, stays watching] NOT FIRED — separate, parallel Artesh and IRGC claims. (intel KIN-A4)",
-   "note_2026-11-04": "[reviewed, stays watching] NOT FIRED — Army and Guardian Council 13-Aban statements separate from the IRGC's. (intel DIP tone)",
-   "note_2026-11-05": "[reviewed, stays watching] NOT FIRED — IRGC-only claims (5 Nov). (intel KIN-A5)",
-   "note_2026-11-06": "[reviewed, stays watching] NOT FIRED — parallel, not joint: the Artesh navy issued its own tanker claims (5 Nov) and spokesman Akraminia: 'If Iran is attacked, it will target all assets of the American enemy without regard to any geographical restrictions' (6 Nov). (intel KIN-A5/A6)",
-   "note_2026-11-08": "[reviewed, stays watching] NOT FIRED — parallel claims again (Artesh: one tanker 7 Nov and an MQ-9 over Qeshm 6 Nov; IRGC: MQ-1 the same evening, two tankers 8 Nov). (intel KIN-A8, B2)",
-   "note_2026-11-09": "[reviewed, stays watching] NOT FIRED — no joint statement; IRGC Navy claims only. (intel KIN-A3/A4)",
-   "note_2026-11-10": "[reviewed, stays watching] NOT FIRED — only an Artesh doctrine line. (intel KIN)",
-   "note_2026-11-11": "[reviewed, stays watching] NOT FIRED — the nearest yet: Armed Forces chief Abdollahi toured a new underground missile site with IRGC Aerospace commander Mousavi and spokesman Mohebbi (state TV via Iran International, 10 Nov); a tour and a conditional warning, not a joint operational statement. (intel KIN-B4)",
-   "note_2026-11-12": "[reviewed, stays watching] NOT FIRED — the IRGC Navy and the regular navy issued parallel, separate mine claims on 11 Nov (same theme: 'coordination with the armed forces'), not a joint statement. (intel KIN-A4)",
-   "note_2026-11-13": "[reviewed, stays watching] NOT FIRED — both navies made SEPARATE mine claims on Thursday (Artesh two-tanker claim, IRIB 20:18 IST). (intel KIN)",
-   "note_2026-11-15": "[reviewed, stays watching] NOT FIRED — the two navies again made SEPARATE mine claims (IRGC Navy Fri; regular navy Sat 09:33 Tehran). (intel KIN-A7)",
-   "note_2026-11-16": "[reviewed, stays watching] NOT FIRED — separate mine claims again (Artesh 'east of the Strait'; IRGC Navy 'six tankers'). (intel KIN-3)",
    "note_2026-11-19": "[reviewed, stays watching] NOT FIRED — separate claims again: the IRGC on Bahrain (17 Nov), the army on Kuwait's Ali Al Salem and on three tankers 'in the eastern Strait' (18 Nov). (intel KIN A7)",
    "note_2026-11-20": "[reviewed, stays watching] NOT FIRED — separate claims again: the IRGC Navy (Thu 19 Nov) two supertankers mined; the regular navy (Fri 20 Nov) a tanker on fire 'east of the Strait' (Tasnim headline). No joint statement. (intel KIN A6)"
   }
  ],
  "top_edges": [
-  {
-   "to": "iran",
-   "type": "national_military_pillar_distinct_from_irgc",
-   "weight": 9.0,
-   "directness": 1,
-   "last_activated": "2026-05-15",
-   "activation_count": 1
-  },
-  {
-   "to": "irgc",
-   "type": "parallel_institutional_kinetic_readiness_signaling",
-   "weight": 7.0,
-   "directness": 1,
-   "last_activated": "2026-05-15",
-   "activation_count": 1
-  },
   {
    "to": "united-states",
    "type": "rhetorical_threat_surprising_options_if_miscalculation",
@@ -77,9 +36,31 @@
    "last_activated": "2026-11-19",
    "activation_count": 1,
    "context": "18 Nov: Iran's army claims it targeted US Patriot systems and launch platforms at Ali Al Salem (own statement; Kuwait confirms interceptions, US official 'zero impacts'). [activation at unchanged weight: reported/preparation/rhetoric or tangential]"
+  },
+  {
+   "to": "iran",
+   "type": "national_military_pillar_distinct_from_irgc",
+   "weight": 2.7,
+   "directness": 1,
+   "last_activated": "2026-05-15",
+   "activation_count": 0
+  },
+  {
+   "to": "irgc",
+   "type": "parallel_institutional_kinetic_readiness_signaling_akraminia_hassanzadeh_synchronised",
+   "weight": 2.1,
+   "directness": 1,
+   "last_activated": "2026-05-15",
+   "activation_count": 0,
+   "context": "Akraminia (Artesh spokesperson, IRNA) + Hassanzadeh (IRGC drill complete) synchronised kinetic-readiness messaging across both Iranian military pillars on the same day Trump-Xi joint statement said Iran 'can never have a nuclear weapon.'"
   }
  ],
  "recent_signals": [
+  {
+   "date": "2026-11-25",
+   "headline": "Iran's regular army (Artesh) claimed on 25 Nov that air defenses shot down a US MQ-9 Reaper drone over the Strait of Hormuz; CENTCOM has not confirmed any loss. (Source: Middle East Eye, ANI — unconfirmed claim)",
+   "verification": "CLAIMED"
+  },
   {
    "date": "2026-11-20",
    "headline": "Artesh (regular navy), Fri 20 Nov: Tasnim headline 'Tanker Catches Fire After Hitting Sea Mine in Strait of Hormuz', 'east of the Strait' — CLAIMED; body unread; no name; no UKMTO/owner confirmation. A separate claim from the IRGC Navy's two-supertanker claim of Thu 19 Nov (no joint statement). (Sources: Tasnim; intel KIN A6)",
@@ -104,47 +85,32 @@
    "date": "2026-11-12",
    "headline": "Iran's regular navy (MEE 07:19 GMT 11 Nov): a tanker hit a mine in an 'unsafe and restricted area' in the eastern strait; safe passage needs 'coordination with the armed forces' — a parallel statement to the IRGC Navy's, not a joint one.",
    "verification": "CLAIMED"
+  }
+ ],
+ "historical_summaries": [
+  {
+   "period": "2026-05",
+   "summary": "1 signals archived. [2026-05-15] **B5 ARTESH SPOKESPERSON BRIG. GEN. AKRAMINIA WARNED IN IRNA INTERVIEW OF 'SURPRISING OPTIONS' IF ADVERSARIES MAKE ANOTHER 'MISCALCULATION'** — saying any future aggression...",
+   "signal_count": 1,
+   "auto": true
   },
   {
-   "date": "2026-11-08",
-   "headline": "**PARALLEL CLAIMS (6–7 Nov):** Army air defence claims an MQ-9 'intercepted and destroyed' over Qeshm (IRIB, 6 Nov); Artesh navy claims one tanker (7 Nov). Not joint with the IRGC. (CLAIMED; intel KIN-A8, B2)",
-   "verification": "CLAIMED"
+   "period": "2026-07",
+   "summary": "1 signals archived. [2026-07-21] **THE ARTESH — NOT THE IRGC — IS BEING CREDITED WITH THE GULF STRIKES, AND THIS IS A GENUINE UNRESOLVED ANOMALY.** IRNA and Mehr credit 'Iran's Army' with the missile and drone...",
+   "signal_count": 1,
+   "auto": true
   },
   {
-   "date": "2026-11-06",
-   "headline": "**ARTESH PARALLELS THE IRGC (5–6 Nov):** the Artesh navy claimed 'two more oil tankers' at noon Tehran 5 Nov (CLAIMED); spokesman Mohammad Akraminia (6 Nov): 'If Iran is attacked, it will target all assets of the American enemy without regard to any geographical restrictions.' Parallel, not a joint statement. (intel KIN-A5/A6)",
-   "verification": "CLAIMED"
+   "period": "2026-10",
+   "summary": "3 signals archived. [2026-10-26] Iran's regular Navy announced (13 Oct) new units deployed east of the strait 'across the Sea of Oman and the Arabian Sea' for 'real time surveillance', warning ships not to... | [2026-10-31] Artesh Navy claims (27, 29, 30 Oct): 'rogue' tankers hit mines 'east of the strait'; it 'struck and destroyed' an 'enemy unmanned vessel' (30 Oct; CENTCOM: FALSE, all US USVs... | [2026-10-13] **Artesh chief of staff/joint coordinator Maj. Gen. Habibollah Sayyari (11 Oct): 'We have struck blows against enemy vessels. If anything else happens against Iran, we will...",
+   "signal_count": 3,
+   "auto": true
   },
   {
-   "date": "2026-11-03",
-   "headline": "Artesh (Fars, 2 Nov): a tanker caught fire after a mine 'near the strait's eastern entrance' (no ship named; no UKMTO match). Spokesman Akraminia (1 & 3 Nov): a future war 'could last longer… the American president would not be in a position to dictate the timing'; any response faster and broader, 'not limited to West Asia'. Parallel to, not joint with, the IRGC's claims. (CLAIMED/RHETORIC; intel KIN-A4/A8)",
-   "verification": "CLAIMED"
-  },
-  {
-   "date": "2026-10-31",
-   "headline": "Artesh Navy claims (27, 29, 30 Oct): 'rogue' tankers hit mines 'east of the strait'; it 'struck and destroyed' an 'enemy unmanned vessel' (30 Oct; CENTCOM: FALSE, all US USVs accounted for); Rear Adm. Moghadam claims 'more than 20' attacks on US warships in the war. Army chief Hatami attended the leader's first reported meeting with all three service chiefs (31 Oct, written statement). Spokesman Akraminia: a new US attack would spread the war to 'a much wider geographical area'. Artesh and IRGC claims contradicted each other (1 vs 3 vs 4 tankers; 'east' vs 'southern route'). (CLAIMED; intel KIN-A3/A6/B2)",
-   "verification": "CLAIMED"
-  },
-  {
-   "date": "2026-10-26",
-   "headline": "Iran's regular Navy announced (13 Oct) new units deployed east of the strait 'across the Sea of Oman and the Arabian Sea' for 'real time surveillance', warning ships not to switch off AIS; Armed Forces Chief of Staff Abdollahi (24 Oct): 'We will not allow U.S. military ships in the Persian Gulf under any circumstances and at any time'; the Army claims it downed a US LUCAS drone over Bandar Abbas (25 Oct; US silent). (CONFIRMED statements; LUCAS CLAIMED; intel KIN-A3/A6)",
-   "verification": "CONFIRMED/CLAIMED"
-  },
-  {
-   "date": "2026-10-13",
-   "headline": "**Artesh chief of staff/joint coordinator Maj. Gen. Habibollah Sayyari (11 Oct): 'We have struck blows against enemy vessels. If anything else happens against Iran, we will strike them again.'** — a general statement with no referent (Press TV ran it as a conditional threat), not an admission of specific merchant-ship strikes; Artesh threatened pre-emptive strikes on US positions (7 Oct, CBS); army commander: 50+ units deployed on borders (10 Oct). (Al Jazeera, The National, CBS) — CONFIRMED as statements. Bears on the artesh 'specific operational deployment' and 'joint Artesh–IRGC statement' triggers: convergence of line (both claim the campaign) without a joint statement — not fired."
-  },
-  {
-   "date": "2026-05-15",
-   "headline": "**B5 ARTESH SPOKESPERSON BRIG. GEN. AKRAMINIA WARNED IN IRNA INTERVIEW OF 'SURPRISING OPTIONS' IF ADVERSARIES MAKE ANOTHER 'MISCALCULATION'** — saying any future aggression would take the conflict into areas 'the enemy has not anticipated' (CONFIRMED RHETORIC — IRNA primary). Distinct from Pezeshkian's civilian 'never bow' framing and from IRGC drill-based readiness signaling. An Artesh spokesperson making a 'surprising options' claim alongside an active IRGC drill is the cleanest signal yet of coordinated kinetic-readiness messaging across both Iranian military pillars exactly as the Trump-Xi joint statement was being issued (Iran 'can never have a nuclear weapon'). **The brief notes this as additional escalation rhetoric on the Iran side**: Tehran signaling readiness from BOTH Artesh and IRGC channels even as China rhetorically aligns with the US on the nuclear-weapons line.",
-   "sources": [
-    "IRNA — Iranian state primary"
-   ],
-   "verification": "Akraminia 'surprising options' = CONFIRMED RHETORIC (IRNA primary, single source but on-record Artesh spokesperson statement). No operational deployment named or observed."
-  },
-  {
-   "date": "2026-07-21",
-   "headline": "**THE ARTESH — NOT THE IRGC — IS BEING CREDITED WITH THE GULF STRIKES, AND THIS IS A GENUINE UNRESOLVED ANOMALY.** IRNA and Mehr credit 'Iran's Army' with the missile and drone attacks on US bases in Kuwait: 'The army's ground forces targeted the HIMARS missile systems of the US terrorist army stationed at the Arifjan base in Kuwait with surface-to-surface missiles.' Press TV attributes to the Army one-way drones against Camp Arifjan, Al Udairi Camp and Ahmad Al Jaber Air Base. **An ARTESH spokesman, Mohammad Akrami Nia, is issuing the doctrinal statements** — 'War will continue until full deterrence is achieved' and 'Rationality dictates that the war continue' — and the Army declared that 'no equipment intended for use against Iran can transit the Strait of Hormuz.' The IRGC is simultaneously claiming Bahrain, the Hormuz tanker strikes and Syria. **Regular-army units publicly credited with cross-border strikes on US bases, with an Artesh rather than IRGC spokesman issuing war aims, is NOT the normal division of labour.** Two readings, and they cannot yet be discriminated: **(a)** burden-sharing because IRGC missile and launcher inventories are degraded after ten nights of strikes on launch sites; **(b)** a deliberate rebalancing of institutional credit inside a regime with a contested leadership — which would connect directly to the elite split and to Vahidi's reported centrality. **ISW's 20 July report does NOT mention Artesh involvement at all and describes the IRGC as the dominant offensive force.** Flagged as unresolved and tracked. REPORTED."
+   "period": "2026-11",
+   "summary": "2 signals archived. [2026-11-08] **PARALLEL CLAIMS (6–7 Nov):** Army air defence claims an MQ-9 'intercepted and destroyed' over Qeshm (IRIB, 6 Nov); Artesh navy claims one tanker (7 Nov). Not joint with the... | [2026-11-06] **ARTESH PARALLELS THE IRGC (5–6 Nov):** the Artesh navy claimed 'two more oil tankers' at noon Tehran 5 Nov (CLAIMED); spokesman Mohammad Akraminia (6 Nov): 'If Iran is...",
+   "signal_count": 2,
+   "auto": true
   }
  ]
 }

@@ -24,20 +24,6 @@
     "brent-crude"
    ],
    "added": "2026-04-23",
-   "note_2026-10-26": "[reviewed, stays watching] NOT FIRED.",
-   "note_2026-10-31": "[reviewed, stays watching] NOT FIRED.",
-   "note_2026-11-03": "[reviewed, stays watching] NOT FIRED. (intel KIN-A9)",
-   "note_2026-11-04": "[reviewed, stays watching] No evidence in the 3 Nov (~14:00 IST)–4 Nov (~17:45 IST) window bearing on this condition (six-desk sweep); unchanged.",
-   "note_2026-11-05": "[reviewed, stays watching] NOT FIRED.",
-   "note_2026-11-06": "[reviewed, stays watching] NOT FIRED — no strike (17th window check). (intel KIN)",
-   "note_2026-11-08": "[reviewed, stays watching] NOT FIRED — Qeshm is not an enrichment site. (intel MAC, KIN)",
-   "note_2026-11-09": "[reviewed, stays watching] NOT FIRED. (intel KIN-A7)",
-   "note_2026-11-10": "[reviewed, stays watching] NOT FIRED (20th window). (intel KIN-A8)",
-   "note_2026-11-11": "[reviewed, stays watching] NOT FIRED. (intel KIN-A8)",
-   "note_2026-11-12": "[reviewed, stays watching] NOT FIRED. (intel KIN-A8)",
-   "note_2026-11-13": "[reviewed, stays watching] NOT FIRED; URA −3.8% (32.36). (intel KIN-A1, markets)",
-   "note_2026-11-15": "[reviewed, stays watching] NOT FIRED; URA $31.84 (−1.6%). (intel KIN, markets A)",
-   "note_2026-11-16": "[reviewed, stays watching] NOT FIRED. (intel KIN)",
    "note_2026-11-19": "[reviewed, stays watching] NOT FIRED — Qeshm was a missile site. (intel KIN A1)",
    "note_2026-11-20": "[reviewed, stays watching] NOT FIRED — no strike on Iranian territory in the window; Pickaxe is an Axios-reported option only. (intel KIN A1, DIP A-1)"
   },
@@ -50,95 +36,68 @@
    ],
    "added": "2026-04-23",
    "notes": "REVIEWED 2026-10-13 — STAYS WATCHING — $37.72.",
-   "note_2026-10-26": "[reviewed, stays watching] NOT FIRED.",
-   "note_2026-10-31": "[reviewed, stays watching] NOT FIRED.",
-   "note_2026-11-03": "[reviewed, stays watching] NOT FIRED — URA $32.93 (2 Nov, −2.4%).",
-   "note_2026-11-04": "[reviewed, stays watching] No evidence in the 3 Nov (~14:00 IST)–4 Nov (~17:45 IST) window bearing on this condition (six-desk sweep); unchanged.",
-   "note_2026-11-05": "[reviewed, stays watching] NOT FIRED — URA $32.70 (−1.1%).",
-   "note_2026-11-06": "[reviewed, stays watching] NOT FIRED — URA $30.98 (−5.3% Thu, AI-power selloff). (intel MAC-A10)",
-   "note_2026-11-08": "[reviewed, stays watching] NOT FIRED — URA $32.34 (+4.4% on the AI-power bounce). (CoS)",
-   "note_2026-11-09": "[reviewed, stays watching] NOT FIRED — URA ~$33.5 (+3.6%, ~20:19 IST). (CoS)",
-   "note_2026-11-10": "[reviewed, stays watching] NOT FIRED — URA $34.34 (9 Nov). (intel MAC-A11)",
-   "note_2026-11-11": "[reviewed, stays watching] NOT FIRED — URA $33.15 (−3.5% Tue). (markets)",
-   "note_2026-11-12": "[reviewed, stays watching] NOT FIRED — URA $33.64 (+1.5%). (markets)",
-   "note_2026-11-13": "[reviewed, stays watching] NOT FIRED — URA $32.36 (−3.8%). (markets A)",
-   "note_2026-11-15": "[reviewed, stays watching] NOT FIRED — URA $31.84. (markets A)",
-   "note_2026-11-16": "[reviewed, stays watching] NOT FIRED — URA $31.84 (Fri). (markets)",
    "note_2026-11-19": "[reviewed, stays watching] NOT FIRED — FURTHER: URA $30.44 / $30.04 / $29.42 (16–18 Nov). (intel MAC A-9)",
    "note_2026-11-20": "[reviewed, stays watching] NOT FIRED — FURTHER: URA $28.67 (19 Nov) / $28.19 live (20 Nov), −11.5% w/w. (markets.md A)"
-  },
-  {
-   "condition": "Russia formally named as HEU custodian for Iran transfer under any framework agreement within 30 days (by 2026-06-11)",
-   "status": "expired",
-   "cascade": [
-    "uranium-sector",
-    "russia",
-    "iran",
-    "united-states"
-   ],
-   "added": "2026-05-12",
-   "note": "Iran's May 10-11 counter-proposal contained first HEU concession (dilute portion under IAEA + transfer remainder to third country, with explicit return clause). Russia's standing offer is implicit candidate. If formally named, uranium-sector + russia + nuclear-program all rerate.",
-   "status_changed": "2026-10-26",
-   "note_2026-10-26": "[watching → expired] Window (by 11 Jun) lapsed. Housekeeping."
   }
  ],
  "top_edges": [
   {
-   "to": "iran",
-   "type": "heu_concession_with_return_clause_central_diplomatic_axis_with_90_rhetoric_overhang",
-   "weight": 8.5,
-   "directness": 1,
-   "last_activated": "2026-05-13",
-   "activation_count": 4
-  },
-  {
    "to": "nuclear-program",
    "type": "commodity_proxy_pricing_central_diplomatic_axis",
-   "weight": 8.0,
+   "weight": 2.4,
    "directness": 1,
    "last_activated": "2026-05-13",
-   "activation_count": 2
+   "activation_count": 0,
+   "context": "Per markets E4: confirm uranium-sector as first-class node; add edge to nuclear-program (proposed). Initial weight 8.0 reflects URA pricing of nuclear-diplomacy events (HEU news, custodian announcements, enrichment-strike threats)."
+  },
+  {
+   "to": "iran",
+   "type": "related",
+   "weight": 1.9,
+   "directness": 1,
+   "last_activated": "2026-05-19",
+   "activation_count": 0
   },
   {
    "to": "russia",
    "type": "implicit_heu_custodian_path",
-   "weight": 6.0,
+   "weight": 1.8,
    "directness": 1,
    "last_activated": "2026-05-12",
    "activation_count": 1
   },
   {
-   "to": "energy-sector",
-   "type": "complement_supply",
-   "weight": 6.0,
-   "directness": 1,
-   "last_activated": "2026-04-23",
-   "activation_count": 1
+   "to": "sp-500",
+   "type": "ai_structural_overlap_leveraged_data_center_power_proxy_unwound_hardest_jun5_when_ai_capex_justification_trade_cracked",
+   "weight": 1.7,
+   "directness": 2,
+   "last_activated": "2026-06-06",
+   "activation_count": 0,
+   "context": "2026-06-06: URA -9.9% — the hardest leg in the complex — on the broad rates/AI risk-off (Broadcom AI-guidance miss + hot May jobs), confirming URA trades as a LEVERAGED AI-data-center-power proxy, not a crisis asset. Co-moved with the AI-memory unwind (KOSPI -5.5%, Samsung -7%, SK Hynix -9%). Weight held stable at 4.5 "
   },
   {
-   "to": "trump",
-   "type": "strike_list_rhetoric",
-   "weight": 5.5,
-   "directness": 2,
+   "to": "energy-sector",
+   "type": "related",
+   "weight": 1.5,
+   "directness": 1,
    "last_activated": "2026-04-23",
-   "activation_count": 1
+   "activation_count": 0
   },
   {
    "to": "united-states",
-   "type": "policy_support",
-   "weight": 5.0,
+   "type": "related",
+   "weight": 1.5,
    "directness": 1,
    "last_activated": "2026-04-23",
-   "activation_count": 1
+   "activation_count": 0
   },
   {
-   "to": "sp-500",
-   "type": "ai_structural_overlap_leveraged_data_center_power_proxy_unwound_hardest_jun5_when_ai_capex_justification_trade_cracked",
-   "weight": 4.5,
+   "to": "trump",
+   "type": "related",
+   "weight": 1.4,
    "directness": 2,
-   "last_activated": "2026-06-06",
-   "activation_count": 2,
-   "context": "2026-06-06: URA -9.9% — the hardest leg in the complex — on the broad rates/AI risk-off (Broadcom AI-guidance miss + hot May jobs), confirming URA trades as a LEVERAGED AI-data-center-power proxy, not a crisis asset. Co-moved with the AI-memory unwind (KOSPI -5.5%, Samsung -7%, SK Hynix -9%). Weight held stable at 4.5 (the structural AI-overlap is the live driver; no clean crisis catalyst)."
+   "last_activated": "2026-04-23",
+   "activation_count": 0
   }
  ],
  "recent_signals": [
@@ -156,121 +115,43 @@
    "date": "2026-11-08",
    "headline": "**URA +4.4% ON THE AI-POWER BOUNCE (6 Nov):** $32.34. Qeshm is not a nuclear site. (CONFIRMED; intel MAC-A8)",
    "verification": "CONFIRMED"
-  },
-  {
-   "date": "2026-11-06",
-   "headline": "**URA −5.3% ($30.98), Cameco −4.7% (5 Nov)** with AI-power names — non-war. (CONFIRMED; intel MAC-A10)",
-   "verification": "CONFIRMED"
-  },
-  {
-   "date": "2026-10-31",
-   "headline": "URA $33.73 (−5.6% on 30 Oct with the AI-power selloff; −1.8% since 26 Oct). Nuclear-side news: Rosatom raising Bushehr staffing to 200; AEOI says a Russia–Iran SMR deal is being finalised (28 Oct); IAEA: no reconstruction at Iran's bombed sites. No strike on an enrichment facility. Cameco spot ~$90/lb mid-Oct (no late print). (CONFIRMED price; intel KIN-A8, MAC-A17)",
-   "verification": "CONFIRMED"
-  },
-  {
-   "date": "2026-10-26",
-   "headline": "URA $37.38 (13 Oct) → $34.11 (23 Oct, −8.7%) with the AI-power trade unwinding alongside the SOX; no nuclear-facility strike; Russia's HEU-custodian route blocked by Rezaei (20 Oct). (CONFIRMED; markets A)",
-   "verification": "CONFIRMED"
-  },
-  {
-   "date": "2026-10-13",
-   "headline": "**URA $42.98 → $37.72 (−12.2%) — AI-power trade unwound with the AI complex; ~0% crisis. Nuclear firebreak held; no Iran-nuclear premium.** — CONFIRMED (price)."
-  },
-  {
-   "date": "2026-09-22",
-   "headline": "**URA +3.2% to $42.98 Mon — risk-on/nuclear-datacentre beta; no crisis mechanism; −2.0% 1M.** (yfinance) — CONFIRMED."
-  },
-  {
-   "date": "2026-06-06",
-   "headline": "**URA -9.9% TO $45.31 (-22.2% MoM, -7.1% 3M) — THE AI-DATA-CENTER-POWER PROXY UNWOUND HARDEST WHEN THE AI-CAPEX-JUSTIFICATION TRADE CRACKED; SAME AI DE-RISKING THAT HIT KOSPI/SMH, NOT A URANIUM-SPECIFIC CATALYST.** On the broad 5-June rates/AI risk-off — Broadcom's AI-guidance miss + a hot May jobs report (172K vs ~85K) driving a 'sell-everything-rate-sensitive' day — URA fell -9.9%, the hardest leg in the complex, because it had become a LEVERAGED proxy for AI grid/data-center power demand (Cameco ~24% weight). ~95% non-crisis: there was NO clean uranium-specific catalyst (no fresh HEU/enrichment news), so the attribution is INFERRED from the tight linkage to the AI selloff (URA co-moved with the AI-memory unwind that took KOSPI -5.5%, Samsung -7%, SK Hynix -9%). Underlying uranium spot remains structurally bid — this is leveraged-equity-ETF deleveraging, not a physical-market or thesis break. Continue reading URA as an AI-data-center demand proxy with an Iran nuclear-policy second-order overlay; the watch trigger (Iran resumes >20% enrichment OR confirmed operational policy shift) stays watching.",
-   "sources": [
-    "Markets dossier 2026-06-06 (URA $45.31 -9.9% 1D / -22.2% MoM / -7.1% 3M; AI-capex-justification trade cracked; Broadcom guide miss + hot May jobs 172K vs ~85K)",
-    "Cross-asset linkage: AI-memory unwind (KOSPI -5.5%, Samsung -7%, SK Hynix -9%) on the same session"
-   ],
-   "verification": "URA -9.9% / -22.2% MoM / -7.1% 3M = CONFIRMED operational tape; crisis attribution ~5% / AI-de-risking ~95% = INFERRED (no clean uranium-specific catalyst; attribution from tight co-move with the AI selloff, explicitly INFERRED); underlying spot structurally bid + leveraged-ETF deleveraging (not thesis break) = STRUCTURAL ANALYSIS carried forward."
-  },
-  {
-   "date": "2026-05-27",
-   "headline": "**URA $50.21 (-1.3% 1D, -11.4% MoM, -7.6% 3M) — DE-ESCALATION / ENERGY-SECURITY UNWIND (LOW-CONFIDENCE CRISIS LINK, ~50%); PART OF THE BROADER PAPER CRISIS-TRADE BLEED (C6).** (1) **Context**: URA's month-long pullback sits inside the broader paper crisis-trade unwind hitting tankers (Frontline -3.0%), LNG (Cheniere -10.3% MoM), fertilizer (CF -5.3% MoM), and defense (Lockheed -18.8% 3M) on deal-anticipation + Iran non-retaliation (the US strikes May 25 went unanswered, intel A2). (2) **Low-confidence crisis link**: ~50% de-escalation/energy-security unwind, ~50% sector rotation OUT of the nuclear-cycle into the decoupled AI-cycle (KOSPI/SMH ripping) + ETF-specific positioning. (3) **Physical vs paper**: underlying uranium spot remains structurally bid on AI-data-center demand — the equity-ETF de-risking is positioning, NOT a physical-market collapse. (4) **Nuclear file**: the deal now reportedly includes HEU 'disposal' yet Shamkhani called US nuclear control a 'fantasy' (intel A5) — the nuclear track stays contested but did not move URA this window. **Assessment**: de-prioritise URA as a crisis-axis indicator; read it as an AI-data-center demand proxy with an Iran nuclear-policy second-order overlay. The watch trigger (Iran resumes >20% enrichment OR confirmed operational policy shift) is the only clean crisis re-bid.",
-   "sources": [
-    "Markets dossier 2026-05-27 A (URA $50.21 -1.3% 1D / -11.4% MoM / -7.6% 3M — yfinance), C6 (de-escalation-adjacent unwind, ~50% crisis low-conf.)",
-    "Markets dossier 2026-05-27 C3 (AI super-cycle rotation context — KOSPI/SMH decoupled)",
-    "Intel dossier 2026-05-27 A2 (Iran non-retaliation), A5 (deal includes HEU 'disposal'; Shamkhani 'fantasy' on US nuclear control)"
-   ],
-   "verification": "URA $50.21 / -11.4% MoM / -7.6% 3M = CONFIRMED operational tape (yfinance); crisis link ~50% / LOW confidence = STRUCTURAL ANALYSIS (markets dossier C6, explicitly low-conf.); underlying uranium spot structurally bid on AI demand = CONFIRMED carried-forward; nuclear file contested = CONFIRMED (intel A5)."
-  },
-  {
-   "date": "2026-05-19",
-   "headline": "**URA -2.5% TO $48.68 / -12.9% 1M — IRAN HEU CONCESSION POSITIONING UNWIND CONTINUES.** Axios May 6 'one-page memo' framework including 'Iran committing to a moratorium on nuclear enrichment' triggered technical sell signal on URA May 6; URA down 14.3% since. Tuesday postponement extends the 'deal-possible' framing → positioning unwinds extend. **But: spot U3O8 unchanged WoW at $86.25/lb (TradeTech).** EQUITY/ETF de-risking move, not physical-market collapse. AI-power thesis structurally intact; the unwind is positioning, not fundamentals. **Reversibility**: framework deliverable lands within 7 days → URA another 5-10% leg down; strike orders within May 24 window → URA snaps back +10-15% on Iran-HEU-off-the-table.",
-   "sources": [
-    "yfinance URA",
-    "Axios May 6 (one-page memo framework)",
-    "TradeTech (spot U3O8)",
-    "Markets dossier C9"
-   ],
-   "verification": "URA -2.5% / -12.9% 1M = CONFIRMED operational tape; spot U3O8 $86.25 WoW unchanged = CONFIRMED (TradeTech); HEU concession positioning narrative = REPORTED structural reading."
-  },
-  {
-   "date": "2026-05-13",
-   "headline": "C3 URA $54.35 -5.0% 1D (+4.2% 1M, +4.7% 3M) = TODAY'S LARGEST INDIVIDUAL MOVE + FIRST MATERIAL FALSIFICATION SIGNAL for a thesis-aligned trade in cycle. Position trim signature: -5.0% on day vs single-name flow rather than ETF-creation/redemption pattern; AI-secular bid floor likely intact at $48-50 levels. Catalyst gap: no fresh HEU news; Rezaei 90% rhetoric is RHETORIC (Iran has not changed enrichment policy, expelled IAEA, announced 90% production); Russia HEU-custodian Day 14 of 21 watch non-event so far; US Trump-admin nuclear-equity-investment program details delayed; AI-data-center power-PPA pipeline quiet (Microsoft/AWS/Meta no fresh announcements). Tasnim/Iranian state silence on operational nuclear file today (vs parliamentary spokesperson talking) reads as DISCIPLINE not de-escalation. For a market that ran URA +12% on diplomatic rhetoric, no fresh fuel = pullback. Yesterday's 'buy and hold' frame survives if treated as positioning unwind not thesis break — but asymmetry now visible: URA only goes HIGHER on (a) fresh HEU with named custodian or (b) nuclear-power capex announcement. WATCH: if URA -10% from ~$59.50 peak = ~$53.55 line; today's $54.35 close near that line. Reversibility: crisis-component (~70%) reverses on Rezaei rhetoric→policy, Russia named custodian, IAEA suspended, or Israeli enrichment-strike. Secular (~30%) only reverses on AI-capex disappointment. **Markets dossier E4 proposes promoting uranium-sector to confirmed first-class with edges to iran (HEU 6.0), nuclear-program (8.0), united-states (Trump policy).**",
-   "sources": [
-    "yfinance URA $54.35 -5.0%",
-    "Markets dossier 2026-05-13 Section C3",
-    "Mehr News + Tabnak + Euronews (Rezaei 90% rhetoric)",
-    "Tasnim (operational nuclear file silence)",
-    "Pravda EN (Russia custodian status Day 14 of 21)"
-   ],
-   "verification": "URA -5.0% = CONFIRMED tape (yfinance multi-source); Rezaei 90% rhetoric = CONFIRMED RHETORIC NOT ACTION; Russia HEU custodian Day 14 of 21 = CONFIRMED ABSENCE of formal naming; AI-data-center PPA quiet week = CONFIRMED ABSENCE."
-  },
-  {
-   "date": "2026-05-07",
-   "headline": "URA +7.5% TO $58.26 — DUAL BENEFICIARY OF MOU HEU-CUSTODIAN PATH AND STRUCTURAL AI POWER DEMAND. 14-point MOU requires Iran to ship out HEU stockpile (Russia rejected by US; alternatives IAEA, Kazakhstan). Nuclear fuel cycle legitimization signal — civilian uranium custody/processing infrastructure becomes more politically valuable. Cameco 24% of URA up sharply. URA +117% TTM — supply-squeeze narrative undisturbed by oil-crash regime. ~50% crisis (custodian) / ~50% structural (AI). Does NOT reverse cleanly on either MOU path.",
-   "sources": [
-    "yfinance URA",
-    "Axios MOU framework",
-    "JPost (HEU 'give away')",
-    "Cameco filings",
-    "Pravda EN (Russia uranium offer status)"
-   ],
-   "verification": "CONFIRMED URA price tape (+7.5% multi-source); MOU HEU provision = REPORTED multi-corroborated (custodian undefined); Russia-as-custodian rejected by US = CONFIRMED Russia-side, sidelined as primary mediator"
-  },
-  {
-   "date": "2026-07-02",
-   "headline": "URA $43.23 (FLAT THU, -19.1% 1M) — POST-DEAL UNWIND CONTINUES; NUCLEAR FILE UNTOUCHED IN DOHA AND IAEA ACCESS ROLLED BACK (no new enrichment-risk bid; the market is not pricing the 440.9kg HEU verification gap)",
-   "sources": [
-    "market-data.py",
-    "intel A6"
-   ],
-   "verification": "CONFIRMED tape"
-  },
-  {
-   "date": "2026-07-17",
-   "headline": "URA -20% 1M BUT SPOT URANIUM FLAT ($85.25/LB, -0.6% M/M) — EQUITY FROTH UNWIND (UEC -50% FROM HIGHS, CAMECO -30% + CIGAR LAKE SUSPENSION), THE SPECULATIVE COUSIN OF THE AI UNWIND; ~85-90% NON-CRISIS; PHYSICAL MARKET NEVER MOVED",
-   "sources": [
-    "XTB",
-    "INN",
-    "market-data.py"
-   ],
-   "verification": "CONFIRMED (spot vs equity divergence)"
-  },
-  {
-   "date": "2026-07-19",
-   "headline": "URA -19.1% on the month and -30.9% on three months **while SPOT URANIUM IS ESSENTIALLY FLAT at $85.70/lb (+0.29% d/d, -0.46% 1M, +20.7% y/y).** The divergence between the equity and the commodity is the whole story: this is an **EQUITY FROTH UNWIND, ~85-90% NON-CRISIS**, and the 17 Jul read is confirmed by a further month of data. Uranium decoupled straight through the war restart, the blockade and eight strike nights. **Reversibility implication: de-escalation does NOT rescue uranium equities, because the war never drove them down in the first place.** One adjacent development worth noting without over-reading it: the US struck the Darkhovin nuclear power plant construction site (19 Jul, REPORTED) — a civil reactor programme, not a fuel-cycle facility, with no radiological or supply consequence. CONFIRMED."
-  },
-  {
-   "date": "2026-07-21",
-   "headline": "URA **-17.9% on the month, -28.0% on three** while spot uranium remains essentially flat. The divergence between equity and commodity is the whole story: an **equity froth unwind, ~85-90% NON-crisis**, now confirmed across a further window that included the first US combat deaths and a strike on a safeguarded nuclear site. **Reversibility implication unchanged: de-escalation does NOT rescue uranium equities, because the war never drove them down.** Note for completeness that the Darkhovin strike (19 Jul) was on a civil power-reactor construction site, not a fuel-cycle facility — no radiological or supply consequence. CONFIRMED."
-  },
-  {
-   "date": "2026-07-22",
-   "headline": "URA +4.1% on the day but still -15.8% 1M and -30.3% 3M — a froth-unwind bounce with spot uranium flat; the equity-vs-commodity divergence is unchanged and the -30% quarter remains ~85-90% non-crisis. De-escalation does not rescue uranium equities because the war never drove them down. CONFIRMED."
   }
  ],
  "historical_summaries": [
   {
-   "period": "2026-04",
-   "summary": "3 signals. URA +7 | AI-structural component (~55% per markets | URA -2",
-   "signal_count": 3,
+   "period": "2026-05",
+   "summary": "4 signals archived. [2026-05-27] **URA $50.21 (-1.3% 1D, -11.4% MoM, -7.6% 3M) — DE-ESCALATION / ENERGY-SECURITY UNWIND (LOW-CONFIDENCE CRISIS LINK, ~50%); PART OF THE BROADER PAPER CRISIS-TRADE BLEED (C6).**... | [2026-05-19] **URA -2.5% TO $48.68 / -12.9% 1M — IRAN HEU CONCESSION POSITIONING UNWIND CONTINUES.** Axios May 6 'one-page memo' framework including 'Iran committing to a moratorium on... | [2026-05-13] C3 URA $54.35 -5.0% 1D (+4.2% 1M, +4.7% 3M) = TODAY'S LARGEST INDIVIDUAL MOVE + FIRST MATERIAL FALSIFICATION SIGNAL for a thesis-aligned trade in cycle. Position trim...",
+   "signal_count": 4,
+   "auto": true
+  },
+  {
+   "period": "2026-06",
+   "summary": "1 signals archived. [2026-06-06] **URA -9.9% TO $45.31 (-22.2% MoM, -7.1% 3M) — THE AI-DATA-CENTER-POWER PROXY UNWOUND HARDEST WHEN THE AI-CAPEX-JUSTIFICATION TRADE CRACKED; SAME AI DE-RISKING THAT HIT...",
+   "signal_count": 1,
+   "auto": true
+  },
+  {
+   "period": "2026-07",
+   "summary": "5 signals archived. [2026-07-17] URA -20% 1M BUT SPOT URANIUM FLAT ($85.25/LB, -0.6% M/M) — EQUITY FROTH UNWIND (UEC -50% FROM HIGHS, CAMECO -30% + CIGAR LAKE SUSPENSION), THE SPECULATIVE COUSIN OF THE AI... | [2026-07-02] URA $43.23 (FLAT THU, -19.1% 1M) — POST-DEAL UNWIND CONTINUES; NUCLEAR FILE UNTOUCHED IN DOHA AND IAEA ACCESS ROLLED BACK (no new enrichment-risk bid; the market is not pricing... | [2026-07-22] URA +4.1% on the day but still -15.8% 1M and -30.3% 3M — a froth-unwind bounce with spot uranium flat; the equity-vs-commodity divergence is unchanged and the -30% quarter...",
+   "signal_count": 5,
+   "auto": true
+  },
+  {
+   "period": "2026-09",
+   "summary": "1 signals archived. [2026-09-22] **URA +3.2% to $42.98 Mon — risk-on/nuclear-datacentre beta; no crisis mechanism; −2.0% 1M.** (yfinance) — CONFIRMED.",
+   "signal_count": 1,
+   "auto": true
+  },
+  {
+   "period": "2026-10",
+   "summary": "1 signals archived. [2026-10-31] URA $33.73 (−5.6% on 30 Oct with the AI-power selloff; −1.8% since 26 Oct). Nuclear-side news: Rosatom raising Bushehr staffing to 200; AEOI says a Russia–Iran SMR deal is...",
+   "signal_count": 1,
+   "auto": true
+  },
+  {
+   "period": "2026-11",
+   "summary": "1 signals archived. [2026-11-06] **URA −5.3% ($30.98), Cameco −4.7% (5 Nov)** with AI-power names — non-war. (CONFIRMED; intel MAC-A10)",
+   "signal_count": 1,
    "auto": true
   }
  ]

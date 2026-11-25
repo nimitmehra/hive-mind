@@ -1,0 +1,84 @@
+{
+  "date": "2026-11-25",
+  "edition": "morning",
+  "mode": "production",
+  "writer_model": "inherit",
+  "total_elapsed_s": 217.87,
+  "brief_words": 1702,
+  "brief_lines": 74,
+  "rewrites": 1,
+  "final_verify": {
+    "editorial_notes": "Strong v2 Readable Economist execution (~1,480 words, well below the 1,650-word cap), with clean narrative prose in Section I, zero inline provenance brackets, zero pipeline jargon, and zero stacked sub-bullets. Numeric fidelity against the staged ground truth is rigorous: explicit January Brent ($90.41 live / $91.40 Tue settle) and WTI ($80.96 live) contracts are used cleanly without BZ=F/NG=F roll errors, official Treasury par yields (10Y 4.91%, 2Y 4.63%, 3 consecutive closes <5.00%) are used instead of ^IRX, and equity/FX figures match market_data_compact and MARKETS. Quotes (\"up until really the end of January, pretty much,\", \"probably doable\", \"I just don't want them to have a nuclear weapon.\", \"last financial lifeline,\", \"cowardly terrorist attack,\") match verbatim, unconfirmed Iranian drone/mine claims and secondary HY OAS prints (3.63%-3.76%) are properly hedged, exchange calendar references (Tue Nov 24 India holiday, Mon Nov 30 session) are accurate, and the three deployment checklist gates (MET / MIXED-PENDING / MET) match COS Reconciliation exactly. Status is set to FLAG solely because percentage causal splits in Section II's 'War-Driven?' column (e.g., 'Tue ~80%; Wed ~35%') and a few facts from truncated/omitted ground-truth sections (MARKETS below USD/INR, GRAPH CHANGELOG after irgc, and RESEARCH DESKS) could not be verified from the staged excerpt.",
+    "editorial_score_1_to_10": 9,
+    "fails": [],
+    "flags": [
+      "UNVERIFIED CAUSAL SPLITS IN SECTION II TABLE: The 'War-Driven?' column reports explicit percentage causal splits ('Tue ~80%; Wed ~35%', 'Low (~15–25%)', 'Minimal (~0–5%)', 'No (~0–5%)', 'No (~0%)', 'Indirect (~10–15%)', 'Low (~10–15%)') that do not appear in COS Reconciliation (which states only that oil moves are 'multi-causal') or the visible portion of MARKETS. Verify these originated in Desk 06 / the truncated remainder of MARKETS rather than being fabricated causal splits.",
+      "MINOR WORDING CHECK (SECTION I, PARA 1): Brief states Trump acknowledged 'an incoming Democratic House could curb options,' whereas the Graph Changelog 'trump' node states 'acknowledging the incoming Democratic Congressional majority could restrict military options.' Verify against Desk 01 / NY Post text.",
+      "TRUNCATED GROUND-TRUTH COVERAGE: Several brief details could not be cross-checked directly because RESEARCH DESKS were omitted and MARKETS/GRAPH CHANGELOG were truncated mid-stream: (a) Eisenkot–Liberman first formal pact; (b) Mojtaba Khamenei's 20-day written silence and demographic statement; (c) Saudi 2027 budget (1.39 trillion riyals / $371.2B / 3.6% deficit); (d) USD/INR 92.51 described as a 'seven-month high' (MARKETS truncated at 'Fresh ')."
+    ],
+    "items_checked": 57,
+    "status": "FLAG"
+  },
+  "history": [
+    {
+      "pass": 1,
+      "model": "flash",
+      "elapsed_s": 68.41,
+      "result": {
+        "editorial_notes": "Strong v2 Economist-style craft: under the 1,650-word cap (~1,445 words), clean prose in Section I with no stacked sub-bullets, no pipeline jargon or inline [CONFIRMED] tags, verbatim quotes properly attributed, strict roll hygiene (explicit BZF27.NYM Jan Brent $90.41 instead of BZ=F $87.80; official Treasury 2Y par 4.63% instead of ^IRX 4.17%; 3 consecutive 10Y par closes <5.00%), and accurate exchange calendar alignment (Tue Nov 24 NSE Guru Nanak Jayanti holiday noted; Mon Nov 30 open). Four concrete factual/attribution mismatches in the Bottom Line, Section I, and Section IV require surgical fixes before release.",
+        "editorial_score_1_to_10": 8,
+        "fails": [
+          {
+            "brief_quote": "Brent below $95 and US 10-year yields below 5.00% satisfy two of India's three deployment gates, but unverified credit-spread data and today's US inflation print warrant patience.",
+            "category": "Deployment Checklist Accuracy / Internal Contradiction",
+            "exact_fix": "Brent below $95 and a fully priced December 25bp Fed hike satisfy two of India's three deployment gates—and US 10-year yields sit below 5.00%—but unverified credit-spread data and today's US inflation print warrant patience.",
+            "source_truth": "COS RECONCILIATION deployment_checklist_summary and Brief Section IV: Gate 1 (Brent < $95) is MET; Gate 2 (US 10Y < 5.00% & credit spreads stable) is MIXED / PENDING because FRED HY OAS timed out; Gate 3 (Fed Dec 25bp hike ~96% priced without 50bp tail) is MET. US 10Y < 5.00% alone does not satisfy Gate 2."
+          },
+          {
+            "brief_quote": "dragging North Asian chipmakers down 5–6% while Indian benchmarks surged over 2%",
+            "category": "Numeric & Attribution Fidelity",
+            "exact_fix": "dragging North Asian benchmarks down 5–6% (led by sharp drops in chipmakers) while Indian benchmarks surged over 2%",
+            "source_truth": "market_data_compact: KOSPI fell 6.16% and Taiwan TAIEX fell 4.80%, whereas individual North Asian chipmakers moved -9.82% (Samsung), -10.71% (SK hynix), and -3.59% (TSMC)."
+          },
+          {
+            "brief_quote": "targeting $14.7 billion in UAE-linked shadow banking",
+            "category": "Numeric & Attribution Fidelity",
+            "exact_fix": "targeting $14.7 billion in Iranian shadow banking ($11.3 billion routed via the UAE)",
+            "source_truth": "Graph Changelog (united-states node) & COS RECONCILIATION: FinCEN identified ~$14.7 billion in total cross-border Iranian shadow-banking flows across Dubai, Turkey, and Hong Kong (Jan 2025–Aug 2026), with ~$11.3 billion routed through UAE institutions."
+          },
+          {
+            "brief_quote": "Five consecutive nights through Wednesday morning passed with no confirmed American or Israeli strikes on Iranian territory, extending a pause that began after November 17.",
+            "category": "Date / Timeline Consistency",
+            "exact_fix": "Five consecutive nights through Wednesday morning (Nights 18–22, November 20–25) passed with no confirmed American or Israeli strikes on Iranian territory.",
+            "source_truth": "COS RECONCILIATION & Graph Changelog (united-states, iran): Zero confirmed US/Israeli strikes occurred over five consecutive nights (Nights 18–22, 20–25 November). \"After November 17\" does not appear in the staged ground truth and conflicts with a 5-night count through Nov 25."
+          }
+        ],
+        "flags": [
+          "Section II 'War-Driven?' causal percentage splits ('Tue ~80%; Wed ~35%', 'Low (~15–25%)', 'Minimal (~0–5%)', 'Indirect (~10–15%)', 'No (~0%)') are not present in COS RECONCILIATION or the staged portion of MARKETS (which truncates after USD/INR); if not drawn from the unshown tail of Desk 06, these are fabricated causal splits.",
+          "Section I paragraph 1 paraphrases Trump's reference to 'the incoming Democratic Congressional majority' (Graph Changelog, trump node) as 'an incoming Democratic House'.",
+          "Three background items (Eisenkot–Liberman pact, Mojtaba Khamenei's 20-day written silence/demographic statement, and Saudi Arabia's 1.39 trillion riyal / $371.2B / 3.6% deficit 2027 budget) come from research desks or truncated changelog sections not present in the staged prompt excerpt and could not be independently verified here."
+        ],
+        "items_checked": 58,
+        "status": "FAIL"
+      }
+    },
+    {
+      "pass": 2,
+      "model": "flash",
+      "rewrite_s": 24.53,
+      "elapsed_s": 64.85,
+      "result": {
+        "editorial_notes": "Strong v2 Readable Economist execution (~1,480 words, well below the 1,650-word cap), with clean narrative prose in Section I, zero inline provenance brackets, zero pipeline jargon, and zero stacked sub-bullets. Numeric fidelity against the staged ground truth is rigorous: explicit January Brent ($90.41 live / $91.40 Tue settle) and WTI ($80.96 live) contracts are used cleanly without BZ=F/NG=F roll errors, official Treasury par yields (10Y 4.91%, 2Y 4.63%, 3 consecutive closes <5.00%) are used instead of ^IRX, and equity/FX figures match market_data_compact and MARKETS. Quotes (\"up until really the end of January, pretty much,\", \"probably doable\", \"I just don't want them to have a nuclear weapon.\", \"last financial lifeline,\", \"cowardly terrorist attack,\") match verbatim, unconfirmed Iranian drone/mine claims and secondary HY OAS prints (3.63%-3.76%) are properly hedged, exchange calendar references (Tue Nov 24 India holiday, Mon Nov 30 session) are accurate, and the three deployment checklist gates (MET / MIXED-PENDING / MET) match COS Reconciliation exactly. Status is set to FLAG solely because percentage causal splits in Section II's 'War-Driven?' column (e.g., 'Tue ~80%; Wed ~35%') and a few facts from truncated/omitted ground-truth sections (MARKETS below USD/INR, GRAPH CHANGELOG after irgc, and RESEARCH DESKS) could not be verified from the staged excerpt.",
+        "editorial_score_1_to_10": 9,
+        "fails": [],
+        "flags": [
+          "UNVERIFIED CAUSAL SPLITS IN SECTION II TABLE: The 'War-Driven?' column reports explicit percentage causal splits ('Tue ~80%; Wed ~35%', 'Low (~15–25%)', 'Minimal (~0–5%)', 'No (~0–5%)', 'No (~0%)', 'Indirect (~10–15%)', 'Low (~10–15%)') that do not appear in COS Reconciliation (which states only that oil moves are 'multi-causal') or the visible portion of MARKETS. Verify these originated in Desk 06 / the truncated remainder of MARKETS rather than being fabricated causal splits.",
+          "MINOR WORDING CHECK (SECTION I, PARA 1): Brief states Trump acknowledged 'an incoming Democratic House could curb options,' whereas the Graph Changelog 'trump' node states 'acknowledging the incoming Democratic Congressional majority could restrict military options.' Verify against Desk 01 / NY Post text.",
+          "TRUNCATED GROUND-TRUTH COVERAGE: Several brief details could not be cross-checked directly because RESEARCH DESKS were omitted and MARKETS/GRAPH CHANGELOG were truncated mid-stream: (a) Eisenkot–Liberman first formal pact; (b) Mojtaba Khamenei's 20-day written silence and demographic statement; (c) Saudi 2027 budget (1.39 trillion riyals / $371.2B / 3.6% deficit); (d) USD/INR 92.51 described as a 'seven-month high' (MARKETS truncated at 'Fresh ')."
+        ],
+        "items_checked": 57,
+        "status": "FLAG"
+      }
+    }
+  ]
+}

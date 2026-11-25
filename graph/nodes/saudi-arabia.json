@@ -3,147 +3,15 @@
  "name": "Saudi Arabia",
  "type": "country",
  "created": "2026-03-23",
- "last_updated": "2026-11-20",
+ "last_updated": "2026-11-25",
  "summary": "Saudi Arabia, Day 266. The Houthi war is now Riyadh's own long war and it moved to the ports this week. On Thu 19 Nov a strike damaged 'several floors' of the PIF Tower in Riyadh's financial district (damage confirmed by Saudi Civil Defence; that a Houthi missile hit it directly is reported by three Reuters sources) — the second Riyadh landmark damaged in under two weeks after the Aramco building (8 Nov), and a financial, not an energy, site. The foreign ministry reserves 'all necessary measures'. On Fri 20 Nov the coalition ordered Hodeidah port evacuated and then announced strikes on 'operational capabilities' there — the condition the Houthis had set hours earlier for striking Jeddah and 'all Saudi ports along the Red Sea coast', which includes Yanbu, the East–West pipeline's outlet and the kingdom's Hormuz bypass. No Houthi strike on a Saudi port had been found by Friday evening, and Brent did not price the threat. Riyadh is reorganised for duration (new Joint Forces commander, 16 Nov; Reuters: a campaign of up to six months with ground gains before talks) and still lacks US offensive support (CENTCOM's commander met MBS (reported by SPA early 19 Nov; NBC: Wednesday); no US strike on the Houthis). Houthi claims on SADAF petrochemicals (Jubail), King Khalid airport and East–West pumping stations remain unconfirmed by Aramco or the government. Watches: capacity loss at Abqaiq/Ras Tanura/Yanbu/East–West — not fired; talks/truce — further; Egypt and Syria deployments — not fired; NEW (20 Nov): a Houthi strike on a Saudi Red Sea port or the Shuqaiq power station by 15 Dec.",
  "current": {
-  "status": "Day 266: PIF Tower damaged 19 Nov (Civil Defence; Houthi missile per Reuters sources); MFA reserves 'all necessary measures'; coalition struck Hodeidah port 20 Nov (own account); Houthis threaten 'all Saudi ports along the Red Sea coast' (condition met, no strike yet); Cooper met MBS (reported early 19 Nov; NBC: Wednesday); TASI 10,158.90 (19 Nov)",
+  "status": "Day 271: Riyadh KAFD PIF Tower struck 2nd time (24 Nov, 11 injured); coalition strikes on Hodeidah/Sanaa; Shuqaiq/Jazan missiles intercepted; 2027 budget approved (3.6% deficit, 57.7% non-oil GDP); TASI 9,977.",
   "pipeline": "East-West running (minister 5.8 mb/d throughput, 6 Oct) but Kpler puts Yanbu EXPORTS ~2.3 mb/d (1–15 Oct); total exports disputed 5.55 (Kpler) vs 8.165 (TankerTrackers) mb/d.",
   "security": "KKIA reopened formally 25 Oct after missing 17 Oct; UK Typhoons, Greek Patriot, Egypt vote, Mecca pact to Turkish parliament; no US strike on the Houthis.",
   "diplomacy": "Mecca-pact channel to Tehran ('continue talks'; no text); Faisal–Rubio and Faisal–Lavrov (Atlanta, 30 Oct); Manama: Houthis named, Iran not."
  },
  "active_triggers": [
-  {
-   "condition": "Yanbu pipeline capacity maxed out or sustained attack closes it",
-   "status": "fired",
-   "cascade": [
-    "brent-crude",
-    "strait-of-hormuz",
-    "india"
-   ],
-   "added": "2026-03-23",
-   "status_changed": "2026-09-14",
-   "notes": "REVIEWED 2026-09-17 — fired trigger stands; outage day 6; restart guided not confirmed.\n[prior] REVIEWED 2026-09-14 — FIRED on CONFIRMED action: Saudi announced the East-West pipeline closure 11 Sep after 10-Sep UAV strikes (official statement + Reuters-verified satellite imagery + NASA thermal data + Bloomberg/CNBC/CNN). Repairs 'partial → 5–6 weeks' (Reuters sources, REPORTED). Cascade: Yanb"
-  },
-  {
-   "condition": "Sadara JV ($3.7B debt) defaults at June 15 grace expiry without operational recovery",
-   "status": "expired",
-   "cascade": [
-    "saudi-arabia",
-    "energy-sector",
-    "strait-of-hormuz",
-    "iran"
-   ],
-   "added": "2026-04-27",
-   "notes": "REVIEWED 2026-09-22 — STAYS WATCHING — no new reporting.\n[prior] REVIEWED 2026-09-17 — no update.\n[prior] REVIEWED 2026-09-14 — STAYS WATCHING — no update this sweep.",
-   "status_changed": "2026-10-26",
-   "note_2026-10-26": "[watching → expired] 15-Jun window lapsed. Housekeeping."
-  },
-  {
-   "condition": "Saudi formally named primary mediator (or co-mediator) for US-Iran Hormuz channel within 14 days (by 2026-05-22)",
-   "status": "expired",
-   "cascade": [
-    "saudi-arabia",
-    "united-states",
-    "iran",
-    "pakistan",
-    "strait-of-hormuz"
-   ],
-   "added": "2026-05-09",
-   "note": "Day 1 of 14 as of 2026-05-09. Saudi public denial via Al-Hadath + endorsement of Pakistan mediation = soft proxy already; formal naming within 14 days would be the firmer signal.",
-   "status_changed": "2026-09-14",
-   "notes": "REVIEWED 2026-09-14 — EXPIRED (May window). Saudi is now the veto on the Iran–Oman lane, not a mediator."
-  },
-  {
-   "condition": "Saudi non-aggression pact draft text published or rejected within 30 days (by 2026-06-15)",
-   "status": "expired",
-   "cascade": [
-    "saudi-arabia",
-    "iran",
-    "uae",
-    "israel",
-    "united-states"
-   ],
-   "added": "2026-05-16",
-   "note": "FT primary May 14 reports Saudi floated Helsinki-Accords-modelled non-aggression pact for Iran + regional states. EU institutions explicitly backing. No Saudi MFA confirmation; no Iran response; Israel/US public stance 'unclear'; UAE-Saudi divergence flagged as complication. A published draft text would shift this from rhetorical proposal to operational instrument; formal rejection would close the door. Day 4 of 30 as of May 18; European backing intensifying; uncorroborated single anonymous 'Arab diplomat' quote suggests likely embrace but lacks IRNA/MFA cross-check.",
-   "status_changed": "2026-09-14",
-   "notes": "REVIEWED 2026-09-14 — EXPIRED (June window); no pact; relations with Iran at their most adversarial of the war."
-  },
-  {
-   "condition": "Saudi formal kinetic response to May 17 Iraqi-airspace drone launch within 14 days (by 2026-05-31)",
-   "status": "expired",
-   "cascade": [
-    "saudi-arabia",
-    "iran",
-    "iraq",
-    "brent-crude",
-    "strait-of-hormuz"
-   ],
-   "added": "2026-05-18",
-   "note": "Saudi MoD spokesman Brig Turki al-Maliki: ministry 'reserves the right to respond at the appropriate time and place.' Tests whether the Helsinki-pact architecture survives a Saudi territorial breach. Day 0 of 14. A formal kinetic response (strike on Iraqi militia infrastructure OR formal denouncement of Iran with countermeasures) would falsify the pact track; continued silence + de-escalation messaging would confirm the pact is durable. 2026-05-25: Day 9 of 14, stays `watching` — response remains channelled through the Iraq joint probe (Day 9 of 14, no published findings); no kinetic action.",
-   "status_changed": "2026-09-14",
-   "notes": "REVIEWED 2026-09-14 — EXPIRED (May window). Superseded by the new Iraq trigger (see iraq node): Riyadh holding off on Iraq 'at the PM's request' after the 10-Sep pipeline drones."
-  },
-  {
-   "condition": "Saudi Arabia launches a kinetic military response against the Houthis in Yemen — converting 'vows to protect shipping' + 'mulling escalation' into action after the 23 July tanker strikes",
-   "status": "fired",
-   "cascade": [
-    "houthis",
-    "red-sea",
-    "brent-crude",
-    "iran"
-   ],
-   "added": "2026-07-23",
-   "notes": "REVIEWED 2026-09-14 — REMAINS FIRED — now a sustained two-way campaign (Saudi strikes on Mocha/Saada 13 Sep; Houthi strikes on Jazan/Sharurah).\n[prior] ADDED 23 Jul. The Houthis struck two Saudi tankers (one ablaze) on 23 July and Riyadh has NOT retaliated militarily — 'vows to protect shipping,' MEE's 'mulling escalation' still unconverted. A Saudi counterstrike on Yemen would be a major escalation of the Red Sea front and would put the >$130 Brent scenario's second-chokepoint logic in play. The countervailing pressure is the just-announced US-Saudi nuclear pact, which binds Riyadh to Washington's escalation-management. Resolution instrument: confirmed Saudi/coalition airstrikes on Yemen, vs. continued restraint. Watch alongside Trump's thre",
-   "fired": "2026-07-25",
-   "fire_note": "FIRED 2026-07-25 on CONFIRMED ACTION: Saudi coalition forces struck Houthi targets in Yemen after the Houthi attacks on the two Saudi tankers, and Saudi air defenses intercepted two ballistic missiles aimed at Yanbu oil refineries (CNBC + reporting). The 'vows to protect shipping' converted to kinetic action — the higher rung the 24-Jul brief warned of. NOT rhetoric: coalition strikes + intercepted Yanbu missiles, 2+ sources."
-  },
-  {
-   "condition": "East-West pipeline RESTART confirmed (Aramco/SPA statement or Kpler-verified Yanbu loadings resuming at >2 mb/d)",
-   "cascade": [
-    "brent-crude",
-    "red-sea",
-    "india",
-    "indian-oil-marketing"
-   ],
-   "notes": "FIRED 2026-10-13 — restart 22 Sep (Reuters/Kpler/TankerTrackers); official leg met by Energy Minister on record (6 Oct: 'operational… ~5.8 mb/d'); tracker leg met in substance (~2 mb/d Yanbu loadings late Sep; Kpler-derived ~4 mb/d exportable 8 Oct). Kpler's 'half within a month' too slow; 'days' guidance vindicated. Threat leg remains live (Yanbu targeted 19/24 Sep).\n[prior] REVIEWED 2026-09-22 — STAYS WATCHING — NOT FIRED. No Aramco/SPA statement; no Kpler/Vortexa Yanbu loading print (Kpler: zero since 11 Sep; 'half within a month'). The Bloomberg/Wright 'days' guidance (16 Sep) expires ~23 Sep unmet. The market has priced the SUBSTITUTE (escorted Hormuz) as if it were the restart — the graph has not.\n[prior] REVIEWED 2026-09-17 — STAYS WATCHING — guidance only (Bloo",
-   "status": "fired",
-   "added": "2026-09-14",
-   "status_changed": "2026-10-13"
-  },
-  {
-   "condition": "Saudi Arabia ESCALATES ALONE after the 19-Sep Riyadh strike — confirmed Saudi strikes on Houthi leadership/Sanaa civil infrastructure, OR formal activation of the Mecca Joint Defence Agreement (Pakistan/Turkey forces committed), within 14 days (by ~5 Oct)",
-   "status": "fired",
-   "cascade": [
-    "houthis",
-    "red-sea",
-    "pakistan",
-    "brent-crude",
-    "shipping-tankers",
-    "united-states"
-   ],
-   "added": "2026-09-22",
-   "notes": "FIRED 2026-10-13 — BOTH LEGS, on the deadline: Saudi strikes on Sanaa from 1 Oct (AFP eyewitness; coalition confirmed a Sanaa launch-platform strike 6 Oct; Sanaa airport 9–10 Oct per Houthis) AND formal Mecca Pact activation 5 Oct (Saudi/Pakistan/Türkiye ministers; Pakistan forces in-kingdom; Türkiye non-offensive). Plus a Saudi-directed ground offensive from 5 Oct. CONFIRMED by 3+ independent sources.\n[prior] Added 2026-09-22. Riyadh asked for US strikes and did not get them (NYT); the capital and its airport fuel farm were hit; Pakistan has pledged 'physically' but the pact is 'referenced, not activated' (Al Jazeera 18 Sep). Either leg converts the Saudi–Houthi war from attrition to a regional war. Resolve on AFP/Reuters on-ground reporting or an official pact activation, not on rhetoric.",
-   "status_changed": "2026-10-13"
-  },
-  {
-   "condition": "KKIA (Riyadh airport) reopens on schedule by 18 Oct — OR the closure is extended / a further Houthi strike kills ≥5 in a Saudi city within 14 days (by 27 Oct)",
-   "status": "fired",
-   "cascade": "Extension or a new mass-casualty strike = the airport war is sustained; raises odds of US strikes (and of the Houthis widening to non-Saudi targets).",
-   "added": "2026-10-13",
-   "notes": "Added 2026-10-13 after the 6–13 Oct airport campaign (GACA 20 killed/356 injured).",
-   "status_changed": "2026-10-26",
-   "note_2026-10-26": "[watching → fired] FIRES on the 'closure extended' leg: KKIA missed its 17/18-Oct reopening (NOTAM A3604/26), resumed only limited domestic flights 21 Oct and formally reopened 25 Oct; ~86% of flights 8–25 Oct cancelled (Reuters). The '≥5 killed in a Saudi city' leg is NOT met (worst: Dammam 2, Shaybah 2, 21 Oct). CONFIRMED (airport statement via Arab News; AP; Reuters). (intel SAU-A1)"
-  },
-  {
-   "condition": "Aramco/SPA acknowledges damage at an Eastern Province processing site (Shedgum/Abqaiq/Tanajib) OR satellite imagery (Planet/Sentinel/Reuters) confirms a hit, within 14 days (by 27 Oct)",
-   "status": "expired",
-   "cascade": "Step-change for saudi-arabia→brent-crude: Houthi reach to the 2019 Abqaiq geography; futures to the physical price (~$130).",
-   "added": "2026-10-13",
-   "notes": "Added 2026-10-13. Houthi claims on Shedgum/Tanajib (11 Oct) are CLAIMED only.",
-   "note_2026-10-26": "[reviewed, stays watching] NOT FIRED (expires 27 Oct). Dhahran HQ 'limited fire' is an office building, not processing; Shaybah 'no impact' (Energy Ministry); Houthi claims on pumping stations unconfirmed; no satellite confirmation. (intel SAU-A3)",
-   "status_changed": "2026-10-31",
-   "note_2026-10-31": "[watching → expired] WINDOW CLOSED 27 Oct — NOT FIRED; satellite leg met only at REPORTED level. The 27-Oct Ras Tanura incident is supported by a Bloomberg unnamed source (who confirmed only a contained fire NEAR the terminal — fact-check 31 Oct), NASA FIRMS thermal data and ONE open-source analyst's reading of Sentinel-2 imagery (damaged cracking unit, flaring stopped) that cannot exclude the March 2026 damage (refinery shut 2–~13 Mar after Iranian drone debris); no commercial-imagery firm or Reuters analysis; no Aramco/SPA acknowledgement; Ras Tanura is not one of the named sites. Under the CONFIRMED-action rule (2+ independent operational sources confirming the HIT, not just a fire) it is not fired. Renewed as a 30-Nov watch below. (intel SAU-A3; Chief of Station ruling)"
-  },
   {
    "condition": "Egyptian parliament authorises the deployment AND Egyptian air-defence units are confirmed in the kingdom by 30 Nov",
    "status": "watching",
@@ -154,58 +22,8 @@
    ],
    "added": "2026-10-26",
    "notes": "Egypt's defence council approved support 18 Oct; roll-call vote 26 Oct (result not found). No egypt node — routed via saudi-arabia. (intel SAU-B2)",
-   "note_2026-10-31": "[reviewed, stays watching] Leg 1 MET (26 Oct, two-thirds majority, 'if requested', defensive only — CONFIRMED); leg 2 NOT MET (no Egyptian unit confirmed in the kingdom). Watching to 30 Nov. (intel SAU-A8)",
-   "note_2026-11-03": "[reviewed, stays watching] NOT FIRED — no Egyptian unit confirmed in the kingdom. (intel SAU-A11)",
-   "note_2026-11-04": "[reviewed, stays watching] NOT FIRED — Sisi statement of support only. (intel SAU tone)",
-   "note_2026-11-05": "[reviewed, stays watching] NOT FIRED — Riyadh signed a defence cooperation agreement with Syria instead (4 Nov). (intel SAU-B1)",
-   "note_2026-11-06": "[reviewed, stays watching] NOT FIRED. (intel SAU)",
-   "note_2026-11-08": "[reviewed, stays watching] NOT FIRED. (intel SAU)",
-   "note_2026-11-09": "[reviewed, stays watching] NOT FIRED — nothing found. (intel SAU)",
-   "note_2026-11-10": "[reviewed, stays watching] NOT FIRED — not searched in depth this window. (intel SAU gaps)",
-   "note_2026-11-11": "[reviewed, stays watching] NOT FIRED — CLOSEST (CoS fire reverted on fact-check flag C1). Leg 1 met 26 Oct. Leg 2 not met: FM Abdelatty (France 24, aired Mon 9 Nov; AFP Tue 10 Nov) confirms a military presence in the kingdom 'for defensive purposes', begun 'a few months ago', and says Egypt is strengthening it. The 'air defence capabilities to defend the various sensitive sites… including of course the holy sites' wording is tied to the upcoming deployment in the reports that carry it (Jordan News 'upcoming Egyptian deployment'; an AFP Arabic fragment with no verb) and is absent from France 24's own page, Xinhua and The National's quotes. Riyadh silent; no system on the record (The National, anonymous: Amoun). Fires on Cairo or Riyadh confirming Egyptian air-defence units in the kingdom by 30 Nov. (intel SAU-B1; verification C1)",
-   "note_2026-11-12": "[reviewed, stays watching] NOT FIRED — CLOSEST, unchanged. No new Cairo or Riyadh line; Alhurra's Arabic ties the air-defence wording to 'this move' (the reinforcement); the WSJ's May report of Egyptian air-defence systems (via Alhurra) is anonymous. Fires on Cairo or Riyadh confirming Egyptian air-defence units in the kingdom by 30 Nov. (intel SAU-A3)",
-   "note_2026-11-13": "[reviewed, stays watching] NOT FIRED — CLOSEST, unchanged: The National (13 Nov) repeats anonymous Cairo sources on Amoun systems; a 'Saudi source' says foreign forces will not be needed; nothing on record. (intel SAU-A3)",
-   "note_2026-11-15": "[reviewed, stays watching] NOT FIRED — CLOSEST, unchanged: anonymous reports only. (intel SAU-A8)",
-   "note_2026-11-16": "[reviewed, stays watching] NOT FIRED — nothing found. (intel SAU-A9)",
    "note_2026-11-19": "[reviewed, stays watching] NOT FIRED — nothing new on Egypt. (intel SAU)",
    "note_2026-11-20": "[reviewed, stays watching] NOT FIRED — no data: Egypt condemned the PIF Tower attack (19 Nov); no parliamentary vote or air-defence deployment reported. (intel SAU A1; SAU trigger summary)"
-  },
-  {
-   "condition": "Aramco/SPA acknowledges the 27-Oct Ras Tanura damage, OR a named imagery firm/Reuters confirms the hit, OR a second confirmed hit on Aramco processing/export capacity (Abqaiq, Ras Tanura, Yanbu, East-West line), by 30 Nov",
-   "status": "fired",
-   "cascade": [
-    "saudi-arabia",
-    "houthis",
-    "brent-crude",
-    "energy-sector",
-    "indian-oil-marketing"
-   ],
-   "added": "2026-10-31",
-   "notes": "Replaces the lapsed 27-Oct trigger. Ras Tanura: a fire is REPORTED (Bloomberg source: contained fire near the terminal; NASA FIRMS heat); the hit is only CLAIMED (Houthis), with one OSINT imagery reading that may reflect March 2026 damage; Houthis claimed Abqaiq (29 Oct). Erickson (Obsidian Risk): the Houthis face 'remarkably little resistance' striking Saudi infrastructure.",
-   "note_2026-11-03": "[reviewed, stays watching] NOT FIRED — Aramco Q3 (3 Nov) cites 'attacks on key energy facilities' without naming a site; Dammam fire (1 Nov) was at air-conditioning sites per Civil Defence; no Abqaiq/Rabigh/Yanbu claim confirmed. (intel SAU-A3/A6)",
-   "note_2026-11-04": "[reviewed, stays watching] NOT FIRED — Aramco's Q3 materials and call do not mention Ras Tanura. (intel SAU-A5)",
-   "note_2026-11-05": "[reviewed, stays watching] NOT FIRED.",
-   "note_2026-11-06": "[reviewed, stays watching] NOT FIRED — Yanbu 'potential danger' alert (5 Nov) only; Houthi claim on Dammam airport (5 Nov), no Saudi comment. (intel SAU-A2)",
-   "note_2026-11-08": "[reviewed, stays watching] NOT FIRED — CLOSEST TEST YET, but not a processing/export asset: Sun 8 Nov the Energy Ministry confirmed on the record 'an attempted targeting of a Saudi Aramco building in Riyadh' — shrapnel, 'limited damage', no injuries; AFP/Reuters witnesses: blown-out windows across several floors of the Aramco tower in the King Abdullah Financial District (CONFIRMED damage; mechanism CLAIMED). Coalition: intercepted 2 BMs toward Riyadh, 1 toward the Eastern Province, 2 cruise missiles (Riyadh and Southern regions); Civil Defence alerts incl. Buqayq. Houthi claims for Sat 7 Nov (Khurais; 'Pumping Station No. 8' at Dawadmi on the East-West line; KKIA; Riyadh storage) — CLAIMED, unconfirmed. A confirmed Dawadmi hit would meet the East-West leg. (intel SAU-B1/A1/A2)",
-   "note_2026-11-09": "[reviewed, stays watching] NOT FIRED — no acknowledgement. New CLAIM (Saree, 8 Nov): Aramco at Buqayq (Abqaiq) hit with 'fires', plus 'Aramco tanks' and the 'financial centre' in Riyadh. Riyadh confirms only the KAFD office damage ('limited damage', Energy Ministry, 8 Nov); nothing confirms or denies Abqaiq. (intel SAU-A1)",
-   "status_changed": "2026-11-10",
-   "note_2026-11-10": "[watching → fired] FIRED — LOW IMPACT (East-West leg). The leg's own 8-Nov note set the threshold: 'A confirmed Dawadmi hit would meet the East-West leg' (our reading: a confirmed hit on the line; the note asked for no outage). Mon 9 Nov the Energy Ministry (SPA, 'a responsible source') confirmed on the record that the East-West pipeline in the Madinah region suffered 'a targeting that resulted in a limited fire' (استهداف نتج عنه حريق محدود); contained; no casualties; operations 'unaffected'. CONFIRMED action (the government on the record about its own asset). Label: confirmed hit, NO capacity lost, attacker UNKNOWN (no Houthi or Iraqi-faction claim by ~18:50 IST Tue; Al Jazeera English's 'Houthi attack' headline is not supported by SPA or its own body). Not the line's first hit of the war (10 Sep, Iraqi drones per Riyadh, shut 11–22 Sep). Ras Tanura (27 Oct) and Abqaiq (29 Oct, 8 Nov) remain unacknowledged claims. Cascade check: Brent fell 5.85% the same session — the market did not price it. Replaced by a capacity-threshold watch (added today). (intel SAU-B1; CoS header)"
-  },
-  {
-   "condition": "Aramco's December OSP for Arab Light to Asia (~5 Nov) is cut again (below −$5.00 vs Oman/Dubai) — exporter chasing volume, not scarcity — OR raised (scarcity pricing)",
-   "status": "fired",
-   "cascade": [
-    "saudi-arabia",
-    "brent-crude",
-    "india"
-   ],
-   "added": "2026-10-31",
-   "notes": "November OSP was −$5.00, a six-year low (The National, 5 Oct). Aramco is reportedly recalling Asian buyers to Yanbu (Bloomberg, 27 Oct). (intel SAU-A10)",
-   "note_2026-11-03": "[reviewed, stays watching] PENDING (~4–5 Nov); Dubai's prompt spread in contango (Bloomberg 3 Nov) favours a cut (inference). (intel SAU-A7, MAC-A12)",
-   "note_2026-11-04": "[reviewed, stays watching] PENDING — not published as of ~17:40 IST 4 Nov; Reuters survey: Arab Light Asia held at −$5 or cut $1–2. (intel SAU-A5)",
-   "note_2026-11-05": "[reviewed, stays watching] PENDING — not out at ~08:45 Riyadh 5 Nov (searched Argaam, Attaqa, Asharq Business, Arab News, Reuters, Bloomberg). (intel SAU-A6)",
-   "status_changed": "2026-11-06",
-   "note_2026-11-06": "[watching → fired] FIRED on the CUT leg (exporter chasing volume). Aramco cut December Arab Light to Asia by $2: −$7.00 vs Oman/Dubai per Argaam's reproduction of the Aramco grade table and Attaqa (5 Nov); Newsquawk has −$6.50 and 'lowest since May 2020'. Either is below −$5.00. The $2 cut is consistent across all three (all trace to Aramco's sheet); the exact level is REPORTED — the SAU desk judges −$7.00 better supported (−$6.50 matches Argaam's Extra Light line). Europe cut $1 (−$0.15 vs ICE Brent); US held. Context: Dubai in contango (Bloomberg, 3 Nov); Attaqa: Middle East supply 'ample'. Riyadh cut Asian prices into a futures rebound. No Reuters/Bloomberg wire read directly — fact-checker to re-verify. (intel SAU-A6)"
   },
   {
    "condition": "Syrian military units are confirmed deployed in Saudi Arabia, OR Syria formally joins the Saudi–Turkey–Pakistan mutual-defence ('Mecca') pact, by 31 Dec",
@@ -217,15 +35,6 @@
    ],
    "added": "2026-11-05",
    "notes": "Set 5 Nov: Saudi and Syrian defence ministries signed a cooperation agreement in Riyadh (4 Nov; terms unpublished; ~$403m in loans); FM al-Shaibani said Damascus is weighing joining the pact. Tests whether Riyadh's new partners send units, unlike Egypt. (intel SAU-B1)",
-   "note_2026-11-06": "[reviewed, stays watching] NOT FIRED — Turkey's parliament ratified the Mecca pact 5 Nov (279–119); Syria not a member; no Syrian units reported. (intel SAU-A8)",
-   "note_2026-11-08": "[reviewed, stays watching] NOT FIRED — TESTED, closest yet: AFP (7 Nov, Yemeni sources): 'thousands' of Syrian troops set to deploy to Saudi Arabia and Yemen, 'hundreds' already there; Damascus denies (SANA); Reuters: a 'limited number of personnel' for advisory/training; a senior Saudi official: 'mainly to restructure the Syrian forces'. REPORTED/denied. (intel SAU-B3)",
-   "note_2026-11-09": "[reviewed, stays watching] NOT FIRED — closest yet. AP (8 Nov, three officials, anonymous): Syrian military advisers already in Saudi Arabia; ~600 special forces could arrive 'within a week'; two Syrian officials say Damascus 'decided' to join the Mecca pact (not announced). FM Shaibani (9 Nov) denied only Yemen: 'There is no deployment of troops to Yemen nor is there a plan for such deployment in the near future.' Test ~16 Nov. (intel SAU-B1)",
-   "note_2026-11-10": "[reviewed, stays watching] NOT FIRED — no arrival, no Saudi comment, no pact announcement; SANA's official: 'training… not in a combat capacity'; Al Jazeera English's 'Syria confirms sending troops' overreads it. Test AP's 'within a week' ~15–16 Nov. (intel SAU-A3)",
-   "note_2026-11-11": "[reviewed, stays watching] NOT FIRED — no arrival; test ~15–16 Nov (AP's 'within a week'). (intel SAU-A6)",
-   "note_2026-11-12": "[reviewed, stays watching] NOT FIRED — no confirmed arrival; Al-Modon's '650 arrived' is anonymous; test ~15–16 Nov. (intel SAU-A5)",
-   "note_2026-11-13": "[reviewed, stays watching] NOT FIRED — no arrival confirmed (AP's 'within a week' ~15–16 Nov). (intel SAU-A4)",
-   "note_2026-11-15": "[reviewed, stays watching] NOT FIRED — no arrival confirmed; AP's ~15–16 Nov window open. (intel SAU-A5)",
-   "note_2026-11-16": "[reviewed, stays watching] NOT FIRED — nothing found. (intel SAU-A9)",
    "note_2026-11-19": "[reviewed, stays watching] NOT FIRED — nothing new on Syria; Al-Monitor relays CNN on Pakistani forces in Saudi Arabia, which is not this trigger. (intel SAU trigger summary)",
    "note_2026-11-20": "[reviewed, stays watching] NOT FIRED — nothing new on Syria. (intel SAU trigger summary)"
   },
@@ -239,14 +48,6 @@
    ],
    "added": "2026-11-06",
    "notes": "WSJ (5 Nov, REPORTED): Riyadh approached the Houthis; the Houthis asked $51bn plus recognition. Saudi official Rayed Krimly: 'pure fabrication' — he denied the demands, not (in the relays found) the approach. (intel SAU-B1)",
-   "note_2026-11-08": "[reviewed, stays watching] NOT FIRED — no follow-up to the WSJ channel; the weekend went the other way (Riyadh barrage; airstrikes near Sanaa killed 33 per the Houthi health ministry, Riyadh 'investigating'). (intel SAU-A5, B2)",
-   "note_2026-11-09": "[reviewed, stays watching] NOT FIRED — Oman's FM discussed 'de-escalation' with the UN envoy (9 Nov); nothing on the record from Riyadh or Sanaa. (intel SAU-A5)",
-   "note_2026-11-10": "[reviewed, stays watching] NOT FIRED — Faisal–Albusaidi call (Mon) on 'containing the current crisis'; nothing on the record from Riyadh or Sanaa. (intel SAU-A4/A5)",
-   "note_2026-11-11": "[reviewed, stays watching] NOT FIRED — the cabinet said nothing on talks; Abdelatty's mediation wish is not talks. (intel SAU-A4)",
-   "note_2026-11-12": "[reviewed, stays watching] NOT FIRED — FURTHER: the widest barrage in days; Saree vows 'widening the scope' of operations; Ghalibaf offers to help if both ask (paraphrase). (intel SAU-A1, DIP-B1)",
-   "note_2026-11-13": "[reviewed, stays watching] NOT FIRED — FURTHER: Saree's six claimed operations; Riyadh pressing the EU to list the Houthis (Reuters); UNSC renewed sanctions. (intel SAU-A1/B1/B2)",
-   "note_2026-11-15": "[reviewed, stays watching] NOT FIRED — FURTHER: ballistic missiles at Riyadh (coalition, 15 Nov); the Arab Parliament's terror-listing plan (13 Nov). (intel SAU-A1, B3)",
-   "note_2026-11-16": "[reviewed, stays watching] NOT FIRED — FURTHER: ballistic missiles at Riyadh; the Houthis' 600-prisoner release is unilateral. (intel SAU-A1/A3)",
    "note_2026-11-19": "[reviewed, stays watching] NOT FIRED — FURTHER (CoS R15): Reuters exclusive (18 Nov; two Western officials plus a third source; REPORTED) — Saudi officials expect the Yemen campaign to run 'up to six months', into 2027, with ground gains by their Yemeni allies 'before any negotiations with the Houthis'; Saudi MOFA declined to comment. Riyadh also changed its Joint Forces commander (16 Nov, royal order). (intel SAU B1)",
    "note_2026-11-20": "[reviewed, stays watching] NOT FIRED — FURTHER (CoS R4, R8): the Saudi MFA (19 Nov) asserts 'its full and legitimate right to take all necessary measures' and 'will not tolerate any aggression'; the coalition opened a 'qualitative operation' and struck Hodeidah port (20 Nov); the Houthis threaten Saudi Red Sea ports. No talks, no truce. (intel SAU A1, B1; CoS R4)"
   },
@@ -262,59 +63,31 @@
    ],
    "added": "2026-11-10",
    "notes": "Replaces the fired 31-Oct trigger (fired 10 Nov on the confirmed 9-Nov East-West hit: limited fire, operations unaffected, attacker unnamed). Capacity is the threshold now: a confirmed hit with operations 'unaffected' does NOT fire this. Abqaiq (Houthi claims 29 Oct, 8 Nov) and PS-8 (Houthi claim 7 Nov; RT Arabic's uncredited 8-Nov imagery) are unconfirmed. (intel SAU-A1/B1) Imagery leg widened from 'Pumping Station No. 8' to 'any East-West pumping station' on the fact-checker's Flag 17 (the 9-Nov hit was in the Madinah region).",
-   "note_2026-11-11": "[reviewed, stays watching] NOT FIRED — no throughput loss reported; the Houthis disown the Medina-region hit and claim Riyadh pumping stations and Abqaiq (CLAIMED; no named imagery). (intel SAU-A1/A3)",
-   "note_2026-11-12": "[reviewed, stays watching] NOT FIRED — the Houthi claim of a drone hit on 'pumping station No. 11 in the Yanbu area' is CLAIMED only; Reuters: Saudi Arabia did not confirm; no throughput loss or named imagery. (intel SAU-A1/A4)",
-   "note_2026-11-13": "[reviewed, stays watching] NOT FIRED — Saree claims 'pumping station No. 7' on the East–West line (twice), the 'Yanbu oil facility' and 'Aramco company in Riyadh' (CLAIMED); Reuters: Saudi Arabia 'did not immediately confirm'; no Aramco/ministry statement, no throughput loss, no named imagery. (intel SAU-A1)",
-   "note_2026-11-15": "[reviewed, stays watching] NOT FIRED — Saree's Friday claim on 'Pumping Station No. 3… east of Riyadh' and King Khalid airport (CLAIMED); no Saudi, Aramco or imagery confirmation. The coalition reports two ballistic missiles at Riyadh intercepted (15 Nov), no damage. (intel SAU-A1/A2)",
-   "note_2026-11-16": "[reviewed, stays watching] NOT FIRED — Houthis claim pumping stations No. 5 and 6 (and earlier 11, 7, 3); no Aramco, SPA or imagery confirmation. (intel SAU-A2)",
-   "note_2026-11-19": "[reviewed, stays watching] NOT FIRED — Houthis claim drones on East–West Pumping Stations No. 8 (repeat) and No. 9 (new) and the Sharurah radar (17 Nov), then King Khalid airport and 'the financial centre' (18 Nov) — CLAIMED (Saree only). Aramco, the Energy Ministry and SPA silent for a fourth run; no imagery, no Reuters confirmation. The coalition's 19-Nov 'debris fell and material damage is being assessed' in Riyadh is unspecified and not at an energy site. (intel SAU A1, A2; CoS R15)",
-   "note_2026-11-20": "[reviewed, stays watching] NOT FIRED (CoS R4). The PIF Tower damage (19 Nov; Saudi Civil Defence) is a FINANCIAL site, not energy capacity; the Houthi claim on the SADAF petrochemical complex (Jubail) is CLAIMED and not one of the trigger's named sites (Abqaiq, Ras Tanura, Yanbu, East–West line/pumping stations); the Shuqaiq power station is a THREAT only; Aramco, the Energy Ministry and SPA remain silent on the pumping-station claims; no imagery, no Reuters confirmation. The 20-Nov threat to 'all Saudi ports along the Red Sea coast' covers Yanbu by geography (our inference) — watched by the new 20-Nov port watch. (intel SAU A1, A2, B1; CoS R4)"
+   "note_2026-11-20": "[reviewed, stays watching] NOT FIRED (CoS R4). The PIF Tower damage (19 Nov; Saudi Civil Defence) is a FINANCIAL site, not energy capacity; the Houthi claim on the SADAF petrochemical complex (Jubail) is CLAIMED and not one of the trigger's named sites (Abqaiq, Ras Tanura, Yanbu, East–West line/pumping stations); the Shuqaiq power station is a THREAT only; Aramco, the Energy Ministry and SPA remain silent on the pumping-station claims; no imagery, no Reuters confirmation. The 20-Nov threat to 'all Saudi ports along the Red Sea coast' covers Yanbu by geography (our inference) — watched by the new 20-Nov port watch. (intel SAU A1, A2, B1; CoS R4)",
+   "note_2026-11-25": "[reviewed, stays watching] 2026-11-25: NOT FIRED. 24 Nov hit was KAFD PIF Tower (financial/civilian), not energy capacity."
   },
   {
    "condition": "A Houthi strike on a Saudi Red Sea port (Jeddah, Yanbu, Jizan, Rabigh or King Abdullah Port) or on the Shuqaiq power station, confirmed by Saudi authorities/the coalition or by a wire with its own sources, by 15 Dec — the Hodeidah-for-ports threat (Saree, 20 Nov) carried out",
    "status": "watching",
    "cascade": "Yanbu is the East–West pipeline's export outlet and Saudi Arabia's Hormuz bypass, so a confirmed hit reprices Brent's war premium that the market declined to price on 20 Nov (Brent 91.52 → 91.38 over the Hodeidah strike minutes); Jeddah/King Abdullah Port carry Red Sea container and food imports → red-sea, shipping-tankers (Saree told shipping companies to evacuate), energy-sector; Shuqaiq (power/desalination) → Saudi domestic infrastructure; also the first Houthi follow-through on a conditional threat in this phase → saudi-arabia truce watch further, houthis → saudi-arabia edge.",
    "added": "2026-11-20",
-   "notes": "ADDED 20 Nov (CoS R4 — the one approved new watch). Basis: on Fri 20 Nov Houthi military spokesman Saree said Jeddah and 'all Saudi ports along the Red Sea coast' would be targets 'if the Saudis carry out their own threat to strike a Yemeni port', told shipping companies to 'immediately evacuate their ships from these ports', and named the Shuqaiq power station (Reuters; Xinhua — RHETORIC/THREAT); about two hours later the coalition announced strikes on 'operational capabilities at Hodeidah port' (CONFIRMED, coalition's own statements; damage not independently reported) — the threat's stated condition is met on the coalition's own account. As of ~20:25 IST no Houthi strike on a Saudi port found. Prior record: Houthi claims on Rabigh and Yanbu (September), missiles at Yanbu intercepted 19/24 Sep, Yanbu claims 12–13 Nov unconfirmed, Jeddah/Yanbu alerts 28 Oct. Fires on a STRIKE that lands (damage or an impact at the port/station), confirmed by Saudi authorities/the coalition on the record or by a wire (Reuters/AFP/AP) with its own sources — NOT on Houthi claims alone, interceptions, debris without a stated impact, or alerts. 'Saudi Red Sea port' = Jeddah Islamic Port, King Abdullah Port, Yanbu (commercial or King Fahd industrial), Rabigh, Jizan (incl. Jazan Economic City). Deadline 15 Dec. (intel SAU B1; CoS R4)"
+   "notes": "ADDED 20 Nov (CoS R4 — the one approved new watch). Basis: on Fri 20 Nov Houthi military spokesman Saree said Jeddah and 'all Saudi ports along the Red Sea coast' would be targets 'if the Saudis carry out their own threat to strike a Yemeni port', told shipping companies to 'immediately evacuate their ships from these ports', and named the Shuqaiq power station (Reuters; Xinhua — RHETORIC/THREAT); about two hours later the coalition announced strikes on 'operational capabilities at Hodeidah port' (CONFIRMED, coalition's own statements; damage not independently reported) — the threat's stated condition is met on the coalition's own account. As of ~20:25 IST no Houthi strike on a Saudi port found. Prior record: Houthi claims on Rabigh and Yanbu (September), missiles at Yanbu intercepted 19/24 Sep, Yanbu claims 12–13 Nov unconfirmed, Jeddah/Yanbu alerts 28 Oct. Fires on a STRIKE that lands (damage or an impact at the port/station), confirmed by Saudi authorities/the coalition on the record or by a wire (Reuters/AFP/AP) with its own sources — NOT on Houthi claims alone, interceptions, debris without a stated impact, or alerts. 'Saudi Red Sea port' = Jeddah Islamic Port, King Abdullah Port, Yanbu (commercial or King Fahd industrial), Rabigh, Jizan (incl. Jazan Economic City). Deadline 15 Dec. (intel SAU B1; CoS R4)",
+   "note_2026-11-25": "[reviewed, stays watching] 2026-11-25: NOT FIRED. Houthi threats repeated; Shuqaiq/Jazan missiles intercepted (debris only); no confirmed port impact."
   }
  ],
  "top_edges": [
   {
-   "to": "strait-of-hormuz",
-   "type": "bypass_infrastructure",
-   "weight": 10,
+   "to": "houthis",
+   "type": "saudi_escalates_alone_sanaa_strikes_mecca_pact_ground_offensive_oct2026",
+   "weight": 10.0,
    "directness": 1,
-   "last_activated": "2026-04-20",
-   "activation_count": 11
-  },
-  {
-   "to": "iran",
-   "type": "helsinki_pact_day4_plus_iraqi_militia_drone_breach_kinetic_response_window",
-   "weight": 9.5,
-   "directness": 1,
-   "last_activated": "2026-10-26",
-   "activation_count": 20,
-   "context": "CONFIRMED: first Saudi attribution to Iran of 'encouraging' the Houthis (15–16 Oct) and the Saudi DM-led Mecca-pact delegation in Tehran (26 Oct). Held 9.5; activation logged (intel SAU-A9/B1, DIP-A12)."
-  },
-  {
-   "to": "iraq",
-   "type": "joint_probe_iraqi_origin_drone_strike_day9_of_14_no_findings",
-   "weight": 3.0,
-   "directness": 2,
-   "last_activated": "2026-05-25",
-   "activation_count": 2
-  },
-  {
-   "to": "uae",
-   "type": "intra_gulf_military_track_bifurcation_saudi_de_escalated_uae_engaged",
-   "weight": 8.0,
-   "directness": 1,
-   "last_activated": "2026-05-14",
-   "activation_count": 3
+   "last_activated": "2026-11-20",
+   "activation_count": 6,
+   "context": "20 Nov: coalition ordered Hodeidah port evacuated, then announced strikes on 'operational capabilities at Hodeidah port' (CONFIRMED, coalition's own statements; damage not independently reported); operations 'ongoing' in Sanaa, Saada, Taiz; MFA reserves 'all necessary measures' (19 Nov). [formula 10.0; CONFIRMED → max("
   },
   {
    "to": "brent-crude",
-   "type": "swing_producer",
+   "type": "related",
    "weight": 10.0,
    "directness": 1,
    "last_activated": "2026-11-15",
@@ -322,40 +95,69 @@
    "context": "13 Nov: IEA — Saudi crude 9.99 mb/d in October (from 8.93)"
   },
   {
-   "to": "opec-plus",
-   "type": "leader",
-   "weight": 10,
+   "to": "iran",
+   "type": "saudi_helsinki_accords_non_aggression_pact_proposal_pending_eu_backed_no_iran_response",
+   "weight": 9.5,
    "directness": 1,
-   "last_activated": "2026-05-03",
-   "activation_count": 6
+   "last_activated": "2026-10-26",
+   "activation_count": 1,
+   "context": "CONFIRMED: first Saudi attribution to Iran of 'encouraging' the Houthis (15–16 Oct) and the Saudi DM-led Mecca-pact delegation in Tehran (26 Oct). Held 9.5; activation logged (intel SAU-A9/B1, DIP-A12)."
   },
   {
-   "to": "iraq",
-   "type": "covert_war_drone_attack_target",
-   "weight": 8.0,
+   "to": "india",
+   "type": "crude_supply_and_diaspora_corridor",
+   "weight": 6.0,
    "directness": 1,
-   "last_activated": "2026-04-26",
-   "activation_count": 2
-  },
-  {
-   "to": "energy-sector",
-   "type": "petchem_downstream_transmission",
-   "weight": 5.5,
-   "directness": 2,
-   "last_activated": "2026-04-27",
-   "activation_count": 2
+   "last_activated": "2026-10-13",
+   "activation_count": 1,
+   "context": "NEW: Saudi crude to India 566 kb/d Sept (+63%, Kpler); 13 ex-Hormuz-shuttle VLCCs discharging in/off India (Lloyd's List); Indian refiners bought Aramco delivered spot at ~$20 over OSP (Reuters 12 Oct); ~2.5m Indians in KSA, KKIA closed. 2+ independent sources."
   },
   {
    "to": "shipping-tankers",
-   "type": "yanbu_outage_reroutes_saudi_crude_via_hormuz_escort",
+   "type": "yanbu_outage_reroutes_saudi_crude_via_hormuz_escort_vlcc_demand",
    "weight": 6.0,
    "directness": 1,
    "last_activated": "2026-10-13",
    "activation_count": 3,
    "context": "CONFIRMED both legs: Yanbu restart lengthened Saudi routes (Red Sea→Asia) while Hormuz STS demand rose; Aramco charters/delivers itself as Asian buyers refuse to load in Hormuz (Reuters/Bloomberg); TD3C record. 5.5→6.0."
+  },
+  {
+   "to": "strait-of-hormuz",
+   "type": "related",
+   "weight": 2.4,
+   "directness": 1,
+   "last_activated": "2026-04-20",
+   "activation_count": 0
+  },
+  {
+   "to": "uae",
+   "type": "intra_gulf_military_track_now_partial_convergence",
+   "weight": 2.2,
+   "directness": 1,
+   "last_activated": "2026-05-13",
+   "activation_count": 0,
+   "context": "Saudi covert kinetic disclosure (Newsweek+WSJ late-March strikes) moves Saudi from 'distancing from UAE military track' to 'partial convergence' with UAE's confirmed combatant role; structural Gulf-row re-encoding."
+  },
+  {
+   "to": "opec-plus",
+   "type": "related",
+   "weight": 2.1,
+   "directness": 1,
+   "last_activated": "2026-04-28",
+   "activation_count": 0
   }
  ],
  "recent_signals": [
+  {
+   "date": "2026-11-25",
+   "headline": "Saudi cabinet approved the 2027 state budget on 24 Nov: SAR 1.39T spending ($371.2B), SAR 1.20T revenue, deficit narrowing to 3.6% of GDP (from 4.9% in 2026), with non-oil GDP at a record 57.7%, signaling fiscal continuity despite Houthi escalation. Aramco-backed S-Oil completed its $6.9B Shaheen petrochemical project in South Korea (25 Nov). Saudi TASI slipped below 10,000 to 9,977 (24 Nov). (Source: Gulf News, Argaam, Korea JoongAng Daily)",
+   "verification": "CONFIRMED"
+  },
+  {
+   "date": "2026-11-25",
+   "headline": "Riyadh's KAFD PIF Tower was struck a second time in six days on 24 Nov, injuring 11 (4 Egyptians, 3 Nepalese, 2 Indians, 2 Saudis; Saudi Civil Defense). Coalition airstrikes continued on Hodeidah and Sanaa through 24–25 Nov; Saudi air defenses intercepted a drone (25 Nov) and ballistic missiles toward Shuqaiq/Jazan (21–22 Nov, debris only). No energy capacity loss at Aramco facilities. Saudi FM Faisal bin Farhan and US Sec. Rubio underscored Hormuz and Bab el-Mandab freedom of navigation (24–25 Nov). (Source: Arab News, Asharq Al-Awsat, Al-Monitor)",
+   "verification": "CONFIRMED"
+  },
   {
    "date": "2026-11-20",
    "headline": "THE PORT WAR OPENS — Fri 20 Nov. The coalition urged civilians 'to evacuate areas of the Hodeidah port for their safety' (~17:00 IST), then announced 'a qualitative operation to neutralise the sources of threat' (al-Maliki, 19:02 IST) and strikes on 'operational capabilities at Hodeidah port that contributed to smuggling and transporting weapons and ballistic missiles' (19:06–19:28 IST; Arabic statement as translated by the desk), with operations 'ongoing' in Sanaa, Saada and Taiz — CONFIRMED as the coalition's own statements (Reuters, Al Jazeera, The National, AA, Xinhua); damage at Hodeidah NOT independently reported. An announced strike on the PORT after an evacuation order is new for our record in this phase (the coalition struck Hodeidah city on Tue 17 Nov). The strike met the stated condition of a Houthi threat made hours earlier (Saree: Jeddah and 'all Saudi ports along the Red Sea coast' become targets, shipping companies told to 'immediately evacuate their ships from these ports'; the Shuqaiq power station named) — RHETORIC, with its condition now met on the coalition's own account; no Houthi strike on a Saudi port found as of ~20:25 IST. Those ports include Yanbu, the East–West pipeline's outlet and the kingdom's Hormuz bypass (our inference — Saree did not name Yanbu). Brent did not price it (15-min bars 91.52 → 91.38 over 19:00–19:30 IST). Also: CENTCOM's Adm. Cooper met MBS in Riyadh (reported by SPA early Thu 19 Nov; NBC: Wednesday) (SPA: 'discussed military ties and regional developments'), with no US strike on the Houthis. (Sources: coalition/al-Maliki on X via AA, Ajel, Newsquawk; Reuters via Business Recorder; Xinhua; The National; SPA; markets.md B; intel SAU B1, B2; CoS R4)",
@@ -380,447 +182,43 @@
    "date": "2026-11-16",
    "headline": "15 Nov: coalition intercepted 2 ballistic missiles and 7 drones (Al-Araby tally); Houthis claim hits on King Khalid airport, 'the financial centre' and pumping stations No. 5 and 6 — no Aramco/SPA/imagery confirmation. Saudi MOFA: 'strong condemnation of the Iranian attacks on Bahrain'. TASI −0.66% to 10,258.22 Sunday (205 decliners / 55 advancers; no cause given); Aramco SR26.68 (+1.06%, aggregators), ex-dividend 17 Nov. Still silent on Trump's 'let it be'.",
    "verification": "CONFIRMED (TASI, MOFA) / REPORTED (tally) / CLAIMED (hits)"
-  },
-  {
-   "date": "2026-11-15",
-   "headline": "IEA (13 Nov): Saudi crude output 9.99 mb/d in October vs 10.563 mb/d reported to OPEC (the self-reported/secondary gap persists). Houthi fire went on all weekend (REPORTED; the Saudi-led coalition is the only source): Sat 14 Nov two drones in 'the Riyadh and southern regions' (AA); Sun 15 Nov two ballistic missiles 'toward Riyadh' intercepted ~04:21 KSA (06:51 IST) after a Civil Defence alert at 04:08 and 'three loud explosions' heard (Arab News), and three Eastern Province drones intercepted 02:46–05:22 KSA (launcher not named in what we read). No damage reported. No Houthi claim for Sunday's missiles found by 10:10 IST. Houthis' Friday claim (CLAIMED): 'Pumping Station No. 3 on the East–West line… east of Riyadh' (two drones) and King Khalid International Airport (one drone) — the third station number in four days (No. 11, 7, 3); no Saudi/Aramco comment. Riyadh silent on the record on Trump's 'let it be' claim; Reuters (14 Nov, unnamed sources): MBS urged Trump on 31 Oct not to resume. US Mission Saudi-wide security alert (13 Nov) citing an 'increased threat' of Houthi attacks. Arab Parliament (13 Nov) launched a plan to have the Houthis designated terrorists, EU first.",
-   "verification": "REPORTED / CLAIMED"
-  },
-  {
-   "date": "2026-11-13",
-   "headline": "12 Nov: coalition — four Houthi drones intercepted (Riyadh region, Eastern Province); no damage. No Saudi confirmation of Saree's PS-7/Yanbu/Aramco-Riyadh claims; no Aramco or Energy Ministry statement. Trump says Saudi Arabia asked him to 'let it be the way it is now for a while' (his account; no Saudi reply). Riyadh pressing the EU to list the Houthis (Reuters; no Saudi comment). Egypt: The National (13 Nov) repeats anonymous Cairo sources on Amoun systems; a 'Saudi source' says foreign forces will not be needed — no on-record confirmation. TASI 10,326.47 (+0.18%, one-month high); Aramco SR26.40 (+1.5%).",
-   "verification": "REPORTED / CLAIMED"
-  },
-  {
-   "date": "2026-11-12",
-   "headline": "11 Nov: coalition reports seven Houthi projectiles intercepted (Riyadh, Makkah and southern regions, western region); Makkah-region debris at Sabouha village (~36 km from the Grand Mosque, Sabq); no damage or casualties. No new Cairo or Riyadh line on Egyptian air-defence units (Alhurra's Arabic ties the air-defence wording to 'this move'). G7 declaration (11 Nov) condemns Houthi strikes 'against the Kingdom of Saudi Arabia' and backs its right to self-defence. TASI 10,308.37 (+1.38%, third straight gain); Aramco SAR 26.02 (+1.64%, one widget). MOMR: Saudi told OPEC 10.563 mb/d in October.",
-   "verification": "REPORTED"
-  },
-  {
-   "date": "2026-11-11",
-   "headline": "Saudi cabinet (10 Nov): 'the immediate halt to all acts that threaten maritime navigation and waterways in the Red Sea and the Bab el-Mandeb and Hormuz straits'; backs fighting 'terrorism and its criminal militias' — 'Houthi', 'pipeline' and 'attacks' do not appear (the 13/20/27-Oct cabinets named the Houthis). MBS briefed on talks with Bahrain's King Hamad (in Riyadh 10 Nov) and al-Sharaa. No coalition statement or Riyadh alert found after Tuesday's pre-dawn salvo (absence, early in the day). Aramco −1.9% Tue, its worst day since May (yfinance; Egyin/Eremnews tie it to oil; Reuters gives no cause); TASI +0.6%.",
-   "verification": "CONFIRMED (readout, closes) / REPORTED (absence)"
-  },
-  {
-   "date": "2026-11-11",
-   "headline": "Egypt's FM Badr Abdelatty (France 24 interview aired Mon 9 Nov; AFP, Xinhua, The National, 10–11 Nov): Egypt 'already' has 'a military presence there at the request of our brothers and sisters in Saudi Arabia', begun 'a few months ago', 'for defensive purposes'; Egypt is strengthening it. The reports that carry 'air defence capabilities to defend the various sensitive sites in Saudi Arabia, including of course the holy sites' tie it to the upcoming reinforcement (Jordan News; AFP Arabic fragment); France 24's page and Xinhua do not carry it. No crossing into Yemen (paraphrase). Parliament authorised support 26 Oct. Riyadh: no comment. The National (anonymous): systems include Amoun batteries.",
-   "verification": "CONFIRMED (Cairo on the record) / REPORTED (systems)"
-  },
-  {
-   "date": "2026-11-10",
-   "headline": "Syrian forces: no arrival, no Saudi comment; SANA (7 Nov) official: personnel in the kingdom for 'training, expertise exchange and military consultations', 'not in a combat capacity'. Al Jazeera English's 'Syria confirms sending troops' overreads it. Test AP's 'within a week' ~15–16 Nov.",
-   "verification": "REPORTED"
-  },
-  {
-   "date": "2026-11-10",
-   "headline": "Tue 10 Nov: coalition (al-Maliki) says a ballistic and a cruise missile at Riyadh, a ballistic missile at the Southern Region and a drone over the Eastern Province were 'intercepted and destroyed'; AFP heard blasts in Riyadh; third day of Riyadh shelter alerts; Riyadh schools moved online. Coalition says it destroyed three missile-production sites in Sanaa (Mon night). TASI 10,168.10 (+0.61%); Aramco SAR 25.60 (−1.9%, no cause found; not ex-dividend). Abqaiq still neither confirmed nor denied; RT Arabic ran uncredited 8-Nov imagery of 'possible damage' at Pumping Station No. 8 (unverified).",
-   "verification": "CONFIRMED (interceptions per coalition, alerts, TASI) / CLAIMED (Abqaiq, PS-8)"
-  },
-  {
-   "date": "2026-11-10",
-   "headline": "East-West pipeline hit, Mon 9 Nov evening: SPA quoting 'a responsible source at the Ministry of Energy' — the line in the Madinah region suffered 'a targeting that resulted in a limited fire'; teams contained it; no casualties; operations 'unaffected'. No attacker or weapon named; no claim (Houthi or Iraqi faction) by ~18:50 IST Tue. Public by 23:13 IST Mon at the latest (Al Jazeera Arabic update). Not the line's first hit (10 Sep, Iraqi drones per Riyadh; shut to 22 Sep). Al Jazeera English's headline 'after Houthi attack on pipeline' attributes what SPA does not.",
-   "verification": "CONFIRMED (attack and fire, government on the record) / attacker UNKNOWN"
-  },
-  {
-   "date": "2026-11-09",
-   "headline": "Condemnations of the 8-Nov Riyadh attack: GCC Secretary-General, Qatar, Kuwait, Bahrain (asked the UN Security Council to act), Jordan, Egypt, Syria, the Arab Parliament (8 Nov); the UAE and Lebanon (9 Nov). Oman: not found.",
-   "verification": "CONFIRMED"
-  },
-  {
-   "date": "2026-11-09",
-   "headline": "AP (8 Nov, three officials): Syrian military advisers already in the kingdom; ~600 Syrian special forces could arrive 'within a week'; Damascus 'decided' to join the Mecca pact (not announced). FM Shaibani (9 Nov) denied only a deployment to Yemen.",
-   "verification": "REPORTED (anonymous) / partial on-record denial"
-  },
-  {
-   "date": "2026-11-09",
-   "headline": "Monday 9 Nov: a Riyadh 'hostile aerial threat' alert lifted within minutes (all-clear 09:29 Mecca; AFP/Al Jazeera); coalition says it destroyed two ballistic-missile launch platforms in Saada and a third in Sanaa, and intercepted a cruise missile over the south. TASI closed 10,106.72 (+0.90%), recovering Sunday's −0.78%; Reuters credits Trump's 'unlikely' strikes signal. Aramco SAR 26.10.",
-   "verification": "CONFIRMED (alert, TASI) / CLAIMED (coalition)"
-  },
-  {
-   "date": "2026-11-09",
-   "headline": "Houthi spokesman Saree (8 Nov) claimed four operations: King Khalid airport, 'Aramco tanks' and the 'financial centre' in Riyadh; Aramco at Buqayq (Abqaiq) with a 'direct hit' and 'fires'; and the al-Jawf/Marib/Lahj fronts. Riyadh confirms only the KAFD office damage ('limited damage'); nothing confirms or denies Abqaiq (also claimed 29 Oct).",
-   "verification": "CLAIMED"
-  },
-  {
-   "date": "2026-11-08",
-   "headline": "**ARAMCO'S RIYADH TOWER DAMAGED; SIX HOUTHI CLAIMS; 33 KILLED NEAR SANAA (7–8 Nov).** Sun 8 Nov: Energy Ministry on the record — 'an attempted targeting of a Saudi Aramco building in Riyadh', shrapnel, 'limited damage', no injuries; AFP/Reuters witnesses: blown-out windows across several floors of the Aramco tower in the King Abdullah Financial District (CONFIRMED damage; mechanism CLAIMED). Coalition: intercepted 2 BMs toward Riyadh, 1 toward the Eastern Province, 2 cruise missiles (Riyadh and Southern regions); alerts for Riyadh, Dammam, Al-Ahsa, Buqayq, Najran. AFP: the first strike on Riyadh's financial district — NOT the first damage in Riyadh (19 Sep, 3 Oct, 10 Oct, 27 Oct) and the second Aramco office building after Dhahran (13–14 Oct). Sat 7 Nov: Houthis claim Khurais, 'Pumping Station No. 8' at Dawadmi (East-West line), KKIA, Riyadh storage (CLAIMED); coalition announced one cruise missile toward the Riyadh region. Airstrikes on Bani Hushaysh near Sanaa: 33 killed, 39 wounded (Houthi health ministry; Reuters could not verify); Riyadh 'investigating'. AFP: Syrian troops to deploy (Yemeni sources) — Damascus denies; Reuters: advisers only. Tadawul Sun: TASI ~−0.4%, Aramco ~flat; reports blame waiting on Trump. No GCC condemnation found by ~15:00 IST. (intel SAU-B1/B2/B3/A1/A2/A8)",
-   "verification": "CONFIRMED/CLAIMED"
-  },
-  {
-   "date": "2026-11-06",
-   "headline": "**ARAMCO CUT ASIA $2 INTO A FUTURES REBOUND; AN APPROACH TO THE HOUTHIS REPORTED AND HALF-DENIED (5–6 Nov).** December Arab Light to Asia −$7.00 vs Oman/Dubai (Argaam's grade table, Attaqa; Newsquawk −$6.50, 'lowest since May 2020'); Europe −$1; US held (REPORTED level; cut consistent). WSJ: Riyadh approached the Houthis; Houthis asked $51bn plus recognition (REPORTED); Rayed Krimly: 'pure fabrication' (denies the demands, not the approach, in relays found). Coalition interceptions announced again: Madinah region and Eastern Province (5 Nov), Najran (2 BMs, debris, damage assessed) and Makkah region (6 Nov) — CLAIMED. Yanbu 'potential danger' alert 09:26 GMT 5 Nov. Turkey ratified the Mecca pact (279–119). (intel SAU-A1/A2/A6/A8/B1)",
-   "verification": "REPORTED/CLAIMED"
-  },
-  {
-   "date": "2026-11-05",
-   "headline": "**DEFENCE PACT WITH SYRIA; SILENCE ON A HOUTHI 'RIYADH AIRPORT' CLAIM (4 Nov).** Al-Sharaa met MBS at al-Yamamah Palace; the defence ministries signed a cooperation agreement (terms unpublished) plus ~$403m in Saudi Fund loans; the joint statement demands 'the immediate halt to all actions threatening maritime navigation security in the Red Sea and the Bab al-Mandab and Hormuz straits', naming no one (CONFIRMED). Civil Defence alerts in the 'Riyadh region', Najran and Jazan, lifted within minutes (CONFIRMED); no coalition interception announced for ~34h; no comment on the Houthi claim of a ballistic-missile hit on King Khalid International Airport (CLAIMED). Aramco December OSPs not out (~08:45 Riyadh 5 Nov). No Gulf/OPEC+ event behind the oil fall. (intel SAU-A1/A2/A6/B1)",
-   "verification": "CONFIRMED/CLAIMED"
-  },
-  {
-   "date": "2026-11-04",
-   "headline": "**RIYADH'S VOICE WENT GENERIC; ARAMCO TALKED BYPASS (3 Nov).** Cabinet (chaired by MBS): 'no leniency in defending its sovereignty and a firm response to any threat or aggression'; rejected threats to navigation and energy supply — named neither the Houthis nor Iran (unlike 27 Oct); the kingdom 'continued… to supply energy… reliably'. Aramco (Nasser, Q3 call): 'Preliminary engineering is underway' to expand the East-West pipeline from 7 to 10 mb/d; 'ready to rapidly ramp up production'; maximum capacity could exceed 12 mb/d if the government decides. December OSPs NOT out (in 2025: 6 Nov). A second Indian injured in the 10-Oct KKIA attack died (Indian Embassy, 4 Nov). Sisi: 'categorical rejection of any threat to… the Kingdom'. (CONFIRMED; intel SAU-A5/B3/B4)",
-   "verification": "CONFIRMED"
-  },
-  {
-   "date": "2026-11-03",
-   "headline": "**OPEC+ HOLD; ARAMCO Q3 UP; OSP PENDING; EXPORTS NEAR PRE-WAR (REPORTED).** OPEC+ seven held December at September's required levels (1 Nov; Saudi 10.478 mb/d). Aramco Q3 (3 Nov): adjusted net income $31.2bn (+9%); Nasser: 'attacks on key energy facilities continued to amplify the global energy supply crisis'; exploring 'additional overseas storage capacity and alternative export routes' — no site named, nothing on Ras Tanura. December OSPs not out (~4–5 Nov; Reuters survey: Arab Light Asia held at −$5.00 or cut $1–2). Bloomberg tanker tracking: Saudi crude exports 7.00 mb/d in October (+13%; Kpler lower). Saudi air war: Ras Isa port and Bajil (1 Nov). Defence minister called Hegseth (2 Nov) on 'continued Houthi terrorist attacks'. Saudi NSA al-Aiban carried an MBS letter to Xi (2 Nov). Riyadh schools online; residents shifting to remote work (WSJ/Gulf News). (CONFIRMED decisions/results; REPORTED exports; intel SAU-A1/A5/A6/A7/A8, DIP-B1)",
-   "verification": "CONFIRMED/REPORTED"
-  },
-  {
-   "date": "2026-10-31",
-   "headline": "**DIPLOMACY ON TWO TRACKS, ATTRIBUTION ON A THIRD.** Riyadh framed the 26-Oct Tehran visit as Mecca-pact support for Qatari and Pakistani mediation (MOFA via SPA); the cabinet (27 Oct) 'backed Mecca Alliance mediation' and condemned Houthi attacks 'including Mecca and Medina' (Al Arabiya). No joint text. Faisal met Rubio and Lavrov in Atlanta (30 Oct; 'escalation in Yemen', Hormuz, Bab el-Mandeb with Lavrov) even as AP/AURORAH reported Russian satellite passes over 40 Houthi/Iraqi-militia targets. Manama Dialogue (31 Oct): Vice FM Elkhereiji condemned 'the Houthi terrorist militia' and did not name Iran; GCC's Al Budaiwi: 'diplomacy needs partners… who respond in kind'. The coalition switched to 'hostile drone' (no attribution) for Riyadh-region launches on 30–31 Oct. Saudi air strikes continue in Sanaa (26 Oct) and al-Jawf (28–30 Oct). Egypt's parliament authorised support 'if requested' (26 Oct, defensive only; no unit confirmed). Exports: Kpler 5.4–5.5 mb/d, Vortexa 6.5, TankerTrackers 6.99 for October (disagree ~1.6 mb/d); Aramco reportedly calling Asian buyers back to Yanbu from November. Air India/IndiGo suspend Jeddah, Riyadh, Dammam to 14 Nov. (CONFIRMED statements; REPORTED trackers; intel SAU-A5/A7/A8/A10/A13/B1/B2/B3)",
-   "verification": "CONFIRMED/REPORTED"
-  },
-  {
-   "date": "2026-10-31",
-   "headline": "**RAS TANURA (27 Oct): A FIRE AT THE KINGDOM'S MAIN GULF EXPORT HUB — AND RIYADH STOPPED COMMENTING.** [Corrected 31 Oct by fact-check: Bloomberg's source confirmed only a contained fire NEAR the terminal, not a hit; the refinery was shut 2–~13 Mar after Iranian drone debris, so the OSINT 'damaged unit' reading may show March damage. New damage NOT established.] A fire near Aramco facilities at Ras Tanura early 27 Oct, the morning three ballistic missiles 'toward the Eastern Province' were announced intercepted. Bloomberg (one unnamed source): a fire near the terminal was contained (no 'hit' stated); NASA FIRMS thermal signatures at the terminal (Maritime Executive); Sentinel-2 imagery read by an open-source analyst (MenchOsint, 28 Oct): a processing (cracking) unit damaged and flaring stopped. Fars claims the 'main refining unit' is 'inoperable' (CLAIMED). No SPA/Aramco/Energy Ministry statement through 31 Oct — unlike Dhahran (13–14 Oct) and Shaybah (21 Oct). Crude exports not visibly impeded: Blas counted nine VLCCs (~18m bbl) loading at Ras Tanura and Juaymah on 28 Oct. Ras Tanura refinery ~550 kb/d; the risk is products (diesel, jet). An aggregator's 'fully contained, eight injured' Aramco quote copies the 2016 statement — discarded. (REPORTED, multi-sensor; intel SAU-A3)",
-   "verification": "REPORTED"
-  },
-  {
-   "date": "2026-10-26",
-   "headline": "**EXPORT DATA DISPUTE — THE 13-OCT 'BYPASS RESTORED' READ IS OVERSTATED.** Kpler: Saudi exports 5.55 mb/d for 1–15 Oct (Yanbu 2.34, Ras Tanura 2.98); TankerTrackers: 8.165 mb/d; IEA: September Saudi crude supply 8.3 mb/d. The minister's 5.8 mb/d (6 Oct) was East-West pipeline throughput, not exports. Physical Gulf grades softened (Oman–Dubai $4.22, lowest since July) while Brent December hit a six-month high. (REPORTED, trackers conflict; intel SAU-A8)",
-   "verification": "REPORTED"
-  },
-  {
-   "date": "2026-10-26",
-   "headline": "**DEFENDERS, NOT STRIKERS.** UK RAF Typhoons on 'defensive counter-air' over the kingdom (20 Oct); Greece's Yanbu Patriot stays (25 Oct); Egypt's National Defence Council approved support (18 Oct), parliament votes 26 Oct (result not found); Türkiye sent the Mecca pact to parliament (20 Oct); GCC invoked collective defence (Manama, 18 Oct); UNSC press statement (15 Oct). Washington: 'logistical support' only (Barrack, 20 Oct); ordered departure of US staff (21 Oct). Saudi strikes on Houthi fuel infrastructure (13 Oct), launchers and tunnels (17, 24, 26 Oct); 'Dawn of Yemen' has not retaken Mocha/Mayun. (CONFIRMED; intel SAU-A5/A6/A10/B2/B3)",
-   "verification": "CONFIRMED"
-  },
-  {
-   "date": "2026-10-26",
-   "headline": "**RIYADH WENT TO TEHRAN.** 15 Oct: Deputy Minister Krimly — 'We have not asked Iran to mediate'; Al Arabiya (16 Oct) carried an official naming Iran for 'encouraging' the Houthis — the first Saudi attribution to Iran of this war. 26 Oct: Defence Minister Khalid bin Salman led a Mecca-pact delegation (with Munir, Kalin) to meet Rezaei and Pezeshkian in Tehran; Saudi MFA: to 'open channels of negotiation to prevent a resurgence' of escalation and support Qatar/Pakistan mediation. No readout yet. KKIA missed its 17-Oct reopening; limited domestic flights 21 Oct, formal reopening 25 Oct; ~86% of flights 8–25 Oct cancelled (Reuters). FII10 postponed to 2027 (19 Oct). (CONFIRMED; intel SAU-A1/A9/B1/B4)",
-   "verification": "CONFIRMED"
-  },
-  {
-   "date": "2026-10-26",
-   "headline": "**THE HOUTHI CAMPAIGN WIDENED TO ARAMCO'S HQ AND THE EASTERN PROVINCE.** Aramco's Dhahran headquarters hit 13–14 Oct (Energy Ministry: 'limited fire'; AP: CEO's floor damaged); staff told to leave ~21–22 Oct (Reuters, six sources). 21 Oct: Dammam's King Fahd airport struck — 2 killed (a Saudi and an Indian resident, per GACA), 8 injured; debris from a drone aimed at Shaybah oilfield killed 2 (Filipino, Nepali). 25 Oct: 10+ ballistic missiles intercepted. At least 22 killed by Houthi fire in Saudi Arabia in October (our arithmetic on GACA counts), 24 including Shaybah — which is UNATTRIBUTED (Energy Ministry named no attacker; not in Houthi claims; Saree denied 'deep' operations 21 Oct). Houthi claims on Yanbu, Rabigh, East-West pumping stations (24, 26 Oct) unconfirmed — an Argus source says Yanbu and Shaybah undamaged; Aramco silent. (CONFIRMED deaths/HQ fire; CLAIMED energy hits; intel SAU-A2/A3)",
-   "verification": "CONFIRMED/CLAIMED"
-  },
-  {
-   "date": "2026-10-13",
-   "headline": "**Houthi claims on Aramco plants — Riyadh refinery (3 Oct; AFP journalist saw fire at the facility), Rabigh (~5 Oct; fire indications), Shedgum gas plant and Tanajib (11 Oct) — Aramco silent; minister/Nasser call the system 'intact'.** Riyadh refinery and Rabigh fires REPORTED; Shedgum/Tanajib CLAIMED only — no imagery, no Saudi confirmation. If an Eastern Province processing hit is confirmed, it is the 2019 Abqaiq geography. First Saudi–Iranian FM contact surfaced in the war: Araghchi phoned Faisal 11 Oct offering to help start 'Saudi-Yemeni dialogue' (Iranian readout); SPA confirmed the call, omitted the offer. UAE's Mansour bin Zayed visited Riyadh 29 Sep — first senior UAE visit since the 2025 rift; Gargash (12 Oct) called for 'joint Gulf action' against 'Iran and its allies'. (AFP, Reuters, Al Jazeera, Xinhua, SPA, AP) — mixed tags as stated."
-  },
-  {
-   "date": "2026-10-13",
-   "headline": "**EAST-WEST PIPELINE RESTARTED 22 Sep — RESTART trigger FIRED.** Reuters (29 Sep): operations resumed 'last Tuesday'; Yanbu stocks rose ~1mb on 22 Sep (Kpler); ~2 mb/d Yanbu loadings week of 22 Sep (two trade sources); Kpler throughput 2.65 mb/d (28 Sep); Nasser (5 Oct): 'about 80%'; **Energy Minister Abdulaziz (Manama, 6 Oct): 'operational now… around 5.8 million barrels' through the line** (capacity 7). Kpler-derived ~4 mb/d exportable from Yanbu by 8 Oct. Saudi crude exports **6.67 mb/d in September** (7-month high; Aug 3.4); production ~7.4 mb/d October (~75% of pre-war; Kpler) — the ministry's 'back to pre-war' line is contradicted by Kpler. **Europe: full November allocations restored** (Bloomberg, 9 Oct; ≥3 refiners). **Asia: Nov OSP cut $3 to −$5.00 vs Oman/Dubai (deepest since Jun 2020)** but Asian term buyers refused to charter inside Hormuz → Aramco sells delivered spot, cargoes ~$20 over OSP (Reuters, 12 Oct). Minister (12 Oct): study to raise non-Gulf bypass to 10 mb/d in 2–3 years; Nasser: 'no nation… can safeguard [energy routes] alone.' Threat leg live: Houthi missiles at Yanbu 19/24 Sep intercepted (Greek Patriot); AFP single-source 'pumping station hit' 5 Oct — CLAIMED, denied by people familiar. Kpler's 'half within a month' was too conservative; Bloomberg/Wright 'days' guidance vindicated on the restart. — CONFIRMED."
-  },
-  {
-   "date": "2026-10-13",
-   "headline": "**THE HOUTHI AIRPORT WAR (6–13 Oct) — deadliest attack on the kingdom in over a decade.** KKIA Riyadh attacked on five days and hit on four (6/7, 8, 10, 11 Oct); **10 Oct a missile hit terminals 3/4: 12 killed (4 Saudi, 2 Bangladeshi, 1 each US/Egypt/Jordan/Palestine/Syria/Sudan) + an Indian who died 11 Oct = 13; 309 injured; 3 Indians in ICU**. 8 Oct: three Saudis killed incl. a Saudia captain, an A320 destroyed. Abha (2 killed), Dammam (King Fahd airport tarmac hit 11 Oct), Najran/Jizan (5 Oct) also struck; GACA: **20 killed / 356 injured 6–11 Oct**. Initial Saudi inquiry (AP): drones first, then cruise and ballistic missiles >1,000 km; maneuvering warheads challenged Patriot; an air-defence-failure probe opened; WSJ (12 Oct): Saudi Arabia running low on interceptors, asked Washington for immediate support. **KKIA closed to midnight 17 Oct**; FAA NOTAM to 10 Dec; Etihad/Gulf Air/Qatar Airways/EgyptAir/SIA suspended; Exxon/Total/Shell/BP CEOs skipped WPC Riyadh. Energy Minister: 'our response must be equally serious… We are like a phoenix.' Riyadh has NOT publicly blamed Iran. (Al Jazeera, NPR, AP, Arab News, GACA via ABC, Indian Embassy) — CONFIRMED."
-  },
-  {
-   "date": "2026-10-13",
-   "headline": "**RIYADH ESCALATED ALONE — trigger FIRED on both legs (1–5 Oct).** (1) Saudi jets struck Sanaa from the night of Thu 1 Oct — first since fighting resumed in July (Al-Masirah 26 strikes; two AFP correspondents saw warplanes firing); coalition (SPA, 6 Oct) confirmed destroying a ballistic-missile launch platform in Sanaa 'used in the attack on Riyadh'; Sanaa airport struck 9–10 Oct (Houthi claim). (2) **Mecca Pact formally ACTIVATED 5 Oct** after an emergency Riyadh meeting of Saudi, Pakistani and Turkish defence/foreign ministers — 'activate collective deterrence measures' (Khalid bin Salman); 'provide the agreed military forces… rapid deployment' (Pakistan FM joint statement). Pakistan: forces in the kingdom 'in multiple capabilities and domains' (ISPR to CNN, 7 Oct); Türkiye (Fidan, 8 Oct): air defence/EW/technical support only, 'will not send troops… to carry out attacks'. (3) **'Dawn of Yemen' ground offensive launched 4–5 Oct** under Saudi direction with ~100 Saudi aircraft, led by the Giants Brigades; Dhubab airfield taken; **AFP's own government sources (10 Oct): Mayun/Perim 'remained in Houthi hands', Mocha unconfirmed**; Houthis took all four exits of Taiz (12 Oct). US gives intelligence/targeting support but no strikes or refuelling. (Reuters 2 Oct; Al Jazeera 5 Oct; AFP 3/10 Oct; Arab News PK/CNN; Defense News) — CONFIRMED (action); battlefield claims CLAIMED."
-  },
-  {
-   "date": "2026-09-22",
-   "headline": "**WASHINGTON ORDERED, THEN CANCELLED, A US AIR CAMPAIGN AGAINST THE HOUTHIS AT MBS'S REQUEST — the Saudi ask into today's Trump–GCC meeting is unanswered.** NYT (multi-official, 20–21 Sep): Wed 16 Sep Trump told advisers he opposed strikes; Thu 17 Sep after a call with MBS he reversed and ordered the Pentagon to prepare; midday Sun 20 Sep — target lists approved, munitions being loaded, first wave imminent — he cancelled. Reasons per NYT: the Houthis, via Oman, had assured Washington they would not attack US forces or non-Saudi shipping and an official warned strikes 'would likely collapse' that understanding; Trump's inner circle 'deeply skeptical of or directly opposed'; strain on forces engaged with Iran; doubts that limited strikes would force Houthi talks. Axios ran its own sourced account; Reuters partly confirmed; CENTCOM referred to the White House, which declined on-record comment. Trump (Fox, Sun): 'The Houthis… have so far agreed not to attack American forces… they don't want to fight us.' Framing caution: Euronews/JPost headlines say cancelled 'after Saudi plea/MBS call' — the NYT sequence has MBS's call TRIGGERING preparation; 'Saudi plea caused the stand-down' is unsupported. No Saudi public reaction found. — REPORTED (strong: NYT + Axios + partial Reuters + Trump on record)."
-  },
-  {
-   "date": "2026-09-22",
-   "headline": "**RIYADH STRUCK BY THE HOUTHIS FOR THE FIRST TIME THIS WAR (first Riyadh alert since the July escalation) — a Houthi ballistic missile intercepted at dawn Sat 19 Sep; black smoke from King Khalid International Airport's fuel-storage area.** Coalition (Maj-Gen al-Maliki, SPA): missile toward Riyadh 'intercepted and destroyed'; attempts on Bisha/Baish, Taif, Farasan and YANBU 'thwarted'; no casualties or damage. Houthi Saree: two operations — 'sensitive targets' in Riyadh (ballistic/cruise/drones) and Aramco facilities at Yanbu. Independent: two air-raid alerts over Riyadh (lifted); residents heard explosions; **Reuters imagery showed 'a large plume of black smoke' from the fuel-storage area near KKIA and the WSJ reported a strike hit a jet-fuel facility there, with flight disruptions** (Fox live citing WSJ); Civil Defence 'danger' alert then all-clear. Verdict: an attack reached the capital's airport perimeter — CONFIRMED (missile, interception, fire); whether warhead or interceptor debris caused the fire — REPORTED/unresolved; 'sensitive sites hit' — CLAIMED. Preceded by the first Saudi civilian death since the 2022 truce (Taif, Thu 17 Sep — drone debris killed a Yemeni resident, injured a Saudi and a Pakistani). Reactions: Jordan/UN/GCC condemned; State renewed the ME travel alert; Trump cut short Camp David. UK (PM Burnham, Mon 21 Sep) agreed RAF Voyager tankers for defensive refuelling of Saudi jets for 'several weeks'; State approved a $24.3bn/48 F-35 sale to Saudi Arabia (18 Sep); Turkey's Fidan signalled 'potential military aid'; Pakistan's ISPR chief pledged defence 'to any extent… diplomatically and physically' (18 Sep) — Mecca Pact referenced, NOT activated. (SPA; Al Jazeera 19 Sep; Business Standard/Al Arabiya 20 Sep; Reuters imagery & WSJ via Fox live; AP 21 Sep; Al Jazeera 18 Sep) — CONFIRMED as detailed."
-  },
-  {
-   "date": "2026-09-22",
-   "headline": "**THE 'DAYS' CLOCK RUNS OUT ~23 SEP WITH NO RESTART: no Aramco/SPA statement and no tracker print of Yanbu loadings 17–21 Sep; Kpler (17 Sep): zero crude loaded at Yanbu since 11 Sep and a partial bypass restores 'only about half of exports within a month' — slower than Bloomberg/Wright's 'half within days'.** The substitute route is the story: satellite/JPM — 2.8–2.9 mb/d THROUGH Hormuz over the six days to ~18–20 Sep (vs ~0.7 in Aug); Aramco loaded ~14mb onto SEVEN VLCCs simultaneously at Ras Tanura Sun 20 Sep ('highest tanker count at Saudi terminals since June'); Bloomberg (via OilPrice 18 Sep): ~60mb sold from Ras Tanura for Sep/Oct loading, ship-to-ship transfers off Sohar, 1–1.5 mb/d redirected to China/Korea/India/Japan. **The cost landed on Europe: Aramco told ALL European term buyers their October allocations are ZERO (Bloomberg, at least two refiners told directly)** — the Yanbu→SUMED→Sidi Kerir path is shut. Kpler counted only five laden Saudi tankers exiting via Bab el-Mandeb in the week; Yanbu storage reported <15mb (oprep 19 Sep). Wright (17 Sep) reframed from 'days' to 'rerouted through Oman'. Note: Kpler attributes the 10-Sep pumping-station strikes to 'Houthi forces'; Riyadh and Baghdad place the launch in Maysan, Iraq (no claimant) — the graph follows the governments. (Kpler blog; Bloomberg 16 & 18 Sep; TE/Mitrade/Fox for satellite/JPM; oprep) — rerouting & zero-Europe CONFIRMED; restart = GUIDANCE, unmet."
-  },
-  {
-   "date": "2026-09-17",
-   "headline": "**A drone intercepted 'south of Makkah' at 18:50 on 15 Sep — the first Mecca air-defence alert in nearly a decade.** Coalition spokesman al-Maliki attributed it to the Houthis, called it the second attempt on Mecca after a July 2017 missile, and said the two holy mosques are a 'red line'; coalition also confirmed 13 civilians wounded and 7 houses damaged at Khamis Mushait, Abha and Taif from Houthi fire. The Houthis CATEGORICALLY DENY targeting Mecca (Saba: 'we categorically deny… any threat… directed at the city of Mecca'; Saree: operations 'far removed from holy places') and CLAIM a Saudi F-15 downed over Marib (no Saudi confirmation, no wreckage). Qatar — the Gulf's mediator — called it 'a shameful act of aggression' and 'a grave escalation.' Saudi strikes on Taiz killed 3 incl. 2 children (Houthi Health Ministry, CLAIMED). Interception = CONFIRMED (Saudi); Houthi origin = CLAIMED vs DENIED; F-15 = CLAIMED. (Al Jazeera/CNBC/Yemen Monitor; Saba via Euronews; ToI for Qatar)."
-  },
-  {
-   "date": "2026-09-17",
-   "headline": "**East-West pipeline: restart GUIDED, not confirmed.** Bloomberg (16 Sep, company sources): Aramco targets ~HALF of the 4–5 mb/d line 'within days' by bypassing the damaged section, full capacity in ~6 weeks; AP: pumping-station repairs 3–5 weeks with 'partial operations possible'; US Energy Sec Wright (CNBC, 15 Sep, from the G20 energy meeting): 'a brief and temporary interruption… measured in days' — a US official guiding Saudi infrastructure; CNBC's caveat: independent analysts read satellite imagery of a pumping station as weeks. FACTS: Yanbu loadings suspended, ZERO Saudi crude departed since 11 Sep (Vortexa); Aramco cancelled some late-Sept European cargoes; Yanbu held 5–7 days of export stock. THE WORKAROUND IS THROUGH HORMUZ: Vortexa shows 22mb loaded on 12 VLCCs at Ras Tanura/Juaymah in the week of 7–13 Sep vs 6–7 vessels in prior weeks, under US escort (Axios: Saudi 'significantly increased' tankers through the strait; daytime escorts begun). Brent −2.7% on the guidance. The RESTART trigger (Aramco/SPA statement OR Kpler-verified Yanbu >2 mb/d) has NOT fired. Retaliation: NO Saudi response to Iraq for a 5th day ('holding off at Baghdad's request'); Cabinet (15 Sep) affirmed the 'legitimate right to defend itself'; MBS received CENTCOM's Adm. Cooper in Jeddah (14 Sep, SPA) and flew to Cairo (15 Sep); Egypt: Saudi security is 'an integral part of Egypt's national security.' Iraq: investigation continues; suspicion on Badr and Harakat Ansar Allah al-Awfiya (FDD, hawkish; JPost concurs). (Bloomberg via Investing.com; CNBC; OilPrice; Vortexa via oprep; SPA/The National) — CONFIRMED (shut, cancellations, re-routing) / REPORTED (restart timeline)."
-  },
-  {
-   "date": "2026-09-14",
-   "headline": "**A full second war with the Houthis, in both directions.** 8 Sep: a Houthi drone/missile wave on Abha, Khamis Mushait, Jizan and Najran wounded 73 civilians, ignited fires at several oil facilities and utilities and halted operations at some energy sites; FT: Aramco's Jazan facilities (400 kb/d refinery) hit; Aramco no comment (AP/NPR/ToI/The National — CONFIRMED). Coalition (al-Malki): 'all necessary operational measures'. Saudi air strikes on Mocha airport and Saada (13 Sep, Houthi media/CBS); Houthis claim a drone/missile strike on Sharurah base (13 Sep, Saree); a projectile wounded two and damaged a mosque in Jazan/al-Tawwal (Saudi civil defence, 13 Sep). The Houthis now hold the entire Yemeni Red Sea coast and Perim — the Yanbu-to-Asia route runs under their guns. Saudi filed amendments to the Iran–Oman lane and (with Bahrain) effectively blocked the Salalah meeting. TASI 10,864.57 (13 Sep)."
-  },
-  {
-   "date": "2026-09-14",
-   "headline": "**THE EAST-WEST PIPELINE — SAUDI'S HORMUZ BYPASS — IS SHUT; THE YANBU TRIGGER FIRED.** UAV attacks on 10 Sep hit pumping stations in the Riyadh and Medina areas (NASA thermal detection 10 Sep; Reuters-verified satellite imagery of a ~60-mile smoke plume and extensive fire damage; several injured); Saudi announced the 'temporary' closure on 11 Sep. Capacity 4–5 mb/d (7 mb/d nameplate) ≈ 4% of global supply — the route that carried Saudi exports around Hormuz since March (Bab el-Mandeb flows rose 5.4 → 8.1 mb/d in Q2 because of it). Yanbu holds 5–7 days of export inventory. Reuters sources (13 Sep): repairs 'partial restoration' to 'five to six weeks' for full. April precedent: a strike cut throughput to 700 kb/d, restored in 3 days — this is worse. Drones originated in Iraq (Maysan); no claim; Trump: Iran 'probably responsible'; Pusztai: 'most likely an order from Tehran'; Iran silent (NOT FOUND). Riyadh reserves 'all measures necessary' but is holding off 'at the Iraqi PM's request'; MBS asked Trump for US strikes on the Houthis — declined (intel/targeting support offered). Brent: $101 (9 Sep) → $107.63 (10 Sep) → $108 (14 Sep). (Saudi statement via AP; Al Jazeera; Bloomberg/CNBC/CNN; Reuters via ToI/Al Arabiya; OilPrice — CONFIRMED)"
-  },
-  {
-   "date": "2026-07-30",
-   "headline": "SAUDI COUNTERSTRIKE FIRED (25 Jul): Saudi coalition forces struck Houthi targets in Yemen after the Houthi tanker attacks, and Saudi air defenses intercepted two ballistic missiles aimed at Yanbu oil refineries. The 24-Jul 'mulling' became confirmed military action — the higher rung (Houthis targeting Saudi PRODUCTION infrastructure, Saudi answering kinetically) is now realized. US+UK also struck the Houthis; US+Saudi struck Iran-backed militias in Iraq (~29 Jul). CONFIRMED (CNBC + Deccan Herald + Gulf News).",
-   "verification": "CONFIRMED ACTION"
-  },
-  {
-   "date": "2026-06-11",
-   "headline": "Saudi Tadawul +0.3% -- the Gulf's own market STILL not pricing the escalation, a consistent regional-calibration data point. Saudi Arabia (with Qatar) signaled 'diplomacy still possible' after Iran's second strike wave. The Gulf revealed preference: absorb, intercept, condemn, mediate.",
-   "sources": [
-    "markets.md C8",
-    "Jerusalem Post"
-   ],
-   "verification": "CONFIRMED (market); REPORTED (diplomacy signal)"
-  },
-  {
-   "date": "2026-06-07",
-   "headline": "**GCC TILT AGAINST IRAN MATERIALLY REWARDED AS WASHINGTON MOVES TO REBUILD GULF ALLIES WITH IRANIAN MONEY; UAE JOINS THE CONDEMNATION.** Treasury's 6-June move to fund Kuwait/Bahrain reconstruction from frozen Iranian assets gives the GCC bloc — Saudi Arabia included — a material incentive aligned with the US hard line against returning the $24bn to Tehran (intel B1). The condemnation of Iran's barrage widened to the UAE 'in the strongest terms,' with no new expulsions (intel A3). (CONFIRMED policy action / multi-sourced condemnation; no Saudi-specific kinetic event)",
-   "sources": [
-    "CBS News (6 Jun)",
-    "Jewish Insider (6 Jun)",
-    "ABC News live (6 Jun)",
-    "Business Standard/Arab News/Reuters (7 Jun)",
-    "ABC News (6 Jun, CENTCOM)",
-    "The National/Al Jazeera/UPI (6 Jun)"
-   ],
-   "verification": "CONFIRMED (Treasury action; condemnation multi-sourced)"
-  },
-  {
-   "date": "2026-05-30",
-   "headline": "**SAUDI REAFFIRMS PALESTINIAN-STATE PRECONDITION, SLOW-WALKS TRUMP'S 'MANDATORY' ACCORDS DEMAND.** Trump called Accords accession 'mandatory' for eight Muslim-nation leaders; per a US official Saudi/Qatar/Pakistan 'appeared stunned… silence on the line.' Saudi reaffirmed it will normalize only on a 'credible, irreversible' path to a Palestinian state, which Israel opposes. Tadawul steady (11,027, +0.4%). No normalization signed.",
-   "sources": [
-    "Axios (24/28 May, 'stunned/silence on the line')",
-    "Bloomberg (Trump pushes Saudis to recognize Israel) / Time",
-    "Intel dossier 2026-05-30 A9"
-   ],
-   "verification": "Accords 'mandatory' / Gulf 'stunned' = REPORTED; Saudi Palestinian-state precondition = REPORTED (Bloomberg/Time); no normalization signed = RHETORIC/DIPLOMATIC PRESSURE. No weight elevation."
-  },
-  {
-   "date": "2026-05-28",
-   "headline": "**NO NEW DEVELOPMENT MAY 28 — ABRAHAM ACCORDS STATE OF PLAY UNCHANGED.** Saudi Arabia has issued no new public response since being told to 'go first'; Riyadh remains conspicuously silent (no Arab News / Al Arabiya embrace — the slow-walk signal), with the precondition still an 'irreversible pathway to Palestinian statehood.' On the kinetic axis the Iraq joint probe of the May 17 Saudi-airspace drone strike continues with no published findings; the Saudi formal kinetic response trigger stays `watching` (by 2026-05-31). Tadawul TASI carries forward (~11,027). Carry-forward only — no fabricated event.",
-   "sources": [
-    "Intel dossier 2026-05-28 A8 (Abraham Accords — no new Saudi response; silence/slow-walk unchanged)"
-   ],
-   "verification": "No new Saudi public response May 28 = CONFIRMED ABSENCE (carry-forward); silence/slow-walk unchanged; Iraq probe / kinetic-response trigger unchanged; TASI carry-forward."
-  },
-  {
-   "date": "2026-05-27",
-   "headline": "**SAUDI ARABIA — TOLD TO 'GO FIRST' ON THE MANDATORY ABRAHAM ACCORDS — GAVE NO PUBLIC RESPONSE: A COORDINATED SLOW-WALK SIGNAL ALONGSIDE PAKISTAN'S OUTRIGHT REJECTION. RIYADH'S LEADER REPORTEDLY AMONG THOSE WHO 'APPEARED STUNNED' ON THE WEEKEND CALL. IRAQ JOINT PROBE OF THE MAY 17 SAUDI-AIRSPACE DRONE STRIKE CONTINUES — KINETIC RESPONSE TRIGGER STAYS `WATCHING`.** (1) **Accords slow-walk [RHETORIC; REPORTED reaction]**: Trump (May 26 Truth Social) said the signatories 'should not be part of this Deal,' that refusal 'shows bad intention,' and again told Saudi Arabia and Qatar to 'go first.' Per a US official cited by Axios the leaders on the weekend call — 'especially those of Saudi Arabia, Qatar, and Pakistan' — 'appeared stunned' (single Axios channel). **Saudi gave NO public response** — while Pakistan rejected on the record and UAE/MbZ supported it, Riyadh's silence (no Arab News / Al Arabiya embrace) is the coordinated slow-walk signal; the operative Saudi precondition remains an 'irreversible pathway to Palestinian statehood.' The named-nation list also widened May 26 from six to eight (UAE + Bahrain added). **Do not elevate beyond watching/slow-walk — no Saudi acceptance and no Saudi rejection on the record.** (2) **Iraq joint probe UNCHANGED [CONFIRMED — committee operating; no findings]**: nothing materially new in the 48h window. UAE/Saudi maintain the May 17 drones traced to Iraqi territory; Iraq's national security council under PM Ali Al-Zaidi continues the joint investigation; no group has claimed; no published findings. (3) **Saudi formal kinetic response trigger stays `watching` (by 2026-05-31)** — response channelled through the Iraq investigative/diplomatic architecture, not direct retaliation.",
-   "sources": [
-    "Trump Truth Social May 26 ('should not be part of this Deal' / 'shows bad intention' / Saudi+Qatar 'go first')",
-    "Axios (leaders 'appeared stunned' — single Axios channel on the reaction)",
-    "Time May 26 (eight-nation widening) / Jerusalem Post / KSAT-AP May 25-26 (Accords linkage)",
-    "Samaa TV (Pakistan DefMin Asif rejection — contrast)",
-    "Bloomberg May 21 / FDD Long War Journal May 20 / Shafaq News (Iraq joint probe carry-forward)",
-    "Intel dossier 2026-05-27 A4, C (Gulf media tone)"
-   ],
-   "verification": "Trump 'should not be part of this Deal' / 'shows bad intention' / Saudi+Qatar 'go first' = CONFIRMED RHETORIC (Trump Truth Social May 26); Saudi leader 'appeared stunned' = REPORTED (single Axios channel); Saudi NO public response + state-media non-amplification = CONFIRMED slow-walk (conspicuous editorial absence) — NO acceptance, NO on-record rejection; 'irreversible pathway to Palestinian statehood' precondition = CONFIRMED carry-forward; list widened six→eight (UAE + Bahrain) = CONFIRMED; Iraq joint probe = CONFIRMED UNCHANGED (committee operating, Iraqi-origin attribution holds, no published findings); Saudi formal kinetic response trigger = watching (channelled through probe)."
-  },
-  {
-   "date": "2026-05-25",
-   "headline": "**TRUMP NAMED SAUDI ARABIA A 'MANDATORY' ABRAHAM ACCORDS SIGNATORY AND TOLD RIYADH TO 'GO FIRST' — MET WITH 'SILENCE ON THE LINE' / SLOW-WALK. IRAQ JOINT PROBE OF THE MAY 17 SAUDI-AIRSPACE DRONE STRIKE CONTINUES (DAY 9 OF 14, NO NEW FINDINGS) — SAUDI FORMAL KINETIC RESPONSE TRIGGER STAYS `WATCHING`.** (1) **Abraham Accords 'mandatory' demand [RHETORIC — CONFIRMED Trump posts + multi-outlet]**: in Monday Truth Social posts Trump declared it 'should be mandatory that all of these Countries… simultaneously, sign onto the Abraham Accords,' naming Saudi Arabia among six, and said the expansion 'should start with the immediate signing by Saudi Arabia and Qatar.' (2) **Saudi reaction = silence / slow-walk [REPORTED reaction — Axios single-sourcing]**: per Axios's Barak Ravid the Gulf/Muslim leaders, 'especially those of Saudi Arabia, Qatar and Pakistan,' were surprised — 'there was silence on the line, and Trump joked and asked if they are still there.' The operative Saudi position remains the 'irreversible pathway to Palestinian statehood' precondition (MbS 'has cooled over the past year'); Arab News / Al Arabiya did NOT run a Saudi embrace of normalisation — the muted state-media uptake is itself the slow-walk signal. **No Saudi acceptance — do not elevate beyond watching/slow-walk.** (3) **Iraq joint probe UNCHANGED [CONFIRMED — committee operating; no findings yet]**: nothing materially new May 25. UAE maintains all three Barakah-strike drones (May 17) traced to Iraqi territory; Iraq's national security council under PM Ali Al-Zaidi continues the joint investigation with Saudi/UAE cooperation; Iraq's FM says its air defences 'had not detected' the drones; no group has claimed; no published findings. Day 9 of 14. (4) **Saudi formal kinetic response trigger stays `watching` Day 9 of 14 (by 2026-05-31)** — response channelled through the Iraq investigative/diplomatic architecture, not direct retaliation.",
-   "sources": [
-    "Axios (Barak Ravid) May 24 (mandatory-Accords demand + 'silence on the line')",
-    "NPR / Washington Post / CNBC May 25 (Accords linkage)",
-    "Times of Israel May 25 ('tells Saudis and Qataris to go first')",
-    "Bloomberg May 21 (Iraq joint probe)",
-    "FDD Long War Journal May 20 (Saudi/UAE Iraqi-origin attribution)",
-    "Shafaq News (Iraq air defences 'had not detected')",
-    "Intel dossier 2026-05-25 A1, A9, C (Gulf media tone)"
-   ],
-   "verification": "Trump mandatory-Accords demand naming Saudi + 'go first' = CONFIRMED RHETORIC (Trump posts + multi-outlet); 'silence on the line' Saudi reaction = REPORTED (Axios single-sourcing); Saudi 'irreversible pathway to Palestinian statehood' precondition + state-media non-amplification = CONFIRMED (regional-analyst consensus + conspicuous editorial absence) — NO acceptance, slow-walk; Iraq joint probe Day 9 of 14, no new findings = CONFIRMED UNCHANGED (committee operating, attribution to Iraqi territory holds, no published findings); Saudi formal kinetic response trigger = watching (channelled through probe)."
-  },
-  {
-   "date": "2026-05-19",
-   "headline": "**SAUDI MBS ONE OF THREE GULF LEADERS WHO REQUESTED TRUMP POSTPONE THE MAY 19 STRIKE — CONFIRMED VIA TRUMP TRUTH SOCIAL POST AND WHITE HOUSE EVENING REMARKS.** Saudi credited by name in Trump's postponement post alongside Qatar (Emir Tamim) and UAE (MbZ). At the White House Monday evening, Trump told reporters Saudi Arabia, Qatar, UAE 'and some others' asked for 'two or three days, a short period of time, because they think they are getting very close to making a deal.' Al Arabiya (Saudi-state-adjacent) ran the postponement with prominent Saudi-credit framing. **This is the most-coordinated Gulf foreign-policy moment of the cycle, possibly of the decade**: Saudi MbS + Qatar Tamim + UAE MbZ jointly delivered the request. **Day 3 of 14 negative-space on Saudi formal kinetic response to May 17 Iraqi-airspace drone launch — no kinetic action**; al-Maliki 'right to respond at appropriate time and place' framing holds. Helsinki-pact architecture (Day 5 of 30, draft expected by 2026-06-15) prevailing over the territorial-breach response framework. The mediating posture is now confirmed as the load-bearing Saudi institutional position.",
-   "sources": [
-    "Trump Truth Social (postponement post)",
-    "Al Arabiya English (Saudi state-adjacent confirmation)",
-    "Saudi MoD spokesman Saudi Gazette / Arab News (negative-space)",
-    "Times of Israel May 17 liveblog",
-    "Intel dossier 2026-05-19 A1, A8"
-   ],
-   "verification": "Saudi MbS as one of three Gulf mediator-requesters = CONFIRMED ACTION (Trump primary + Al Arabiya); Day 3 of 14 negative-space on Saudi response to Iraq-airspace drones = CONFIRMED ABSENCE; Helsinki-pact architecture preserving = CONFIRMED rhetorically by Saudi non-action."
-  },
-  {
-   "date": "2026-05-18",
-   "headline": "**B1 FIRST CONFIRMED SAUDI TERRITORIAL BREACH OF CYCLE — 3 drones launched from Iraqi airspace intercepted over Saudi airspace Sunday May 17 morning.** Saudi defense ministry spokesman Brigadier Turki al-Maliki confirmed; ministry 'reserves the right to respond at the appropriate time and place.' UAE Ministry of Foreign Affairs formal condemnation issued May 18 = regional-coordination signal (GCC bloc messaging unity). The Iraqi-airspace origin points to Iran-backed Iraqi militia involvement (PMU, Kata'ib Hezbollah, Asa'ib Ahl al-Haq most likely by capability and prior pattern); no group has publicly claimed; non-claim operationally consistent with deniable harassment, not declared escalation. **This is the first direct test of the Saudi-Iran de-escalation track that has been the structural backdrop since the May 14 FT Helsinki-pact report**: a Saudi territorial breach demands response, but the Helsinki pact requires Saudi-Iran communicative restraint. Riyadh's 'right to respond at the appropriate time and place' = deliberately ambiguous holding position. New trigger added: 'Saudi formal kinetic response to May 17 Iraqi-airspace drone launch within 14 days (by 2026-05-31).' **A9 SAUDI HELSINKI NON-AGGRESSION PACT DAY 4 OF 30** — no formal Iranian response; European backing intensifies; many European countries and EU institutions urging other Gulf capitals to back it. Anonymous 'Arab diplomat' said framework 'likely to be embraced by most Arab and Muslim states, as well as by Iranian leader' (single quote, uncorroborated by IRNA/MFA). **Iran's silence on the pact alongside Naqvi mediation is itself operational intelligence**: Iran does not want to publicly engage Saudi frame while Pakistan channel active. **Gulf media reframes**: Saudi Gazette + Asharq Al-Awsat led with al-Maliki's response language; UAE MoFA formal May 18 condemnation; Al Jazeera staying restrained on Saudi drone story while continuing 'ceasefire in name only' framing on Israel-Lebanon — Qatar positioning to remain mediator, not prosecutor. Gulf News (Dubai) most kinetic-loud Gulf outlet today. Tadawul (TASI) 10,995.44 (Friday close, -0.2% 1D) — Saudi NOT participating in EM rally; cumulative -2.1% 3M reflects gradual fiscal-runway pricing-in. Markets dossier: Brent $111.47 (+2.0%, StanChart $130-145 path activates) → Saudi fiscal break-even ~$95/bbl now ABOVE current; institutional band still threatens Sadara JV ($3.7B debt, June 15 grace expiry) trigger UNCHANGED.",
-   "sources": [
-    "Saudi Gazette 'Al-Maliki: Three drones from Iraq intercepted' — Saudi state primary",
-    "Times of Israel May 17 liveblog primary entry",
-    "Asharq Al-Awsat (Aawsat.com) — Saudi-state-adjacent regional outlet",
-    "UAE MoFA condemnation May 18 — official primary",
-    "Middle East Eye live blog — London-based, more independent",
-    "Financial Times original May 14 (Helsinki pact)",
-    "ZeroHedge / Times of Islamabad / Antiwar.com (Helsinki secondary amplification)",
-    "Arab News May 14 (Helsinki Saudi-state-adjacent)",
-    "Intel dossier 2026-05-18 A9, B1"
-   ],
-   "verification": "Saudi drone intercept = CONFIRMED ACTION (Saudi MoD primary + UAE MoFA condemnation + multi-outlet independent reporting); Iraqi-airspace origin = CONFIRMED (Saudi MoD statement); militia attribution = UNCLAIMED (no group claimed through search window — REPORTED only on militia speculation); Helsinki pact Day 4 = CONFIRMED (carries forward from May 14 FT primary); 'Arab diplomat' framework-embrace quote = REPORTED (single anonymous source uncorroborated by Iranian state media); Tadawul carries forward."
-  },
-  {
-   "date": "2026-05-14",
-   "headline": "**A10 REUTERS NOW AMPLIFIES THE SAUDI-STRIKES STORY** — Reuters May 12-13 cited 'two Western officials and two Iranian officials' (CONFIRMED — Reuters primary; carried by US News, Spokesman, Times of Israel, Haaretz, Kathmandu Post, Pravda, BusinessWorld Online). Materially STRENGTHENS basis from one-cluster (Newsweek-WSJ) to multi-cluster (WSJ + Reuters independent primary scoops). **Reuters adds new substantive intelligence: 'Saudi Arabia made Iran aware of the strikes and this was followed by intensive diplomatic engagement and Saudi threats to retaliate further, which led to an understanding between the two countries to de-escalate.'** Riyadh-Tehran channel now reads as 'kinetic strikes followed by de-escalation understanding' — STRUCTURALLY DIFFERENT from UAE-Iran reading (UAE remains active third combatant; UAE foreign ministry has not retreated). **SAUDI-IRAN/UAE-IRAN TRAJECTORIES BIFURCATING.** Saudi MoFA still silent; Iranian MoFA still silent. Al Hadath / Arab News / Al Arabiya editorial silence continues (no piece confronting either WSJ or Reuters disclosure). Iran International (opposition, Saudi-funded) covered with implicit approval framing. **Editor tag floor: Saudi-strikes remain REPORTED, not CONFIRMED — neither Riyadh nor Tehran has institutionally acknowledged. Basis upgraded from one-cluster to multi-cluster justifies graph weight bump 9.0 → 9.5.** TASI 11,020.07 (-0.2% 1D, -4.1% 1M) = Saudi NOT participating in MSCI EM +2.1% rally; direct frontline-state-exposure premium being progressively un-priced. **EIA May STEO May 12 (CONFIRMED): Iraq + Saudi + Kuwait + UAE + Qatar + Bahrain collectively shut in 10.5 MMbpd in April; Brent forecast $89 4Q26.** Saudi-Emirati supply preserved ~90% via East-West reroute carries forward; Aramco CEO Nasser 2-5 ships/day Hormuz carries forward.",
-   "sources": [
-    "Reuters 'Exclusive-Saudi Arabia Launched Covert Attacks on Iran as Regional War Widened — Sources' May 12-13 primary",
-    "Times of Israel 'Saudi Arabia covertly launched strikes on Iran during war, sources say'",
-    "Haaretz 'Saudi Arabia Covertly Struck Iran During War, Sources Say'",
-    "JNS 'UAE, Saudi Arabia conducted secret strikes against Iran'",
-    "RT (Russian state) + US News + Kathmandu Post + BusinessWorld Online (wires)",
-    "Iran International (opposition, Saudi-funded, with implicit approval framing)",
-    "EIA May STEO May 12 (Gulf shut-in 10.5 MMbpd April)",
-    "Bloomberg 'Hormuz Oil Shipments Drop Nearly 30% in First Quarter, EIA Reports' May 13",
-    "yfinance (TASI 11,020.07 -0.2% 1D)"
-   ],
-   "verification": "Reuters Saudi-strikes amplification + de-escalation understanding = REPORTED (multi-cluster basis strengthened — WSJ + Reuters independent primary scoops; Saudi/Iran institutionally silent — NOT promoted to CONFIRMED); EIA Gulf shut-in 10.5 MMbpd = CONFIRMED (EIA primary); TASI tape = CONFIRMED (yfinance)."
-  },
-  {
-   "date": "2026-05-13",
-   "headline": "A10 MAJOR DISCLOSURE COMPOUNDED: Newsweek + WSJ + 2 Western officials + 2 Iranian officials reported May 12-13 that SAUDI ARABIA LAUNCHED SECRET STRIKES AGAINST IRAN IN LATE MARCH ('tit-for-tat retaliation when Saudi was hit') — REPORTED (WSJ primary, single-source cluster). On top of yesterday's UAE-Lavan WSJ revelation. Saudi has NOT publicly acknowledged; Iran silent on Saudi disclosure; Al Hadath (Saudi state) ran editorial distance on UAE story but has NOT engaged Saudi-strikes claim — same kid-gloves silence as on Lavan. Arab News + Al Arabiya (Saudi state-aligned) editorial silence (neither denying nor confirming). The Gulf-alignment graph now requires Saudi to move from 'OPEC+/balancing/underwriter' toward partial kinetic participant = STRUCTURAL RE-ENCODING. Saudi FM Faisal bin Farhan's trilateral calls to Araghchi + Pakistan FM Dar continue per yesterday — Riyadh maintaining 'underwriter not party' public posture even as US reporting paints them as covert party. **B3 ARAMCO STRATEGIC NARRATIVE CONFIRMED: Q1 2026 PROFIT +25% YoY off East-West pipeline reroute (Yanbu exports 770K bpd Jan-Feb → ~4 MMbpd late March → 3.66-4 MMbpd through mid-May; East-West pipeline pushed to 7 MMbpd capacity); Aramco + ADNOC reportedly 'quietly resumed limited Hormuz crude exports' (World Oil May 8). Saudi-Emirati supply has been ~90% preserved through non-Hormuz routing + quiet limited Hormuz transits despite headline non-Iranian Hormuz throughput -96%. Explains why Brent has not gone parabolic — Gulf-state pipeline optionality saving grace. Without it, Goldman-vs-JPM $25 gap would have resolved Goldman direction already.** Tadawul (TASI) 11,039.23 (-1.1% 1D, -3.4% 1M) — modest decline on WSJ Saudi-strikes disclosure, less than expected because: (a) slow-amplification curve (Newsweek primary, US wires lagging); (b) Saudi state-aligned outlets editorial silence; (c) Aramco Q1 +25% via East-West rerouting is strong offsetting fundamental tailwind; (d) market treating Saudi covert combatant status as already-known information. World Bank $86 + Goldman $85 + JPM $60 = institutional band still threatens Saudi fiscal runway (~$95/bbl break-even). Sadara JV ($3.7B debt, June 15 grace expiry) trigger UNCHANGED.",
-   "sources": [
-    "Newsweek 'Iran War Update: Saudi Arabia and UAE Involved Militarily'",
-    "WSJ primary (cited by Newsweek + ToI + Middle East Eye)",
-    "Middle East Eye regional",
-    "Defence Security Asia 'Shadow War Explodes'",
-    "Al-Hadath (Saudi state, editorial distance on UAE)",
-    "Arab News + Al Arabiya (Saudi state-aligned, editorial silence)",
-    "CNBC Aramco Nasser interview",
-    "US News 'Aramco Q1 profit +25%'",
-    "Discovery Alert 'Aramco ADNOC adapting'",
-    "World Oil 'Aramco ADNOC quietly resume limited Hormuz crude exports'",
-    "yfinance / markets-dossier (Tadawul TASI 11,039.23)"
-   ],
-   "verification": "Saudi strikes Iran late March = REPORTED (Newsweek+WSJ single primary cluster; Saudi silent; Iran silent; Saudi state-aligned editorial silence on disclosure) — DO NOT ELEVATE; Aramco Q1 +25% = CONFIRMED (corporate financials, multi-source); ADNOC+Aramco quiet Hormuz resume = REPORTED (World Oil industry primary); Tadawul -1.1% = CONFIRMED yfinance tape."
-  },
-  {
-   "date": "2026-05-10",
-   "headline": "GULF-STATE BIFURCATION DEEPENS — BAHRAIN DETAINED 41 ALLEGED IRGC-LINKED MAY 9 (first major internal Gulf action vs IRGC network); QATAR FORMALLY RE-EMERGED AS PARALLEL-TRACK MEDIATOR VIA IRGC SENIOR GENERALS (Axios scoop, Rubio/Witkoff/al-Thani Miami Saturday); UAE AIR-DEFENSE ENGAGEMENT MAY 8 CONFIRMED 3 WOUNDED (UPDATED — yesterday underplayed scale: 2 ballistic + 3 drones); NO SAUDI MoFA STATEMENT ON SUNDAY BULK-CARRIER-NEAR-DOHA STRIKE DESPITE GCC FELLOW-MEMBER STATUS. Saudi May 9 endorsement of Pakistan's mediation via Radio Pakistan / Arab News reinforces public-facing posture. The Gulf bifurcation is now operationally specific: Bahrain (pro-US, anti-IRGC), Saudi (deniable-pro-US-operationally + public-pro-mediation), UAE (hawkish operationally), Qatar (mediating with IRGC contacts), Oman (silent), Kuwait (denied airspace). MBS playbook continues: operational deniability + public alignment with Iranian-negotiating-side mediation track.",
-   "sources": [
-    "Khaleej Times (Bahrain MoI primary, Saudi-region pickup)",
-    "Washington Post May 9 (Bahrain detentions)",
-    "Axios primary scoop (Qatar back channels)",
-    "Times of Israel May 9-10 live blogs",
-    "Radio Pakistan (Saudi endorsement of Pakistan mediation May 9)",
-    "Arab News",
-    "UAE Defense Ministry (May 8 engagement)",
-    "Reuters/AP wires"
-   ],
-   "verification": "Bahrain detentions = CONFIRMED ACTION (Bahrain MoI primary, multi-source); Qatar mediator emergence = REPORTED (Axios primary scoop, multi-corroborated); UAE air defense engagement = CONFIRMED multi-source (UAE Defense Ministry primary, 3 wounded confirmed); Saudi MoFA = CONFIRMED ABSENCE of statement on Doha strike at filing time"
-  },
-  {
-   "date": "2026-05-09",
-   "headline": "SAUDI PUBLICLY DENIED WSJ SCOOP ON OFFENSIVE-AIRSPACE LIFT — OFFICIAL POSITION IS THAT AIRSPACE WAS NEVER OPENED FOR US OFFENSIVE OPERATIONS DURING PROJECT FREEDOM. Saudi officials briefed Washington's press on background while 'the Saudi government denies the story on the record.' Unnamed Saudi source via Al-Hadath: 'the Kingdom did not allow the use of its airspace to support offensive military operations,' Riyadh 'supporting de-escalation and Pakistan's efforts to broker a peace agreement.' Iran International + Times of Israel note Saudi/Kuwait have lifted restrictions per US officials, but Saudi official line is now public denial on the record. MBS playbook: operational deniability + public alignment with Iranian-negotiating-side mediation track. The 'Saudi formally named primary mediator (or co-mediator) within 14 days (by 2026-05-12)' watchpoint is now within reach: Saudi has publicly endorsed Pakistan mediation = soft-mediator posture. Tadawul +0.7% May 8 (Friday partial trading day; Sunday open will be first reaction to Al-Hadath denial).",
-   "sources": [
-    "The DuPree Report",
-    "Türkiye Today (citing Al-Hadath primary)",
-    "Iran International (Saudi-funded diaspora framing)",
-    "Times of Israel liveblog",
-    "Business Standard (citing WSJ wire)",
-    "Wall Street Journal (original scoop)"
-   ],
-   "verification": "Saudi public denial via Al-Hadath = CONFIRMED DIPLOMATIC SIGNAL on the record (Türkiye Today citing Al-Hadath primary); WSJ underlying scoop = CONFIRMED REPORTED via wire; US-officials lift narrative = REPORTED via background; Tadawul price = CONFIRMED yfinance"
-  },
-  {
-   "date": "2026-05-07",
-   "headline": "TADAWUL -0.5% ONLY MAJOR EQUITY INDEX IN RED ON GLOBAL RISK-ON DAY — peace dividend BEARISH for war's primary fiscal beneficiary. Aramco fell 4.7% after-hours on UAE OPEC exit news; compounds Brent $107→$101 round-trip. ADNOC can undercut Saudi pricing (Murban discount potentially widening to $3.50/bbl by Q3 — WoodMac). Saudi break-even ~$95/bbl; World Bank $86 average for 2026 + Goldman Q2 $90 threaten fiscal runway. MBS Day 9 of 14 silence on UAE OPEC exit AND May 4 Iran-Fujairah strike. Chatham House: 'strategic recalibration' framing. UAE foreign minister rather than ruler at Jeddah summit — deepening diplomatic distance.",
-   "sources": [
-    "yfinance Tadawul",
-    "Chatham House May 2026",
-    "Atlantic Council",
-    "Mid-East Council on Global Affairs",
-    "Axios 'Year that shook the Gulf' May 2",
-    "WoodMac (Murban discount)",
-    "World Bank report April 28",
-    "Goldman Sachs Q2 research note"
-   ],
-   "verification": "CONFIRMED Tadawul -0.5% (yfinance multi-source); CONFIRMED Aramco after-hours -4.7% on UAE OPEC exit; CONFIRMED MBS silence pattern via institutional analysis (Chatham House, Atlantic Council); REPORTED ADNOC Murban discount projection (WoodMac base case)"
-  },
-  {
-   "date": "2026-05-05",
-   "headline": "SAUDI CONSPICUOUS-QUIET DAY 7 OF 14 — STILL NO MBS DIRECT STATEMENT POST-UAE-OPEC; AND NO RIYADH RESPONSE TO IRAN MAY 4 STRIKE ON UAE FUJAIRAH; SADARA JUNE 15 EXPIRY APPROACHING (~6 WEEKS)",
-   "sources": [
-    "Chatham House",
-    "Atlantic Council",
-    "Al Jazeera"
-   ],
-   "verification": "CONFIRMED via absence (Saudi state media monitored)"
-  },
-  {
-   "date": "2026-05-03",
-   "headline": "SAUDI CONSPICUOUS-QUIET DAY 5 OF 14 — NO MBS STATEMENT POST-UAE-OPEC EFFECTIVE DATE",
-   "sources": [
-    "Chatham House",
-    "Atlantic Council"
-   ],
-   "verification": "REPORTED"
-  },
-  {
-   "date": "2026-04-30",
-   "headline": "JEDDAH SUMMIT UAE SENT FM NOT PRESIDENT (DIPLOMATIC SNUB); SAUDI CONSPICUOUS-QUIET 3 DAYS RUNNING; AL-SABBAN AL JAZEERA ",
-   "sources": [
-    "Al Jazeera",
-    "The National UAE"
-   ],
-   "verification": "CONFIRMED summit attendance pattern + CONFIRMED al"
-  },
-  {
-   "date": "2026-04-29",
-   "headline": "RIYADH PUBLICLY SILENT ON UAE OPEC EXIT — INSTITUTIONAL SILENCE IS DATA OF SAUDI ANGER; TADAWUL +0.4% CALM CONTINUES",
-   "sources": [
-    "Atlantic Council",
-    "CFR"
-   ],
-   "verification": "CONFIRMED ABSENCE of Saudi formal response (valida"
-  },
-  {
-   "date": "2026-04-28",
-   "headline": "TADAWUL READ CORRECTED — SUNDAY +0.11% MEANT 'WEEKEND THEATRICAL' NOT 'BRANCH 3'; SADARA JUNE 15 GRACE EXPIRY HOLDING",
-   "sources": [
-    "TradingEconomics",
-    "CNBC"
-   ],
-   "verification": "CONFIRMED Tadawul correction + CONFIRMED Sadara st"
-  },
-  {
-   "date": "2026-04-27",
-   "headline": "TADAWUL SUNDAY +0.11% CLOSE — PRE-GLOBEX BRANCH-3 TELL CONFIRMED",
-   "sources": [
-    "Arab News",
-    "Saudi Exchange"
-   ],
-   "verification": "CONFIRMED Sunday close + ratification by Globex Br"
-  },
-  {
-   "date": "2026-07-03",
-   "headline": "GULF HARDENING-WITH-HEDGING: GCC DEMANDS DEAL ADDRESS IRAN'S MISSILES/DRONES/PROXIES; SAUDI SENT BELOW-MINISTERIAL FUNERAL DELEGATION (Deputy FM Al-Khereiji at Khamenei's coffin 3 Jul); single-source CLAIM Riyadh informationally sidelined from talks (houseofsaud.com — CLAIMED, low independence); OPEC+ AUGUST QUOTA DECISION SUNDAY 5 JUL (+~188K BPD EXPECTED, 4th consecutive hike)",
-   "sources": [
-    "Gulf News (GCC)",
-    "The Hill (funeral)",
-    "CNBC/The National (OPEC+)",
-    "houseofsaud.com (flagged)"
-   ],
-   "verification": "CONFIRMED (GCC statement, delegation); CLAIMED (sidelining)"
-  },
-  {
-   "date": "2026-07-07",
-   "headline": "SAUDI SUPERTANKER WEDYAN HIT BY IRAN 6-7 JUL — SAUDI FM ATTRIBUTED TO IRAN ON THE RECORD (a Gulf-state attribution, not just US claim); RIYADH POSTURE: CONDEMN + DEFEND, NO COUNTER-ESCALATION; AL-RASHED COMMENTARY DELEGITIMIZING PRO-IRAN SENTIMENT ('Why Some Arabs Still Justify Iran's Aggression?')",
-   "sources": [
-    "PBS/Saudi FM",
-    "Gulf News",
-    "Al-Rashed column (state-orbit signal)"
-   ],
-   "verification": "CONFIRMED (attack, attribution)"
-  },
-  {
-   "date": "2026-07-19",
-   "headline": "NEGATIVE FINDING — no new Iranian strike on Saudi territory in the 17-19 Jul window, and no Arab News or Al Arabiya editorial either. The Saudi-orbit delegitimisation campaign flagged on 17 Jul did NOT continue, consistent with the Soufan Center's read that Riyadh prefers accommodation while Abu Dhabi runs comparatively hawkish — a GCC fissure call that is currently HOLDING and is testable. Saudi Arabia did join the GCC Secretary-General's collective condemnation. Structural note for the bypass arithmetic: the Saudi East-West pipeline to Yanbu has ~3-5 mb/d of spare capacity but exits into the RED SEA, i.e. it carries its own Bab el-Mandeb/Houthi risk and is not a clean Hormuz workaround. CONFIRMED (the absences)."
-  },
-  {
-   "date": "2026-07-21",
-   "headline": "**Saudi Arabia is now fighting a second war it did not choose — and its Hormuz workaround is the target.** The Houthis declared a maritime embargo on the Kingdom on 20 July after the 13 July Houthi ballistic-missile salvo at **Abha airport** — the first Houthi-Saudi exchange in years — and renewed Hodeidah fighting. The Saudi MFA expressed 'the Kingdom's strongest condemnation' of 'the so-called military spokesperson of the terrorist Houthi militia' and said Riyadh 'continues to support the brotherly Yemeni people and their legitimate government.' **MEE reports Saudi Arabia is mulling military escalation in response — the first credible sign of a Gulf state considering kinetic counter-escalation this cycle.** The commercial stakes are exact: with Hormuz shut, Riyadh has been pushing crude across the **East-West Petroline (1,201 km, Abqaiq to Yanbu, ~7m bpd nameplate)** and out through Bab el-Mandeb, where **Yanbu loadings average ~4m bpd against ~973k bpd a year earlier — a more than fourfold increase.** The National reports **Saudi oil loadings down 36% as Houthi threats disrupt Bab al-Mandeb passage.** Riyadh is escalating RHETORICALLY and de-escalating OPERATIONALLY: Arab News editorialises against Iran while the FM works the phones with Bahrain, Egypt and Türkiye, and the Saudi Crown Prince telephoned Aoun to voice support for Lebanon. CONFIRMED."
-  },
-  {
-   "date": "2026-07-22",
-   "headline": "**Saudi Arabia rejected the Houthi maritime embargo and 'vows to protect shipping' — but has taken no offensive military action.** The embargo turned three Saudi-crude tankers back in the Red Sea (AIS-confirmed) and Saudi loadings are -36% on the threat; the Saudi Crown Prince also telephoned Aoun to voice support for Lebanon. Riyadh is escalating rhetorically and holding operationally — no strikes reported. The commercial stakes are unchanged and precise: the East-West Petroline to Yanbu is the Hormuz workaround the Houthi declaration targets. MEE's 'Saudi mulling military escalation' from the prior window has NOT converted to action. CONFIRMED (rhetoric) / no offensive action."
-  },
-  {
-   "date": "2026-07-23",
-   "headline": "**Two Saudi tankers struck by the Houthis (Encelia, Layla; one ablaze, crew safe) — and Riyadh has NOT retaliated militarily.** Saudi SPA confirmed the targeting; Saudi 'vows to protect shipping' but the 'mulling military escalation' from the prior window is STILL unconverted to action. Saudi loadings -36% on the threat. THE STRATEGIC COUNTERWEIGHT: the same window, a US-Saudi NUCLEAR COOPERATION PACT was announced ('historic') — Riyadh deepening US ties precisely as its tankers burn, which binds it CLOSER to Washington and further reduces any chance it restricts US operations. The commercial stakes are unchanged: the East-West Petroline to Yanbu is the Hormuz workaround the Houthi strike targets. CONFIRMED (strike, no retaliation) / REPORTED (nuclear pact)."
   }
  ],
  "historical_summaries": [
   {
-   "period": "2026-03",
-   "summary": "6 signals. Saudi missiles intercepted | Saudi revived ~50% of oil exports via Yanbu Red Sea bypass | Iran attacked Yanbu port with drone, briefly halting loadings",
-   "signal_count": 6,
+   "period": "2026-05",
+   "summary": "13 signals archived. [2026-05-28] **NO NEW DEVELOPMENT MAY 28 — ABRAHAM ACCORDS STATE OF PLAY UNCHANGED.** Saudi Arabia has issued no new public response since being told to 'go first'; Riyadh remains... | [2026-05-27] **SAUDI ARABIA — TOLD TO 'GO FIRST' ON THE MANDATORY ABRAHAM ACCORDS — GAVE NO PUBLIC RESPONSE: A COORDINATED SLOW-WALK SIGNAL ALONGSIDE PAKISTAN'S OUTRIGHT REJECTION. RIYADH'S... | [2026-05-25] **TRUMP NAMED SAUDI ARABIA A 'MANDATORY' ABRAHAM ACCORDS SIGNATORY AND TOLD RIYADH TO 'GO FIRST' — MET WITH 'SILENCE ON THE LINE' / SLOW-WALK. IRAQ JOINT PROBE OF THE MAY 17...",
+   "signal_count": 13,
    "auto": true
   },
   {
-   "period": "2026-04",
-   "summary": "24 signals. WaPo national security desk: Gulf allies privately urging Trump to continue fighting 'until Iran is decisively defeated | Saudi Arabia expelled Iranian military staff (persona non grata), citing Article 51 self-defense and UNSC Resolution 2817 | Saudi expelled Iranian military staff — persona non grata, citing Article 51 self-defense — effectively reversing the 2023 Beijing Agreement",
-   "signal_count": 24,
+   "period": "2026-06",
+   "summary": "2 signals archived. [2026-06-11] Saudi Tadawul +0.3% -- the Gulf's own market STILL not pricing the escalation, a consistent regional-calibration data point. Saudi Arabia (with Qatar) signaled 'diplomacy still... | [2026-06-07] **GCC TILT AGAINST IRAN MATERIALLY REWARDED AS WASHINGTON MOVES TO REBUILD GULF ALLIES WITH IRANIAN MONEY; UAE JOINS THE CONDEMNATION.** Treasury's 6-June move to fund...",
+   "signal_count": 2,
+   "auto": true
+  },
+  {
+   "period": "2026-07",
+   "summary": "7 signals archived. [2026-07-30] SAUDI COUNTERSTRIKE FIRED (25 Jul): Saudi coalition forces struck Houthi targets in Yemen after the Houthi tanker attacks, and Saudi air defenses intercepted two ballistic... | [2026-07-07] SAUDI SUPERTANKER WEDYAN HIT BY IRAN 6-7 JUL — SAUDI FM ATTRIBUTED TO IRAN ON THE RECORD (a Gulf-state attribution, not just US claim); RIYADH POSTURE: CONDEMN + DEFEND, NO... | [2026-07-03] GULF HARDENING-WITH-HEDGING: GCC DEMANDS DEAL ADDRESS IRAN'S MISSILES/DRONES/PROXIES; SAUDI SENT BELOW-MINISTERIAL FUNERAL DELEGATION (Deputy FM Al-Khereiji at Khamenei's...",
+   "signal_count": 7,
+   "auto": true
+  },
+  {
+   "period": "2026-09",
+   "summary": "7 signals archived. [2026-09-22] **WASHINGTON ORDERED, THEN CANCELLED, A US AIR CAMPAIGN AGAINST THE HOUTHIS AT MBS'S REQUEST — the Saudi ask into today's Trump–GCC meeting is unanswered.** NYT... | [2026-09-22] **RIYADH STRUCK BY THE HOUTHIS FOR THE FIRST TIME THIS WAR (first Riyadh alert since the July escalation) — a Houthi ballistic missile intercepted at dawn Sat 19 Sep; black... | [2026-09-22] **THE 'DAYS' CLOCK RUNS OUT ~23 SEP WITH NO RESTART: no Aramco/SPA statement and no tracker print of Yanbu loadings 17–21 Sep; Kpler (17 Sep): zero crude loaded at Yanbu since...",
+   "signal_count": 7,
+   "auto": true
+  },
+  {
+   "period": "2026-10",
+   "summary": "10 signals archived. [2026-10-31] **DIPLOMACY ON TWO TRACKS, ATTRIBUTION ON A THIRD.** Riyadh framed the 26-Oct Tehran visit as Mecca-pact support for Qatari and Pakistani mediation (MOFA via SPA); the cabinet... | [2026-10-26] **DEFENDERS, NOT STRIKERS.** UK RAF Typhoons on 'defensive counter-air' over the kingdom (20 Oct); Greece's Yanbu Patriot stays (25 Oct); Egypt's National Defence Council... | [2026-10-26] **RIYADH WENT TO TEHRAN.** 15 Oct: Deputy Minister Krimly — 'We have not asked Iran to mediate'; Al Arabiya (16 Oct) carried an official naming Iran for 'encouraging' the...",
+   "signal_count": 10,
+   "auto": true
+  },
+  {
+   "period": "2026-11",
+   "summary": "2 signals archived. [2026-11-15] IEA (13 Nov): Saudi crude output 9.99 mb/d in October vs 10.563 mb/d reported to OPEC (the self-reported/secondary gap persists). Houthi fire went on all weekend (REPORTED; the... | [2026-11-13] 12 Nov: coalition — four Houthi drones intercepted (Riyadh region, Eastern Province); no damage. No Saudi confirmation of Saree's PS-7/Yanbu/Aramco-Riyadh claims; no Aramco or...",
+   "signal_count": 2,
    "auto": true
   }
  ],

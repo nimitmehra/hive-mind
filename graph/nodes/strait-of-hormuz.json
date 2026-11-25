@@ -3,53 +3,15 @@
  "name": "Strait of Hormuz",
  "type": "trade_route",
  "created": "2026-03-23",
- "last_updated": "2026-11-20",
+ "last_updated": "2026-11-25",
  "summary": "Strait of Hormuz, Day 266. The ship war moved to the strait's Omani side and turned lethal on 16–18 Nov: at least four merchant ships in transit were hit by projectiles 3–13 nm north of Khasab, with an Indian missing from the abandoned LPG carrier Tara Gas and a Jordanian missing from the ADNOC L&S tanker NAVIG8 MESSI (11 injured). NAVIG8 MESSI is row 17 of Iran's 2/3-Nov non-compliance list, so the graph's blacklist watch FIRED on its letter (dated 17 Nov) — but that shows only that a listed ADNOC tanker was struck and identified, not who fired: no official names an attacker (JMIC: 'no attributions'), the list is often applied after ships are hit, and most listed ships have never been attacked. No new UKMTO-logged hit was found on 19–20 Nov; Iran's navies keep claiming 'mine' hits on unnamed tankers that no tracker confirms. Traffic evidence conflicts: Reuters says crude shipments are 'roughly pre-war' and Brent fell on Gulf 'export flows', while Kpler has crude transits at about half the early-November level and Windward's AIS-visible counts are single digits. Selective Iranian control and enforcement by fire remain active watches. No November war-risk quote. Watches: blacklist — FIRED 17 Nov; enforcement and selective control (active); limpet/anchorage — closer (unconfirmed sightings); 15+/day lane test, Salalah meeting, 0.5% insurance — not fired.",
  "current": {
-  "status": "Day 266: 2-Nov blacklist watch FIRED on its letter (NAVIG8 MESSI — listed ADNOC tanker struck 17 Nov and identified by JMIC 115/Maritime Executive; attacker unnamed); no new UKMTO-logged hit 19–20 Nov; Iranian mine claims unconfirmed; flows evidence conflicts (Reuters 'roughly pre-war' vs Kpler 'about half')",
+  "status": "Day 271: SEVERE — ~10 tanker strikes in 1 week (incl. 3 Sinokor VLCCs in convoy & anchored CTI Helen off Dibba OPL); ~7 AIS transits/day (~8% baseline); PGSA blacklisted 26 tugboats; IRGC 25 Nov mine claims unconfirmed.",
   "transits": "Windward AIS-visible 24 h to 18 Nov: 6 (2 in / 4 out); JMIC (15 Nov): ~28 US-facilitated/day, 227 at anchor; Kpler: crude 8.5 mb/d through 16 Nov ('about half' early Nov); Reuters relay 'roughly pre-war' — unreconciled",
   "incidents": "16–18 Nov: ON PHOENIX (16), Tara Gas (16–17; abandoned; one Indian missing), NAVIG8 MESSI (17; ADNOC L&S; 1 Jordanian missing, 11 injured), outbound tanker (18 Nov 16:45 UTC); DAR SALWA (13 Nov, JMIC) — attacker unnamed in every case",
   "gap": "Physical–futures gap (EIA spot vs Dec futures): $8.55 (21 Oct), $12.22 (22), $11.58 (23), $12.31 (26), $9.22 (27) — oscillating around $10; the 16–21 Oct '$6–10' re-widened after 21 Oct."
  },
  "active_triggers": [
-  {
-   "condition": "Hormuz reopens to all traffic (even partially)",
-   "status": "reversed_closed",
-   "cascade": [
-    "brent-crude",
-    "india",
-    "inr-usd",
-    "shipping-tankers",
-    "nifty-50"
-   ],
-   "added": "2026-03-23",
-   "note_2026-06-06": "STAYS WATCHING. No reopening on Day ~99 — transits still ~10/day vs ~95 normal. The 5-6 June overnight exchange (4 drones toward Hormuz, all intercepted; US Goruk/Qeshm strike) and Rezaei's sovereignty/Oman/toll rhetoric are NOT closure or reopening acts; throughput unchanged. No move.",
-   "note_2026-06-10": "STAYS WATCHING. No reopening — the Strait became the locus of a US-Iran kinetic exchange (Apache downed over Hormuz 8 Jun; US strikes on Iranian coastal air-defense near the Strait 9 Jun; Iran's 10-June Gulf strikes launched from the region). Traffic ~-95%; IEA 'largest supply disruption in history.' Structure unchanged.",
-   "note_2026-06-12": "STAYS WATCHING — but for the first time the vector points TOWARD reopening (deal terms: pre-war volumes within 30 days). NOT fired: unsigned, and Araghchi says Iran retains 'control' even post-deal, so a clean reopening is not assured. Fires only on operationally-confirmed restored transit.",
-   "note_2026-06-13": "STAYS WATCHING. A signed deal would reopen 'immediately without tolls' (~30 days to pre-war volumes) — but it is unsigned, Iran retains a 'service fee' role, and demining/restart delays actual normalization. Fires only on operationally-confirmed restored transit.",
-   "note_2026-06-16": "2026-06-16: Reopening AGREED on paper (within 30d) but NOT operational — strait still closed Day 107, zero transit surge. STAYS watching until actual transits resume.",
-   "note_2026-06-17": "2026-06-17: MOVED watching->active. The US naval blockade — the mechanism that closed Hormuz — is being removed by CONFIRMED order of two governments (Trump's authorisation + Iran's confirmation), and first transits are reported. 'Even partially' threshold met by the confirmed blockade removal. This is a confirmed de-escalation ACTION, not rhetoric.",
-   "note_2026-06-18": "2026-06-18: WALKED BACK active->watching. Yesterday's activation rested partly on a single-source transit report; independent AIS now shows traffic UNCHANGED (foreign-flag absent, ~95% below pre-war). The 48h reconfirm flagged in the 17 Jun verification FAILED. The blockade-removal ORDER stays confirmed, but 'reopens even partially' requires actual traffic, which is not occurring. Disciplined self-correction -- revert to watching until AIS shows foreign-flag transit resumption.",
-   "note_2026-06-19": "2026-06-19: RE-ACTIVATED watching->active. Distinct from the 18 Jun walk-back: this time ~13 foreign transits are AIS-CONFIRMED (Starboard), not a single-source claim, alongside the signed MoU and lifted blockade. 'Even partially' threshold met by operational data. Full normalisation still pending (95% below pre-war).",
-   "note_2026-06-20": "2026-06-20: STAYS active. ~7 ships through since the deal confirms the partial reopening continues; full-normalisation (>30/day) still pending.",
-   "note_2026-06-22": "2026-06-22: STAYS active. 55 ships transited — reopening accelerating. Iran's verbal closure does NOT reverse this (no enforcement; rhetoric-not-action discipline).",
-   "note_2026-06-23": "2026-06-23: STAYS active but FALTERING — transits fell to 12 (Sun); chilling effect via caution. Watch for re-closure if transits trend to zero. No enforced blockade (CENTCOM: traffic flows).",
-   "note_2026-06-26": "2026-06-26: STAYS active — 49 transits 24 Jun (wartime high), 43 on 25 Jun. Recovery real but now IRGC-policed.",
-   "note_2026-07-04": "2026-07-04: STAYS active (partial reopening real: counts 2-3x w/w) — but 'all traffic' is false while Iran designates routes, demands tolls, and LNG shows zero AIS-visible flow. Reopening is PARTIAL + CONDITIONAL.",
-   "note_2026-07-17": "2026-07-17: REVERSED to closed-in-fact — the partial reopening (peak 49/day) died 6-14 Jul. Status returned to the closure regime with BOTH an Iranian declaration and a US blockade layered on top."
-  },
-  {
-   "condition": "US attempts naval escort or forced opening of Hormuz",
-   "status": "fired_active",
-   "cascade": [
-    "iran",
-    "brent-crude",
-    "united-states",
-    "shipping-tankers"
-   ],
-   "added": "2026-03-23",
-   "note_2026-07-17": "2026-07-17: FIRED — the US IS attempting exactly this: blockade of Iranian ports + escort claims (8+ mb 12 Jul) + Vance 'it will be open' + Trump 'guardian of Hormuz'. The trigger's cascade (Iran counter-response) also fired: tanker cruise-missile attacks 13-14 Jul."
-  },
   {
    "condition": "War risk insurance for Gulf transits breaks below 0.5% hull value (normalization threshold) — REFRAMED 2026-05-06: 'AWRP normalization toward 0.5% within 10 sessions' is now the diplomatic-track-durability test under the Trump pause framework",
    "status": "watching",
@@ -60,101 +22,9 @@
    ],
    "added": "2026-04-16",
    "reframed": "2026-05-06",
-   "note_2026-06-10": "STAYS WATCHING — and a correction-grade RE-BASE: Gulf war-risk cover is now ~4% of hull value per 7-day transit (The National, 3 Jun), NOT the ~1% carried in recent briefs. Far from the 0.5% normalization threshold; cover RISING, not normalizing. The US directed the DFC to provide a political-risk reinsurance facility up to $40bn to keep Hormuz shipping moving.",
-   "note_2026-06-16": "2026-06-16: Premiums (~0.5% of cargo, up from ~0.2%) now signalled to DECLINE and VLCC rates easing off the ~$50K/day Israel-strike spike — the unwind is BEGINNING from the physical side, but not yet below 0.5% normalized and strait still closed. STAYS watching; convergence underway.",
-   "note_2026-06-17": "2026-06-17: Blockade lift should drive sharp insurance/VLCC normalization, but no confirmed sub-0.5% level yet. STAYS watching; unwind accelerating.",
-   "note_2026-06-19": "2026-06-19: First transits + signing should start normalization; insurers easing but not yet below pre-war 0.2-0.5%. STAYS watching.",
    "notes": "REVIEWED 2026-09-22 — STAYS WATCHING — no September premium print (4th brief GAP); last Marsh 7.5–10% (22 Jul).\n[prior] REVIEWED 2026-09-17 — STAYS WATCHING — no Gulf AWRP print since July (7.5–10%); GAP for a third brief.\n[prior] REVIEWED 2026-09-14 — STAYS WATCHING — no fresh Sep print (GAP); last hard print 7.5–10% of hull; direction worse (air-cover rationing, TD3C doubling).",
-   "note_2026-10-26": "[reviewed, stays watching] NOT FIRED — 6–10% of hull (14 Oct re-report).",
-   "note_2026-10-31": "[reviewed, stays watching] NOT FIRED — no new print; last band 6–10% of hull; limpet method raises risk for anchored ships. (intel KIN-A10)",
-   "note_2026-11-03": "[reviewed, stays watching] NOT FIRED — 6–10% of hull. (intel KIN-A7)",
-   "note_2026-11-04": "[reviewed, stays watching] NOT FIRED — no repricing found after 1 Nov; last range 6–10% of hull. (intel KIN-A9, MAC-A10)",
-   "note_2026-11-05": "[reviewed, stays watching] NOT FIRED — no new quote. (intel KIN-A9)",
-   "note_2026-11-06": "[reviewed, stays watching] NO DATA. (intel MAC-A10)",
-   "note_2026-11-08": "[reviewed, stays watching] NO DATA. (intel KIN-A10)",
-   "note_2026-11-09": "[reviewed, stays watching] NOT FIRED — no November quote (October 6–10% of hull). (intel MAC-A10)",
-   "note_2026-11-10": "[reviewed, stays watching] NO DATA — no November quote. (intel KIN-A9)",
-   "note_2026-11-11": "[reviewed, stays watching] NO DATA — no November quote. (intel KIN-A9)",
-   "note_2026-11-12": "[reviewed, stays watching] NO DATA — no November quote. (intel MAC-F)",
-   "note_2026-11-13": "[reviewed, stays watching] NO DATA — one outlet's 7.5–10% of hull estimate is undated; no Lloyd's/AWRP November quote. (markets F)",
-   "note_2026-11-15": "[reviewed, stays watching] NOT FIRED — a 'Marsh data… 3 to 10 percent of hull' band (relay; chain unverified); no Lloyd's/AWRP print. (markets F)",
-   "note_2026-11-16": "[reviewed, stays watching] NOT FIRED — no November quote; last relayed range 6–10% of hull (October); UKMTO threat 'severe' (relay). (intel MAC B-4)",
    "note_2026-11-19": "[reviewed, stays watching] NOT FIRED — NO DATA: no November percentage quote; latest mid-October 6–10% of hull; an Al Jazeera headline 'US official says Hormuz insurance hits $64m' (18 Nov) unread, unit unknown. Direction: attacks with casualties argue against normalisation. (intel KIN A9, MAC B-1)",
    "note_2026-11-20": "[reviewed, stays watching] NOT FIRED — NO DATA: no November percentage quote (latest mid-October 6–10% of hull); Acting Navy Secretary Cao's '$64 million' per crossing (Senate, 17 Nov) is questioned by Windward (unit unclear); MARAD memo headline warns of further spikes. Direction: the 16–18 Nov casualties argue against normalisation. (markets.md F; intel KIN A9)"
-  },
-  {
-   "condition": "Iran formally reopens Hormuz to all traffic within 14-21 days of May 5 pause (by 2026-05-26) — would collapse tanker spot rates -15-25%",
-   "status": "resolved",
-   "cascade": [
-    "shipping-tankers",
-    "marine-war-risk-insurance",
-    "brent-crude",
-    "india"
-   ],
-   "added": "2026-05-06",
-   "note_2026-06-02": "EXPIRED UNTRIPPED. The deadline (2026-05-26) passed with no reopening, and the vector has since INVERTED: on 1 June Iran threatened to 'completely close' Hormuz (CLAIMED escalation from selective control). Operationally the strait remains at ~4 ships/day (CNN '94 days of paralysis'). Status moved `watching` -> `resolved` (expired untripped) — a confirmed non-event on the reopening side; the live risk is fuller closure, not reopening."
-  },
-  {
-   "condition": "Second commercial vessel attack within 7 days inside Qatari EEZ following Sunday May 10 bulk carrier strike — confirms IRGC graduated-pressure-on-mediator-coastline pattern",
-   "status": "expired",
-   "cascade": [
-    "qatar",
-    "iran",
-    "strait-of-hormuz",
-    "shipping-tankers",
-    "marine-war-risk-insurance",
-    "brent-crude"
-   ],
-   "added": "2026-05-10",
-   "status_changed": "2026-09-14",
-   "notes": "REVIEWED 2026-09-14 — EXPIRED — May-dated window; superseded by the general Sept re-escalation."
-  },
-  {
-   "condition": "Kharg Island slick re-appears on subsequent satellite passes (Copernicus Sentinel) within 14 days — confirms Iran storage-overflow / regime-dumping hypothesis vs European-tanker-waste counter-claim",
-   "status": "activated",
-   "cascade": [
-    "iran",
-    "brent-crude",
-    "strait-of-hormuz",
-    "shipping-tankers"
-   ],
-   "added": "2026-05-10",
-   "activated": "2026-05-12",
-   "activation_note": "Second slick detected May 11-12 (~12-20 sq km, smaller but persistent; UN warned 'major disaster' risk). Re-appearance has now occurred. Hypothesis tilt toward storage-overflow / regime-dumping has strengthened modestly; CAUSE remains formally contested (Iran maintains European tanker waste claim).",
-   "note_2026-06-11": "STAYS WATCHING. Trump's 11 Jun Truth Social Kharg-seizure post is the strongest rhetorical signal yet but was walked back same-cycle ('not sure America has the stomach') with NO force-posture/amphibious-group reporting. Window closes 2026-06-15; watch daily through Sunday.",
-   "note_2026-06-12": "STAYS WATCHING — probability fallen with the cancelled strikes and the deal track. Window closes 15 Jun."
-  },
-  {
-   "condition": "Second Red Sea shipping incident within 7 days of May 11 Hodeidah-area UKMTO advisory — would collapse Houthi non-action read",
-   "status": "untripped_expired",
-   "cascade": [
-    "houthis",
-    "iran",
-    "shipping-tankers",
-    "brent-crude",
-    "red-sea"
-   ],
-   "added": "2026-05-12",
-   "expired": "2026-05-18",
-   "expiry_note": "Day 7 of 7 closes Monday May 18 with no second incident confirmed. UKMTO recent-incidents page shows no new advisory through Monday morning IST; MARAD 2026-006 stands without supplement. **Houthi non-action during a publicly-hardening US kinetic-preparation phase** (NYT preparation report May 16, Trump 'clock is ticking' May 17, Trump-Netanyahu call May 17, Saudi drone interception May 17, UAE Barakah drone strike May 17) **is the cleanest behavioural divergence from the March-April pattern** when Houthi attacks compounded with US escalation rhetoric. The May 11 Hodeidah unclaimed incident now reverts to 'single unclaimed event' rather than start of a new pattern. Pair with TASS/Xinhua non-amplification of Trump posts — coordinated quietism across Iran's proxy and patron networks against US kinetic noise. The investor read: Iran signalling escalation control, not escalation."
-  },
-  {
-   "condition": "US ground operation against Kharg Island launched within 30 days of NYT preparation report (by 2026-06-15)",
-   "status": "expired",
-   "cascade": [
-    "iran",
-    "united-states",
-    "israel",
-    "brent-crude",
-    "strait-of-hormuz",
-    "marine-war-risk-insurance",
-    "shipping-tankers"
-   ],
-   "added": "2026-05-17",
-   "note": "NYT (Friday May 15 / Saturday May 16, citing two Middle Eastern officials) REPORTED ground forces to seize Kharg Island as one of two options for renewed US strikes. Kharg handles up to 90% of Iranian oil exports. Iran has REPORTEDLY moved air defenses to Kharg in recent weeks. If operation launches, Brent gaps +$8-15 toward $130-145 per markets-dossier reversibility map; AWRP doubles; VLCC rates re-rate.",
-   "note_2026-06-10": "STAYS WATCHING. No Kharg ground operation; the US response to the Apache downing was air/missile 'warning-shot' strikes on ~20 Iranian coastal air-defense sites near the Strait, not a ground op.",
-   "status_changed": "2026-09-14",
-   "notes": "REVIEWED 2026-09-14 — EXPIRED (by-date passed 15 Jun; no ground op). Kharg was instead the target of tanker strikes (4 Sep, off Kharg)."
   },
   {
    "condition": "Iran-permitted Chinese transit exceeds 50 vessels/week sustained 2 weeks (the selective-transit instrument becomes a structural rather than diplomatic-event signal)",
@@ -168,20 +38,6 @@
    "added": "2026-05-17",
    "note": "Day 3 of 14 measurement window. No incremental vessel-count update published over the weekend. If sustained, Iran's selective Hormuz instrument is operationally durable, not a one-week diplomatic gesture.",
    "notes": "REVIEWED 2026-09-22 — STAYS WATCHING — no data; Wang Yi (19 Sep) publicly urged 'opening of the Strait at an early date' — a shift in Beijing's emphasis ahead of Xi's 23–25 Sep US visit.\n[prior] REVIEWED 2026-09-17 — STAYS WATCHING — no data this window.\n[prior] REVIEWED 2026-09-14 — STAYS WATCHING — instrument overtaken: Kpler says Iranian permit control eroded in Aug; Iran granted Iraqi tankers permits (22 Aug). No 50/week data.",
-   "note_2026-10-26": "[reviewed, stays watching] No data.",
-   "note_2026-10-31": "[reviewed, stays watching] NO DATA in window.",
-   "note_2026-11-03": "[reviewed, stays watching] No data. (intel KIN-A6)",
-   "note_2026-11-04": "[reviewed, stays watching] No evidence in the 3 Nov (~14:00 IST)–4 Nov (~17:45 IST) window bearing on this condition (six-desk sweep); unchanged.",
-   "note_2026-11-05": "[reviewed, stays watching] NO DATA.",
-   "note_2026-11-06": "[reviewed, stays watching] NO DATA. (intel KIN)",
-   "note_2026-11-08": "[reviewed, stays watching] NO DATA. (intel KIN)",
-   "note_2026-11-09": "[reviewed, stays watching] NO DATA. (intel KIN-A5)",
-   "note_2026-11-10": "[reviewed, stays watching] NO DATA. (intel KIN)",
-   "note_2026-11-11": "[reviewed, stays watching] NO DATA. (intel KIN-A5)",
-   "note_2026-11-12": "[reviewed, stays watching] NO DATA. (intel KIN-A7)",
-   "note_2026-11-13": "[reviewed, stays watching] NO DATA. (intel KIN)",
-   "note_2026-11-15": "[reviewed, stays watching] NO DATA. (intel KIN)",
-   "note_2026-11-16": "[reviewed, stays watching] NO DATA — no count found. (intel KIN)",
    "note_2026-11-19": "[reviewed, stays watching] NO DATA — no count found (a Bloomberg headline mentions a Chinese-owned tanker hit near Hormuz, unread). (intel KIN A9, MAC cross-desk)",
    "note_2026-11-20": "[reviewed, stays watching] NO DATA — no Chinese transit count found; SCMP headline (20 Nov): China's Gulf oil imports at their 'highest level since start of Iran war' — an import figure, unread, not a transit count. (intel MAC cross-desk)"
   },
@@ -195,39 +51,9 @@
     "inr-usd"
    ],
    "added": "2026-03-31",
-   "note_2026-06-10": "STAYS active. The 7-10 June US-Iran kinetic exchange occurred AROUND the Strait (Apache downing, US coastal-air-defense strikes, Iran's Gulf strikes launched from the region) but did not change the selective-control structure; ISW (6 Jun) reads Iran's 'protection racket' continuing.",
-   "note_2026-06-11": "STAYS active. The 10 Jun 'complete closure' declaration supersedes the selective-control framing as POLICY (no nationality exceptions), but enforcement is unconfirmed and CENTCOM says transits continue -- the operative regime on the water is unchanged. Stays active pending operational confirmation of the closure.",
    "notes": "REVIEWED 2026-09-22 — REMAINS ACTIVE — Ghalibaf/Zolqadr restate closure-until-conditions; escorted Saudi VLCCs transit; five unattributed strikes.",
-   "note_2026-10-26": "[reviewed, stays active] Remains active — Iran-controlled northern route vs Omani southern corridor (JMIC); PGSA list 124.",
-   "note_2026-10-31": "[reviewed, stays active] STAYS ACTIVE. Iran now writes it into its peace terms: recognise the Oman-agreed routes, close others (Araghchi, 31 Oct, Arabic relays — REPORTED); incompatible with the leaked draft's 'reopen to international traffic within seven days'. (intel DIP-A13)",
-   "note_2026-11-03": "[reviewed, stays active] Stays ACTIVE, reinforced — blacklist ~240 ships (2 Nov); an Iran-cleared ship (Al Mayeda) hit anyway. (intel KIN-B1/B3)",
-   "note_2026-11-04": "[reviewed, stays active] Stays ACTIVE, reinforced — 'sovereignty' demand (Abdollahi); 'pardoned' countries list (MP, CLAIMED). (intel DIP-A5, IND-B1)",
-   "note_2026-11-05": "[reviewed, stays active] Stays ACTIVE — 'pardoned' list (India, China, Iraq, Qatar) per an MP; no Indian answer. (intel KIN-A8)",
-   "note_2026-11-06": "[reviewed, stays active] Stays ACTIVE — Al Jazeera (6 Nov) details Iran's Hormuz 'exemption' for India and China with transit fees and medicine attached (per an Iranian MP); IRGC Navy calls unauthorised routes 'unsafe and closed'. (intel KIN, IND-A7)",
-   "note_2026-11-08": "[reviewed, stays active] Stays ACTIVE — IRGC Navy: unauthorized routes 'will certainly hit a mine'; the IRGC says the strait stays closed until the seven conditions are met. (intel KIN)",
-   "note_2026-11-09": "[reviewed, stays active] Stays ACTIVE — IRGC Navy (9 Nov): no unauthorised vessel transited overnight; the 'smuggling' route 'completely halted'; nav aids in the southern strait destroyed (CLAIMED). (intel KIN-A3) A near-identical claim ran 23 Oct (Mehr via Shafaq News, 13:08 UTC: unauthorised traffic 'stopped completely after navigational aid systems were destroyed'), so the 9-Nov line may be a repeat; when the aids were destroyed, if they were, is unknown.",
-   "note_2026-11-10": "[reviewed, stays active] [stays active] Selective control continues (IRGC claims; JMIC SEVERE). (intel KIN-A4)",
-   "note_2026-11-11": "[reviewed, stays active] STAYS ACTIVE — Rezaei: Hormuz 'will not be reopened' until the seven conditions are 'fully implemented'; Bahri's ship-management president says four Bahri ships crossed with US government-level support (Bloomberg via relays; paraphrase). (intel DIP-A4, KIN-B3)",
-   "note_2026-11-12": "[reviewed, stays active] STAYS ACTIVE, reinforced in words — Ghalibaf (Al Jazeera): Hormuz will 'never return' to its pre-war status; 'There are no free waters… the 1982 [UNCLOS] does not apply to the strait'; claims an Iran–Oman understanding on the traffic separation scheme (Oman silent); Rezaei: reopening only when the US accepts Iran's core positions. (intel DIP-B1/A3)",
-   "note_2026-11-13": "[reviewed, stays active] STAYS ACTIVE — two Iranian navies' mine claims; ~211 ships at anchor east of Hormuz (JMIC). (intel KIN)",
-   "note_2026-11-15": "[reviewed, stays active] STAYS ACTIVE — Windward: 9 AIS-dark crossings on 13 Nov; IEA: Gulf exports via 'dark crossings'; ~211 ships stationary east of Hormuz (JMIC). (intel KIN-A7; SAU-A6)",
-   "note_2026-11-16": "[reviewed, stays active] STAYS ACTIVE — Iranian mine claims and warnings to avoid 'restricted areas' (Artesh, 16 Nov); no independent transit count. (intel KIN)",
    "note_2026-11-19": "[reviewed, stays active] STAYS ACTIVE — Artesh says the three tankers it claims had switched off navigation 'before entering an off-limits area'; Windward: AIS-visible transits 2–8/day, northern corridor, inbound ships dark. (intel KIN A7, A9)",
    "note_2026-11-20": "[reviewed, stays active] STAYS ACTIVE — the IRGC Navy (19 Nov) says tankers on routes it calls unauthorised 'will be dealt with decisively' and claims two mined supertankers (CLAIMED); a ship on Iran's non-compliance list (NAVIG8 MESSI) was struck on 17 Nov (attacker unnamed); JMIC: ~28 US-facilitated transits/day and 227 vessels at anchor east of the strait (15-Nov update). (intel KIN A5, A6, A9)"
-  },
-  {
-   "condition": "Physical-futures gap closes below $10/bbl (Dated Brent converges to Brent futures)",
-   "status": "fired",
-   "cascade": [
-    "brent-crude",
-    "shipping-tankers",
-    "marine-war-risk-insurance"
-   ],
-   "added": "2026-04-18",
-   "notes": "REVIEWED 2026-09-22 — STAYS WATCHING — opposite: gap ~$30 (Oman/Dated >$130 vs Nov futures $100–102), widest of cycle (REPORTED, no fresh assessor print).\n[prior] REVIEWED 2026-09-17 — STAYS WATCHING — inverted and wider: >$20 physical over paper.\n[prior] REVIEWED 2026-09-14 — STAYS WATCHING — inverted: physical leads (TD3C 2x; Yanbu outage). Gap widening, not closing.",
-   "status_changed": "2026-10-26",
-   "note_2026-10-26": "[watching → fired] FIRES on proxies: EIA Brent spot $119.33/$118.82/$115.22 vs December futures $109.86/$109.55/$108.79 on 16/19/20 Oct = $9.5/$9.3/$6.4; CommodityScope indicative $126.69 vs $116.72 on 23 Oct ≈ $10.0. No Platts/Argus print. Mechanism: physical FELL (Gulf exports near pre-war, Oman–Dubai $4.22) while futures ROSE on event premium. (markets C2)",
-   "note_2026-10-31": "[stays fired — annotated borderline; wording corrected after fact-check] The fire was supported on 16–21 Oct (EIA gap vs Dec futures $9.47, $9.27, $6.43, $8.55); only the 23-Oct 'indicative' input was wrong. The gap then RE-WIDENED: $12.22 (22 Oct), $11.58 (23), $12.31 (26), $9.22 (27) — it oscillates around $10 rather than settling below it. Direction (premium migrated from barrel to screen) holds. (intel MAC-A2; Chief-of-Station FRED check)"
   },
   {
    "condition": "Operationally-confirmed ENFORCEMENT of the 10 Jun complete-closure declaration -- Iran actually fires on / disables a transiting NEUTRAL vessel, verified by UKMTO or an independent maritime tracker (not an IRGC claim) -- converts the declaration from policy to action",
@@ -241,30 +67,7 @@
    ],
    "added": "2026-06-11",
    "note": "As of 11 Jun the closure is a DECLARATION; the only enforcement is the IRGC's uncorroborated 2-tanker claim, which CENTCOM contradicts. This trigger fires only on operationally-verified enforcement against a neutral hull -- the event that would convert the dead war-premium into a violent Brent gap toward $110+ and double AWRP. The market is positioned for choreography; this is the un-priced tail.",
-   "note_2026-06-12": "STAYS WATCHING. No new operationally-confirmed strike on a neutral hull this window; the blockade stays 'in full force until finalized' but the deal track lowers near-term enforcement-escalation risk.",
-   "note_2026-06-16": "2026-06-16: No new enforcement action; ceasefire holding. De-escalation, no fresh closure-enforcement signal.",
-   "note_2026-06-17": "2026-06-17: Superseded — blockade now lifting, not enforcing closure.",
-   "note_2026-06-22": "2026-06-22: Iran DECLARED closure (20 Jun) but NO operational enforcement — 55 ships transited. STAYS watching — fires only if Iran actually fires on/turns back a vessel.",
-   "note_2026-06-23": "2026-06-23: Still no Iranian enforcement — dark vessels are shipowner caution, not interdiction. STAYS watching.",
-   "note_2026-06-26": "2026-06-26: ACTIVATED watching->active. IRGC turn-backs 25 Jun are CONFIRMED ACTION — Windward corroborated 5 vessels turned + 1 dark, matching the IRGC claim (2 sources, operational). Distinct from the 20 Jun verbal 'closure' (which CENTCOM refuted): this time vessels were actually turned back. Partial enforcement, not full blockade (43 transits still occurred).",
-   "note_2026-06-27": "2026-06-27: Escalated — the IRGC enforcement (turn-backs) led to a cargo-ship drone attack and a US retaliatory strike. Stays active; now part of a kinetic cycle.",
-   "note_2026-07-04": "2026-07-04: STAYS active — the 27-Jun Kiku drone strike was the last CONFIRMED enforcement act (operational, CENTCOM/AP-verified). Since the 28-29 Jun stand-down: zero confirmed enforcement incidents in 6 days; IRGC route threats are RHETORIC. De-activation condition: 14 days without an enforcement incident AND war-risk premium softening (Marsh says underwriters want 2-4 weeks).",
-   "note_2026-07-17": "2026-07-17: ACTIVE-ESCALATED — 6+ confirmed vessel attacks 6-14 Jul with seafarer deaths; the de-activation clock (14 clean days) reset repeatedly and is now moot. This trigger's condition is the war's daily reality.",
    "notes": "CORRECTED 2026-10-13 (Fact-Checker H3): status ACTIVE stands — on UKMTO-verified strikes on neutral hulls plus a UKMTO-reported IRGC hail-and-turn-back off Khasab (~4 Oct). The earlier 'WITH attribution' label is WITHDRAWN: attribution remains REPORTED/CLAIMED — IRGC claims (excluded by the trigger text; one shown false, NV Sunshine), Artesh chief of staff/joint coordinator Sayyari's general statement ('struck blows against enemy vessels'; referent unspecified; Press TV ran it as a conditional threat) and the US-led JMIC — not UKMTO or an independent tracker.\n[prior] REVIEWED 2026-10-13 — RE-CONFIRMED ACTIVE, now WITH attribution on record (Chief-of-Station ruling): UKMTO-verified strikes on neutral hulls many times over (Valthera/Marshall Is. 11 Oct; Cape Dao/Antigua 23 Sep; On Peace/Panama 6 Oct) + Iran's own armed-forces chief admitting the campaign (Sayyari ",
-   "note_2026-10-26": "[reviewed, stays active] REMAINS ACTIVE; ATTRIBUTION UPGRADED to 'REPORTED — campaign-level, now incl. an independent tracker': Lloyd's List Intelligence (22 Oct) in its own voice ('Iran's most frequently targeted vessel type'), Iranian officials' admission to Reuters (14 Oct), Rezaei on record, CENTCOM's IRGC-projectile finding on GFS Pride, JMIC. Not CONFIRMED: no incident-level UKMTO/flag-state attribution; Iran's specific claims repeatedly false. (intel KIN-A2; CoS reconciliation)",
-   "note_2026-10-31": "[reviewed, stays active] STAYS ACTIVE. Physical leg met again (UKMTO 186–189-26, RITI). Attribution: campaign-level (Iranian 'mine strike' framing, Lloyd's List, WINEP) plus an incident-level FT attribution of the Louise 1 limpet attack to 'Iranians' — REPORTED (unnamed sources; no flag state or UKMTO attribution), so NOT upgraded to CONFIRMED. (intel KIN-A1/A3/B1)",
-   "note_2026-11-03": "[reviewed, stays active] Stays ACTIVE — physical leg met again (UKMTO 191–193-26; Al Jusufi); attribution campaign-level only. (intel KIN-A3)",
-   "note_2026-11-04": "[reviewed, stays active] Stays ACTIVE — physical leg met again (UKMTO 195-26, Grit); attribution still campaign-level. (intel KIN-A4)",
-   "note_2026-11-05": "[reviewed, stays active] Stays ACTIVE — no change; IRGC claims of mined tankers unverified. (intel KIN-A5)",
-   "note_2026-11-06": "[reviewed, stays active] Stays ACTIVE — UKMTO 196-26: a tanker (OSINT: *Velos Sapphire*, Greek-operated) struck by 'two unidentified projectiles' 50 nm north of Madinat ash Shamal, Qatar, 23:20 UTC 4 Nov; one seafarer killed (Lloyd's List) or missing (IMO); unclaimed. IRGC/Artesh claimed five tankers and a tug Thu, two more Fri — none named, none matched to UKMTO (~17 claimed since 1 Nov, 0 verified mine strikes). (intel KIN-A3/A5)",
-   "note_2026-11-08": "[reviewed, stays active] Stays ACTIVE — UKMTO 197-26 (22:00 UTC 5 Nov, 16 nm east of Khasab): explosion at a tanker's port-side waterline, crew safe, ship continued (unattributed). 198-26 (7 Nov, ~18 nm east of Khor Fakkan, 'military forces') fits CENTCOM's disabling of the *Huda* — a US action, not Iranian. *Velos Sapphire*: the dead seafarer was Filipino (DMW, 7 Nov). (intel KIN-A6/A7)",
-   "note_2026-11-09": "[reviewed, stays active] Stays ACTIVE — UKMTO 199-26 (tanker on fire ~8 nm NW of Khasab, ~19:20 UTC Sat 7 Nov, crew evacuated, 'suspicious activity', cause not given — missed by the 8-Nov brief; the first UKMTO report since 1 Nov whose effect fits an Iranian mine claim, not a verified mine strike) and 200-26 (an outbound tanker 'struck by an unknown projectile', crew safe). (intel KIN-A4)",
-   "note_2026-11-10": "[reviewed, stays active] [stays active] UKMTO reclassified 199-26 (Khasab tanker fire, 7 Nov) as an 'attack'; IRGC claims two more tankers halted and a mine hit (no UKMTO match). (intel KIN-A4)",
-   "note_2026-11-11": "[reviewed, stays active] STAYS ACTIVE — UKMTO 201-26 (projectile) and 202-26 (suspicious activity); ADNOC vessel damaged in UAE waters; no attacker named by UKMTO. (intel KIN-A4/B1)",
-   "note_2026-11-12": "[reviewed, stays active] STAYS ACTIVE — Ambrey: a projectile hit a merchant ship's engine room ~7 nm NE of Lima, disabling it (11 Nov, Riviera); UKMTO tanker incident (11 Nov); NCC Fajr 'possible attack'; no attacker named by UKMTO. (intel KIN-A3/A4)",
-   "note_2026-11-13": "[reviewed, stays active] STAYS ACTIVE, reinforced — UKMTO confirms the NCC Fajr attack; UKMTO 204-26 Dominica Prosperity hit ~14 nm NW of Ras Al Khaimah; JMIC four tanker attacks in the week, 181 since 1 March; attackers unnamed by UKMTO. (intel KIN-A3/A4/A5)",
-   "note_2026-11-15": "[reviewed, stays active] STAYS ACTIVE — UKMTO weekly: 'at least seven tankers were attacked in and around the Strait of Hormuz in the week to 11 November'; Iran's 13–14 Nov mine claims are unverified and do not add to it; IRGC 'Hormuz is closed' restates the declaration. (intel KIN-A7)",
-   "note_2026-11-16": "[reviewed, stays active] STAYS ACTIVE — UKMTO independently logged a tanker attack (15 Nov) inside the Gulf; attacker unnamed; Iran claims six mine hits in two days; VLCC TD3C vs TD34 gap ~$770k/day. (intel KIN-2, MAC B-4)",
    "note_2026-11-19": "[reviewed, stays active] STAYS ACTIVE — strengthened: UKMTO-logged disabling hits on transiting ships (ON Phoenix 207-26, 16 Nov; Tara Gas 208-26, hit 16 and 17 Nov, abandoned, one Indian missing; an outbound tanker 18 Nov 16:45 GMT) and the ADNOC L&S ship (17 Nov, 11 injured, 1 missing). UKMTO and owners say 'projectile' and name no attacker; Iran's navies call them 'mine' hits. (intel KIN A5; CoS R4)",
    "note_2026-11-20": "[reviewed, stays active] STAYS ACTIVE — no new UKMTO-logged hit 19–20 Nov (UKMTO site blocked; moderate confidence); the 16–18 Nov disabling hits stand (ON PHOENIX, Tara Gas, NAVIG8 MESSI — now identified, an outbound tanker 18 Nov), plus DAR SALWA (13 Nov) newly in JMIC 115; UKMTO, JMIC and owners name no attacker ('unknown projectiles'); Iran's navies call them 'mine' hits. (intel KIN A5–A7)"
   },
@@ -279,22 +82,8 @@
    "notes": "REVIEWED 2026-10-13 — STAYS WATCHING — FURTHER AWAY: 15+ reached on some late-Sep/early-Oct days but never with zero attacks; Kpler 7 on 6 Oct; attacks on ~15 of the last 21 days.\n[prior] REVIEWED 2026-09-22 — STAYS WATCHING — NOT MET on either leg: counts 8–17/day (gCaptain/PortWatch/Windward) and five UKMTO-logged attacks in the window. Cooper's 'six-month-high FLOWS' is barrels via escorted VLCCs, not vessel count.\n[prior] REVIEWED 2026-09-17 — STAYS WATCHING — independent counts ",
    "status": "watching",
    "added": "2026-09-14",
-   "note_2026-10-26": "[reviewed, stays watching] NOT FIRED — UKMTO-logged attacks on 7 of 11 days 13–23 Oct; independent counts 10–14/day.",
-   "note_2026-10-31": "[reviewed, stays watching] NOT FIRED — attacks 29–30 Oct; independent counts single digits.",
-   "note_2026-11-03": "[reviewed, stays watching] NOT FIRED — attacks every day 1–2 Nov.",
-   "note_2026-11-04": "[reviewed, stays watching] NOT FIRED — single-digit AIS crossings; an attack on 3 Nov. (intel KIN-A8)",
-   "note_2026-11-05": "[reviewed, stays watching] NOT FIRED — the AIS tracker's 17.4/day (Nov) uses a different definition from Kpler; a UKMTO-logged attack (Grit, 3 Nov) sits inside any 5-day window. (intel KIN-A8)",
-   "note_2026-11-06": "[reviewed, stays watching] NOT FIRED — a UKMTO-logged attack (196-26) in the window resets the clean-week leg. (intel KIN-A8)",
-   "note_2026-11-08": "[reviewed, stays watching] NOT FIRED — 39 Friday, 14 next day; attacks logged (197-26). (intel KIN-A9)",
-   "note_2026-11-09": "[reviewed, stays watching] NOT FIRED — 18 crossings in the latest 24 hours (one tracker) but attacks logged (200-26). (intel KIN-A4/A5)",
-   "note_2026-11-10": "[reviewed, stays watching] NOT FIRED — attacks logged (199-26 reclassified, 200-26); trackers conflict on counts. (intel KIN-A4/A5)",
-   "note_2026-11-11": "[reviewed, stays watching] NOT FIRED — no Kpler count; two new UKMTO incidents. (intel KIN-A5)",
-   "note_2026-11-12": "[reviewed, stays watching] NOT FIRED — no Kpler count; new incidents 11 Nov (Ambrey, UKMTO, NCC Fajr). UKMTO weekly: traffic 'well below normal but not stalled'. (intel KIN-A7)",
-   "note_2026-11-13": "[reviewed, stays watching] NOT FIRED — AIS counts single to low double digits; attacks logged in the window. (intel KIN)",
-   "note_2026-11-15": "[reviewed, stays watching] NOT FIRED — single-digit counts; attacks logged. (intel KIN-A7)",
-   "note_2026-11-16": "[reviewed, stays watching] NO DATA — no Kpler count found; Reuters (relay) says Hormuz shipments 'nearly returned to pre-war levels' — unverified wording, not a Kpler 5-day series. (intel SAU cross-desk, KIN gaps)",
-   "note_2026-11-19": "[reviewed, stays watching] NOT FIRED — FAR: Windward AIS-visible counts ≤8/day 16–18 Nov, and UKMTO logged attacks in the window; no Kpler 5-day series. (intel KIN A9)",
-   "note_2026-11-20": "[reviewed, stays watching] NOT FIRED — FAR: no Kpler 5-day series; Kpler (via GN) has crude transits at 'about half the early-November level' through 16 Nov; Windward AIS-visible 6 ships in the 24 h to 18 Nov; and the 16–18 Nov hits fall inside any 5-day window ending this week. Reuters' 'roughly pre-war' is unverified. (intel KIN A9)"
+   "note_2026-11-20": "[reviewed, stays watching] NOT FIRED — FAR: no Kpler 5-day series; Kpler (via GN) has crude transits at 'about half the early-November level' through 16 Nov; Windward AIS-visible 6 ships in the 24 h to 18 Nov; and the 16–18 Nov hits fall inside any 5-day window ending this week. Reuters' 'roughly pre-war' is unverified. (intel KIN A9)",
+   "note_2026-11-25": "[reviewed, stays watching] 2026-11-25: NOT FIRED — FAR. ~7 AIS transits/day and ~10 tanker hits in one week."
   },
   {
    "condition": "The postponed Salalah Iran–Gulf Hormuz meeting CONVENES with Saudi Arabia AND Bahrain attending and a signed lane text",
@@ -308,32 +97,8 @@
    "notes": "REVIEWED 2026-10-13 — STAYS WATCHING — not reconvened; US rejected Iran–Oman joint management (The National 11 Oct).\n[prior] REVIEWED 2026-09-22 — STAYS WATCHING — no new date; Busaidi 'in the interest of consensus' (13 Sep) stands; Saudi amendments/Bahrain boycott unchanged.\n[prior] REVIEWED 2026-09-17 — STAYS WATCHING — no Omani date; Lavrov says 'several days… in Oman' (Russian claim); Rubio–Busaidi call acknowledged O",
    "status": "watching",
    "added": "2026-09-14",
-   "note_2026-10-26": "[reviewed, stays watching] NOT FIRED — superseded by Tehran-hosted formats (Saudi DM, 26 Oct).",
-   "note_2026-10-31": "[reviewed, stays watching] NOT FIRED.",
-   "note_2026-11-03": "[reviewed, stays watching] NOT FIRED.",
-   "note_2026-11-04": "[reviewed, stays watching] No evidence in the 3 Nov (~14:00 IST)–4 Nov (~17:45 IST) window bearing on this condition (six-desk sweep); unchanged.",
-   "note_2026-11-05": "[reviewed, stays watching] NOT FIRED.",
-   "note_2026-11-06": "[reviewed, stays watching] NOT FIRED — Oman's readout of Araghchi's call speaks of 'ending the state of war'; no meeting. (intel DIP-A3)",
-   "note_2026-11-08": "[reviewed, stays watching] NOT FIRED. (intel DIP, SAU)",
-   "note_2026-11-09": "[reviewed, stays watching] NOT FIRED — nothing found. (intel SAU)",
-   "note_2026-11-10": "[reviewed, stays watching] NOT FIRED — nothing found. (intel KIN, SAU)",
-   "note_2026-11-11": "[reviewed, stays watching] NOT FIRED. (intel)",
-   "note_2026-11-12": "[reviewed, stays watching] NOT FIRED — Ghalibaf claims a bilateral Iran–Oman understanding on the traffic separation scheme; no meeting, no Saudi or Bahraini party, no text; Oman silent. (intel DIP-B1)",
-   "note_2026-11-13": "[reviewed, stays watching] NOT FIRED — Oman silent on Ghalibaf's claimed understanding. (intel DIP-A5)",
-   "note_2026-11-15": "[reviewed, stays watching] NOT FIRED — Oman silent. (intel DIP)",
-   "note_2026-11-16": "[reviewed, stays watching] NOT FIRED — Araghchi's Muscat visit (Tue) is bilateral; Bahrain is under fire. (intel DIP)",
    "note_2026-11-19": "[reviewed, stays watching] NOT FIRED — Araghchi's Muscat talks (17 Nov) were bilateral with Oman plus a Qatari delegation; Saudi Arabia and Bahrain absent; no lane text. A Gulf News headline 'Iran, Oman move closer to Hormuz shipping deal' (19 Nov) is unread. (intel DIP A-4, MAC cross-desk)",
    "note_2026-11-20": "[reviewed, stays watching] NOT FIRED — no Iran–Gulf meeting; Gulf News (19 Nov): no final Iran–Oman navigation agreement announced (its 'deal close' sources are Iranian); Saudi Arabia and Bahrain absent from any track. (intel SAU A6)"
-  },
-  {
-   "condition": "An Indian-flagged hull is struck OR a second Indian seafarer death in Hormuz/Gulf of Oman within 14 days (by 27 Oct) — India MEA/Navy escort response",
-   "status": "expired",
-   "cascade": "India's exposure (163 seafarers on 12 vessels west of Hormuz; 4,500+ on other ships) becomes a policy event: escort deployment, freight/insurance on India-bound cargo.",
-   "added": "2026-10-13",
-   "notes": "Added 2026-10-13: 1 Indian killed (23 Sep), 11 injured (6 Oct), 2 missing (11 Oct).",
-   "note_2026-10-26": "[reviewed, stays watching] NOT FIRED with 1 day left: ST 3 (15 Indians, 16 Oct) and Al Dasma (21 Indians, 21 Oct) hit — all safe; no India-flagged hull; the 21-Oct Indian death at Dammam was on land. Two Petro Dolphin seafarers still missing. (intel KIN-A4, IND-A13)",
-   "status_changed": "2026-10-31",
-   "note_2026-10-31": "[watching → expired] EXPIRED UNFIRED (window closed 27 Oct): no India-flagged hull hit and no Indian seafarer death at sea 13–27 Oct. Renewed below as a 30-Nov watch after 35 Indian crew were on three hulls hit 29–30 Oct. (intel KIN-A9)"
   },
   {
    "condition": "A hull-attached (limpet) device on a vessel AT ANCHOR off Fujairah/Khor Fakkan/Sohar, OR a limpet below the waterline anywhere, by 30 Nov — the campaign extends to the waiting fleet and the Gulf of Oman transfer hub",
@@ -347,33 +112,8 @@
    ],
    "added": "2026-10-31",
    "notes": "First successful limpet attack 29 Oct (Louise 1, outbound, above the waterline; UKMTO 187-26). EOS's Martin Kelly: ships at anchor face 'particular risk'; ~490 vessels waiting outside the strait (JMIC 108). (intel KIN-B1)",
-   "note_2026-11-03": "[reviewed, stays watching] NOT FIRED — no limpet since 29 Oct; no anchored-ship hit. Note: Louise 1's charges were ABOVE the waterline (JMIC via gCaptain), so 29 Oct did not meet the below-waterline leg either. (intel KIN-A5)",
-   "note_2026-11-04": "[reviewed, stays watching] NOT FIRED — no limpet and no anchored-ship hit 3–4 Nov. (intel KIN-A7)",
-   "note_2026-11-05": "[reviewed, stays watching] NOT FIRED. (intel KIN-A7)",
-   "note_2026-11-06": "[reviewed, stays watching] NOT FIRED. (intel KIN)",
-   "note_2026-11-08": "[reviewed, stays watching] NOT FIRED — 197-26 (waterline blast off Khasab, underway) is the nearest case; not at anchor, device type unknown. (intel KIN-A6)",
-   "note_2026-11-09": "[reviewed, stays watching] NOT FIRED — no device reported; a Khor Fakkan oil slick closed beaches (REPORTED, municipality notice), cause not given. (intel KIN-A4)",
-   "note_2026-11-10": "[reviewed, stays watching] NOT FIRED. (intel KIN)",
-   "note_2026-11-11": "[reviewed, stays watching] NOT FIRED — the 10-Nov hits were on ships under way (projectile); no device reported. (intel KIN-A4)",
-   "note_2026-11-12": "[reviewed, stays watching] NOT FIRED — the 11-Nov hits reported are projectiles on ships under way (Ambrey; UKMTO); Iranian mine claims only. (intel KIN-A4)",
-   "note_2026-11-13": "[reviewed, stays watching] NOT FIRED — Dominica Prosperity's engine-room hit was by an 'unidentified projectile' per UKMTO relays; NCC Fajr cause not given; no limpet reported. (intel KIN-A4/A5)",
-   "note_2026-11-15": "[reviewed, stays watching] NOT FIRED — nothing found. (intel KIN)",
-   "note_2026-11-16": "[reviewed, stays watching] NOT FIRED — no limpet/anchorage incident reported. (intel KIN)",
-   "note_2026-11-19": "[reviewed, stays watching] NOT FIRED — every hit 16–18 Nov was on a ship in transit ('unknown projectile'); none at anchor and no limpet reported (Citrinowicz's 'vessels at anchor' framing is not borne out by the record). (intel KIN A5)",
-   "note_2026-11-20": "[reviewed, stays watching] NOT FIRED — CLOSER (KIN): Bloomberg (via gCaptain) relays unnamed maritime security officials' limpet-mine 'sightings' — no vessel, no position, no confirmation; every confirmed hit 16–18 Nov was on a ship in transit ('unknown projectile'), none at anchor. (intel KIN A7)"
-  },
-  {
-   "condition": "An Indian seafarer is killed OR an India-flagged hull is hit in Hormuz/Gulf of Oman/the Gulf by 30 Nov (renewal of the expired 27-Oct watch)",
-   "status": "fired",
-   "cascade": [
-    "strait-of-hormuz",
-    "india",
-    "shipping-tankers"
-   ],
-   "added": "2026-10-31",
-   "notes": "35 Indian crew on three hulls hit 29–30 Oct, all safe; one injured crew member airlifted by Oman from an 'Indian boat' (REPORTED; date and name unknown — possibly the dhow sunk 29 Oct, 185-26). If that boat is confirmed India-flagged, this watch FIRES on first confirmation. MEA toll 22 incl. 14 seafarers. (intel KIN-A9; fact-check flag 28)",
-   "status_changed": "2026-11-03",
-   "note_2026-11-03": "[watching → fired] FIRED (CONFIRMED) on both legs: India-flagged MSV Al Jusufi hit by an 'unidentified aerial object' near Limah, Oman, evening 2 Nov; one Indian seafarer (Gandhar Nahim Ajij, Gujarat) died, 13 rescued by the Omani Coast Guard. Government of India on the record (MEA 3 Nov: 'We condemn the attack… immediate de-escalation… conclusion of ongoing negotiations'; Minister Sonowal). Caveats: a dhow (mechanised sailing vessel), not a tanker; ATTACKER UNIDENTIFIED — MEA names no party; no UKMTO number found. (intel KIN-B2, IND-B1; CoS reconciliation)"
+   "note_2026-11-20": "[reviewed, stays watching] NOT FIRED — CLOSER (KIN): Bloomberg (via gCaptain) relays unnamed maritime security officials' limpet-mine 'sightings' — no vessel, no position, no confirmation; every confirmed hit 16–18 Nov was on a ship in transit ('unknown projectile'), none at anchor. (intel KIN A7)",
+   "note_2026-11-25": "[reviewed, stays watching] 2026-11-25: NOT FIRED — CLOSER. CTI Helen hit at anchor off Dibba OPL (22 Nov), but UKMTO logged an unknown projectile, not a hull-attached limpet (5 days to 30 Nov)."
   },
   {
    "condition": "Iran ENFORCES its expanded blacklist: a KOTC, Bahri or ADNOC vessel named on the 2-Nov list is detained, seized or struck (attack attributed or vessel identified) by 30 Nov",
@@ -388,17 +128,6 @@
    ],
    "added": "2026-11-03",
    "notes": "PGSA added 114 ships on 2 Nov (~240 total) incl. 10 KOTC, 7 Bahri, 6 ADNOC (REPORTED, Seatrade/Orbital). Largo Atom (ex-Kuwait) was hit the night before — causal link not shown. Enforcement against Gulf STATE fleets would turn a paper blockade on 'non-compliant' ships into one on the producers themselves. (intel KIN-B1)",
-   "note_2026-11-04": "[reviewed, stays watching] NOT FIRED — Grit (3 Nov) is reportedly listed but is not a KOTC/Bahri/ADNOC vessel; the IRGC's 'two vessels stopped' (4 Nov) are unnamed. (intel KIN-A6; CoS R11)",
-   "note_2026-11-05": "[reviewed, stays watching] NOT FIRED — the 'stopped' vessels of 4–5 Nov are unnamed. (intel KIN-A6)",
-   "note_2026-11-06": "[reviewed, stays watching] NOT FIRED — no KOTC/Bahri/ADNOC vessel detained or struck. (intel KIN)",
-   "note_2026-11-08": "[reviewed, stays watching] NOT FIRED — no KOTC/Bahri/ADNOC vessel detained or struck. (intel KIN)",
-   "note_2026-11-09": "[reviewed, stays watching] NOT FIRED — no KOTC/Bahri/ADNOC vessel named in 199-26/200-26. (intel KIN-A4)",
-   "note_2026-11-10": "[reviewed, stays watching] NOT FIRED — no named KOTC/Bahri/ADNOC vessel hit. (intel KIN)",
-   "note_2026-11-11": "[reviewed, stays watching] NOT FIRED on its letter — CLOSEST YET. ADNOC L&S confirms one of its vessels damaged in an attack in UAE territorial waters (10 Nov; ship unnamed); India names MT Fujairah Energy, which a third-party database lists as ADNOC L&S-managed (inference); Reuters: the tanker burning off Oman 8 Nov is majority-owned by ADNOC L&S. Not shown: that either ship is 'named on the 2-Nov list' (we never obtained the names) — and no attack is attributed. Bahri ran four ships through with US coordination (no Bahri hit). Re-test when the list names are obtained. (intel KIN-B1/B2/B3)",
-   "note_2026-11-12": "[reviewed, stays watching] NOT FIRED on its letter — CLOSER. India's shipping minister: Saudi-flagged NCC Fajr 'was involved in a possible attack while transiting the Strait of Hormuz' (11 Nov; all crew safe); ISM manager Bahri Ship Management DMCC (MagicPort; Riviera citing Equasis) — the vessel is identified and Bahri-managed. Against: 'possible attack' is not a confirmed strike; no UKMTO notice names it; no attacker; the 2-Nov list's ship names are still not obtained (Seatrade counts 7 Bahri additions). Fires on UKMTO/Bahri confirming damage with the ship on the list, or Iran claiming NCC Fajr. (intel KIN-A3, IND-B1)",
-   "note_2026-11-13": "[reviewed, stays watching] NOT FIRED on its letter — CLOSEST YET. Its own 12-Nov test: 'fires on UKMTO/Bahri confirming damage with the ship on the list, or Iran claiming NCC Fajr'. UKMTO has now reclassified NCC Fajr (Saudi-flagged, Bahri-managed) as an 'attack' after confirming it was hit (~02:00 UTC 11 Nov, north of Khasab; gCaptain/JMIC) — damage leg met. Still missing: list membership (2-Nov ship names never obtained; Seatrade counts 7 Bahri additions) and any Iranian claim naming NCC Fajr. Next step: obtain the list. (intel KIN-A4; CoS R9)",
-   "note_2026-11-15": "[reviewed, stays watching] NOT FIRED — no change: the 2-Nov list's ship names are still not obtained (Seatrade: 7 Bahri ships among 114 added); the new mine claims name no vessel; nothing new on NCC Fajr. (intel KIN-A7)",
-   "note_2026-11-16": "[reviewed, stays watching] NOT FIRED — UKMTO's 15-Nov tanker is unnamed and the attacker unnamed; Iran's 'six tankers' are unnamed; the 2-Nov list names are still not obtained. (intel KIN-2/3; CoS R6)",
    "note_2026-11-19": "[reviewed, stays watching] NOT FIRED — CLOSEST (CoS R5). Al Dhannah (IMO 9783734) was hit by a projectile on Sun 15 Nov in the Gulf (steering-gear compartment; no injuries; turned back for Dubai — Maritime Executive 16 Nov). Trade press: owned/managed by ADNOC L&S per Equasis (Riviera); Maritime Executive calls it 'Adnoc-linked… according to industry reports' and says one of two ships hit 'was listed on Iran's non-compliance list' without saying which; a Seatrade search summary puts AL DHANNAH at No. 131 of the 2-Nov PGSA list, but Seatrade returned 403. Against: one tracker says 'Thenamaris-operated'; Eagle Intel's monitor lists it 'removed since last snapshot'; ADNOC has not named it; Iran has not claimed it by name. List entry and ownership are not established from a page we read — a ruling that must say 'not certain' is closest, not fired. It fires (hit dated 15 Nov) if Seatrade's list and Equasis both hold on a direct read. No KOTC or Bahri vessel hit or seized 16–19 Nov. (intel KIN A8; CoS R5)",
    "status_changed": "2026-11-20",
    "note_2026-11-20": "[watching → fired] FIRED ON ITS LETTER, DATED TUE 17 NOV (CoS R5, R8). Its 19-Nov note set the bar: the list entry and the ownership established from a page we read. Now all four elements: (1) STRUCK — CONFIRMED: ADNOC on the record that 'another one of the company's vessels had been struck' (17 Nov, ~13 nm north of Khasab, outbound; fire later extinguished; one crew missing, 11 injured); (2) ADNOC VESSEL — CONFIRMED (ADNOC's own statement, ADNOC L&S); (3) IDENTIFIED — NAVIG8 MESSI (IMO 9482859; 75,681-dwt product tanker) per JMIC Update 115 (read via Gulf News) and Maritime Executive (18 Nov 12:58: 'The MT Navig8 Messi… was reported to have been outbound when it was struck on November 17') — two independent sources with matching casualty figures (REPORTED); (4) ON THE LIST — row 17, 'NAVIG8 MESSI', IMO 9482859, on Eagle Intelligence's republication of the PGSA list 'as of November 3, 2026' (239 entries; read by KIN and again by the CoS ~20:37 IST), and Maritime Executive separately: 'It has also been one of the vessels listed on the non-compliant list published by Iran's so-called Persian Gulf Strait Authority.' The trigger's own text allows 'vessel identified' in place of attribution. WHAT THE FIRING DOES NOT SHOW (must travel with every use of it): that Iran struck the ship, or that the list drove the attack — the attacker is UNNAMED; JMIC logs 'unknown projectiles'; Gulf News, relaying it, notes no attribution; Orbital Risk Intelligence's Martin Kelly (Maritime Executive): the list is often used after vessels have been struck (Maritime Executive's paraphrase), and 175 of 240 listed ships have no recorded attack; NAVIG8 MESSI was also reportedly struck in mid-August, before the 2-Nov expansion. LIMITS OF THE EVIDENCE: the list was read on a mirror (pgsa.ir is behind a captcha), and ADNOC has not named the ship (Marine Insight, 20 Nov). Read: 'fired on its letter — a listed ADNOC tanker was struck and identified; who fired is not established.' Al Dhannah (row 131, hit 15 Nov): listed, owner contested — logged only. ON PHOENIX (row 69): listed but Onex-owned, not KOTC/Bahri/ADNOC. The missing crew member is Jordanian (Jordan MFA, 19 Nov). (intel KIN A5, A7, A8; CoS R5, R8)"
@@ -406,84 +135,81 @@
  ],
  "top_edges": [
   {
-   "to": "iran",
-   "type": "jun8_10_iran_downed_us_apache_over_hormuz_ran_strait_and_israel_axes_separately_until_apache_event_refused_them_protection_racket_continues_isw_larak_island_warning_shots_no_new_closure_act",
+   "to": "shipping-tankers",
+   "type": "related",
    "weight": 10.0,
    "directness": 1,
+   "last_activated": "2026-11-25",
+   "activation_count": 13,
+   "context": "Confirmed 3-VLCC Sinokor convoy hit + anchored CTI Helen off Dibba OPL; FRO +2.33%"
+  },
+  {
+   "to": "brent-crude",
+   "type": "stanchart_130_145_path_active_2_session_sustain_fired_may18",
+   "weight": 10.0,
+   "directness": 1,
+   "last_activated": "2026-11-20",
+   "activation_count": 14,
+   "context": "20 Nov: Brent's oil-specific drop attributed by Reuters to Middle East 'export flows' and Hormuz crude shipments 'roughly pre-war' (REPORTED; Kpler 'about half' conflicts) — the strait's risk premium unwinding (~40% war share, estimate). [activation at unchanged weight: reported/preparation/rhetoric or tangential]"
+  },
+  {
+   "to": "india",
+   "type": "related",
+   "weight": 10.0,
+   "directness": 1,
+   "last_activated": "2026-11-19",
+   "activation_count": 6,
+   "context": "16–17 Nov: Tara Gas (24 of 25 crew Indian) hit twice and abandoned off Khasab; one Indian missing; MEA: attacks 'must end' (no attacker named). [formula 10.0; CONFIRMED → max(old, formula)]"
+  },
+  {
+   "to": "iran",
+   "type": "iran_jun1_threatened_to_completely_close_hormuz_escalation_from_selective_control_irgc_claims_24_vessels_under_intellige",
+   "weight": 3.9,
+   "directness": 1,
    "last_activated": "2026-06-11",
-   "activation_count": 58,
+   "activation_count": 0,
    "context": "2026-06-11: Iran's top joint military command formally declared 'complete closure' of Hormuz (no nationality exceptions) -- ends the selective-control regime as POLICY; enforcement CLAIMED/contested (CENTCOM says transits continue)."
   },
   {
    "to": "united-states",
-   "type": "jun8_10_strait_locus_of_us_iran_kinetic_exchange_apache_downed_over_hormuz_us_strikes_on_iranian_coastal_air_defense_radar_ground_control_near_strait_plus_dfc_40bn_reinsurance_facility_for_hormuz_shipping",
-   "weight": 10.0,
+   "type": "second_us_defensive_strike_may28_4_iranian_drones_downed_near_hormuz_plus_ground_control_station_struck_near_bandar_abba",
+   "weight": 3.9,
    "directness": 1,
    "last_activated": "2026-06-10",
-   "activation_count": 6,
-   "context": "2026-06-10: The Strait became the locus of the new US-Iran exchange — Iran downed a US Apache over Hormuz (8 Jun), US struck Iranian coastal air-defense/radar/ground-control near the Strait (9 Jun, 'warning shot'). The US also directed the DFC to provide a political-risk reinsurance facility up to $40bn to keep Hormuz shipping moving. CONFIRMED action; operational structure unchanged."
-  },
-  {
-   "to": "brent-crude",
-   "type": "complete_closure_threat_jun1_re_priced_brent_plus_7_3_pct_intraday_to_97_then_faded_to_94_5_risk_premium_re_entry_not_supply_disruption_throughput_unchanged",
-   "weight": 10.0,
-   "directness": 1,
-   "last_activated": "2026-11-20",
-   "activation_count": 57,
-   "context": "20 Nov: Brent's oil-specific drop attributed by Reuters to Middle East 'export flows' and Hormuz crude shipments 'roughly pre-war' (REPORTED; Kpler 'about half' conflicts) — the strait's risk premium unwinding (~40% war share, estimate). [activation at unchanged weight: reported/preparation/rhetoric or tangential]"
-  },
-  {
-   "to": "natural-gas-lng",
-   "type": "supply_chokepoint",
-   "weight": 10,
-   "directness": 1,
-   "last_activated": "2026-04-02",
-   "activation_count": 11
-  },
-  {
-   "to": "shipping-tankers",
-   "type": "route_disruption_vlcc_td3c_467k_per_day_baltic_week17_confirmed",
-   "weight": 10.0,
-   "directness": 1,
-   "last_activated": "2026-11-20",
-   "activation_count": 40,
-   "context": "17-Nov hit identified (19–20 Nov): NAVIG8 MESSI, a listed ADNOC L&S product tanker (JMIC 115, Maritime Executive — REPORTED); no new UKMTO-logged hit 19–20 Nov; freight correcting (TD3C −17.9% w/w to 13 Nov). [activation at unchanged weight: reported/preparation/rhetoric or tangential]"
-  },
-  {
-   "to": "india",
-   "type": "supply_dependency",
-   "weight": 10.0,
-   "directness": 1,
-   "last_activated": "2026-11-19",
-   "activation_count": 16,
-   "context": "16–17 Nov: Tara Gas (24 of 25 crew Indian) hit twice and abandoned off Khasab; one Indian missing; MEA: attacks 'must end' (no attacker named). [formula 10.0; CONFIRMED → max(old, formula)]"
+   "activation_count": 0,
+   "context": "2026-06-10: The Strait became the locus of the new US-Iran exchange — Iran downed a US Apache over Hormuz (8 Jun), US struck Iranian coastal air-defense/radar/ground-control near the Strait (9 Jun, 'warning shot'). The US also directed the DFC to provide a political-risk reinsurance facility up to $40bn to keep Hormuz "
   },
   {
    "to": "saudi-arabia",
-   "type": "bypass_dependency_with_petchem_transmission",
-   "weight": 10,
+   "type": "related",
+   "weight": 2.6,
    "directness": 1,
-   "last_activated": "2026-04-27",
-   "activation_count": 14
+   "last_activated": "2026-04-28",
+   "activation_count": 0
   },
   {
    "to": "irgc",
-   "type": "operational_permission_regime",
-   "weight": 9.5,
+   "type": "related",
+   "weight": 2.3,
    "directness": 1,
    "last_activated": "2026-04-22",
-   "activation_count": 6
+   "activation_count": 0
   },
   {
-   "to": "iraq",
-   "type": "export_dependency",
-   "weight": 4.5,
+   "to": "natural-gas-lng",
+   "type": "related",
+   "weight": 2.1,
    "directness": 1,
-   "last_activated": "2026-03-20",
-   "activation_count": 5
+   "last_activated": "2026-04-02",
+   "activation_count": 0
   }
  ],
  "recent_signals": [
+  {
+   "date": "2026-11-25",
+   "headline": "Hormuz ship war escalated sharply across 21–25 Nov to ~10 tanker strikes in one week: UKMTO/JMIC confirmed unknown-projectile hits on Torkel and Arina (21 Nov), anchored bulk carrier CTI Helen at Dibba OPL (22 Nov, Warning 218-26), and three Sinokor-managed VLCCs in eastbound convoy within 17 minutes (Bahrain Prosperity, Cameroon Prosperity, Romania Prosperity, 22–23 Nov; no crew injuries). AIS-visible transits averaged ~7/day (~8% of baseline). Iran's PGSA expanded its blacklist for the first time to 26 maritime support/salvage tugboats. On 25 Nov, IRGC Navy claimed two 'violating' tankers hit naval mines (unconfirmed by UKMTO). (Source: UKMTO, Maritime Executive, Riviera, Windward, gCaptain)",
+   "verification": "CONFIRMED"
+  },
   {
    "date": "2026-11-20",
    "headline": "Strait of Hormuz, 19–20 Nov: NO NEW UKMTO-LOGGED HIT found in the window (UKMTO site blocked — moderate confidence); the last logged hit stays the outbound tanker ~6 nm north of Khasab, Wed 18 Nov 16:45 UTC (number 211-26 or 212-26, unconfirmed; unnamed). JMIC 115 rates the threat 'severe' with further attacks 'highly likely' within 24–48 h and adds DAR SALWA (13 Nov, Arabian Gulf, 'struck by an unknown projectile; crew safe') to our record. Iran's 'mine' claims continue unnamed and unconfirmed: IRGC Navy (Thu) two supertankers 'ablaze'; regular navy (Fri) a tanker on fire 'east of the Strait' — CLAIMED; JMIC logs 'unknown projectiles'. Sabereen/NAYA 'explosions'/'missiles strike vessels' items (Fri) are single-source, not events. Flows evidence CONFLICTS: Reuters (via CNBC) says Hormuz crude shipments 'returned to roughly pre-war levels' (no data source named); Kpler (via GN, 19 Nov) has crude through Hormuz at 8.5 mb/d through Monday, 'about half the early-November level'; JMIC's 15-Nov update: 'about 28 US-facilitated transits per day' and 227 vessels at anchor east of the strait; Windward's last AIS-visible count, 24 h to 18 Nov: 6 ships (2 in, 4 out). No mine-clearing or escort news; no November war-risk percentage. Bloomberg (via gCaptain) relays unnamed officials' limpet-mine 'sightings' — no vessel or position. No official has named an attacker. (Sources: JMIC 115 via GN; Tasnim; Reuters via CNBC; Kpler via GN; Windward via aggregator; gCaptain/Bloomberg; intel KIN A6, A7, A9; CoS R2, R5)",
@@ -513,663 +239,44 @@
    "date": "2026-11-15",
    "headline": "13–15 Nov: a mine-claim war with no outside confirmation — Iran's navies claim at least three tankers hit mines (IRGC Navy: an LNG/LPG carrier Fri morning, two tankers incl. a supertanker Fri night; regular navy: one 'east of the strait' Sat morning; Reuters' 'three tankers on fire' may double-count) — none named; no UKMTO notice ≥205-26; CENTCOM: main routes cleared of mines; ISW/CTP reportedly sees no sign of re-mining (search summary). IRGC (15 Nov): 'the Strait of Hormuz is closed' — restates 10 Jun. UKMTO weekly: at least seven tankers attacked in the week to 11 Nov. Flows: Windward 9 crossings on 13 Nov, all AIS-dark; JMIC ~211 ships stationary east of Hormuz (12 Nov); IEA: Gulf exports 18.4 mb/d via 'dark crossings'. 2-Nov blacklist names still not obtained (Seatrade: 114 added incl. ≥29 Sinokor, 10 KOTC, 7 Bahri, 6 ADNOC; Windward: two more on 13 Nov, ~240 total). Turkey–Qatar communique (13 Nov) calls for 'swift and full resumption of safe, secure and unimpeded passage'.",
    "verification": "CLAIMED / REPORTED"
-  },
-  {
-   "date": "2026-11-13",
-   "headline": "12–13 Nov ship war: UKMTO reclassified the 11-Nov NCC Fajr incident (Saudi-flagged, Bahri-managed, three Indian crew) as an 'attack' after confirming the ship was hit (~02:00 UTC, north of Khasab; gCaptain/JMIC); UKMTO 204-26 Dominica Prosperity hit ~14 nm NW of Ras Al Khaimah (11 Nov ~18:00 UTC; 19 Indians safe); both of Iran's navies made separate new mine claims on Thursday (Artesh two-tanker claim, IRIB 20:18 IST; Reuters relays 'four oil tankers were hit by explosions', unverified, no names). JMIC: 181 incidents since 1 March (177 on 8 Nov); ~211 ships anchored east of Hormuz. US NCAGS ~34 US-assisted transits/day over 96 hours (US-claimed); AIS trackers single to low double digits. 2-Nov blacklist ship names still not obtained.",
-   "verification": "REPORTED (incidents) / CLAIMED (Iranian mine claims)"
-  },
-  {
-   "date": "2026-11-12",
-   "headline": "11 Nov ship war: India's shipping minister — Saudi-flagged NCC Fajr (IMO 9595644) 'was involved in a possible attack while transiting the Strait of Hormuz', all crew safe incl. three Indians (PTI 18:45 IST; first copy 18:19 IST); ISM manager Bahri Ship Management DMCC (MagicPort; Riviera citing Equasis); no attacker named; no UKMTO notice names it; no Bahri/NCC/Saudi statement. Ambrey: a projectile hit a merchant ship's engine room ~7 nm NE of Lima, disabling it (Riviera, single source). UKMTO: an 'incident involving a tanker' in the strait (MEE 03:55 GMT). IRGC Navy CLAIMS two more tankers hit mines 'under the direction of a US military officer' (first found 11:17 UTC); the regular navy separately CLAIMS a tanker hit a mine in an 'unsafe and restricted area'. Every non-Iranian cause given this week is a projectile or UAV. UKMTO 201-26 is the Barbados-flagged SEA 1, hit by a UAV (Riviera).",
-   "verification": "REPORTED (incidents) / CLAIMED (Iranian mine claims)"
-  },
-  {
-   "date": "2026-11-11",
-   "headline": "Flows 10–11 Nov (single trackers, conflicting): hormuz.data-tracking 30 crossings (14 in/16 out) and 0.00 mb oil out in the 24h to 06:01 UTC Wed, 7-day avg 0.87 mb/d; Fujairah 7-day avg 2.35 mb/d; hormuz.now 3 crossings (7-day avg 6.9/day vs 84.8 pre-crisis). Bahri's ship-management president (Bloomberg via relays): four Bahri ships transited 10 Nov, with Saudi Arabia working with the US at government level to support the transits (paraphrase; exact words not seen). Hegseth (10 Nov): 'We control the Strait of Hormuz'; 'The ironclad blockade, UNBROKEN'. Rezaei (Al-Mayadeen): 'Until these conditions are fully implemented, the Strait of Hormuz will not be reopened.'",
-   "verification": "REPORTED (trackers, Bloomberg relay) / CONFIRMED (words)"
-  },
-  {
-   "date": "2026-11-11",
-   "headline": "10–11 Nov: UKMTO 201-26 — a tanker hit by an 'unidentified projectile' ~19nm NE of Lima, Oman, at 13:38 UTC Tue (crew safe; no attacker named). UKMTO 202-26 (early Wed) — 'suspicious activity', a tanker in the strait, reported by 'military authorities' (time TBC). IRGC Navy claims a THIRD tanker 'exploded on striking a naval mine' in the eastern strait (Khabaronline 22:27 Tehran Tue) — may match 201-26 (time/area fit; UKMTO says projectile). Reuters/JPost: Navig8 tanker burning off Oman on 8 Nov is majority-owned by ADNOC L&S (= UKMTO 199-26 per OSINT). IMO: 130 confirmed incidents since late Feb, ≥25 seafarers killed; Washington Institute: 37 ships attacked in October (most of the war), 10 so far in November.",
-   "verification": "REPORTED (UKMTO via relays; Reuters) / CLAIMED (IRGC)"
-  },
-  {
-   "date": "2026-11-10",
-   "headline": "Flows (single trackers, conflicting): hormuz.data-tracking 26 crossings and 3.44m bbl out in the 24h to 13:01 UTC Tue (7-day avg 0.92m b/d); hormuz.now 48 ships in 7 days; JMIC 'single-digit to low double-digit' daily; an undated Kpler item claims 13.5m b/d (not used). JMIC 112 (8 Nov): threat SEVERE, 'attempted mining within and adjacent to the TSS'.",
-   "verification": "REPORTED (trackers, single-source each)"
-  },
-  {
-   "date": "2026-11-09",
-   "headline": "Flows: 18 crossings in the latest 24 hours; 2.59 mb of oil exited in the 24h to 14:31 UTC Mon vs a 0.50 mb/d 7-day average (one AIS tracker); pre-war ~20 mb/d. UBS's Staunovo cites 'still-elevated flows out of the Middle East'.",
-   "verification": "REPORTED (single tracker)"
-  },
-  {
-   "date": "2026-11-09",
-   "headline": "UKMTO 199-26 (time-late): tanker on fire ~8 nm NW of Khasab at ~19:20 UTC Sat 7 Nov, crew evacuated, 'suspicious activity', no cause — missed by the 8-Nov brief. UKMTO 200-26 ('ATTACK'): an outbound tanker 'struck by an unknown projectile' in the strait, crew safe. Khor Fakkan beaches closed for an oil slick (municipality, REPORTED).",
-   "verification": "CONFIRMED (UKMTO issued) / causes UNKNOWN"
-  },
-  {
-   "date": "2026-11-08",
-   "headline": "**THE SHIP WAR NOW HAS US FIRE IN IT (5–8 Nov).** CENTCOM disabled the St Kitts-flagged *M/V Huda* in the Gulf of Oman on 7 Nov — a US aircraft 'fired precision munitions at the stern' for trying to breach the blockade (CENTCOM X, 20:37 UTC). UKMTO 197-26 (22:00 UTC 5 Nov, 16 nm east of Khasab): explosion at a tanker's port-side waterline, crew safe, continued (unattributed). 198-26 (7 Nov, ~18 nm east of Khor Fakkan, 'military forces') fits the *Huda*. *Velos Sapphire*: the dead seafarer was Filipino; 21 Filipino crew safe; bound for Sitrah, Bahrain. Crossings: 39 on Fri 6 Nov, then 14; oil through the strait ~1% of pre-war. Task Force Iron Gate (7 Nov) extends the blockade to land and the Caspian. (CONFIRMED CENTCOM/UKMTO; CLAIMED Iranian claims; intel KIN-A6/A7/A9, B1)",
-   "verification": "CONFIRMED/CLAIMED"
-  },
-  {
-   "date": "2026-11-06",
-   "headline": "**FIRST VERIFIED HIT SINCE THE GRIT — FATAL, NORTH OF QATAR (UKMTO 196-26).** 23:20 UTC 4 Nov, 50 nm north of Madinat ash Shamal: two unidentified projectiles; OSINT names *Velos Sapphire*; one seafarer killed/missing; unclaimed; operator: 'most likely… an unidentified missile'. Published 08:19 UTC 5 Nov — after the 5-Nov brief's sweep, which wrongly said ~34h with no verified hit. Iran's 'exemption' for India/China now comes with transit fees and Indian medicine (Al Jazeera, 6 Nov, per an MP). Crossings rose (one AIS 24h window of 36). (CONFIRMED incident; intel KIN-A3/A8, IND-A7)",
-   "verification": "CONFIRMED"
-  },
-  {
-   "date": "2026-11-05",
-   "headline": "**NOTHING CHANGED ON THE WATER WHILE OIL FELL (4–5 Nov).** AIS tracker (hormuz.data-tracking.net, small craft included): 21 crossings in 24h to 05:01 UTC 5 Nov; 87 in 1–5 Nov (17.4/day), −30% vs October; do not compare with Windward's 7–8/day. No UKMTO-verified hit since 195-26 (*Grit*, 3 Nov), ~34h. IRGC claims of mined/burning tankers unnamed. Reuters' 'Hormuz crude close to pre-war levels' names no analyst and conflicts with Kpler's 7.3 mb/d (do not use). Seoul extends its Cheonghae unit to the waters off Duqm with a P-8A and a mine-clearing team for a post-war clearance (CONFIRMED, 5 Nov). (intel KIN-A4/A5/A8/B1)",
-   "verification": "REPORTED/CONFIRMED"
-  },
-  {
-   "date": "2026-11-04",
-   "headline": "**ONE MORE VERIFIED HIT, ON A LISTED SHIP (3 Nov); MORE CLAIMED THAN SHOWN (4 Nov).** UKMTO 195-26 (3 Nov 19:00 UTC, 14 nm NE of Limah, Oman): a tanker hit by two projectiles in the engine room, crew safe — named by Vanguard Tech as the Barbados-flagged VLCC Grit (owner Guangjie Shipping, HK), reportedly 'blacklisted… this week' (TradeWinds, Seatrade). Not a KOTC/Bahri/ADNOC vessel. 194-26 = UKMTO's acknowledgement of the Al Jusufi dhow (2 Nov). Five numbered hits in ~3.5 days; no new UKMTO warning for 4 Nov (to ~17:40 IST); no limpet, no anchored-ship hit. IRGC claims four tankers destroyed by mines and two vessels stopped (CLAIMED, unnamed). AIS crossings single digits (Windward 8 on 1 Nov, 7 on 2 Nov). Iranian MP: India one of four countries 'pardoned' for passage, 'although we also take money from them' (CLAIMED). (intel KIN-A4–A8, IND-B1)",
-   "verification": "CONFIRMED/CLAIMED"
-  },
-  {
-   "date": "2026-11-03",
-   "headline": "**IRAN DOUBLED ITS BLACKLIST — NOW INCLUDING GULF STATE FLEETS (2 Nov).** The Persian Gulf Strait Authority added 114 vessels to its non-compliance list (~124 → ~240): ≥29 Sinokor-linked, 10 Kuwait Oil Tanker Co., 7 Bahri, 6 ADNOC; listed ships face 'fines, detention, or confiscation', and the risk extends to STS partners. Separately Bloomberg: Qatar's Al Mayeda was hit (30 Oct) hours after receiving Iranian safe-passage approval — permission does not guarantee passage. Flows: MarineTraffic/Kpler 141 crossings 26 Oct–1 Nov (+8.5% w/w; laden 70, two-thirds dark); JMIC 119 US-facilitated transits 29–31 Oct; ~490 ships waiting outside. Kpler crude week still 7.3 mb/d (to 28 Oct). War risk 6–10% of hull, JWC listing unchanged. Correction: Louise 1's limpet charges (29 Oct) were attached ABOVE the waterline (JMIC via gCaptain). (REPORTED; intel KIN-B1/B3/A5/A6/A7)",
-   "verification": "REPORTED"
-  },
-  {
-   "date": "2026-11-03",
-   "headline": "**THE SHIP WAR WIDENED AND KILLED AN INDIAN (1–2 Nov).** UKMTO numbered three attacks in ~9 hours on 1 Nov: 191-26 UAE-owned tug Selat Storm hit NW of Musandam, 'partially sinking' (second tug since JIF Barracuda, 18 Oct); 193-26 a hull holed ~9 nm NE of Limah (crew safe); 192-26 product tanker Largo Atom hit by two drones ~72 nm E of Ras al-Khafji after leaving Kuwait — the farthest-north verified hit of the surge. 2 Nov evening: India-flagged MSV Al Jusufi hit by an 'unidentified aerial object' near Limah — one Indian killed, 13 rescued by Oman (MEA/Sonowal). Four hulls in ~3 days (≈1.3/day); no limpet, no anchored-ship hit. JMIC (1 Nov): 18 confirmed attacks in the strait since 6 Oct, threat SEVERE. IMO: 24 seafarer deaths since February (likely before Al Jusufi). No attribution by UKMTO or any flag state; Iran claims 'mine strikes' on 'unauthorised routes' that match no UKMTO report; CENTCOM: Iranian attacks have killed 'over 20'. (CONFIRMED incidents/death; REPORTED vessel names; intel KIN-A3/A4/B2)",
-   "verification": "CONFIRMED/REPORTED"
-  },
-  {
-   "date": "2026-10-31",
-   "headline": "**INDIAN CREWS ON THE FRONT LINE.** India's Shipping Minister Sonowal: 35 Indians on three hulls hit 29–30 Oct, all safe — Louise 1 (27), Al Mayeda (6 of 25), Arzanah (2); 'projectile attacks', no attacker named. Oman's air force airlifted one injured crew member from an attacked 'Indian boat' (unnamed; REPORTED). No India-flagged hull hit. MEA (28 Oct): 22 Indians killed since February incl. 14 seafarers. Petro Dolphin's two missing: no update. The 13-Oct 'Indian-flagged hull or second seafarer death by 27 Oct' trigger expired unfired. (CONFIRMED; intel KIN-A9)",
-   "verification": "CONFIRMED"
-  },
-  {
-   "date": "2026-10-31",
-   "headline": "**FLOWS: BARRELS DOWN IN THE LAST WEEK, HULLS UP; DEFINITIONS DIFFER.** Kpler (CNBC, 30 Oct): Hormuz crude exports 7.3 mb/d in the week to 28 Oct, '>40% below the prewar baseline' (Feb 16 mb/d); October average ~11.1 mb/d — NOT like-for-like with the 26-Oct '~14 mb/d incl. Gulf of Oman transfers'. UKMTO: 277 transits in the week to 28 Oct (from 241), ~70% below pre-war, including US-reported transits it cannot verify; JMIC independent: 'single digits' per day; Windward 8 on 29 Oct. Braemar: ~20% of the world's VLCC fleet tied up in the load-transit-dark-transfer shuttle. Cooper (30 Oct): >3,000 US-supported transits in six months, primary routes 'cleared' of mines, blockade has 'stopped Iranian oil exports through the strait'. NAVCENT/JMIC Advisory 016-26 (28 Oct): neutral vessels 'may be questioned, boarded, and searched'. Iran now demands recognition of its Oman-agreed route with other routes closed (Araghchi, 31 Oct); GCC wants 'pre-February 28 conditions'. (REPORTED; intel KIN-A4/A11, DIP-A13)",
-   "verification": "REPORTED"
-  },
-  {
-   "date": "2026-10-31",
-   "headline": "**OCTOBER WAS THE WORST MONTH OF THE WAR — AND THE LAST WEEK BROUGHT A LIMPET MINE.** UKMTO weekly (30 Oct): 'just over 30' attacks in October (Al Jazeera: 32), more than double September and above March's 30; IMO ≥30 vessels hit to 27 Oct; WINEP 30, 'the fastest pace since the conflict began'. The 26-Oct read 'about one a day, down from 1.25' was OVERTAKEN by late reports. Pattern: no UKMTO-verified merchant hit 24–28 Oct, then 4–5 merchant hulls in ~40 hours on 29–30 Oct: 186-26 (outbound tanker off Bukha, probably the VLCC Arzanah), 187-26 (Panama-flag Louise 1 — two charges attached by a small boat ~25 nm NE of Khasab, engine-room fire, ship resumed — the first successful limpet attack of the war and first since 2019), RITI (Panama, 25 crew evacuated by Oman ~1.6 nm off Musandam), 188-26 (~40 nm south of Lavan Island, central Gulf — possibly the LNG carrier Al Mayeda; match inferred), 189-26 (outbound crude tanker). A dhow sank north of Khasab (185-26; Vanguard/Ambrey say a tanker — unresolved). No merchant sinking confirmed. Since 6 Jul, 59 of 81 projectile strikes were on the southern (Omani, US-coordinated) route. (Incidents CONFIRMED; names REPORTED; attribution REPORTED/campaign-level; intel KIN-A1/A2/B1)",
-   "verification": "CONFIRMED/REPORTED"
-  },
-  {
-   "date": "2026-10-26",
-   "headline": "**BARRELS NEAR PRE-WAR, HULLS FAR BELOW.** Kpler ~14 mb/d through Hormuz incl. Gulf of Oman transfers, ~82% of pre-war (week to 18 Oct); Persian Gulf flows peaked 24.6 mb/d (Kpler) / 18 mb/d (Vortexa) that week; Morgan Stanley ~17 mb/d Middle East exports. Hulls: Windward 10–14/day (20–21 Oct); UKMTO 254 transits in the week to 14 Oct but only 42 on AIS (212 US-reported, unverifiable); CENTCOM (25 Oct): >3,000 escorted transits in six months, >1.5bn bbl. Physical premia collapsed: EIA Brent spot $115.22 (20 Oct) vs December futures $108.79 — gap ~$6 from ~$25. (REPORTED trackers; intel KIN-A5, MAC-A2)",
-   "verification": "REPORTED"
-  },
-  {
-   "date": "2026-10-26",
-   "headline": "**RECORD MONTH, EASING VERIFIED RATE, WIDER MAP.** UKMTO-logged hulls 13–23 Oct: 11 (~1.0/day vs ~1.25/day 23 Sep–12 Oct); only 4 in 20–26 Oct (reports run days late). Third-party counts: October the worst month of the war — 28 (Washington Institute), 29 (Al Jazeera), 32 around the peninsula to ~21 Oct (Bloomberg/UKMTO), 11 supertankers damaged (Reuters/IMO). GFS Pride (Singapore-flag container ship) sank 14 Oct — CENTCOM: 'IRGC projectile'; Cape Dao also sank. New geography: Saudi waters off Jubail (16 Oct, incl. a small-boat RPG), Iraqi waters off Al Faw/Basrah (20–21 Oct), Khor Fakkan on the UAE's Gulf of Oman coast (18 Oct), Musandam (21–22 Oct). JMIC: Hormuz SEVERE; wider Gulf raised to SUBSTANTIAL. (CONFIRMED incidents; REPORTED tallies; intel KIN-A1/A3)",
-   "verification": "CONFIRMED"
-  },
-  {
-   "date": "2026-10-13",
-   "headline": "**Flows: busiest month of the war, then broke under fire.** Lloyd's List: ≥477 non-Iranian transits in September (highest of the war), 124 in 21–27 Sep (~17.7/day). Kpler: >20/day on 4–5 Oct → **7 on 6 Oct (lowest since 23 Jul)** → 10 on 7 Oct; Windward ~11.7/day 9–11 Oct; US NCAGS ~29/day facilitated (vs ~138 historical). Regional crude exports 18.3 mb/d (7-day, 30 Sep; ≈ pre-war) because ~40% now leaves without crossing Hormuz (Yanbu, Fujairah, Gulf of Oman STS ~12 mb/d). Rubio (7 Oct): 'The Straits of Hormuz are open… they've lost complete control' — RHETORIC vs counts. US rejected Iran's proposal for Iran–Oman joint management of the strait (The National, 11 Oct); Rezaei: Hormuz 'an immense source of national wealth'. Salalah Iran–Gulf meeting not reconvened. — counts REPORTED (each tracker one source)."
-  },
-  {
-   "date": "2026-10-13",
-   "headline": "**ATTRIBUTION NARROWED, NOT CLOSED — the IRGC now claims specific strikes; UKMTO still attributes none.** IRGC Navy claimed strikes 9 Oct (*NV Sunshine* — owner NVTrans: 'completely untrue', no hit), 10 Oct (unnamed VLCC 'hit a naval mine' on an unauthorised route; Mercogliano doubts the video) and 12 Oct ('third violating supertanker in two days', AIS off) — CLAIMED. **Artesh (regular army) chief of staff/joint coordinator Maj. Gen. Sayyari (11 Oct): 'We have struck blows against enemy vessels. If anything else happens against Iran, we will strike them again'** — CONFIRMED as a statement (Al Jazeera, The National); referent unspecified, Press TV framed it as a conditional threat — NOT an admission of specific merchant-ship strikes. JMIC advisories (4 & 11 Oct) describe 'IRGC attacks… persistent' and 'recent Iranian attacks' — REPORTED. UKMTO per-incident notices still say 'unknown projectile'. IRGC targeting rule (12 Oct): unauthorised passages, AIS off, ships 'cooperating with the US military' 'pursued throughout the region'; Naqdi (7 Oct): Iran will 'soon' close 'illegal' routes incl. the Omani-coast passage; PGSA blacklist expanded (Lloyd's List 30 Sep). No IRGC seizure found in the window."
-  },
-  {
-   "date": "2026-10-13",
-   "headline": "**THE SHIP WAR ~QUINTUPLED: ~25 vessels struck 23 Sep–12 Oct (vs 5 in 16–21 Sep); SIX on Sun 11 Oct (UKMTO 164–169-26).** Dead/injured/missing: wiper Suraj Yadav (Indian) killed on *Cape Dao* (23 Sep, off Musandam); 12 injured on *On Peace* (6 Oct, 11 Indian); 2 Indians missing from *Petro Dolphin* (UAV strike at Sohar anchorage, 11 Oct). Strikes left the lanes: *Acers* ~51nm N of Qatar (7 Oct), *Gem No. 2* at a UAE anchorage (9 Oct), RAK anchorages ordered out by VHF (10 Oct), Sohar (11 Oct). LNG carrier *Maran Gas Mystras* hit (4–5 Oct). Last logged strike 12 Oct (product tanker, crew safe); none found 13 Oct to ~15:30 IST. JMIC Update 104 (11 Oct): Hormuz SEVERE, attacks 'spreading beyond the Hormuz transit lanes'. Bloomberg (12 Oct): ≥10 VLCCs turned back from Fujairah. IMO: 93 incidents / 24 seafarer deaths since 28 Feb. (gCaptain quoting UKMTO/JMIC; Reuters; MEE; The National; India MEA; Lloyd's List) — CONFIRMED (incidents); totals REPORTED."
-  },
-  {
-   "date": "2026-09-22",
-   "headline": "**FIVE UKMTO TANKER INCIDENTS SINCE 16 SEP — two on Mon 21 Sep: an inbound tanker struck by an 'unknown projectile' (two crew minor injuries, continued under own power) and hours later an outbound LPG tanker hit by debris from unknown projectiles (all crew safe).** Earlier: a projectile strike with hull breach and fire (16–18 Sep, gCaptain); a tanker hit while departing 18 Sep (crew safe, damage unclear); a small-boat approach 75nm E of Aden 17 Sep. JMIC rates the Strait 'SEVERE' — IRGC attacks/harassment 'highly likely' — but **UKMTO has attributed NONE of them; Iran has not claimed them** (IRGC's only in-window claims: four unconfirmed drone shootdowns incl. an MQ-9 over Qeshm 16 Sep). Counts stay a fraction of normal: gCaptain 17 commodity vessels over the weekend (37 prior week; ~125 pre-war); UKMTO (18 Sep) traffic ~90% below pre-conflict; IMF PortWatch 8 (13 Sep); Windward 12 (16 Sep). Against that: Adm. Cooper (video Sat 19 Sep) — oil/LNG flows a SIX-MONTH HIGH, primary lanes mine-cleared, '>1 billion barrels' out 'in the last couple months', 2,000+ escorted transits, 'Iran has exported zero barrels'; Wright ~10 mb/d moving; satellite/JPM: Saudi 2.8–2.9 mb/d through the strait over six days (vs 0.7 in Aug), 7 VLCCs/14mb at Ras Tanura Sunday. Reconciliation: fewer, larger, escorted Saudi/Emirati VLCC movements lift BARRELS while vessel COUNTS stay ~15% of normal — and the projectiles are landing on the ships that do transit. Iran's Speaker Ghalibaf (Sat): the strait 'will remain closed' until the US 'fulfils its commitments' under the expired June memorandum; Zolqadr (adviser to Mojtaba, IRNA): not open 'until they remove the criminal Trump and the bloodthirsty Netanyahu.' CENTCOM blockade tally 110 vessels redirected (21 Sep). (UKMTO via gCaptain/Seatrade/AP/Al Arabiya; JMIC; CENTCOM video via Bloomberg/BS; gCaptain/PortWatch/Windward counts) — strikes CONFIRMED (operational), attribution NONE; flows claim = official US, corroborated on Saudi barrels by satellite data."
-  },
-  {
-   "date": "2026-09-17",
-   "headline": "**First announced US kinetic action since 8 Sep: a US drone destroyed two IRGC small boats on Mon 14 Sep after they 'attempted to take possession of a U.S. unmanned surface vessel' (CENTCOM to Axios, breaking six days of silence), 'killing most of those on board.' Iranian media: fishing boats off Kargan/Larak, fishermen missing.** IRGC CLAIMS three MQ-1 shootdowns in ~48h (14, 15, 16 Sep) — no US confirmation or denial, no wreckage imagery. Two unexplained explosions on Qeshm overnight 15/16 Sep (Iranian media). NO US strike on Iranian territory ashore for a 9th consecutive operational period; NO Iranian ballistic launch at a host state for 7 days (longest pause since 28 Aug). Vance (14 Sep): the US 'is not engaged in aggressive operations' — said the day of the boat strike. (Axios/CENTCOM; Iranian media via oprep) — boat strike CONFIRMED (US-announced; identity of the dead disputed) / MQ-1 CLAIMED."
-  },
-  {
-   "date": "2026-09-17",
-   "headline": "**Two incompatible transit counts — and the gap is intelligence.** Independent trackers: 4 commodity vessels on Tue 15 Sep (2 in/2 out; no crude or LNG; outbound = LPG + naphtha — Reuters/Kpler), Monday revised to 7, 10-day moving average 18; straits.live/Reuters 8 on 13 Sep vs ~85–125 pre-war; 355 AIS-visible vessels holding in the Gulf watch box; CENTCOM blockade tally 103 redirected. Against this a US official told Axios (15 Sep) that 'an average of 40 ships a day transit the strait under American guidance and protection,' ~14 mb/d of oil is exported through the waterway, DAYTIME escorted transits have begun (the 14-Sep brief had air cover rationed to two night slots), the mine-cleared middle lane is widened and Saudi Arabia has 'significantly increased' tankers (consistent with Vortexa's Ras Tanura surge). Reconciliation hypothesis: the US number counts escorted movements incl. non-commodity hulls and both directions; Al Jazeera flagged the data-vs-claims mismatch on 3 Sep and it has widened. Incidents: UKMTO — vessel struck by an unknown projectile west of Khasab, evening 14 Sep, no damage; JMIC threat SEVERE, 3 vessels attacked in 72h. El Gaia (13 Sep): 23 evacuated, two crew still missing (one Indian), being towed to port (Oman MSC). South Korea's FM: 'no decision' on any Hormuz naval deployment before Washington talks. The 15+/day 'lane is working' trigger: NOT met on independent data. (Axios; Reuters/Kpler & Windward via oprep; straits.live; UKMTO/JMIC; Oman MSC; ToI) — counts REPORTED; US figure CLAIMED."
-  },
-  {
-   "date": "2026-09-14",
-   "headline": "**The Oman channel: revenue-share agreed, regionalisation POSTPONED.** IRGC (26 Aug): Iran–Oman agreements on 'the share of Hormuz and its revenues'. Iran convened Gulf littoral FMs in Salalah for 14 Sep to endorse a 'temporary shipping lane' on those terms; Bahrain refused (security), Saudi filed amendments (GCC impact), Trump 'don't care'; Oman postponed it 13 Sep 'in the interests of consensus' (Iran: at 'the request of some regional countries', jointly with Muscat). Araghchi: the strait will not reopen until the US 'corrects' its behaviour/compensates. (Reuters, Bloomberg/CNN/AP, Fars — CONFIRMED)"
-  },
-  {
-   "date": "2026-09-14",
-   "headline": "**Two hulls hit in 24h on the 'safe' Omani side, attribution UNKNOWN.** ~05:00 13 Sep an Iranian cargo vessel (10 crew) was hit near Hengam/Qeshm — 1 killed, 3–4 wounded, fire; UKMTO: 'an unidentified vessel was hit by an unknown projectile while transiting the strait'; the Qeshm governor blamed a 'terrorist enemy'; Trump: 'I don't want to say'; CENTCOM no comment. Same day the Panama-flagged tanker MT El Gaia was attacked off Oman — 14 Indian crew, 13 rescued, 1 missing; India's MEA condemned it. Neither IRGC nor US has claimed either. Encode attribution as CLAIMED/UNKNOWN. (UKMTO via Marine Insight/CNBC; AP; CBS; India News Network — CONFIRMED incidents)"
-  },
-  {
-   "date": "2026-09-14",
-   "headline": "**THE KINETIC RE-ESCALATION WATCH FIRED — the strait is a shooting lane again and transits collapsed to 7/day.** Sequence: Kpler/CNN (18 Aug) assessed Iran had LOST significant control (tolls unenforceable as Gulf tankers used the Omani route, transponders off); the US said the Traffic Separation Scheme was cleared of mines (>100 objects; Axios 25 Aug). Iran reverted from administrative to KINETIC denial: 45-tanker blacklist (24 Aug), Larak mine-rocket prep (struck 30 Aug), fire on transits at night (a tanker hit by three projectiles exiting the strait, 1 Sep; 'several merchant vessels' disabled in the northern Gulf/Gulf of Oman, New Andros drone-struck in Iraqi waters, a death + missing on Hercules Star off Dubai — all 9 Sep, Reuters/UKMTO), then the 'restricted zone' declaration (7 Sep). US: tanker-for-tanker strikes (8+ Iranian tankers destroyed, Riesco sunk); guaranteed air cover CUT to two daily slots because darkness transits 'have not proven to be the most secure' (FT 12 Sep, REPORTED). **Transits: 7 on 9–10 Sep vs 14–15 10-day avg vs ~125 pre-war (Kpler/Reuters); Hormuz crude flows ~4.9 mb/d vs 21.6 pre-war (EIA).** CENTCOM: 100 ships redirected in 60 days; zero through the blockade unpermitted. (CONFIRMED)"
-  },
-  {
-   "date": "2026-07-24",
-   "headline": "REDUCED TO A TRICKLE, NOT 'CLOSED' — Kpler/LSEG (via Jerusalem Post) show 1 tanker crossed Hormuz on 23 Jul, down from 3 on 22 Jul, the LOWEST SINCE 7 MAY. This is a dramatic collapse from the ~4-10/day the graph carried, and is the operational reality behind oil's overnight spike above $100. BUT 'closed/zero transits' framing (straits.live 'Day 145 closed'; Al Jazeera 'Hormuz and Bab al-Mandeb shut down') is OVERSTATED — 1 transit is not zero, and Bab el-Mandeb is UP (32 vs 26). A Hormuz 'middle corridor' between Omani and Iranian waters is a named element of the reported 15-point US ceasefire proposal. CONFIRMED (Kpler/LSEG operational) / the 'closed' claim REJECTED as overstated.",
-   "sources": [
-    "Jerusalem Post / Kpler (1 transit 23 Jul, lowest since 7 May) — operational",
-    "Lloyd's List Intelligence Hormuz brief 21 Jul — operational",
-    "straits.live / Al Jazeera economy ('closed' framing — rejected as overstated)"
-   ],
-   "verification": "1 transit 23 Jul (lowest since 7 May) = CONFIRMED (Kpler/LSEG); 'closed/zero' = REJECTED as overstated (1 != 0); Bab el-Mandeb up 32 vs 26 = CONFIRMED. No trigger change — a trickle is not a verified full closure and not a reopening."
-  },
-  {
-   "date": "2026-06-27",
-   "headline": "The Hormuz escalation cycle turned kinetic: IRGC turn-backs (25 Jun) -> Iranian drone hits a Singapore-flagged cargo ship -> US retaliatory strike on Iranian coastal sites (27 Jun, CENTCOM). The strait is now the flashpoint of a live strike exchange, not just a chilling effect. Reopening/recovery at acute risk pending Iran's response; oil re-arm likely at the next open. CONFIRMED (CENTCOM + cargo-ship attack)."
-  },
-  {
-   "date": "2026-06-26",
-   "headline": "Recovery hit a wartime high (49 transits 24 Jun) then the IRGC ENFORCED turn-backs on 25 Jun — Windward independently corroborated 5 vessels turning around + 1 losing AIS, matching the IRGC's Telegram claim. The southern corridor (previously believed free of Iranian approval) is now actively policed (VHF Ch16: transit without AIS/IRGC permission 'at your own risk'). NOT a blockade — 43 transits still occurred 25 Jun — but this is the first OPERATIONALLY-CONFIRMED Iranian enforcement since the signing: rhetoric became partial action. Separately a cargo ship was attacked off Oman (Thu, attacker unconfirmed). CONFIRMED (Windward + IRGC)."
-  },
-  {
-   "date": "2026-06-23",
-   "headline": "Reopening FALTERING (corrects 06-22's clean 'bluff called'): transits fell to 12 Sunday from 55 Saturday, with 5 of 8 inbound vessels going dark (AIS disabled) — Windward calls it a 'late-blockade baseline more than a functioning open strait.' Iran's closure declaration (no enforcement per CENTCOM) plus shipowner caution is recreating a partial blockade by sentiment. Notably Iran's OWN foreign ministry says shipping is 'operating normally,' contradicting its military. CONFIRMED (Windward AIS / CENTCOM)."
-  },
-  {
-   "date": "2026-06-22",
-   "headline": "Reopening is REAL and accelerating — 55 ships / 17M barrels transited 20 Jun (CENTCOM), up from ~20 on 19 Jun and the ~7-13 trickle earlier. Iran (IRGC) declared the strait closed (20 Jun) over Lebanon violations, but CENTCOM observed no enforced closure ('Iran does not control the Strait; traffic continues'). DECISIVE TELL: oil FELL (Brent -1.2% to $76.99) on the closure declaration — the market priced it as rhetoric. CONFIRMED (CENTCOM operational) / Iran closure = CLAIMED."
-  },
-  {
-   "date": "2026-06-20",
-   "headline": "Reopening a slow trickle over the weekend — only ~7 ships through since the deal (MarineTraffic; ~13 on Starboard earlier). Free passage (no tolls, 60 days) confirmed; oil tankers/LNG to get priority. But backlog clears over 10-15 days, full normalisation weeks-months, and firms have restructured 2026 schedules around the Cape of Good Hope. Partial reopening intact but throughput a small fraction of pre-war. CONFIRMED (AIS)."
-  },
-  {
-   "date": "2026-06-19",
-   "headline": "PARTIAL REOPENING NOW AIS-CONFIRMED. At least 13 foreign tankers transited the strait (Starboard Maritime AIS) — the first confirmed foreign transits, following the signed MoU and lifted blockade. CRITICAL distinction from the 18 Jun single-source claim (which AIS contradicted, prompting a walk-back): this is operational AIS data. BUT most tankers reversed course and flow remains ~95% below pre-war (<10 vessels/day); mine-clearance, the tanker backlog and insurance normalisation mean full flow is weeks-to-months out. MoU: free passage 60 days, then an Iran-Oman fee structure. CONFIRMED (Starboard AIS)."
-  },
-  {
-   "date": "2026-06-18",
-   "headline": "REOPENING NOT MATERIALISING ON THE WATER. Independent AIS audits (Argus 'Hormuz tanker traffic unchanged after US-Iran deal'; GEF: ~18 vessels, Iranian-domestic-flag only, foreign-flag absent, ~95% below pre-war) contradict the 17 Jun single-source claim that tankers had begun transiting. Shipowners are waiting for Friday's signing + details before attempting transits. The blockade-removal ORDER remains confirmed, but the physical reopening is ORDERED, NOT OCCURRING. CONFIRMED (operational AIS)."
-  },
-  {
-   "date": "2026-06-17",
-   "headline": "PARTIAL REOPENING UNDERWAY. Trump authorised the immediate removal of the US naval blockade (CONFIRMED — Truth Social/PBS/CBS) and Iran confirmed the blockade is lifting; specialised maritime reporting says Iranian tankers have begun transiting Hormuz (REPORTED, single-source). This is the first operational reopening signal of the war — distinct from the paper framework. Sustained-volume confirmation (>30 vessels/day x3) and independent AIS still pending; full normalization lags on ~6-month demining. CONFIRMED (blockade-removal order) / REPORTED (actual transit)."
-  },
-  {
-   "date": "2026-06-16",
-   "headline": "STILL CLOSED, Day 107 — despite the framework. The 14 Jun deal commits to reopening within ~30 days 'under Iranian arrangements' and lifting the US blockade within ~30 days, but operational trackers show no transits resumed. Pentagon planners assess clearing 20+ naval mines at up to ~6 months even at accelerated pace; the 107-day standoff cut crude transits ~95% and LNG ~99%. Political agreement != physical reopening. CONFIRMED still-closed (trackers) / REPORTED timelines."
-  },
-  {
-   "date": "2026-06-13",
-   "headline": "DEAL WOULD REOPEN HORMUZ 'IMMEDIATELY WITHOUT TOLLS' (~30 DAYS TO PRE-WAR VOLUMES) — BUT IRAN KEEPS A 'SERVICE FEE' (~$1/BBL) AND NORMALIZATION IS SLOW (DEMINING). Araghchi: international law bars 'tolls' but Iran collects 'service fees' (the Persian Gulf Strait Authority's ~$1/bbl since 5 May), with compensation to Iran in the plan; Trump called the fee 'a beautiful thing.' A subsequent deal phase is DEMINING the waterway; analysts stress idled fields must restart and damaged facilities be repaired before flows normalize. So a signed deal ends the acute crisis but leaves a structurally HIGHER chokepoint cost-floor and a multi-week physical normalization — capping the oil downside.",
-   "sources": [
-    "The National (service fees)",
-    "Gulf News (Trump)",
-    "CNBC (demining)",
-    "NBC"
-   ],
-   "verification": "REPORTED (reopening terms); CONFIRMED (service-fee + demining caveats)"
-  },
-  {
-   "date": "2026-06-12",
-   "headline": "DEAL WOULD REOPEN HORMUZ IN ~30 DAYS — BUT IRAN INTENDS TO RETAIN 'CONTROL' EVEN POST-DEAL, AND THE BLOCKADE STAYS UNTIL SIGNING. Reported terms (CBS/CNBC): reopening to pre-war volumes within 30 days + US lifting the naval blockade. BUT Araghchi: 'Iran will maintain control over the Strait of Hormuz... the future of the Strait will not be the same as in the past.' And Trump: 'The Naval Blockade will remain in full force until this Transaction is finalized.' So a signed deal reopens FLOW but may NOT restore pre-war freedom-of-navigation; until signing, the ~5%-flow blockade persists. Oil priced the reopening hope hard: Brent -4.1% to $86.71.",
-   "sources": [
-    "Al Jazeera/IRNA (Araghchi)",
-    "RFE/RL (Trump blockade)",
-    "CBS/CNBC (terms)"
-   ],
-   "verification": "REPORTED (reopening term); CONFIRMED (Iran-retains-control + blockade-stays positions)"
-  },
-  {
-   "date": "2026-06-11",
-   "headline": "FORMAL 'COMPLETE CLOSURE' DECLARED -- announcement CONFIRMED, operational delta CONTESTED. Iran's top joint military command announced Hormuz 'closed until further notice' for oil tankers AND commercial vessels, 'will be shot at,' NO nationality exceptions -- formally ending the selective/coordinated-passage regime (incl. the permitted Chinese transits the graph tracked). IRGC claimed 2 transiting tankers hit (CLAIMED -- no UKMTO/independent corroboration; UKMTO page 403). CENTCOM countered that commercial ships continue to transit (direct contradiction). Strait already ~5% of normal flow (Day ~104), so the declaration shifts the POLICY perimeter more than observed throughput. Aluminum recovered toward ~$3,600 on the formalization where gold did not move.",
-   "sources": [
-    "Al Jazeera 10 Jun",
-    "Haaretz live",
-    "NBC",
-    "CENTCOM (contra)",
-    "SeaVantage (vintage unconfirmed)"
-   ],
-   "verification": "CONFIRMED (the declaration); CLAIMED (tanker hits); CONTESTED (actual throughput change)"
-  },
-  {
-   "date": "2026-06-10",
-   "headline": "**THE STRAIT BECAME THE LOCUS OF A NEW US-IRAN KINETIC EXCHANGE — APACHE DOWNED OVER HORMUZ (8 JUN), US STRIKES ON IRANIAN COASTAL AIR-DEFENSE/RADAR/GROUND-CONTROL SITES NEAR THE STRAIT (9 JUN), IRAN'S 10-JUNE GULF STRIKES LAUNCHED FROM THE REGION — STRUCTURE UNCHANGED (~-95% TRAFFIC, IEA 'LARGEST SUPPLY DISRUPTION IN HISTORY'). CORRECTION: GULF WAR-RISK COVER IS NOW ~4% OF HULL VALUE PER 7-DAY TRANSIT (NOT THE ~1% CARRIED IN RECENT BRIEFS). NEW: US DIRECTED THE DFC TO PROVIDE A POLITICAL-RISK REINSURANCE FACILITY UP TO $40 BILLION TO KEEP HORMUZ SHIPPING MOVING.** Iran downed a US Apache over Hormuz (8 Jun); US struck Iranian coastal radar/air-defense/ground-control near the Strait (9 Jun); Iran's 10-June strikes launched from the region — but no new physical closure act. Western-allied traffic near-zero; the US-guided Oman-coast channel carried ~70 ships in 3 weeks to 1 Jun; ~20,000 seafarers stranded on ~2,000 vessels; ISW (6 Jun) reads Iran's 'protection racket' continuing (IRGC 'warning shots' near Larak Island). Iran ran the Strait and Israel axes SEPARATELY during the 7-8 June exchange (no Strait drones) until the Apache event re-fused them 8-9 June. INSURANCE RE-BASE (correction-grade, REPORTED): ~4% of hull value per 7-day transit (The National, 3 Jun). DFC $40bn reinsurance facility is new. No Hormuz trigger fires (structure unchanged).",
-   "sources": [
-    "CENTCOM / US military (Apache downed over Hormuz 8 Jun; US strikes on Iranian coastal air-defense/radar/ground-control near the Strait 9 Jun)",
-    "IEA ('largest supply disruption in the history of the global oil market')",
-    "ISW/Critical Threats (6 Jun: Iran 'protection racket'; IRGC 'warning shots' near Larak Island)",
-    "Independent Hormuz transit trackers (~-95% traffic; ~70 ships in 3 weeks via Oman-coast channel; ~20,000 seafarers on ~2,000 vessels)",
-    "The National (3 Jun: Gulf war-risk cover ~4% of hull value per 7-day transit — correction-grade re-base)",
-    "US DFC (Development Finance Corp political-risk reinsurance facility up to $40bn for Hormuz shipping)"
-   ],
-   "verification": "CONFIRMED ACTION (Apache downing over Hormuz; US coastal-site strikes near the Strait; operational chokehold ~-95%, IEA characterization) / REPORTED (insurance ~4% re-base; DFC $40bn reinsurance facility; ISW 'protection racket'). No new physical closure act; no trigger moves to active."
-  },
-  {
-   "date": "2026-06-06",
-   "headline": "**OPERATIONALLY UNCHANGED ON DAY ~99 (~10 SHIPS/DAY VS ~95 NORMAL, EFFECTIVELY CLOSED) — 4 IRANIAN DRONES LAUNCHED TOWARD HORMUZ (ALL INTERCEPTED); REZAEI SOVEREIGNTY/OMAN/TOLL FRAMING IS RHETORIC, NO NEW CLOSURE ACT.** No operational change: ~10 ships/day vs ~95 pre-crisis; Maersk/CMA CGM/MSC/Hapag-Lloyd still suspended; ~405 vessels anchored; CENTCOM has escorted ~70 vessels cumulatively. In the 5-6 June overnight exchange Iran launched 4 one-way attack drones toward Hormuz — all 4 intercepted/downed by US — and the US struck Iranian coastal radar at Goruk + Qeshm in self-defence; NO new physical closure act, throughput unchanged. Rezaei reasserted the 'sovereignty + Oman joint-management + transit-tolls' framing = RHETORIC on top of an already-throttled strait. Brent fell ~2% to ~$93 over the window on weak China demand, not on any Hormuz throughput change. No Hormuz trigger fires on rhetoric or an intercepted drone launch.",
-   "sources": [
-    "Independent Hormuz transit trackers / shipping maps (~10 ships/day vs ~95; ~405 anchored; ~70 CENTCOM-escorted cumulatively)",
-    "CENTCOM / US military (official) — 4 drones toward Hormuz intercepted; US self-defence strikes on Goruk + Qeshm coastal radar",
-    "IRGC / Rezaei — Hormuz sovereignty + Oman joint-management + transit-toll framing (Iran rhetoric, not an act)",
-    "Intel dossier 2026-06-06 A6, A2, A3"
-   ],
-   "verification": "Operational chokehold persists (~10 ships/day, ~405 anchored, ~70 escorted) = CONFIRMED (independent trackers); 4 drones toward Hormuz all intercepted + US Goruk/Qeshm strike = CONFIRMED ACTION; Rezaei sovereignty/Oman/toll framing = RHETORIC (not an act, not elevated). No new physical closure act; no trigger moves to active."
-  },
-  {
-   "date": "2026-06-03",
-   "headline": "**OPERATIONALLY UNCHANGED (~5% OF PRE-WAR TRAFFIC) ON DAY 96 — BUT A US SELF-DEFENCE STRIKE LANDED ON QESHM ISLAND INSIDE THE STRAIT, AND IRAN CLAIMED THE US HIT AN OIL TANKER.** In the 3 June exchange CENTCOM struck an Iranian ground-control station on Qeshm Island in the strait (and reportedly Goruk); Iran/IRGC claimed the US hit an oil tanker and a 'communications tower south of Qeshm,' and that it coordinated 26 vessels through under 'intelligent control' (CLAIMED, discrepant with ~4-5/day trackers — NOT elevated). No confirmed change to the throughput regime — no full closure, no forced reopening; 'complete closure' stays RHETORIC. DHL still forecasts 4-6 months to normalisation. No Hormuz trigger fires on rhetoric or an intraday Brent tag.",
-   "sources": [
-    "CENTCOM (Qeshm self-defence strike) — official military; IRGC/Tasnim (US hit oil tanker / 26 vessels claim) — Iran claim",
-    "2026 Strait of Hormuz crisis tracker / CNN shipping maps (~5% of normal); DHL normalisation forecast (4-6 months)",
-    "Intel dossier 2026-06-03 A4"
-   ],
-   "verification": "US Qeshm strike = CONFIRMED ACTION; '~5% of pre-war traffic / no operational change' = CONFIRMED (independent trackers); Iran 'US hit oil tanker' + '26 vessels intelligent control' + 'complete closure' = CLAIM/RHETORIC (not elevated). No trigger to active."
-  },
-  {
-   "date": "2026-06-02",
-   "headline": "**IRAN THREATENED TO 'COMPLETELY CLOSE' HORMUZ (ESCALATION FROM SELECTIVE CONTROL) — BUT OPERATIONALLY UNCHANGED AT ~4 SHIPS/DAY; IRGC '24 VESSELS / INTELLIGENT CONTROL' CLAIM IS DISCREPANT.** Tied to the 1 June suspension of US talks, Tasnim vowed the 'resistance front' would 'completely close the Strait of Hormuz.' Per CNBC/IBTimes this is a THREAT, not an implemented closure ('no operational blockade confirmed as implemented'). CNN's 2 June piece ('94 days of paralysis') reports only ~4 vessels/day vs ~95 normal — effectively closed since 28 Feb, unchanged. The IRGC claimed 24 vessels passed under 'intelligent control' (CLAIMED Iran, discrepant with independent ~4/day — NOT elevated; Tehran projecting control ahead of threatening to remove it). The 1 June closure threat re-priced Brent +7.3% intraday to ~$97 then faded to ~$94.5 — risk-premium re-entry, not supply disruption (throughput unchanged). No reopening trigger fires; the 'complete closure' threat moves no trigger to active (rhetoric). Watch the independent transit count, not the IRGC's number.",
-   "sources": [
-    "CNBC — 'Iran vows to completely block Strait of Hormuz' — independent",
-    "IBTimes UK — 'no operational blockade confirmed as implemented' (threat, not action) — independent",
-    "CNN (2 June) — '94 days of paralysis... handful of vessels vs ~95' — operational reporting — independent",
-    "straits.live (status: Closed, June 2026) — operational tracker — independent",
-    "IRGC / Tasnim — '24 vessels / intelligent control' — Iran claim (NOT elevated)",
-    "Intel dossier 2026-06-02 A4, B1"
-   ],
-   "verification": "Operational chokehold persists at ~4 ships/day = CONFIRMED (CNN + straits.live); 'complete closure' = RHETORIC/THREAT (CNBC/IBTimes, not implemented); IRGC '24 vessels / intelligent control' = CLAIMED Iran, discrepant with independent trackers, NOT elevated. No trigger moves to active."
-  },
-  {
-   "date": "2026-05-30",
-   "headline": "**NEW SUSPECTED MINE OFF OMAN (30 MAY); LIAN STAR INTERDICTION (6th VESSEL); US-TREASURY-VS-OMAN TOLL FRICTION.** Oman's Maritime Security Centre warned (30 May) of a floating object suspected to be a naval mine within Omani territorial waters, urging vessels to keep clear. The US disabled the Lian Star in the Gulf of Oman (6th blockade vessel); Hegseth said the blockade is 'very much still in place' and Hormuz must remain 'open, toll-free.' The US Treasury reportedly threatened to sanction Oman over Hormuz tolls — colliding with Iran's Oman-mediated toll ambition in the draft MOU. Hormuz remains mined and contested inside the ceasefire — the physical floor under oil even as the tail de-prices.",
-   "sources": [
-    "Oman Maritime Security Centre advisory 30 May — operational/official",
-    "Iran International liveblog 30 May (Lian Star); Hegseth on record 30 May",
-    "Times of Israel liveblog 28 May (US Treasury-Oman tolls) — REPORTED, single headline",
-    "Intel dossier 2026-05-30 A8, A1"
-   ],
-   "verification": "Suspected-mine advisory = CONFIRMED ACTION (Oman MSC operational/official); Lian Star interdiction = REPORTED-to-CONFIRMED; Hegseth 'blockade still in place / toll-free' = CONFIRMED; US Treasury-Oman toll threat = REPORTED (single headline)."
-  },
-  {
-   "date": "2026-05-28",
-   "headline": "**THE STRAIT IS STILL ACTIVELY CONTESTED INSIDE THE CEASEFIRE — US DOWNED 4 IRANIAN DRONES NEAR HORMUZ + STRUCK A GROUND-CONTROL STATION; NO REOPENING ON DAY 90; THE 'SECOND SEIZURE IN 7 DAYS' WATCH EXPIRED UNTRIPPED.** Early May 28 US forces shot down four Iranian one-way attack drones near Hormuz and struck an Iranian ground-control station near Bandar Abbas the Pentagon said was 'reportedly preparing to launch a fifth' drone (CONFIRMED ACTION — CENTCOM via CNN/NBC/Euronews/WaPo). The cleanest operational support yet for the 'physical risk persists' thesis: Iran is still contesting the strait with drones and mines even as the unsigned MOU calls for Hormuz 'open with no tolls' and Iran to clear the mines it laid. The IRGC's intercepted ballistic missile at Kuwait was the retaliation (A1); the maritime story is the drone/mine contest, NOT a fresh seizure — the 'second Iranian commercial-vessel seizure within 7 days' watch EXPIRED UNTRIPPED (last confirmed seizure remains May 14 Fujairah). UKMTO has logged 41+ incidents since late February; mines in/near the TSS persist; GNSS interference 'sporadic but reduced from March.' Hormuz remains effectively BLOCKED on Day 90 — no operational reopening. TRIGGERS: Hormuz-reopening/transit-volume stay watching; Iran-Oman toll-mechanism stays watching (no formal announcement).",
-   "sources": [
-    "CENTCOM (4 drones downed near Hormuz + ground-control station struck near Bandar Abbas) — official military",
-    "UKMTO recent-incidents / Wikipedia '2026 Strait of Hormuz crisis' (41+ incidents; mines persist) — operational",
-    "UN News ('Uncertainty continues over safety in the Strait of Hormuz') — official",
-    "Euronews / CNN live May 28 (the exchange)",
-    "Intel dossier 2026-05-28 A6, A1"
-   ],
-   "verification": "US downing of 4 Iranian drones near Hormuz + strike on a ground-control station near Bandar Abbas = CONFIRMED ACTION (CENTCOM + multi-wire); Iran still contesting the strait with drones/mines inside the ceasefire = CONFIRMED; no operational reopening Day 90 = CONFIRMED (transits minimal); no new Iranian commercial-vessel seizure (watch expired untripped) = CONFIRMED non-event (negative search); UKMTO 41+ incidents / mines persist = REPORTED (operational aggregator)."
-  },
-  {
-   "date": "2026-05-27",
-   "headline": "**THE US STRUCK IRGC FAST BOATS LAYING MINES *IN* HORMUZ (CONFIRMED ACTION, May 25) — mines still being laid even as the deal requires Iran to *clear* them. On Monday May 25 US forces struck two IRGC fast boats laying mines in the Strait of Hormuz + a Bandar Abbas SAM site that CENTCOM said was targeting US aircraft (CONFIRMED ACTION — CENTCOM/Hawkins 'self-defense,' 'restraint'; CNN/NBC/Al Jazeera/NPR). The targeting is the intelligence: it is the cleanest confirmation the physical risk inside the strait remains active even inside the ceasefire — validating Croft's 'fine print / insurers and shippers won't rush back if Iran continues to have the final say on passage' thesis. The deal is 'largely negotiated' (Trump): Hormuz reopened 'with no tolls' + Iran clears its mines, US lifts the blockade + sanctions waivers — but Hormuz control/status is one of three unresolved sticking points and Deputy FM Bagheri Kani said 'the two sides had not yet agreed on lifting the blockade.'** (1) **US strike on IRGC mine-laying boats in Hormuz (CONFIRMED ACTION)**: Iran was still laying mines in the strait the deal would require it to clear. (2) **Quad Foreign Ministers, New Delhi, May 26 — anti-toll UNCLOS statement (CONFIRMED diplomatic action — US State Dept joint statement, ANI, WaPo)**: 'deep concern over the Iranian closure' of Hormuz; reiterated UNCLOS navigational rights; condemned attacks on commercial shipping; and 'opposed any future measures that are inconsistent with UNCLOS, including imposition of tolls.' India put its name to language that attributes the closure to Iran and explicitly opposes Hormuz tolls — directly relevant to the deal's unresolved 'Hormuz management/tolls' clause. (3) **Operationally unchanged**: transits remain minimal; no operational reopening; the strait has been effectively closed 89 days. **TRIGGER DECISIONS**: transit-volume and second-seizure triggers stay watching (no Iranian seizure — the maritime story is the US strike on IRGC boats); Iran-Oman permanent toll mechanism trigger stays watching (Fars 'management' = pre-positioning, not a formal announcement).",
-   "sources": [
-    "CENTCOM spokesman Timothy Hawkins (via CNBC/NBC/WaPo) — official military",
-    "CNN / Al Jazeera / NPR May 25-26 (US strikes on IRGC mine-laying boats + Bandar Abbas SAM site)",
-    "US State Department 'Joint Statement from the Quad Foreign Ministers' Meeting in New Delhi'",
-    "ANI May 26 (Quad ministers anti-toll/Hormuz framing)",
-    "Washington Post May 26 (Quad Indo-Pacific maritime-security initiatives)",
-    "CNBC 'Trump says Iran deal reopening Strait of Hormuz largely negotiated'",
-    "Intel dossier 2026-05-27 A1, A5, A6"
-   ],
-   "verification": "US strike on two IRGC fast boats laying mines in Hormuz + Bandar Abbas SAM site May 25 = CONFIRMED ACTION (CENTCOM official + CNN/NBC/Al Jazeera/NPR); Iran still laying mines = CONFIRMED (the struck boats were laying mines); Quad FMs joint statement opposing Hormuz tolls / 'Iranian closure' / UNCLOS = CONFIRMED diplomatic action (US State Dept primary + ANI + WaPo); deal 'largely negotiated' (no tolls + Iran clears mines) = CONFIRMED framework / CONTESTED contents; Bagheri Kani 'blockade-lifting not yet agreed' = CONFIRMED RHETORIC; operational Hormuz state minimal / no reopening = CONFIRMED."
-  },
-  {
-   "date": "2026-05-25",
-   "headline": "**MANAGEMENT-VS-NO-TOLLS CONTRADICTION SHARPENED + NEW 30-DAY HORMUZ / 60-DAY NUCLEAR SPLIT; EU HORMUZ-DISRUPTION SANCTIONS FRAMEWORK NOW CONFIRMED-ADOPTED (MAY 22) — BUT NO DESIGNATIONS YET. HORMUZ TRANSITS REMAIN MINIMAL — NO OPERATIONAL REOPENING, DAY 87.** (1) **US/Axios framing now 'open with no tolls, mines cleared' [CONFIRMED — Axios May 24, CNN May 25]**: during the window the strait would be 'open with no tolls,' Iran clears the mines it laid, US lifts the blockade in exchange. (2) **Iranian framing still 'management, not free passage' [CONFIRMED — Times of Israel May 23 liveblog / BOE Report (Fars), Tasnim via aggregation]**: Fars's 'Iran's management / not free passage as before the war' line stands uncorrected; Tasnim allocates '30 days for procedures related to the Strait of Hormuz and 60 days for nuclear talks' — a bifurcated timeline beginning only after the framework is 'formally agreed' (Baghaei). (3) **The contradiction is not resolving toward either pole — both sides keep publishing their own version [CONTESTED which is in the text]**; Rubio's May 21 red line: a tolling/selective-management mechanism makes a deal 'unfeasible.' (4) **EU Hormuz sanctions framework — UPGRADED TO CONFIRMED [Brussels Signal, Marine Insight, Express Tribune, Sofia Globe, News24]**: the EU Council formally adopted on May 22 a framework allowing travel bans / asset freezes on individuals/entities disrupting Strait of Hormuz shipping, delivering the April 21 Foreign Affairs Council political agreement. **NO specific names designated yet — enabling instrument; listings 'would follow at a later stage.'** Cross-current worth flagging: the EU is erecting a Hormuz-disruption sanctions architecture at the exact moment the US-Iran deal would reopen the strait — a potential transatlantic divergence if the deal lands. (The action is 3 days old; only the corroboration is new.) (5) **Operationally unchanged**: transits remain minimal; no operational reopening; the strait has been effectively closed 87 days. Iran-Oman permanent toll mechanism trigger Day 4 of 14 stays `watching` — Fars 'management' = pre-positioning, not a formal announcement.",
-   "sources": [
-    "Axios May 24 'What's inside the Iran deal' (US-side 'no tolls' text)",
-    "CNN liveblog May 25 (Rubio + deal mechanics)",
-    "Times of Israel May 23 liveblog / BOE Report (Fars 'management' line)",
-    "Tasnim (via search aggregation) — 30-day Hormuz / 60-day nuclear split",
-    "Brussels Signal 'EU adopts sanctions targeting Iran's blockade of Hormuz'",
-    "Marine Insight / Express Tribune / Sofia Globe / News24 (EU framework corroboration)",
-    "Intel dossier 2026-05-25 A4, B1, A3"
-   ],
-   "verification": "Both Hormuz framings on the record = CONFIRMED (Axios/CNN US-side 'no tolls'; Fars/Tasnim Iranian 'management' + 30/60-day split); which framing is in the deal text = CONTESTED; Rubio 'unfeasible' red line = CONFIRMED RHETORIC; EU Council May 22 Hormuz-disruption sanctions framework adoption = CONFIRMED (multiple independent European outlets, upgraded from May 24 single-source low-confidence) — NO designations yet (enabling instrument); operational Hormuz state minimal / no reopening = CONFIRMED."
-  },
-  {
-   "date": "2026-05-19",
-   "headline": "**HORMUZ STATUS UNCHANGED ON POSTPONEMENT — ~1-30 VESSELS/DAY VS 138 PRE-WAR; AWRP 4-6X PRE-CRISIS; IRGC QESHM ISLAND DEFENSE-SYSTEMS REPORTEDLY ACTIVATED LATE MONDAY (REPORTED single-source).** Brent retraced -1.6% to $110.32 on the postponement (tail-risk de-pricing) but the structural premium is intact: $110.32 is still 51% above the $73 pre-crisis baseline. **The postponement re-prices the TAIL, not the structural premium.** Baker Hughes call: full Hormuz reopen NOT until 2H26. Turkey FM Hakan Fidan publicly stated the immediate concern of US-Iran negotiations is keeping the Strait of Hormuz open, but Iran's nuclear program remains a central issue (CONFIRMED RHETORIC) — first clean Turkish public framing of the cycle. **AWRP holds at 3-8% of vessel value (some 10%), 'double-digit millions per trip'** still operative. **The structural war premium has migrated OUT of crude flat-price INTO ton-miles (Frontline +2.9%), LNG basis (Cheniere +2.4%), and defense backlog (Lockheed +2.4% on $879M F-35 contract)** — these don't reverse on a single postponement.",
-   "sources": [
-    "Trump Truth Social (postponement)",
-    "Turkey FM Fidan public statement",
-    "Baker Hughes / shipping community (vessel transit data)",
-    "Lloyd's List / Insurance Business Mag (AWRP)",
-    "Intel dossier 2026-05-19 B2; Markets dossier C1, C4"
-   ],
-   "verification": "Hormuz vessel transit ~1-30/day = CONFIRMED (Baker Hughes operational); AWRP 4-6x pre-crisis = CONFIRMED (Lloyd's data); Brent -1.6% to $110.32 = CONFIRMED operational; structural premium intact = CONFIRMED ($110.32 vs $73 baseline math); Turkey FM Fidan statement = CONFIRMED RHETORIC; Qeshm defense activation = REPORTED single-source."
-  },
-  {
-   "date": "2026-05-18",
-   "headline": "**STANCHART $130-145 PATH ACTIVATES MAY 18 — Brent 2-session sustain rule met** ($109.26 Friday close + $111.47 Monday intraday, range $110.13-$111.99). The May 12-added 'Brent breaks $108-110 sustained 2 sessions' trigger fires (brent-crude node). Cascade fires same day: inr-usd ₹96.29 record low (trigger fires Day 6 of 5-7); Sensex/Nifty open -1.30%/-1.04%; energy-sector XLE +2.4%; marine-war-risk-insurance edge weight raised to 10.0. **HOUTHI RED SEA DAY 7 OF 7 NEGATIVE-SPACE WINDOW CLOSES UNTRIPPED** — May 11 Hodeidah incident reverts to 'single unclaimed event'; no second incident through Monday IST per UKMTO. Houthi non-action during a publicly-hardening US kinetic-preparation phase (NYT preparation May 16, Trump 'clock is ticking' May 17, Trump-Netanyahu call May 17, Saudi/UAE drone events May 17) is the cleanest behavioural divergence from the March-April pattern. **NEW WEEKEND KINETIC EVENTS**: (i) UAE Barakah Nuclear Energy Plant — May 17 drone strike on perimeter generator (3 drones from western border; 2 intercepted; 1 caused fire outside inner perimeter); IAEA expressed 'grave concern,' radiation normal, all units operating — first nuclear-infrastructure-adjacent kinetic of cycle; (ii) Saudi defense ministry — May 17 3 drones from Iraqi airspace intercepted over Saudi airspace; Brig Turki al-Maliki: 'right to respond at the appropriate time and place'; UAE MoFA formal condemnation May 18 — first confirmed Saudi territorial breach of cycle; Iraqi militia (PMU/Kata'ib Hezbollah/Asa'ib Ahl al-Haq) most likely vectors by capability and prior pattern; no group claimed responsibility, consistent with deniable harassment. **Hormuz physical state unchanged**: ~30 vessels/day vs 138 pre-war (Aramco CEO Nasser); VLCC TD3C Baltic Exchange Week 18 partial WS408.13 (~$370-410K/day); AWRP 3-8% of vessel value ($3-8M/transit) vs 0.1-0.15% pre-war (20-50x). **Kharg Island NYT-reported preparation report stands; Tuesday May 19 Trump NSC meeting is operational binary** for the May 24 'NYT as soon as next week' window — Day 1 of 6 remaining. **Iran-permitted Chinese transit Day 4 of 14 measurement window**; no incremental vessel-count update over Monday morning IST. **WTI live $108.20 +2.6% per OilPrice/Investing — yfinance $103.41 -1.9% is stale-comparator artifact; Brent-WTI spread COMPRESSED to $3-4, not widened.**",
-   "sources": [
-    "Investing.com / Barchart Brent BZ=F live (Monday May 18)",
-    "Saudi Gazette 'Al-Maliki: Three drones from Iraq intercepted' (Saudi state primary)",
-    "Times of Israel May 17 liveblog (UAE Barakah + Saudi drone primary)",
-    "UAE Ministry of Defence statement May 17",
-    "IAEA primary statement on Barakah",
-    "UAE MoFA May 18 condemnation",
-    "UKMTO recent-incidents page May 18 (no new advisory)",
-    "Markets dossier 2026-05-18 Section A + C1 + C8",
-    "Intel dossier 2026-05-18 A1, A4, B1",
-    "Aramco CEO Nasser line (carries forward)",
-    "Baltic Exchange Week 18 partial WS408.13",
-    "OilPrice.com / Investing.com WTI $108.20 live"
-   ],
-   "verification": "Brent $111.47 + Monday range = CONFIRMED operational tape; UAE Barakah drone strike = CONFIRMED (UAE MoD + IAEA + 6+ outlets); Saudi drone intercept = CONFIRMED ACTION (Saudi MoD primary + UAE MoFA condemnation + multi-source); Iraqi militia attribution = UNCLAIMED (no claim through search window — operationally consistent with deniable harassment); Red Sea Day 7 untripped = CONFIRMED ABSENCE (UKMTO operational primary); Hormuz throughput unchanged = CONFIRMED (Aramco CEO carry-forward); WTI yfinance artifact = CONFIRMED analytical flag (OilPrice/Investing $108.20 cross-check); Tuesday NSC meeting = REPORTED (single Israeli sourcing chain via Haaretz)."
-  },
-  {
-   "date": "2026-05-15",
-   "headline": "**TRUMP-XI JOINT STATEMENT NAMES HORMUZ DIRECTLY: 'MUST REMAIN OPEN'** (CONFIRMED — ToI May 15 liveblog primary, China MFA readout). Xi opposed 'the militarization of the Strait' and any effort to 'charge a toll' for its use (direct rhetorical strike at Mokhber's 'atomic-bomb' doctrine); said China is interested in purchasing more American oil to reduce dependence on the Strait. **THE STRAIT REMAINS PHYSICALLY CLOSED**: ~30 vessels/day vs ~140 pre-war (Aramco CEO Nasser unchanged), Iran is proactively curbing output because storage tanks are filling, EIA confirmed Hormuz oil flows fell nearly 30% in Q1 2026. **Diplomatic words don't reopen shipping lanes that IRGC mines and small-boat attacks are physically closing.** **B1 HUI CHUAN SEIZURE — UKMTO advisory May 14: Honduras-flagged vessel taken by 'unauthorised personnel whilst at anchor' 38nm NE of Fujairah, 'now bound for Iranian territorial waters'** (CONFIRMED on event — UKMTO primary; REPORTED on Iranian destination — investigating; NO claim of responsibility). BBC identified the vessel; Fox News reports possible 'floating armory.' Cycle's second confirmed Iranian-direction seizure on a vessel previously at anchor in UAE waters. **B2 MSV HAJ ALI sunk off Oman in suspected drone attack** (CONFIRMED sinking — Bloomberg, Business Standard, MEA primary; CLAIMED attribution). All 14 crew rescued by Omani Coast Guard. India MEA called the attack 'unacceptable' = strongest public Indian language on a Gulf incident in the cycle. **A10 VLCC TD3C TANKER RATE NOW CONFIRMED via Baltic Exchange Week 17 report at WS459.28 / TCE $467,408/day** — Lloyd's List $420-462K range earlier this week corroborated; ~4.2x late-January reading and ~12-15x pre-war ~$30-40K range. Markets dossier flags Week 18 partial: WS408.13 (Lloyd's 'steepest one-day plunge in over half-decade') — still ~9x pre-war. **The 'VLCC TD3C sustained above $200K/day for 5+ sessions' trigger added yesterday at watching: basis CONFIRMED ($467K far above $200K), 5-session sustain pending daily-print verification — upgrade to confirmed_basis_pending_sustain.** **A11 HORMUZ/RED SEA NEGATIVE SPACE HOLDS**: No fresh UKMTO advisory; Project Freedom Day 10 paused; CENTCOM redirect tally 61; Safesea Neha strike Day 5 of 7, no claim, no Qatar MoFA statement. **B3 MODI-MBZ ENERGY MoUs (LPG + Strategic Petroleum Reserves) + FUJAIRAH EXPANSION ALTERNATIVE-ROUTE PLAN PUBLICLY DISCLOSED** = India operational alternative-route engineering as Hormuz-bypass strategy. UAE Minister Sultan Al Jaber: 'energy has been weaponised by Hormuz being taken hostage effectively' = cleanest Gulf-state public language framing Hormuz situation as weaponisation by Iran. **EIA May STEO: Hormuz assumed effectively closed until late May; Gulf states shut in 10.5 MMbpd April; Brent $89 4Q26.** AWRP ~1% H&M (8x pre-war). Mokhber 'atomic-bomb' doctrine unchanged but now diplomatically isolated — Xi rhetorically attacked the toll-booth premise.",
-   "sources": [
-    "Times of Israel May 15 liveblog (joint statement primary, Hormuz language)",
-    "China MFA official readout fmprc.gov.cn 2026-05-14",
-    "CBS News liveblog",
-    "UKMTO advisory May 14 (Hui Chuan primary)",
-    "BBC (Hui Chuan vessel identification)",
-    "Fox News (floating armory)",
-    "Euronews",
-    "CBS News liveblog",
-    "Bloomberg (Haj Ali primary)",
-    "Business Standard (India MEA primary)",
-    "India MEA primary statement",
-    "Crescent Shift (vessel origin)",
-    "Baltic Exchange Week 17 Tanker Report (VLCC TD3C primary)",
-    "Lloyd's List Week 18 partial (operational primary)",
-    "The National (Abu Dhabi) — UAE Minister Sultan Al Jaber 'weaponised' language",
-    "Khaleej Times (LPG/SPR MoUs)"
-   ],
-   "verification": "Joint statement Hormuz 'must remain open' language = CONFIRMED multi-cluster (ToI primary + China MFA readout); Xi anti-toll-militarization framing = CONFIRMED (joint statement primary); Hui Chuan seizure = CONFIRMED ACTION (UKMTO primary), REPORTED on Iranian destination, NO claim of responsibility; Haj Ali sinking = CONFIRMED ACTION (Bloomberg + Business Standard + MEA primary), CLAIMED attribution; India MEA 'unacceptable' condemnation = CONFIRMED RHETORIC (MEA primary); VLCC TD3C $467,408/day = CONFIRMED via Baltic Exchange Week 17 (independent operational primary); Week 18 partial WS408.13 = REPORTED (Lloyd's List primary, basis confirmed but multi-session sustain still pending); Modi-MBZ Fujairah expansion = CONFIRMED (Business Standard + Khaleej Times + The National + Sultan Al Jaber direct primary)."
-  },
-  {
-   "date": "2026-05-14",
-   "headline": "**A8 NEGATIVE-SPACE CHAIN: Day 3/7 since May 11 Hodeidah unclaimed (no 2nd Red Sea incident); Day 4/7 since May 10 Safesea Neha Qatari EEZ strike (no 2nd strike); Project Freedom pause holds Day 9; CENTCOM redirect tally unchanged at 61; no 5th disabled Iranian-flagged tanker** (CONFIRMED ABSENCE — UKMTO + CENTCOM operational primary). **A9 BLOOMBERG MAY 13 SATELLITE: KHARG ISLAND OIL JETTIES EMPTY AGAIN** = second satellite snapshot of empty jetties this cycle, operational confirmation of Iranian export collapse without kinetic premium. The National (Abu Dhabi) carried sober analytical piece May 13 explicitly NOT attributing slick to Iran. **EIA confirmed (Bloomberg May 13): Hormuz oil flows fell nearly 30% in Q1 2026** = official-data confirmation. **B3 EIA MAY STEO: Hormuz assumed effectively closed until late May; Gulf states shut in 10.5 MMbpd April; Brent $89 4Q26.** Aramco CEO Nasser 2-5 ships/day carries forward. **VLCC TD3C ~$420-462K/day per Lloyd's List May 11 'in unchartered territory'** vs graph's last-recorded ~$100K — MAJOR escalation signal; paper-Brent at $105.68 vs spot VLCC at $420K = cleanest paper-physical divergence indicator we have. AWRP ~1% (8x pre-war). FBX13 China-Mediterranean $4,179/FEU week ending May 12 (-5% w/w). Mokhber 'atomic-bomb' Hormuz doctrine unchanged.",
-   "sources": [
-    "UKMTO 'Recent Incidents' (operational primary)",
-    "CENTCOM (redirect tally — held at 61)",
-    "Bloomberg 'Iran's Kharg Island Oil Jetties Empty Again, Satellite Shows' May 13 primary",
-    "Bloomberg 'Hormuz Oil Shipments Drop Nearly 30% in First Quarter, EIA Reports' May 13 primary",
-    "EIA May STEO PDF + landing page (primary)",
-    "World Oil 'Aramco, ADNOC quietly resume limited Hormuz crude exports'",
-    "Lloyd's List May 11 (VLCC TD3C 'in unchartered territory' ~$420-462K/day)",
-    "Baltic Exchange WS data (corroborator)",
-    "S&P Global / Strauss Center (AWRP ~1%)",
-    "Freightos FBX13 (container freight)",
-    "The National (Abu Dhabi) 'where did the slick come from'"
-   ],
-   "verification": "Negative-space chain = CONFIRMED ABSENCE multi-source; Bloomberg Kharg jetties empty + EIA Hormuz Q1 -30% = CONFIRMED satellite + official forecaster primary; EIA May STEO = CONFIRMED (EIA primary); VLCC TD3C $420-462K/day = REPORTED (Lloyd's List primary — operationally large figure flagged for cross-verification)."
-  },
-  {
-   "date": "2026-05-13",
-   "headline": "A8 NEGATIVE-SPACE INTELLIGENCE: NO 2ND RED SEA INCIDENT in 7-day window from May 11 Hodeidah (Day 2 of 7, single unclaimed remains); NO 2ND STRIKE inside Qatari EEZ following May 10 Safesea Neha (Day 3 of 7); Project Freedom pause holds Day 8 since May 5-6; CENTCOM redirect tally unchanged at 61; NO 5TH disabled tanker. UKMTO 'Recent Incidents' page does not log second incident through May 12-13 morning. The non-event IS the intelligence: 75 days into Hormuz blockade + 8 days into Project Freedom pause, kinetic ceiling held through diplomatic-rejection shock — Iran did NOT use opening to escalate maritime pressure on either Qatari coastline or Bab el-Mandeb (predictable retaliation playbook). **A9 KHARG SLICK CONSOLIDATED — Copernicus Sentinel-1/-2/-3 imagery now amplified by Al Jazeera + ynet + Jerusalem Post + Conflict and Environment Observatory: ~45 sq km west of Kharg, May 6-8 detection (largest since war began). Iranian VP Shina Ansari denied Iranian-facility origin: 'foreign tanker dumping ballast water.' Fox May 11-12 second ~12-20 sq km slick is consistent with drift south rather than separate origin event = re-appearance trigger AMBIGUOUSLY ACTIVATED (drift ≠ re-appearance, ballast counter-claim not formally falsified). Western wires in slow-amplification mode on attribution.** **B3 ARAMCO STRATEGIC NARRATIVE CONFIRMED: Q1 +25% off East-West rerouting (Yanbu 770K bpd Jan-Feb → ~4 MMbpd late March → 3.66-4 MMbpd through mid-May; East-West pipeline pushed to 7 MMbpd); Aramco + ADNOC reportedly 'quietly resumed limited Hormuz crude exports' (World Oil May 8). Saudi-Emirati supply ~90% preserved despite headline -96% non-Iranian Hormuz throughput collapse. Explains why Brent has not gone parabolic.** **A13 KOREA HMM NAMU MAY 4: South Korean government CONFIRMED external strike — TWO unidentified airborne objects struck stern at ~1 min intervals ('double-tap' drone pattern); mine + torpedo formally ruled out. FM Cho Hyun May 13: 'too early to determine who was responsible.' PPP opposition criticised government for omitting Iran. Seoul institutionally maintaining 'various actors' hedge.** Aramco CEO Nasser '2-5 ships/day, market won't normalise until 2027 if Hormuz persists past mid-June' carries forward. AWRP unchanged ~1% H&M / 7-day (8x pre-war 0.1-0.15% baseline); 'AWRP normalisation toward 0.5% by May 16' Day 7 of 10 — FAILING HARDER. VLCC TD3C ~$100K/day; Frontline +1.0% 1D / +10.6% 1M / +28.6% 3M (insurers + tanker market HAVE NOT bought de-escalation). FBX13 China/E.Asia → Med $4,179 week ending May 12 (-5% w/w) — tanker-container divergence persists.",
-   "sources": [
-    "UKMTO 'Recent Incidents' operational primary",
-    "Lloyd's List 'Reported Houthi attacks in the Red Sea' operational",
-    "Crisis Group Red Sea visual map",
-    "Al Jazeera + Times of Israel + Jerusalem Post (Kharg slick amplification)",
-    "Conflict and Environment Observatory NGO",
-    "Copernicus Sentinel-1/2/3 operational primary",
-    "CNBC Aramco Nasser interview",
-    "Discovery Alert 'Aramco ADNOC Hormuz adapting'",
-    "World Oil 'Aramco ADNOC quietly resume limited Hormuz crude exports'",
-    "Korea Herald 'Fired upon in Hormuz' editorial + FM Cho remarks",
-    "Seoul Economic Daily 'Presidential Office Condemns HMM Namu'",
-    "UPI 'South Korea says HMM Namu hit by two unidentified objects'",
-    "Washington Times 'Seoul on the spot after likely drone damage'",
-    "Insurance Journal industry",
-    "EIA Strait of Hormuz factsheet (official, non-Iranian crude data)",
-    "Freightos (FBX13 container rate)"
-   ],
-   "verification": "NO 2nd Red Sea incident Day 2 of 7 + NO 2nd Qatari EEZ Day 3 of 7 = CONFIRMED ABSENCE (UKMTO + Lloyd's List); Project Freedom pause Day 8 + CENTCOM 61 unchanged = CONFIRMED ABSENCE; Kharg slick ~45 sq km May 6-8 = CONFIRMED Copernicus (multi-amplified); second slick consistency with drift = PARTIALLY CONFIRMED (Fox primary, mainstream lagging); re-appearance trigger AMBIGUOUSLY activated; HMM Namu external strike + double-tap drone pattern = CONFIRMED (Seoul official briefing); attribution = UNCONFIRMED (FM Cho hedge); Aramco Q1 +25% + ADNOC quiet Hormuz resume = CONFIRMED (corporate financials + World Oil industry); EIA non-Iranian Hormuz ~500K bpd avg = CONFIRMED (EIA primary)."
-  },
-  {
-   "date": "2026-05-12",
-   "headline": "HORMUZ THROUGHPUT DETERIORATED TO 2-5 SHIPS/DAY PER ARAMCO CEO NASSER MAY 11 (vs ~6/day May 10, ~70 pre-war); 100M bbl/week lost; 880M cumulative; market won't normalize until 2027 if disruption persists past mid-June. CENTCOM tally 58→61 redirected + 4 disabled holds (3 redirects in 48h below early-May pace — Project Freedom remains paused since May 5/6); footprint USS Bush + USS Lincoln + 20+ warships + 200+ aircraft + 15,000 troops; USS Gerald R. Ford transiting Gibraltar westbound (Day 322, home to Norfolk); USS Boxer ARG + 11th MEU imminent arrival; George Washington CSG departed Yokosuka May 10 — footprint holding/reinforcing despite Ford rotation. **VLCC Agios Fanourios I (Iraqi Basra crude bound Vietnam Nghi Son) reversed course back into Gulf of Oman at ~5 knots without crossing US blockade line** = confidence-collapse signature even for compliant non-Iranian VLCCs (Bloomberg + gCaptain). SECOND KHARG SLICK DETECTED MAY 11-12 (~12-20 sq km, persistent; UN warned 'major disaster' risk) — Kharg re-appearance trigger ACTIVATED, hypothesis tilt toward storage-overflow/regime-dumping strengthened. Second commercial vessel attack inside Qatari EEZ trigger NOT TRIPPED Day 2 of 7. VESSEL ATTRIBUTION OF MAY 10 STRIKE CLARIFIED: Marshall Islands-flagged Safesea Neha, US-managed Safesea Group (NJ — UN peacekeeping/WFP/GSA logistics); 2nd Safesea vessel hit cycle (Safesea Vishnu March 12 Iraqi waters killed one Indian crew); NO claim; Pravda attribution to two Iranian UAVs UNCONFIRMED by Western forensics. **HOUTHI DAY 80 RED SEA QUIET POSSIBLY BROKEN MAY 11** — UKMTO confirmed multiple explosions near vessel 130km SW of Hodeidah; no injuries; vessel briefly 'not under command'; NO Houthi claim (the non-claim itself a signal). UAE LAVAN APRIL 8 STRIKE CONFIRMED VIA WSJ MAY 11 — 55,000 bpd capacity offline months (UAE Mirage 2000-9 aircraft). New OFAC sanctions wave May 11-12: 12 entities (4 HK, 4 UAE, 1 Oman) + 3 individuals on IRGC Shaid Purja'fari + Golden Globe Turkey-cover company. AWRP unchanged ~1% H&M / 7-day (8x pre-war 0.1-0.15%) — insurers have NOT bought peace story; trigger 'AWRP normalization toward 0.5% by May 16' Day 6 of 10 FAILING HARD. Brent $105.58 May 12 (+1.3% 1D). Container freight separately: FBX13 China/East Asia → Mediterranean = $4,179 week ending May 12 (-5% w/w) — capacity has caught up; tanker market diverging from container market.",
-   "sources": [
-    "CNBC + Yahoo Finance + Eastern Herald (Aramco CEO Nasser quotes)",
-    "Bloomberg + gCaptain (Agios Fanourios)",
-    "CENTCOM official press releases",
-    "TWZ + Atlantic Council asset tracker (carrier disposition)",
-    "Fox News (second Kharg slick)",
-    "Iran International (Iran Oil Terminals + Bushehr MP denial)",
-    "UKMTO advisory (Hodeidah vessel)",
-    "Times of Israel + Yemen Press + AP-sourced wires",
-    "IndexBox + FreightWaves + Seatrade Maritime (Safesea Neha vessel ID)",
-    "Pravda (Russian state, attribution claim UNCONFIRMED)",
-    "WSJ primary (UAE Lavan)",
-    "Treasury primary (OFAC May 11-12)",
-    "Lloyd's List Intelligence",
-    "S&P Global / Strauss Center (AWRP)",
-    "Freightos (FBX13 container rate)"
-   ],
-   "verification": "Hormuz 2-5 ships/day = CONFIRMED industry-CEO authority (Nasser primary multi-source); CENTCOM 58→61 = CONFIRMED ACTION; Agios Fanourios U-turn = CONFIRMED (Bloomberg primary, gCaptain secondary); Second Kharg slick = PARTIALLY CONFIRMED (Fox primary, mainstream wires lagging, commercial-satellite verification pending); Safesea Neha attribution = CONFIRMED (IndexBox/FreightWaves/Seatrade); Hodeidah vessel attack = CONFIRMED ACTION (UKMTO primary) + UNCONFIRMED attribution; UAE Lavan April 8 = REPORTED (WSJ primary single-source operational, UAE has not acknowledged); OFAC May 11-12 = CONFIRMED (Treasury primary); AWRP unchanged = CONFIRMED multi-source baseline"
-  },
-  {
-   "date": "2026-05-10",
-   "headline": "BULK CARRIER STRUCK BY UNKNOWN PROJECTILE 23NM NE OF DOHA SUNDAY MORNING (NEW — FIRST COMMERCIAL VESSEL ATTACK SINCE CMA CGM SAN ANTONIO MAY 5; FIRST NEAR QATAR'S COAST; SMALL FIRE EXTINGUISHED, NO CASUALTIES; UKMTO WARNING NOTICE; NO CLAIM OF RESPONSIBILITY); KHARG ISLAND SATELLITE-CONFIRMED OIL SLICK MAY 6-8 (NEW — FIRST HARD-DATA SIGNAL BLOCKADE BITING AT PRODUCTION-EXPORT INTERFACE; CAUSE CONTESTED — Iran blames European tanker waste, Fox-quoted experts suggest storage-overflow dumping); CENTCOM PRECISION TALLY 58 VESSELS REDIRECTED + 4 IRANIAN-FLAGGED TANKERS DISABLED SINCE APRIL 13 (UPDATED — refines yesterday's >70-tankers-held framing; 4 disabled tankers: M/T Hasna May 7, M/T Sea Star III + M/T Sevda May 8, 4th identity not publicly disclosed); LLOYD'S LIST TRANSIT ~6 VESSELS/DAY VS ~60 BASELINE (latest data point); ~1,500 COMMERCIAL VESSELS ANCHORED. Bulk carrier strike geographic significance is acute: 23nm NE of Doha is well inside Qatar's EEZ, immediately offshore from Hamad Port and Ras Laffan, ordinarily considered the safest waters in the Persian Gulf. Three reading frames operationally consistent: (i) IRGC pressure-tactic on mediator coastline concurrent with al-Thani Miami meeting; (ii) Houthi-style proxy operation (LOW probability — wrong geometry); (iii) misfire/accidental engagement. AWRP unchanged at ~1% H&M / 7-day baseline (6-8x pre-war norm) — insurers have NOT bought peace story; trigger 'AWRP normalization toward 0.5% by May 16' Day 4 of 10 — failing harder. Brent close $101.29 May 8 (yfinance); Friday range $96.07 → $103.96 = trinary-regime signature oscillation. Lloyd's reports ~10% of normal Hormuz throughput. UK-France conditional Hormuz mission framework UNCHANGED. The trinary regime is now stabilizing into sustainable operational pattern: US blockade fully in force, Iran selectively enforcing PGSA rules, both sides engaging kinetically against each other's vessels and now near mediator coastline.",
-   "sources": [
-    "UKMTO Warning notice (bulk carrier near Doha)",
-    "AP / Boston Globe (bulk carrier wire)",
-    "Times of Israel live blog",
-    "Anadolu Agency",
-    "BNO News",
-    "CNN",
-    "Copernicus Sentinel-1/2/3 imagery (Kharg slick, primary)",
-    "Jerusalem Post (Kharg satellite)",
-    "Iran International (Iran lawmaker denial via Maariv)",
-    "NewsNation",
-    "Fox News (regime-dumping framing)",
-    "France 24",
-    "Anadolu Agency (Kharg)",
-    "US CENTCOM official statement May 9",
-    "Washington Examiner",
-    "ANI / Tribune India",
-    "Gulf News",
-    "Middle East Monitor",
-    "Lloyd's List Intelligence (transit data, primary)",
-    "S&P Global (AWRP)",
-    "Strauss Center insurance market tracker"
-   ],
-   "verification": "Bulk carrier strike near Doha = CONFIRMED ACTION (UKMTO primary, multi-source); perpetrator UNKNOWN (no party has claimed); Kharg satellite slick = CONFIRMED imagery (Copernicus + multiple Western corroborators); CAUSE CONTESTED (Iran lawmaker via Iran International/Maariv vs Fox News-quoted unnamed experts — neither side independently confirmed); CENTCOM 58/4 tally = CONFIRMED ACTION (CENTCOM primary, multi-source); Lloyd's List transit + 1,500 anchored = CONFIRMED OPERATIONAL FACT (Lloyd's + CNN); AWRP unchanged = CONFIRMED multi-source baseline"
-  },
-  {
-   "date": "2026-05-09",
-   "headline": "ZERO HORMUZ TRANSITS MAY 7 + ~1,500 VESSELS ANCHORED IN PERSIAN GULF (largest standstill of cycle); CENTCOM DISCLOSED >70 TANKERS HELD UNDER BLOCKADE + 20 WARSHIPS, 200 AIRCRAFT, 15,000 TROOPS ENFORCING; SECOND DAY OF US TANKER STRIKES (M/T SEA STAR III + M/T SEVDA, MAY 8); MOKHBER 'ATOMIC-BOMB' DOCTRINE INSTITUTIONALIZES SELECTIVE HORMUZ CONTROL AS PERMANENT STRATEGIC ASSET. The 7→0 transit count is a meaningful operational deterioration. AWRP unchanged at ~1% H&M (6-8x pre-war), 'AWRP normalization toward 0.5% by May 16' trigger Day 3/10 — failing. Mokhber (described as Mojtaba's adviser): 'Strait of Hormuz represents an opportunity as precious as an atomic bomb'; pledged Iran 'will change the [legal] regime of this strait — through international law if possible, and unilaterally if not' — first leadership-adjacent voice publicly endorsing unilateral codification of selective Hormuz control as permanent strategic asset; substantively contradicts MOU's 'BOTH sides lift Hormuz blockades' provision. CENTCOM blockade scale formally disclosed for first time: '20 warships stocked with over 200 aircraft and 15,000 troops are carrying out the blockade, which remains fully in effect.' Brent close $101.73 May 8 (+1.66% 1D); Friday range $96.07 → $103.96 = trinary-regime signature oscillation. France Charles de Gaulle CSG remains pre-positioned in Red Sea / Gulf of Aden — UK-France conditional Hormuz mission framework UNCHANGED at 51-nation Paris summit (April 17) framework.",
-   "sources": [
-    "Lloyd's List Intelligence (transit data, primary)",
-    "CNN (citing Lloyd's List + anonymous shipping industry source on 1,500-vessel figure)",
-    "Gulf News (Iran defies maritime law)",
-    "HormuzStraitMonitor.com (operational tracker)",
-    "Times of Israel liveblog (Mokhber primary)",
-    "L'Orient Today (Mokhber)",
-    "Middle East Eye (Mokhber)",
-    "Deccan Herald (Mokhber)",
-    "UPI primary on CENTCOM disclosure",
-    "Stars and Stripes (military daily)",
-    "NPR live updates",
-    "CBS News live updates",
-    "Fox News liveblog",
-    "TWZ (defense-niche sourcing)",
-    "S&P Global (AWRP)",
-    "Strauss Center insurance market tracker",
-    "USNI / NBC / Defense News / Naval News (French CSG status)"
-   ],
-   "verification": "Hormuz transit data + 1,500 vessel anchored = CONFIRMED OPERATIONAL FACT; Mokhber 'atomic-bomb' speech = CONFIRMED RHETORIC/THREAT (institutional, multi-source primary); CENTCOM blockade scale + tanker disabling = CONFIRMED ACTION (CENTCOM primary, multi-source); AWRP unchanged = CONFIRMED multi-source baseline; French CSG = CONFIRMED PREPARATION POSTURE (no operational deployment to Hormuz)"
-  },
-  {
-   "date": "2026-05-07",
-   "headline": "MOU FRAMEWORK INCLUDES EXPLICIT 'BOTH SIDES LIFT HORMUZ BLOCKADES'; IRAN SIGNALED FIRST UNCONDITIONAL REOPENING OFFER OF CYCLE — PBS/AP/AL JAZEERA cite Iranian officials offering to 'reopen Strait of Hormuz if US lifts blockade and war ends'; IRGC Navy added 'safe transit ensured with new procedures.' BUT operational reality lags: 5-6 vessels/day vs 138 norm; AWRP at 0.8-1% (still 6-8x baseline); CMA CGM San Antonio struck May 5 by cruise missile (CBS-attribution to Iran, IRGC has NOT claimed). France Charles de Gaulle CSG transits Suez to Red Sea/Gulf of Aden — first European naval shift of cycle; Macron called for Hormuz reopening AND spoke with Pezeshkian. Brent collapsed -7% May 6 to ~$103 on MOU scoop; Goldman Q2 cut to $90; World Bank $86 average for 2026. VLCC TD3C steepest 1-day drop in 5+ years on MOU news ('lead balloon' — Lloyd's List).",
-   "sources": [
-    "Axios primary scoop (MOU)",
-    "PBS NewsHour (Iran reopening offer)",
-    "AP",
-    "Al Jazeera",
-    "IRNA",
-    "Lloyd's List (AWRP, VLCC)",
-    "Strauss Center (transit data)",
-    "Strait of Hormuz Live Tracker",
-    "CMA CGM company statement",
-    "CBS News (Iran attribution)",
-    "Naval News (French CSG)",
-    "Goldman Sachs Q2 research note",
-    "World Bank energy report April 28"
-   ],
-   "verification": "MOU 'both sides lift Hormuz blockades' provision = REPORTED (Axios, multi-corroborated); Iran reopening offer = REPORTED→CONFIRMED (PBS/AP direct quotes); Operational data (transit, AWRP, VLCC) = CONFIRMED (Lloyd's List, Strauss Center, Hormuz tracker); CMA CGM strike = CONFIRMED action, CLAIMED Iran attribution; French CSG = CONFIRMED (French armed forces primary)"
-  },
-  {
-   "date": "2026-05-06",
-   "headline": "PROJECT FREEDOM PAUSED MAY 5; BLOCKADE 'REMAINS IN FULL FORCE' PER TRUMP TRUTH SOCIAL — BIFURCATION: KINETIC-WAR PROBABILITY DOWN (BRENT -4%) BUT PHYSICAL CHOKEPOINT PERSISTS (FRONTLINE +2.8%, BOAT +3.5%, VLCC TD3C ~$420-474K/DAY); BRENT <$115 CHAIN DAY 5/5 COMPLETE",
-   "sources": [
-    "Trump Truth Social May 5",
-    "Pentagon press conference",
-    "Lloyd's List VLCC pricing",
-    "Argus Media AWRP",
-    "CNBC oil prices",
-    "TradingEconomics Brent"
-   ],
-   "verification": "CONFIRMED Trump primary + multi-source operational price data; bifurcation framework verified across crude (down) vs tanker (up) divergence"
-  },
-  {
-   "date": "2026-05-05",
-   "headline": "HORMUZ KINETIC-CONTESTED MAY 4: IRAN MULTI-AXIS STRIKE + US PROJECT FREEDOM ARMED-ESCORT TRANSIT; 6 IRANIAN BOATS SUNK; 2 US DESTROYERS TRANSITED; SK HMM NAMU DAMAGED IN-STRAIT",
-   "sources": [
-    "CENTCOM (Adm. Cooper)",
-    "Stars and Stripes",
-    "Al Jazeera",
-    "CNN",
-    "Bloomberg",
-    "Times of Israel",
-    "Korean MFA"
-   ],
-   "verification": "CONFIRMED multi-source operational + primary military"
-  },
-  {
-   "date": "2026-05-03",
-   "headline": "IRAN 14-POINT PROPOSAL INCLUDES 'NEW HORMUZ GOVERNANCE MECHANISM' — DAY 65 DUAL BLOCKADE PERSISTS",
-   "sources": [
-    "NPR",
-    "Al Jazeera"
-   ],
-   "verification": "CONFIRMED"
-  },
-  {
-   "date": "2026-04-30",
-   "headline": "TRUMP REJECTS HORMUZ-FIRST ON RECORD VIA AXIOS — 'BLOCKADE MORE EFFECTIVE THAN BOMBING",
-   "sources": [
-    "Axios",
-    "Bloomberg"
-   ],
-   "verification": "CONFIRMED Trump-Axios direct quote + CONFIRMED CEN"
-  },
-  {
-   "date": "2026-04-29",
-   "headline": "HORMUZ NOW MULTILATERAL-INSTITUTIONAL: IRAN FORMAL UN PROTEST + QATAR PUBLIC ENGAGEMENT + TRUMP EXTENDED-BLOCKADE PREP —",
-   "sources": [
-    "ANI News",
-    "Business Standard"
-   ],
-   "verification": "CONFIRMED: Iran UN protest (Iranian FM statement),"
-  },
-  {
-   "date": "2026-04-28",
-   "headline": "IRAN'S HORMUZ-FIRST PROPOSAL VIA PAKISTAN — TEHRAN OFFERS OPERATIONAL CONTROL OF HORMUZ AS BARGAINING CHIP, TRUMP UNLIKE",
-   "sources": [
-    "Axios",
-    "PBS"
-   ],
-   "verification": "CONFIRMED proposal delivery + CONFIRMED kinetic pa"
-  },
-  {
-   "date": "2026-06-27",
-   "headline": "IRANIAN DRONE HIT TANKER KIKU (PANAMA-FLAGGED, >2M BBL) IN HORMUZ — THE ENFORCEMENT ACT THAT TRIGGERED US STRIKE NIGHT 2; JMIC SAME DAY ANNOUNCED WIDENED OMAN-SIDE TRANSIT ROUTE",
-   "sources": [
-    "PBS/AP",
-    "CENTCOM",
-    "Wikipedia crisis timeline",
-    "SeaVantage"
-   ],
-   "verification": "CONFIRMED ACTION (Kiku); CONFIRMED (JMIC route)"
-  },
-  {
-   "date": "2026-07-01",
-   "headline": "TRANSITS 43/DAY (24 IN/19 OUT, 4 DARK) — 2-3x PRIOR WEEK, ~28-50% OF NORM; FLOW DATA CONFLICTS (>10 MB/D CRUDE PER THE NATIONAL vs NEAR-ZERO 7dMA + ZERO AIS-VISIBLE LNG PER TRACKERS; ~820 SHIPS STRANDED) — COUNT TREND CONFIRMED, FLOW RECOVERY CONTESTED",
-   "sources": [
-    "UANI/Windward 2 Jul",
-    "straits.live",
-    "CBS/official (258/wk)",
-    "The National 3 Jul"
-   ],
-   "verification": "REPORTED — single Windward data family for counts; flow claims CONTESTED across sources"
-  },
-  {
-   "date": "2026-07-02",
-   "headline": "IRGC ROUTE-DESIGNATION ULTIMATUM + IRAN MILITARY HQ 'DECISIVE AND SWIFT RESPONSE' WARNING — RHETORIC ONLY: NO CONFIRMED TURN-BACK/SEIZURE/ATTACK SINCE KIKU (27 JUN); TOLL DEMAND NOW FORMALIZED VIA OMAN PROPOSAL (Oman: voluntary fees; Iran: mandatory; US: opposed)",
-   "sources": [
-    "HSToday",
-    "Al Jazeera 2 Jul",
-    "Axios (tolls)",
-    "ISW 30 Jun"
-   ],
-   "verification": "CONFIRMED statements = RHETORIC/THREAT; enforcement NOT re-tripped"
-  },
-  {
-   "date": "2026-07-12",
-   "headline": "IRGC DECLARED HORMUZ CLOSED 'UNTIL FURTHER NOTICE' (11-12 Jul, date conflicts by outlet) — FIRST FORMAL CLOSURE DECLARATION OF THE WAR, AND UNLIKE 20-JUN IT IS BACKED BY CONFIRMED VESSEL KILLS; IRAN STRUCK OMAN (THE MEDIATOR/CORRIDOR AUTHOR) SAME WINDOW; CENTCOM CONTESTS ('8+ MB TRANSITED SUNDAY UNDER ESCORT' — CLAIMED)",
-   "sources": [
-    "NPR 11 Jul",
-    "Windward",
-    "Al Jazeera 12 Jul explainer",
-    "CENTCOM (claim)"
-   ],
-   "verification": "CONFIRMED (declaration + enforcement); CLAIMED (escort volumes)"
-  },
-  {
-   "date": "2026-07-17",
-   "headline": "TRANSITS 3/DAY (24H TO 16-17 JUL) vs 49 PEAK 7 JUL vs 84-95 NORM; ~6,000 SEAFARERS STRANDED, EVACUATIONS HELD, IMO ADVISES AGAINST ALL TRANSIT; WAR-RISK 3-10% HULL ($10-14M/VOYAGE, 'MISSILE MAGNETS' PRICING) — NEVER SOFTENED; ZERO QATARI LNG SINCE AL REKAYYAT (7 JUL)",
-   "sources": [
-    "CNN",
-    "Kpler/PortWatch (conflicting count families flagged)",
-    "UN/IMO",
-    "The National 17 Jul",
-    "Lloyd's List"
-   ],
-   "verification": "CONFIRMED (operational reversal); counts REPORTED"
-  },
-  {
-   "date": "2026-07-19",
-   "headline": "**TRANSITS ARE OFF THE TROUGH BUT THE COMPOSITION HAS DEGRADED — this is not a reopening.** Kpler: 15 transits Wed 15 Jul, 8 Thu 16 Jul (a three-week low); of 8 crossings over 16-17 Jul, **7 used IRANIAN TERRITORIAL-WATER ROUTES.** Windward: 10 on Sat 18 Jul against its ~88/day normal. Current running rate ~8-15/day, centre ~10. The traffic that moves is dark (transponders off), routed on Iran's terms, and the central traffic separation scheme remains unusable on mine risk — Lloyd's List: 'largely closed again with just a trickle of ships crossing with their transponders turned off.' ~530 ships remain stranded; eight of the largest container carriers have suspended Hormuz or rerouted via the Cape. **CTP-ISW's 15 Jul thesis is being VINDICATED IN THE DATA: Iran is winning the routing-compliance contest despite eight nights of bombing.** **BASELINE CORRECTION: the graph's '49 transits/day' pre-war figure conflicts with source baselines of ~88/day (Windward) and 100+/day (Kpler/CNBC) — probably laden tankers vs all vessels. Reconcile before reuse.** SOURCE HYGIENE: SEO 'live Hormuz counter' sites (straits.live, hormuztracking.com, hormuzstraitmonitor.com, global-energy-flow.com) have no verifiable methodology and mutually inconsistent numbers — use Kpler, Windward, Lloyd's List, UKMTO and IMO only. CONFIRMED."
-  },
-  {
-   "date": "2026-07-19",
-   "headline": "**THE BINDING CONSTRAINT ON REOPENING IS UNDERWRITING CAPACITY, NOT PREMIUM — and this breaks the 'ceasefire reopens Hormuz' assumption.** Price is clearing: actual VLCC fixtures printed at $469,000/day (Delos to Mercuria) and $439,000/day (Nissos Kea to Vitol), and a charterer earning that absorbs a 5% war-risk premium comfortably. What is NOT clearing is capacity: **underwriting capacity per VLCC transit has fallen from $2-3bn pre-crisis to $500m-$1.5bn, and SIX of the thirteen International Group P&I clubs have withdrawn Gulf war cover entirely.** A vessel without P&I cannot enter most ports or satisfy charterparty warranties — a hard QUANTITY cap regardless of price. **Consequence: a ceasefire does NOT mechanically reopen the strait. Underwriters restore capacity on OBSERVED LOSS EXPERIENCE and need a demonstrated clean run — expect a 4-8 WEEK LAG between any political settlement and a meaningful recovery in transits.** Data artefact worth knowing: the published TD3C index sits at $286,500/day (3 Jul, STALE) against $469k actual fixtures — **the index understates the real cost of the strait by ~40%** because the Baltic panel has too few compliant fixtures to assess. No JWC delisting has occurred; the listing framework is confirmed only as of 3 March. CONFIRMED / REPORTED (capacity figures)."
-  },
-  {
-   "date": "2026-07-21",
-   "headline": "**THE US-ESCORTED CORRIDOR COLLAPSED FROM A 22% SHARE OF TRANSITS TO 2% — and vessels inside it were struck anyway.** Transits: **30 crossings over 17-18 Jul combined; 8 on 19 Jul; 4 on Monday 20 Jul.** Five-day average **12/day** (Clarksons) — a **~90% collapse, >95% in TONNAGE terms.** Clarksons frames current levels as approximating the full-war March-May regime (~10/day) versus ~45/day in the post-MoU reopening. Crude exiting the Gulf has fallen to **~1.5m bpd** against 10m bpd in early July and 15m bpd pre-conflict. **No mainstream VLGC has left the Gulf in 10 days; no laden Qatari LNG carrier appears to have transited in nearly two weeks** — which is why European gas broke to multi-month highs. **THE COMPOSITION IS THE STORY.** Kpler, 17-19 Jul, 30 crossings: **13 Iranian Unilateral Scheme, 14 Route Undetermined, 2 Omani Territorial Waters, 1 Hormuz TSS.** AXSMarine forensics on the post-6-July phase: of **104 crossings, 103 carried at least one risk marker** (opaque/sanctioned ownership, dark transit, or Iranian-side routing) — **EXACTLY ONE passage was fully conventional.** 50% ran dark; 63 tracked the Iranian side; transparent named ownership fell from 67% under the MoU to 45%. Fleet state: **728 tankers on both sides, 381 at anchorage, 246 (33.8%) AIS-dark** — dark share higher INSIDE the Gulf (39.7%) than east of it (28.6%); ~385 waiting off Oman. CONFIRMED."
-  },
-  {
-   "date": "2026-07-21",
-   "headline": "**BASELINE RESOLVED: the pre-war transit norm is ~125/day (Clarksons, all-vessel crossings), with 138/day (JMIC, AIS) as the upper estimate.** Bloomberg's 'more than 100' is a rounded floor. **RETIRE 49, 88 and 95** — they were floors or partial counts measured on different vessel-class inclusions. Note the EIA publishes **volume only** (20-21 mb/d, ~21% of global liquids) and no vessel count, so any vessel/day figure is an AIS-vendor number and must be attributed. Note also that all AIS-derived baselines UNDERSTATE current traffic because of dark transits — CENTCOM's surveillance-based count ran materially above commercial tracking (nearly 1,000 transits over two months vs Bloomberg's AIS tally of just over 650 for the same period). CONFIRMED."
-  },
-  {
-   "date": "2026-07-22",
-   "headline": "**A FOURTH ship was struck (21 Jul), and the IRGC shifted from deniable 'accidents' to CLAIMING it 'stopped two oil tankers.'** After the 20 July three-ship cluster (Kavomaleas, Acheloos, Kaifan), a fresh strike hit a tanker off UAE/Oman on 21 July — crew abandoned ship (Seatrade, SAMAA, Reuters logged the projectile strike). No casualties in-window; attacker attribution not independently confirmed (REPORTED). **The framing shift is the intelligence: the IRGC now CLAIMS it 'stopped two oil tankers in Hormuz' — moving from 'accidents on an unsafe route' toward OWNING the interdictions.** Iran is converting a plausibly-deniable campaign into an asserted enforcement regime. No newer transit count than the ~4/day (20 Jul) / 12/day 5-day-average baseline surfaced. CONFIRMED (strike) / CLAIMED (IRGC ownership)."
-  },
-  {
-   "date": "2026-07-23",
-   "headline": "**The IRGC shifted tactics to MINE-LAYING and declared Hormuz 'completely closed.'** Separate from the Red Sea strikes, the IRGC says an oil tanker exploded after striking a MINE in the Strait, with two vessels turning back (Anadolu, Caliber.Az) — a shift from the earlier deniable 'accidents on an unsafe route' to an asserted mine mechanism — and now claims it 'stopped THREE oil tankers' (up from two). Vessel unnamed; no independent damage confirmation of the mine claim. Transit counts remain contradictory and unconfirmed: ~4/day (20 Jul, stale) vs a Fortune India '10' (23 Jul), neither a clean Kpler/Windward print — treat the level as directionally very low. The escorted southern corridor remains collapsed (~2% of transits, baseline). REPORTED/CLAIMED (IRGC origin)."
   }
  ],
  "historical_summaries": [
   {
-   "period": "2026-03",
-   "summary": "12 signals. IRGC announced Hormuz closed to US, Israeli, and Western allied ships | Dallas Federal Reserve described closure as 'largest disruption to energy supply since the 1970s energy crisis' and 'largest in the history | Mojtaba Khamenei's first statement confirmed Hormuz would remain closed to pressure Iran's enemies",
-   "signal_count": 12,
+   "period": "2026-05",
+   "summary": "16 signals archived. [2026-05-30] **NEW SUSPECTED MINE OFF OMAN (30 MAY); LIAN STAR INTERDICTION (6th VESSEL); US-TREASURY-VS-OMAN TOLL FRICTION.** Oman's Maritime Security Centre warned (30 May) of a floating... | [2026-05-28] **THE STRAIT IS STILL ACTIVELY CONTESTED INSIDE THE CEASEFIRE — US DOWNED 4 IRANIAN DRONES NEAR HORMUZ + STRUCK A GROUND-CONTROL STATION; NO REOPENING ON DAY 90; THE 'SECOND... | [2026-05-27] **THE US STRUCK IRGC FAST BOATS LAYING MINES *IN* HORMUZ (CONFIRMED ACTION, May 25) — mines still being laid even as the deal requires Iran to *clear* them. On Monday May 25 US...",
+   "signal_count": 16,
    "auto": true
   },
   {
-   "period": "2026-04",
-   "summary": "64 signals. WSJ paradigm shift CORROBORATED by CNN: 'Trump administration believes it will have to end Iran war with oil chokepoint still closed | Al-Salmi VLCC attacked at Dubai port anchorage — 31 nautical miles NW of Dubai, OUTSIDE Hormuz proper | CONFIRMED: Hormuz toll law passed FULL Majlis (not just committee)",
-   "signal_count": 64,
+   "period": "2026-06",
+   "summary": "17 signals archived. [2026-06-27] IRANIAN DRONE HIT TANKER KIKU (PANAMA-FLAGGED, >2M BBL) IN HORMUZ — THE ENFORCEMENT ACT THAT TRIGGERED US STRIKE NIGHT 2; JMIC SAME DAY ANNOUNCED WIDENED OMAN-SIDE TRANSIT ROUTE | [2026-06-13] DEAL WOULD REOPEN HORMUZ 'IMMEDIATELY WITHOUT TOLLS' (~30 DAYS TO PRE-WAR VOLUMES) — BUT IRAN KEEPS A 'SERVICE FEE' (~$1/BBL) AND NORMALIZATION IS SLOW (DEMINING). Araghchi:... | [2026-06-12] DEAL WOULD REOPEN HORMUZ IN ~30 DAYS — BUT IRAN INTENDS TO RETAIN 'CONTROL' EVEN POST-DEAL, AND THE BLOCKADE STAYS UNTIL SIGNING. Reported terms (CBS/CNBC): reopening to...",
+   "signal_count": 17,
    "auto": true
   },
   {
-   "as_of": "2026-06-27",
-   "summary": "Day 105 / 2026-06-12. **THE STRAIT BECAME THE CENTRAL BARGAINING CHIP — A DEAL WOULD REOPEN IT IN ~30 DAYS, BUT IRAN INTENDS TO KEEP 'CONTROL' AND THE BLOCKADE STAYS UNTIL SIGNING.** Reported deal terms have Hormuz reopening to pre-war volumes within 30 days and the US lifting its naval blockade. Two caveats define the trade: (1) Araghchi says Iran will 'maintain control' of the Strait even under a deal — reopening restores FLOW but not necessarily the pre-war freedom-of-navigation regime, so the structural floor under oil may be higher than a clean reopening implies; (2) Trump says the blockade stays 'in full force until finalized,' so the ~5%-of-normal-flow paralysis and the lethal enforcement campaign continue until a signature. The market priced the reopening hope hard: Brent -4.1% to $86.71 (WTI below $85), the war premium finally deflating DOWN on de-escalation after refusing to bid UP through the kinetic escalation. Physical (VLCC rates, war-risk cover ~7-10% of hull) has NOT unwound — paper-oil drops on hope, physical waits for the signature. Tanker equities (Frontline +9.8%) priced reopening as VOLUME-bullish (idled-fleet re-employment)."
+   "period": "2026-07",
+   "summary": "11 signals archived. [2026-07-24] REDUCED TO A TRICKLE, NOT 'CLOSED' — Kpler/LSEG (via Jerusalem Post) show 1 tanker crossed Hormuz on 23 Jul, down from 3 on 22 Jul, the LOWEST SINCE 7 MAY. This is a dramatic... | [2026-07-17] TRANSITS 3/DAY (24H TO 16-17 JUL) vs 49 PEAK 7 JUL vs 84-95 NORM; ~6,000 SEAFARERS STRANDED, EVACUATIONS HELD, IMO ADVISES AGAINST ALL TRANSIT; WAR-RISK 3-10% HULL... | [2026-07-12] IRGC DECLARED HORMUZ CLOSED 'UNTIL FURTHER NOTICE' (11-12 Jul, date conflicts by outlet) — FIRST FORMAL CLOSURE DECLARATION OF THE WAR, AND UNLIKE 20-JUN IT IS BACKED BY...",
+   "signal_count": 11,
+   "auto": true
   },
   {
-   "as_of": "2026-07-04",
-   "summary": "Day 127 / 2026-07-04. **RECOVERING FAST, ON IRAN'S TERMS — TRANSIT COUNTS UP 2-3x (43 ON 1 JUL vs ~12 PRIOR WEEK) BUT THE FLOW-QUALITY PICTURE IS CONTESTED, AND THE FIGHT HAS MOVED FROM KINETICS TO ROUTES AND TOLLS.** Counts (Windward-family): 1 Jul 43 transits (24 in/19 out; 12/24 inbound tankers; 4 dark) = ~28-50% of the 84-95/day norm; a CBS/official claim says 258 transits last week vs 138 prior. CONFLICTING flow data: The National reports crude flows >10 mb/d (Saudi ~90% pre-war, UAE 3.9 mb/d incl. Habshan-Fujairah bypass) vs trackers showing crude 7dMA near zero, zero AIS-visible LNG since the MoU, ~820 vessels still stranded, 'effectively closed' — DO NOT encode a flow recovery as CONFIRMED. The friction is now a ROUTE DISPUTE: JMIC announced a widened Oman-side route 27 Jun; IRGC insists only Iran-designated routes are authorized (vessels must contact IRGC Navy); Iran military HQ 2 Jul threatened 'decisive and swift response' to US interference — RHETORIC so far: NO confirmed turn-back/seizure/attack since the 27-Jun Kiku strike. Iran's TRANSIT-TOLL demand is now a formal negotiation file (Oman proposal ~30 Jun: navigation-safety regime with 'service fees' — Oman says voluntary, Iran says mandatory, US lobbying against). Escorts reportedly suspended post-containership attack. War-risk 3-8% hull (Marsh 28 Jun — did NOT soften; underwriters want 2-4 weeks of calm). VLCC Hormuz-transit fixtures ~$470k/day (war premium embedded in freight, not insurance relief)."
+   "period": "2026-09",
+   "summary": "6 signals archived. [2026-09-22] **FIVE UKMTO TANKER INCIDENTS SINCE 16 SEP — two on Mon 21 Sep: an inbound tanker struck by an 'unknown projectile' (two crew minor injuries, continued under own power) and... | [2026-09-17] **First announced US kinetic action since 8 Sep: a US drone destroyed two IRGC small boats on Mon 14 Sep after they 'attempted to take possession of a U.S. unmanned surface... | [2026-09-17] **Two incompatible transit counts — and the gap is intelligence.** Independent trackers: 4 commodity vessels on Tue 15 Sep (2 in/2 out; no crude or LNG; outbound = LPG +...",
+   "signal_count": 6,
+   "auto": true
+  },
+  {
+   "period": "2026-10",
+   "summary": "8 signals archived. [2026-10-31] **INDIAN CREWS ON THE FRONT LINE.** India's Shipping Minister Sonowal: 35 Indians on three hulls hit 29–30 Oct, all safe — Louise 1 (27), Al Mayeda (6 of 25), Arzanah (2);... | [2026-10-31] **OCTOBER WAS THE WORST MONTH OF THE WAR — AND THE LAST WEEK BROUGHT A LIMPET MINE.** UKMTO weekly (30 Oct): 'just over 30' attacks in October (Al Jazeera: 32), more than... | [2026-10-26] **RECORD MONTH, EASING VERIFIED RATE, WIDER MAP.** UKMTO-logged hulls 13–23 Oct: 11 (~1.0/day vs ~1.25/day 23 Sep–12 Oct); only 4 in 20–26 Oct (reports run days late)....",
+   "signal_count": 8,
+   "auto": true
+  },
+  {
+   "period": "2026-11",
+   "summary": "1 signals archived. [2026-11-13] 12–13 Nov ship war: UKMTO reclassified the 11-Nov NCC Fajr incident (Saudi-flagged, Bahri-managed, three Indian crew) as an 'attack' after confirming the ship was hit (~02:00...",
+   "signal_count": 1,
+   "auto": true
   }
  ],
  "price_snapshots": [

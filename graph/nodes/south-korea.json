@@ -23,64 +23,50 @@
     "nifty-50"
    ],
    "added": "2026-03-28",
-   "note_2026-10-26": "[reviewed, stays watching] NOT FIRED.",
-   "note_2026-10-31": "[reviewed, stays watching] NOT FIRED — no mention on Q3 calls.",
-   "note_2026-11-03": "[reviewed, stays watching] NOT FIRED.",
-   "note_2026-11-04": "[reviewed, stays watching] No evidence in the 3 Nov (~14:00 IST)–4 Nov (~17:45 IST) window bearing on this condition (six-desk sweep); unchanged.",
-   "note_2026-11-05": "[reviewed, stays watching] NOT FIRED.",
-   "note_2026-11-06": "[reviewed, stays watching] NOT FIRED — no helium halt; Samsung −6.4%, SK Hynix −10.4% Fri on the AI rout. (CoS)",
-   "note_2026-11-08": "[reviewed, stays watching] NOT FIRED. (intel MAC-A7)",
-   "note_2026-11-09": "[reviewed, stays watching] NOT FIRED. (intel MAC)",
-   "note_2026-11-10": "[reviewed, stays watching] NOT FIRED. (intel MAC-A8)",
-   "note_2026-11-11": "[reviewed, stays watching] NOT FIRED. (intel MAC-A11)",
-   "note_2026-11-12": "[reviewed, stays watching] NOT FIRED. (intel MAC-B1)",
-   "note_2026-11-13": "[reviewed, stays watching] NOT FIRED — no helium-driven halt reported. (intel MAC)",
-   "note_2026-11-15": "[reviewed, stays watching] NOT FIRED — no helium-driven halt reported; SK hynix −3.0% on the chip sell-off. (intel MAC-A9)",
-   "note_2026-11-16": "[reviewed, stays watching] NOT FIRED — no helium-driven halt; SK hynix −7.9% and Samsung −5.0% on the Nvidia/AI rout. (intel MAC B-1)",
    "note_2026-11-19": "[reviewed, stays watching] NOT FIRED — no helium-driven halt; SK hynix and Samsung rebounded Wed–Thu (₩1,183,000 / ₩196,900 Thu) after the 17-Nov KOSPI break. (intel MAC A-10)",
    "note_2026-11-20": "[reviewed, stays watching] NOT FIRED — Samsung −7.01% (₩183,100) and SK hynix −5.92% (₩1,113,000) on 20 Nov on the AI/chip rout and export curbs; no helium-driven halt. (intel MAC A-6)"
   }
  ],
  "top_edges": [
   {
-   "to": "helium",
-   "type": "supply_dependency_buffer_clock_active",
-   "weight": 10,
+   "to": "semiconductors",
+   "type": "related",
+   "weight": 2.7,
    "directness": 1,
-   "last_activated": "2026-05-09",
-   "activation_count": 14
+   "last_activated": "2026-05-06",
+   "activation_count": 0
   },
   {
-   "to": "semiconductors",
-   "type": "ai_memory_supply",
-   "weight": 9.5,
+   "to": "helium",
+   "type": "related",
+   "weight": 2.6,
    "directness": 1,
-   "last_activated": "2026-05-09",
-   "activation_count": 5
+   "last_activated": "2026-04-27",
+   "activation_count": 0
   },
   {
    "to": "qatar",
    "type": "helium_dependency_65pct",
-   "weight": 7.5,
+   "weight": 2.2,
    "directness": 1,
    "last_activated": "2026-05-09",
    "activation_count": 3
   },
   {
    "to": "brent-crude",
-   "type": "import_dependency",
-   "weight": 10,
+   "type": "related",
+   "weight": 2.1,
    "directness": 1,
    "last_activated": "2026-04-02",
-   "activation_count": 8
+   "activation_count": 0
   },
   {
    "to": "strait-of-hormuz",
-   "type": "supply_dependency",
-   "weight": 10,
+   "type": "related",
+   "weight": 2.1,
    "directness": 1,
    "last_activated": "2026-04-02",
-   "activation_count": 6
+   "activation_count": 0
   }
  ],
  "recent_signals": [
@@ -98,128 +84,43 @@
    "date": "2026-11-08",
    "headline": "**MARGIN-LOAN WAIVER FROM 9 NOV:** Seoul's response to KOSPI's −11% two-day fall (non-war, AI). Duqm deployment: no update. (CONFIRMED; intel MAC-A7)",
    "verification": "CONFIRMED"
-  },
-  {
-   "date": "2026-11-06",
-   "headline": "**MARKET CRASH, NOT WAR (5–6 Nov):** KOSPI −11% in two sessions on the AI rout; the 5,000 line held on the close. Seoul's Duqm mine-clearing deployment still awaits Assembly approval. (CONFIRMED; intel MAC-A6)",
-   "verification": "CONFIRMED"
-  },
-  {
-   "date": "2026-11-05",
-   "headline": "Seoul extends its Cheonghae naval unit to the waters off Duqm with a P-8A and a mine-clearing team to prepare a post-war Hormuz clearance (5 Nov; Assembly approval pending). KOSPI −5% the same day. (CONFIRMED; intel KIN-B1, MAC-A6)",
-   "verification": "CONFIRMED"
-  },
-  {
-   "date": "2026-11-04",
-   "headline": "Foreigners sold ₩1.52trn (3 Nov) and ₩2.5trn (4 Nov) of Korean stocks; KOSPI fell to 5,421.72 intraday on 4 Nov as US results firmed, then closed +0.62% at 5,683.80. Batteries rallied on a Democratic Congress. See `kospi`. (CONFIRMED; intel MAC-A7)",
-   "verification": "CONFIRMED"
-  },
-  {
-   "date": "2026-10-31",
-   "headline": "KOSPI +4.8% since 26 Oct to 5,730.74 on record memory earnings, then a 30-Oct sidecar on the US AI selloff; won ~1,334–1,338/$. No helium constraint mentioned on the SK hynix or Samsung calls; buffer clock unchanged. (CONFIRMED; intel MAC-A11)",
-   "verification": "CONFIRMED"
-  },
-  {
-   "date": "2026-10-26",
-   "headline": "Korea's AI-led market took the window's hardest hit: KOSPI −9.4% (−22% 1M), a circuit breaker on 15 Oct, foreign selling ₩11.5trn in a week, the won to 1,353 intraday. Helium buffer: no Korean fab cut reported; the Q4 depletion clock in the graph keeps running (US DOE named helium a critical material 23 Oct). (CONFIRMED; markets C5, intel MAC-A11)",
-   "verification": "CONFIRMED"
-  },
-  {
-   "date": "2026-10-13",
-   "headline": "**KOSPI sidecar, −5.46% (13 Oct), foreigners −₩4.52trn — AI/memory selloff, not the war.** KRW onshore ~₩1,38x (yfinance ₩1,339 suspect). — CONFIRMED."
-  },
-  {
-   "date": "2026-09-17",
-   "headline": "**Seoul's FM: 'no decision has been made on any military deployment to the Strait of Hormuz' before Washington talks (ToI, 17 Sep) — a coalition-building thread.** Markets: KOSPI +1.4% Wed / +0.9% Thu (Samsung +2.0%, Hynix +4.1% bargain-hunting after a 4-day slide); won −1.4% Thu on DXY >100 post-Fed. Helium: Qatar Helium2 ~25% capacity (as of 31 Aug); Korea imported 64.7% of helium from Qatar (2025); NE Asia pays ~2x North America — a margin drag, not a daily driver. (ToI; Korea JoongAng/TE; Gowling/industry) — CONFIRMED (statement, prices) / REPORTED (helium)."
-  },
-  {
-   "date": "2026-09-14",
-   "headline": "BoK delivered back-to-back hikes; the won is at an 11-month high (1,346; +15% since 1 Jul) on a chip-export surge — part of a Fed/BoJ/BoK tightening wave into an oil shock. KOSPI −3.4% on 14 Sep (rates + ME + AI call); ~212 trn won lost in a month. (Tradingpedia/Stockpil; Korea JoongAng — CONFIRMED)"
-  },
-  {
-   "date": "2026-05-14",
-   "headline": "**A13 HMM NAMU UNCHANGED — South Korean attribution remains 'various actors' (FM Cho Hyun hedge carries forward); no fresh forensics**. Opposition People Power Party continues to publicly criticise the government for omitting Iran from initial findings. No new amplification from US/Israeli press today — Seoul institutionally maintaining diplomatic-finesse posture. **C4 KOSPI 7,941.95 (+1.2% 1D, +36.7% 1M, +39.9% 3M)** — REBOUND CONTINUES on Trump-Xi summit narrative; AI super-cycle dominant. Samsung+SK Hynix 42% of KOSPI; chip exports +150% YoY first 10 days May to record $8.54B/10 days; **JPMorgan raised KOSPI 12-month bull-case target to 10,000** (current ~7,942; +26% upside implied); Goldman 9,000 12m target with 'top conviction.' USD/KRW ₩1,489.81 (-0.2% 1D) — won steadying as KOSPI rally absorbs FX outflow. **Helium 2-week-clock at Day 73 since Ras Laffan halt March 2 = TIME-SENSITIVE EXHAUSTION WINDOW MAY 16-23**; SK hynix 'diversified supplies' (CLAIMED, one-sided); no Samsung/SK hynix production-halt announcement; Linde +1.9% today on industrial-gas allocation pricing. **Per markets dossier H: KOSPI/SMH/Taiwan are most asymmetric DOWN trades if helium-shutdown materialises** (-15-25% to -20-30% if forced fab shutdown triggers; KOSPI +36.7% MoM pricing zero supply-chain risk while supply-chain risk is the most quantifiable real-world risk in the entire complex).",
-   "sources": [
-    "Korea Herald (Cho Hyun hedge carries forward)",
-    "UPI (no fresh updates)",
-    "Washington Times (no fresh updates)",
-    "CNBC May 12 (Samsung+SK Hynix 42% KOSPI; chip exports +150% YoY)",
-    "JPMorgan KOSPI bull-case target 10,000",
-    "Goldman Sachs 9,000 KOSPI target",
-    "yfinance (KOSPI 7,941.95 +1.2% 1D / SMH $572.46 / Linde $513.26)"
-   ],
-   "verification": "KOSPI tape = CONFIRMED (yfinance); HMM Namu Seoul position unchanged = CONFIRMED ABSENCE-OF-CHANGE; JPMorgan/Goldman KOSPI bull-case = REPORTED (broker primary); helium 2-week-clock window May 16-23 = INFERRED (TrendForce March 24 + Day 73 elapsed)."
-  },
-  {
-   "date": "2026-05-09",
-   "headline": "KOSPI 7,498.00 (+0.1% 1D, +36.5% 1M, +41.5% 3M, +78% YTD) — LARGEST 30-DAY MOVE IN ANY MAJOR-MARKET INDEX IN RECENT MEMORY. SAMSUNG +111% YTD, SK HYNIX +144% YTD; SAMSUNG $1T MARKET CAP HOLDING. **CONTRADICTION SIGNAL: USD/KRW ₩1,461.48 (+1.2% 1D) — WON WEAKENING DESPITE KOSPI STRENGTH = FOREIGN CAPITAL FLOWING IN WHILE BROADER MACRO/TRADE SOFTER.** Won-weakness amid equity strength = cleanest tell KOSPI gain is now FOREIGN-flow-led not domestic-fundamentals. Helium-cascade thesis EVOLVED: 'falsified' → 'BUFFER CLOCK ACTIVE' — Korean fab buffer 6-12 weeks per Smith/Discovery Alert = absorptive capacity through ~mid-June (~5-6 weeks remaining as of May 9). **MOST REVERSIBLE POSITION IN THE WORLD if Hormuz remains closed past Korean fab buffers depleting.** Cheniere CCO May 7: 'astounded that gas prices have not risen higher with the closure of the Strait of Hormuz disrupting 100 cargoes a month' — markets pricing-through. SK hynix says 'diversified supplies' (CLAIMED — one-sided).",
-   "sources": [
-    "yfinance (KOSPI, USD/KRW)",
-    "intel + market dossier",
-    "Smith Web (Korean fab buffers)",
-    "Discovery Alert",
-    "Bloomberg (Cheniere CCO comment)",
-    "TrendForce",
-    "Korea International Trade Association",
-    "Manila Times (Samsung $1T)"
-   ],
-   "verification": "CONFIRMED multi-source price tape; foreign-flow-led KOSPI inferred via cross-asset disambiguation (won-weakness + equity-strength); Korean buffer dates REPORTED via industry analysts"
-  },
-  {
-   "date": "2026-05-05",
-   "headline": "KOSPI +5.1% RECORD CLOSE 6,936.99 — SK HYNIX +12.52% MKT CAP >₩1T WON; FOREIGN NET BUY ₩3.57T (RECORD 7M); CLEANEST DECOUPLING SIGNAL OF CRISIS; HMM NAMU DAMAGED IN HORMUZ SAME DAY",
-   "sources": [
-    "Seoul Economic Daily",
-    "Bloomingbit",
-    "Bloomberg",
-    "Korean MFA"
-   ],
-   "verification": "CONFIRMED multi-source"
-  },
-  {
-   "date": "2026-05-03",
-   "headline": "KOSPI -1.4% PROFIT-TAKING AFTER 1M +20.4%; KRW ₩1,471 EASED FROM APR 29 RECORD-NEAR",
-   "sources": [
-    "yfinance",
-    "MacRumors"
-   ],
-   "verification": "CONFIRMED"
-  },
-  {
-   "date": "2026-04-27",
-   "headline": "KOSPI +2.2% LIVE Monday on Branch 3 confirmation",
-   "sources": [
-    "yfinance",
-    "Trading Economics"
-   ],
-   "verification": "CONFIRMED Asian session live data."
-  },
-  {
-   "date": "2026-07-17",
-   "headline": "BoK SURPRISE HIKE TO 2.75% — FIRST TIGHTENING IN 3.5 YEARS (Gov. Shin: respond 'until convinced inflation is stably converging to 2%') — PARTLY WAR-OIL, PARTLY WON-DEFENSE (won -2.5% m/m to 1,486); KOSPI -23% 1M; KOREA = THE WAR'S MOST EXPOSED CHIP ECONOMY (helium 64.7% from Qatar)",
-   "sources": [
-    "Seoul Economic Daily",
-    "KED Global",
-    "market-data.py"
-   ],
-   "verification": "CONFIRMED"
-  },
-  {
-   "date": "2026-07-19",
-   "headline": "**BoK DATE AND CHARACTER CORRECTED: the Bank of Korea hiked 25bp to 2.75% on 16 JULY, not 17, and it was IN LINE WITH CONSENSUS — not the 'surprise hike' the 17 Jul brief recorded.** First tightening in 3.5 years, driven by Korea's June CPI at 3.2% (highest since 2023) and explicitly citing oil PLUS a weak won raising import costs — a currency channel, not just an energy one. The BoK signalled FURTHER hikes, saying it will continue 'until confident inflation is converging to 2%.' USD/KRW 1,487.46 (+0.6% Friday, -3.3% 1M). Korea sits at the intersection of three shocks: the memory/AI de-rating (dominant), Qatari helium dependence at 64.7% (structural, 3-5 years), and oil-driven monetary tightening. CONFIRMED."
   }
  ],
  "historical_summaries": [
   {
-   "period": "2026-03",
-   "summary": "6 signals. KOSPI crashed 6 | KOSPI at 5,438 | KOSPI triple cascade confirmed: helium→semiconductor fabs (~40% of -10",
-   "signal_count": 6,
+   "period": "2026-04",
+   "summary": "1 signals archived. [2026-04-27] KOSPI +2.2% LIVE Monday on Branch 3 confirmation",
+   "signal_count": 1,
    "auto": true
   },
   {
-   "period": "2026-04",
-   "summary": "19 signals. KOSPI surged +8 | KOSPI +8 | Relief rally drivers: (1) De-escalation signals (Pezeshkian peace offer + Trump \"2-3 weeks\" exit timeline) → oil crash → Korea imports virtu",
-   "signal_count": 19,
+   "period": "2026-05",
+   "summary": "4 signals archived. [2026-05-14] **A13 HMM NAMU UNCHANGED — South Korean attribution remains 'various actors' (FM Cho Hyun hedge carries forward); no fresh forensics**. Opposition People Power Party continues... | [2026-05-09] KOSPI 7,498.00 (+0.1% 1D, +36.5% 1M, +41.5% 3M, +78% YTD) — LARGEST 30-DAY MOVE IN ANY MAJOR-MARKET INDEX IN RECENT MEMORY. SAMSUNG +111% YTD, SK HYNIX +144% YTD; SAMSUNG $1T... | [2026-05-05] KOSPI +5.1% RECORD CLOSE 6,936.99 — SK HYNIX +12.52% MKT CAP >₩1T WON; FOREIGN NET BUY ₩3.57T (RECORD 7M); CLEANEST DECOUPLING SIGNAL OF CRISIS; HMM NAMU DAMAGED IN HORMUZ SAME DAY",
+   "signal_count": 4,
+   "auto": true
+  },
+  {
+   "period": "2026-07",
+   "summary": "2 signals archived. [2026-07-17] BoK SURPRISE HIKE TO 2.75% — FIRST TIGHTENING IN 3.5 YEARS (Gov. Shin: respond 'until convinced inflation is stably converging to 2%') — PARTLY WAR-OIL, PARTLY WON-DEFENSE (won... | [2026-07-19] **BoK DATE AND CHARACTER CORRECTED: the Bank of Korea hiked 25bp to 2.75% on 16 JULY, not 17, and it was IN LINE WITH CONSENSUS — not the 'surprise hike' the 17 Jul brief...",
+   "signal_count": 2,
+   "auto": true
+  },
+  {
+   "period": "2026-09",
+   "summary": "2 signals archived. [2026-09-17] **Seoul's FM: 'no decision has been made on any military deployment to the Strait of Hormuz' before Washington talks (ToI, 17 Sep) — a coalition-building thread.** Markets:... | [2026-09-14] BoK delivered back-to-back hikes; the won is at an 11-month high (1,346; +15% since 1 Jul) on a chip-export surge — part of a Fed/BoJ/BoK tightening wave into an oil shock....",
+   "signal_count": 2,
+   "auto": true
+  },
+  {
+   "period": "2026-10",
+   "summary": "3 signals archived. [2026-10-31] KOSPI +4.8% since 26 Oct to 5,730.74 on record memory earnings, then a 30-Oct sidecar on the US AI selloff; won ~1,334–1,338/$. No helium constraint mentioned on the SK hynix... | [2026-10-26] Korea's AI-led market took the window's hardest hit: KOSPI −9.4% (−22% 1M), a circuit breaker on 15 Oct, foreign selling ₩11.5trn in a week, the won to 1,353 intraday. Helium... | [2026-10-13] **KOSPI sidecar, −5.46% (13 Oct), foreigners −₩4.52trn — AI/memory selloff, not the war.** KRW onshore ~₩1,38x (yfinance ₩1,339 suspect). — CONFIRMED.",
+   "signal_count": 3,
+   "auto": true
+  },
+  {
+   "period": "2026-11",
+   "summary": "1 signals archived. [2026-11-06] **MARKET CRASH, NOT WAR (5–6 Nov):** KOSPI −11% in two sessions on the AI rout; the 5,000 line held on the close. Seoul's Duqm mine-clearing deployment still awaits Assembly...",
+   "signal_count": 1,
    "auto": true
   }
  ]
