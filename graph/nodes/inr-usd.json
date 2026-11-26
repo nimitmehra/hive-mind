@@ -3,11 +3,11 @@
  "name": "INR/USD Exchange Rate",
  "type": "index",
  "created": "2026-03-23",
- "last_updated": "2026-11-25",
+ "last_updated": "2026-11-26",
  "summary": "Rupee, Day 266. The rupee broke through 93: PTI closes of 93.32 on 19 Nov and 92.67 on 20 Nov (provisional), the first close stronger than 93 since 10 April and, per BS, on course for its best month in eight years. The driver is money, not the war: record foreign equity inflows (about $13bn in November, much of it a rotation out of the AI trade in Korea and Taiwan), plus lower crude and exporter sales; no report says the RBI bought dollars into the move, though dealers think it could. The same week's reserves print fell $14.2bn (mostly gold valuation and FX-swap maturities, per Reuters), which is not a run on the rupee. The oil link now runs mostly through flows. Watches: stronger than 93 with Brent below $103 for three sessions — session 1 of 3 (earliest Wed 25 Nov; Tue 24 Nov is an NSE/currency holiday, Guru Nanak Jayanti); weaker than 95 by 30 Nov — further; RBI OMC facility wind-down — not fired.",
  "current": {
-  "price": "92.5175 live (25 Nov, fresh 7-month INR high); 92.85 PTI close (23 Nov)",
-  "note": "Branch 3 (<₹93 & Brent <$103 for 3 sessions) at Session 2 of 3; fires at today's PTI close if <93.00.",
+  "price": "92.44 live (26 Nov); 92.20 PTI close (25 Nov, +65p, 8-month INR high)",
+  "note": "Branch 3 (<₹93 & Brent <$103 for 3 sessions) FIRED 25 Nov (20/23/25 Nov closes); far from 95.00 reversal watch.",
   "driver": "~$13bn November inflows (AI rotation) + lower crude + exporter sales (BS); no RBI buying reported",
   "delta_1d": "+65 paise (20 Nov)",
   "regime": "FLOW-LED STRENGTH THROUGH 93: session 1 of 3 for the <93 watch",
@@ -16,7 +16,7 @@
  "active_triggers": [
   {
    "condition": "USD/INR strengthens below ₹93 AND Brent below $103 sustained 3 sessions (Branch 3 stabilisation confirmation)",
-   "status": "watching",
+   "status": "fired",
    "cascade": [
     "inr-usd",
     "india",
@@ -25,8 +25,10 @@
    ],
    "added": "2026-04-22",
    "notes": "REVIEWED 2026-10-13 — STAYS WATCHING — INR ~95.3; Brent $104.5 (> $103).\n[prior] REVIEWED 2026-09-22 — STAYS WATCHING — Brent leg now met on the settle ($100.34 <$103) but INR 95.8 is far from 93.\n[prior] REVIEWED 2026-09-17 — STAYS WATCHING — opposite direction.",
-   "note_2026-11-20": "[reviewed, stays watching] NOT FIRED — CLOSER: SESSION 1 OF 3 (CoS R8). PTI closes 93.32 (Thu 19 Nov — not below 93) and 92.67 (Fri 20 Nov, provisional, +65 paise) — the first close stronger than 93 since 10 April (PTI; REPORTED). The Brent leg (below $103) is met ($91.98 settle; ~$90.9 live). Needs two more PTI closes below 93 — earliest fire Wed 25 Nov (Tue 24 Nov: NSE/currency holiday, Guru Nanak Jayanti). No report that the RBI bought dollars. (intel IND-A3; markets.md A, G; CoS R8, R11)",
-   "note_2026-11-25": "[reviewed, stays watching] 2026-11-25: WATCHING — SESSION 2 OF 3 (Fri 92.67 prov., Mon 92.85; Wed live 92.5175). Fires at today's PTI close if <93.00."
+   "note_2026-11-25": "[reviewed, stays watching] 2026-11-25: WATCHING — SESSION 2 OF 3 (Fri 92.67 prov., Mon 92.85; Wed live 92.5175). Fires at today's PTI close if <93.00.",
+   "status_changed": "2026-11-26",
+   "status_detail": "Fired 25 Nov on 3rd consecutive regular session <₹93 with Brent <$103.",
+   "note_2026-11-26": "[watching → fired] FIRED 2026-11-26: PTI confirmed Wed 25 Nov close at ₹92.20 (+65p), completing 3 consecutive sessions <₹93 (20 Nov 92.67 prov., 23 Nov 92.85, 25 Nov 92.20) while front-month Jan Brent stayed <$103 ($94.61 Wed settle / $94.99 Thu live)."
   },
   {
    "condition": "RBI OMC special-credit-facility wound down (Branch 3 sub-$103 sustained 2-3 sessions)",
@@ -52,8 +54,8 @@
    ],
    "added": "2026-11-06",
    "notes": "Successor to the fired two-close test (94.41, 93.89 PTI). Friday's +52 paise came mainly on flows (see the fired two-close note). The `brent-crude → inr-usd` edge (10.0, asymmetric) says an oil spike reaches the rupee in full. (intel IND-A2)",
-   "note_2026-11-19": "[reviewed, stays watching] NOT FIRED — FURTHER: best close 93.41 (Wed). (intel IND-A3)",
-   "note_2026-11-20": "[reviewed, stays watching] NOT FIRED — FURTHER: 92.67 (20 Nov, PTI provisional). (intel IND-A3)"
+   "note_2026-11-20": "[reviewed, stays watching] NOT FIRED — FURTHER: 92.67 (20 Nov, PTI provisional). (intel IND-A3)",
+   "note_2026-11-26": "[reviewed, stays watching] NOT FIRED — FURTHER (2026-11-26): PTI close ₹92.20 (25 Nov), live ₹92.44 (26 Nov)."
   }
  ],
  "top_edges": [
@@ -95,6 +97,11 @@
  ],
  "recent_signals": [
   {
+   "date": "2026-11-26",
+   "headline": "CONFIRMED (FIRES Branch 3 stabilization trigger): Per PTI (ThePrint/Shillong Times), USD/INR jumped 65 paise on Wed 25 Nov to settle at ₹92.20/USD (8-month INR high, recouping all FY losses), completing 3 consecutive regular sessions below ₹93.00 (20 Nov 92.67 prov., 23 Nov 92.85, 25 Nov 92.20) while front-month Jan Brent stayed well below $103 ($91.40 Tue, $94.61 Wed, $94.99 Thu live). Live Thu trade at ₹92.44 (−0.39% vs prev close) despite Brent near $95. No wind-down of RBI's OMC dollar window or special credit facility announced. (Sources: PTI via ThePrint/Shillong Times, market-data.json)",
+   "verification": "CONFIRMED"
+  },
+  {
    "date": "2026-11-25",
    "headline": "USD/INR closed at 92.85 on Mon 23 Nov (PTI, −23p), staying below ₹93.00 for Session 2 of 3 on the Branch 3 stabilization trigger (after Fri 20 Nov's 92.67). On Wed 25 Nov morning, INR strengthened to 92.5175 live (fresh 7-month high) despite firmer DXY (104.10), putting the Branch 3 trigger on track to FIRE at today's PTI close if <93.00. (Source: PTI/The Hindu, market-data.json, FXStreet)",
    "verification": "CONFIRMED"
@@ -122,11 +129,6 @@
   {
    "date": "2026-11-13",
    "headline": "Rupee closed Thu 12 Nov at 94.04 provisional (PTI; restated 94.12, −41 paise) / 94.0425 (Reuters) from ~93.70 — it weakened ~12:00–15:30 IST, before the CPI; Reuters cites oil, stocks giving up gains, fading inflows and 'a state-run lender placed strong dollar bids'. Friday 94.05 early (PTI); 94.22 (yfinance, 11:00 IST). No RBI action reported.",
-   "verification": "REPORTED"
-  },
-  {
-   "date": "2026-11-12",
-   "headline": "Rupee closed Wed 93.71 (PTI; 93.70 provisional) / 93.69 (Bloomberg via BS); Thursday open 93.73–93.74, 93.77 early (PTI). PTI's series now uses 93.77 as Monday's close. No RBI action found.",
    "verification": "REPORTED"
   }
  ],
@@ -163,7 +165,7 @@
   },
   {
    "period": "2026-11",
-   "summary": "1 signals archived. [2026-11-11] Rupee opened ~93.71 Wed (PTI), range 93.66–93.93 (yfinance, offshore feed). Monday's close disputed: PTI provisional 93.93 (governs) vs Reuters 93.9275 vs PTI's Wednesday...",
+   "summary": "1 signals archived. [2026-11-12] Rupee closed Wed 93.71 (PTI; 93.70 provisional) / 93.69 (Bloomberg via BS); Thursday open 93.73–93.74, 93.77 early (PTI). PTI's series now uses 93.77 as Monday's close. No RBI...",
    "signal_count": 1,
    "auto": true
   }

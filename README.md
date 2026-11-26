@@ -51,17 +51,17 @@ Each skill is written as a full job description with a persona, a way of thinkin
 
 ## Numbers
 
-As of 2026-11-25 (last run 2026-11-25):
+As of 2026-11-26 (last run 2026-11-26):
 
 | | |
 |---|---|
 | Nodes | 63: 19 countries, 12 institutions, 7 commodities, 7 sectors, 6 indices, 5 persons, 4 companies, 3 trade routes |
 | Weighted edges | 399 (in `graph/edges.json`) |
-| Open trigger points | 133 watching/active across all nodes |
-| Brief files | 121 (morning, evening and special editions) on 106 dates, 2026-03-23 to 2026-11-25 |
-| Verification reports | 80 |
+| Open trigger points | 131 watching/active across all nodes |
+| Brief files | 122 (morning, evening and special editions) on 107 dates, 2026-03-23 to 2026-11-26 |
+| Verification reports | 81 |
 | Market assets tracked | 62+ (yfinance + US Treasury par yields + FRED HY OAS) |
-| Commits | 185 |
+| Commits | 186 |
 
 ## Repository layout
 

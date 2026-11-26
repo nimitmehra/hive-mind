@@ -3,21 +3,16 @@
  "name": "European TTF Natural Gas",
  "type": "commodity",
  "created": "2026-03-28",
- "last_updated": "2026-11-25",
+ "last_updated": "2026-11-26",
  "summary": "European gas (TTF), Day 266. TTF had given back most of its October war premium — from above €100 in late October to €80.85 on 18 Nov on mild weather and record US LNG — but rose 8% in two days to ~€87 on 20 Nov, and the reason is winter supply, not the war: Norwegian outages (Troll, Aasgard, and Visund out to 1 January), a cold snap and EU storage near 70%, the lowest for the date since at least 2011. Hormuz is background (~15–25% of the move by estimate). That leaves Europe exposed into January–February: Qatar's force majeure runs to at least end-December, market reporting says Europe receives no Qatari cargoes, and US cargoes are turning to Asia as JKM rises. The ECB is watching ('very significant pressures'; gas 'concerns us'). Watches: settle above €120 or below €80 by 31 Dec — not fired, below-€80 leg further; €70 sustained (active) — stays active.",
  "current": {
-  "price": "€91.67/MWh (24 Nov settle, +2.15% 1d; +8.5% since 19 Nov)",
-  "driver": "Cold snap + Norway Troll/Visund outages on top of Qatari LNG absence.",
+  "price": "€87.30/MWh (25 Nov settle, −4.76% 1d)",
+  "driver": "Milder European weather + +167 GWh/d Norwegian flow rebound; EU storage <70% keeps floor >€80.",
   "delta_1m": "+8.0% in two days (18→20 Nov); −4.0% w/w",
   "regime": "WINTER SUPPLY SQUEEZE (NON-WAR) REVERSES THE PREMIUM UNWIND: from €80.85 back to ~€87 on Norway and cold; storage lowest for the date since 2011",
   "storage": "68.9% EU (GIE, ~20pp below 5-yr avg)"
  },
  "price_snapshots": [
-  {
-   "date": "2026-09-14",
-   "price": ">€80/MWh (11 Sep)",
-   "trigger": "First >€80 since early 2023: Hormuz LNG near zero + Norway/Algeria + record-low storage for the date."
-  },
   {
    "date": "2026-09-22",
    "price": "€73.25 (−7.9%)",
@@ -52,6 +47,11 @@
    "date": "2026-11-20",
    "price": "€84.46 (19 Nov, +4.5%) / ~€87.30 live (20 Nov, +3.4%)",
    "trigger": "Two >3% daily rises: Norwegian outages (Troll, Aasgard, Visund), a cold snap and storage ~69.8% (lowest for the date since 2011); war share ~15–25% (markets.md C5)"
+  },
+  {
+   "date": "2026-11-26",
+   "price": "€87.30/MWh (25 Nov settle, −4.76%)",
+   "trigger": "Milder weather models + Norwegian pipeline rebound reversed cold-snap rally; stays above €70 active threshold."
   }
  ],
  "active_triggers": [
@@ -82,8 +82,8 @@
    ],
    "added": "2026-10-31",
    "notes": "Dec ~€103.6 (30 Oct); storage ~75% (record-low for season); Qatar FM to end-Dec; BofA had Q4 ~€100, Citi €56 (Citi falsified in practice). (intel ISR-A7/D)",
-   "note_2026-11-20": "[reviewed, stays watching] NOT FIRED — the below-€80 leg moved FURTHER (CoS R8): from €80.85 (Wed) to €84.46 (Thu) and ~€87.30 live (Fri) — +8% in two days on Norwegian outages (Troll, Aasgard, Visund to 1 Jan), a cold snap and storage ~69.8%; war share ~15–25% (estimate). €120 leg far. yfinance front month, not the ICE Endex settlement. (intel MAC A-8, ISR B-4; markets.md C5)",
-   "note_2026-11-25": "[reviewed, stays watching] 2026-11-25: NOT FIRED. €91.67 pushes <€80 leg further; €120 leg still +31% away."
+   "note_2026-11-25": "[reviewed, stays watching] 2026-11-25: NOT FIRED. €91.67 pushes <€80 leg further; €120 leg still +31% away.",
+   "note_2026-11-26": "[reviewed, stays watching] NOT FIRED (2026-11-26): Settled €87.30/MWh (−4.76% Wed), closer to €80 floor than €120 ceiling."
   }
  ],
  "top_edges": [
@@ -125,6 +125,11 @@
  ],
  "recent_signals": [
   {
+   "date": "2026-11-26",
+   "headline": "CONFIRMED (War share ~10–15%): Front-month Dutch TTF (TTF=F) fell −4.76% Wed 25 Nov to settle at €87.30/MWh (down from €91.67 Tue; edged toward €88.15 early Thu) as milder European weather forecasts and a +167 GWh/day Norwegian pipeline rebound eased near-term heating pressure. Structural vulnerability remains: EU gas storage sits below 70% (~69–70% vs 86–89% 5y avg) with constrained Gulf LNG keeping TTF well above the €70 active cascade threshold. (Sources: market-data.json, TradingEconomics, Investing.com, European Commission)",
+   "verification": "CONFIRMED"
+  },
+  {
    "date": "2026-11-25",
    "headline": "European TTF front-month (TTF=F) climbed +2.15% on Tue 24 Nov to €91.67/MWh (+8.5% since 19 Nov's €84.46, after intraday €93–96 on 23 Nov), driven by a northwest Europe cold snap (3–5°C below norm), Norwegian outages (Visund extended to 1 Jan, Troll/Åsgard reductions), and EU gas storage falling to 68.9% (~20pp below 5-yr avg, Germany near/below 60%). War share ~15–25% (structural Qatari LNG absence removes winter cushion). (Source: yfinance TTF=F, GIE/AGSI+, OilPrice, TradingEconomics)",
    "verification": "CONFIRMED"
@@ -152,11 +157,6 @@
   {
    "date": "2026-11-13",
    "headline": "TTF €92.26 (+6.5%; yfinance) on 12 Nov — the largest daily gain on TTF=F since 10 Aug. Most came before the Trump post (€90.00 by 14:00 IST, flat to 18:30, €93.7 by 22:15). Attributed (Trading Economics; one unbylined wire) to cold forecasts from 17 Nov, Norway's Troll outage (Gassco; flows 331 → 322 mcm/d), EU storage below 72% vs an 89% five-year average, and Middle East LNG. No Qatar event found. Feeds differ (Trading Economics €93.45; Investing.com front month €90.09).",
-   "verification": "CONFIRMED (price) / REPORTED (cause)"
-  },
-  {
-   "date": "2026-11-12",
-   "headline": "TTF €86.65 (+2.3%) Wed, ~€87.2 late; Eurasia Business News (one outlet): 'renewed uncertainty over the Iran war revived concerns about winter energy supplies' plus cold risk; storage ~72% (carried). €80 leg ~€6.65 away — further. Henry Hub −2.5%.",
    "verification": "CONFIRMED (price) / REPORTED (cause)"
   }
  ],
@@ -193,7 +193,7 @@
   },
   {
    "period": "2026-11",
-   "summary": "1 signals archived. [2026-11-11] TTF Tue close ~€84.73 (+2.7%; yfinance; Trading Economics €84.74); the rise began after the 19:00 IST US CPI and before Brent's evening jump. Only explanation found (Trading...",
+   "summary": "1 signals archived. [2026-11-12] TTF €86.65 (+2.3%) Wed, ~€87.2 late; Eurasia Business News (one outlet): 'renewed uncertainty over the Iran war revived concerns about winter energy supplies' plus cold risk;...",
    "signal_count": 1,
    "auto": true
   }

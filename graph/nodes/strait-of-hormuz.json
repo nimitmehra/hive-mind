@@ -3,10 +3,10 @@
  "name": "Strait of Hormuz",
  "type": "trade_route",
  "created": "2026-03-23",
- "last_updated": "2026-11-25",
+ "last_updated": "2026-11-26",
  "summary": "Strait of Hormuz, Day 266. The ship war moved to the strait's Omani side and turned lethal on 16–18 Nov: at least four merchant ships in transit were hit by projectiles 3–13 nm north of Khasab, with an Indian missing from the abandoned LPG carrier Tara Gas and a Jordanian missing from the ADNOC L&S tanker NAVIG8 MESSI (11 injured). NAVIG8 MESSI is row 17 of Iran's 2/3-Nov non-compliance list, so the graph's blacklist watch FIRED on its letter (dated 17 Nov) — but that shows only that a listed ADNOC tanker was struck and identified, not who fired: no official names an attacker (JMIC: 'no attributions'), the list is often applied after ships are hit, and most listed ships have never been attacked. No new UKMTO-logged hit was found on 19–20 Nov; Iran's navies keep claiming 'mine' hits on unnamed tankers that no tracker confirms. Traffic evidence conflicts: Reuters says crude shipments are 'roughly pre-war' and Brent fell on Gulf 'export flows', while Kpler has crude transits at about half the early-November level and Windward's AIS-visible counts are single digits. Selective Iranian control and enforcement by fire remain active watches. No November war-risk quote. Watches: blacklist — FIRED 17 Nov; enforcement and selective control (active); limpet/anchorage — closer (unconfirmed sightings); 15+/day lane test, Salalah meeting, 0.5% insurance — not fired.",
  "current": {
-  "status": "Day 271: SEVERE — ~10 tanker strikes in 1 week (incl. 3 Sinokor VLCCs in convoy & anchored CTI Helen off Dibba OPL); ~7 AIS transits/day (~8% baseline); PGSA blacklisted 26 tugboats; IRGC 25 Nov mine claims unconfirmed.",
+  "status": "Day 272: SEVERE — UKMTO projectile explosion 50 nm W of Dubai (25 Nov, no damage); unverified IRGC/Artesh Navy mine claims on LNG/oil tankers (CLAIMED); Windward turnbacks at Chabahar/Shinas; PGSA blacklist >260 vessels.",
   "transits": "Windward AIS-visible 24 h to 18 Nov: 6 (2 in / 4 out); JMIC (15 Nov): ~28 US-facilitated/day, 227 at anchor; Kpler: crude 8.5 mb/d through 16 Nov ('about half' early Nov); Reuters relay 'roughly pre-war' — unreconciled",
   "incidents": "16–18 Nov: ON PHOENIX (16), Tara Gas (16–17; abandoned; one Indian missing), NAVIG8 MESSI (17; ADNOC L&S; 1 Jordanian missing, 11 injured), outbound tanker (18 Nov 16:45 UTC); DAR SALWA (13 Nov, JMIC) — attacker unnamed in every case",
   "gap": "Physical–futures gap (EIA spot vs Dec futures): $8.55 (21 Oct), $12.22 (22), $11.58 (23), $12.31 (26), $9.22 (27) — oscillating around $10; the 16–21 Oct '$6–10' re-widened after 21 Oct."
@@ -135,6 +135,15 @@
  ],
  "top_edges": [
   {
+   "to": "brent-crude",
+   "type": "stanchart_130_145_path_active_2_session_sustain_fired_may18",
+   "weight": 10.0,
+   "directness": 1,
+   "last_activated": "2026-11-26",
+   "activation_count": 15,
+   "context": "UKMTO 50 nm W of Dubai projectile + Iranian Hormuz mine claims widened Jan–Dec27 backwardation to $17.11 and Brent–WTI to $10.76."
+  },
+  {
    "to": "shipping-tankers",
    "type": "related",
    "weight": 10.0,
@@ -142,15 +151,6 @@
    "last_activated": "2026-11-25",
    "activation_count": 13,
    "context": "Confirmed 3-VLCC Sinokor convoy hit + anchored CTI Helen off Dibba OPL; FRO +2.33%"
-  },
-  {
-   "to": "brent-crude",
-   "type": "stanchart_130_145_path_active_2_session_sustain_fired_may18",
-   "weight": 10.0,
-   "directness": 1,
-   "last_activated": "2026-11-20",
-   "activation_count": 14,
-   "context": "20 Nov: Brent's oil-specific drop attributed by Reuters to Middle East 'export flows' and Hormuz crude shipments 'roughly pre-war' (REPORTED; Kpler 'about half' conflicts) — the strait's risk premium unwinding (~40% war share, estimate). [activation at unchanged weight: reported/preparation/rhetoric or tangential]"
   },
   {
    "to": "india",
@@ -206,6 +206,11 @@
  ],
  "recent_signals": [
   {
+   "date": "2026-11-26",
+   "headline": "CONFIRMED (UKMTO near-miss) / CLAIMED (Iranian mine hits): Late 25 Nov, UKMTO logged an unknown projectile explosion in close proximity to a commercial oil tanker ~50 nm west of Dubai (UAE) inside the Persian Gulf (no damage, crew safe), extending verified projectile activity further west. Separately, IRGC Navy and Artesh Navy issued parallel statements claiming an LNG carrier and 2–3 oil tankers hit naval mines and caught fire in Hormuz; Reuters could not independently verify and no UKMTO/JMIC confirmation exists (CLAIMED). Windward sweeps (24–25 Nov) show sanctioned LPG/crude carriers turning back at Chabahar/Shinas; PGSA's 26 blacklisted tugboats confirmed across 6 flags (>260 total). (Sources: UKMTO via Anadolu, Reuters via Arab News, Windward, Marine Insight)",
+   "verification": "CONFIRMED"
+  },
+  {
    "date": "2026-11-25",
    "headline": "Hormuz ship war escalated sharply across 21–25 Nov to ~10 tanker strikes in one week: UKMTO/JMIC confirmed unknown-projectile hits on Torkel and Arina (21 Nov), anchored bulk carrier CTI Helen at Dibba OPL (22 Nov, Warning 218-26), and three Sinokor-managed VLCCs in eastbound convoy within 17 minutes (Bahrain Prosperity, Cameroon Prosperity, Romania Prosperity, 22–23 Nov; no crew injuries). AIS-visible transits averaged ~7/day (~8% of baseline). Iran's PGSA expanded its blacklist for the first time to 26 maritime support/salvage tugboats. On 25 Nov, IRGC Navy claimed two 'violating' tankers hit naval mines (unconfirmed by UKMTO). (Source: UKMTO, Maritime Executive, Riviera, Windward, gCaptain)",
    "verification": "CONFIRMED"
@@ -234,11 +239,6 @@
    "date": "2026-11-16",
    "headline": "UKMTO (Sun 15 Nov; text via CGTN, IANS 21:48 IST, Arab Times; number 205-26 from relays only): 'UKMTO is aware of a report by Indian Shipping Authorities of an attack on a Tanker while transiting through the Arabian Gulf eastbound prior to entering the Strait of Hormuz. The crew are accounted for and safe. Damage assessment and environmental impact are unknown at time of report.' First UKMTO incident notice since 204-26; vessel, flag, crew nationality and attacker not named; unclear whether it is one of Iran's claimed ships. No DG Shipping/MEA statement found. Iran's navies claim 'six tankers' in two days (unnamed; CLAIMED). UKMTO reportedly raised the regional threat to 'severe' (Fox, single relay). 2-Nov blacklist names still not obtained.",
    "verification": "REPORTED (UKMTO, one origin) / CLAIMED (Iranian mine claims)"
-  },
-  {
-   "date": "2026-11-15",
-   "headline": "13–15 Nov: a mine-claim war with no outside confirmation — Iran's navies claim at least three tankers hit mines (IRGC Navy: an LNG/LPG carrier Fri morning, two tankers incl. a supertanker Fri night; regular navy: one 'east of the strait' Sat morning; Reuters' 'three tankers on fire' may double-count) — none named; no UKMTO notice ≥205-26; CENTCOM: main routes cleared of mines; ISW/CTP reportedly sees no sign of re-mining (search summary). IRGC (15 Nov): 'the Strait of Hormuz is closed' — restates 10 Jun. UKMTO weekly: at least seven tankers attacked in the week to 11 Nov. Flows: Windward 9 crossings on 13 Nov, all AIS-dark; JMIC ~211 ships stationary east of Hormuz (12 Nov); IEA: Gulf exports 18.4 mb/d via 'dark crossings'. 2-Nov blacklist names still not obtained (Seatrade: 114 added incl. ≥29 Sinokor, 10 KOTC, 7 Bahri, 6 ADNOC; Windward: two more on 13 Nov, ~240 total). Turkey–Qatar communique (13 Nov) calls for 'swift and full resumption of safe, secure and unimpeded passage'.",
-   "verification": "CLAIMED / REPORTED"
   }
  ],
  "historical_summaries": [
@@ -274,7 +274,7 @@
   },
   {
    "period": "2026-11",
-   "summary": "1 signals archived. [2026-11-13] 12–13 Nov ship war: UKMTO reclassified the 11-Nov NCC Fajr incident (Saudi-flagged, Bahri-managed, three Indian crew) as an 'attack' after confirming the ship was hit (~02:00...",
+   "summary": "1 signals archived. [2026-11-15] 13–15 Nov: a mine-claim war with no outside confirmation — Iran's navies claim at least three tankers hit mines (IRGC Navy: an LNG/LPG carrier Fri morning, two tankers incl. a...",
    "signal_count": 1,
    "auto": true
   }

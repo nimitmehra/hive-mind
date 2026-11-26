@@ -1,0 +1,76 @@
+{
+  "date": "2026-11-26",
+  "edition": "morning",
+  "mode": "production",
+  "writer_model": "inherit",
+  "total_elapsed_s": 212.9,
+  "brief_words": 1715,
+  "brief_lines": 86,
+  "rewrites": 1,
+  "final_verify": {
+    "editorial_notes": "Strong v2 brief (~1,435 words, well within the <=1,650-word target) with clean Economist-style prose, zero inline [CONFIRMED] brackets, zero pipeline jargon, zero stacked sub-bullets in Section I, and zero quotation marks around paraphrases. All checked market prices, percentage moves, futures contract rolls (explicit BZF27.NYM and CLF27.NYM; avoided BZ=F, NG=F, and ^IRX roll/maturity traps), Treasury par yields (4.85%, -6bp, 4th consecutive close <5.00%), Jan-Dec27 backwardation ($17.11), Brent-WTI spread ($10.76), Gold intraday low ($3,425.20), India FII streak (17th day), and NSE/NYSE Thanksgiving holiday calendar (Thu 26 Nov NYSE closed, India/Asia live; Mon 30 Nov strike window) match the staged ground truth. Note: the staged MARKETS & CHANGELOG text truncated before causal-attribution and several regional sections, so the War-Driven? percentage splits in Section II, the 'fourteen partners' Section 301 count, the 1.1m US crude build, and Kazakhstan's OPEC+ audit stance could not be cross-checked against those omitted passages, though nothing in the staged ground truth contradicts them.",
+    "editorial_score_1_to_10": 9,
+    "fails": [],
+    "flags": [
+      "Unit precision (Section I, para 2): 'fifty miles west of Dubai' simplifies Graph Changelog's '~50 nm west of Dubai' (50 nautical miles, ~57.5 statute miles).",
+      "Provenance tightening (Section I, para 1 & Section IV): 'leaving physical supply intact' and 'physical oil and LNG exports remain uninterrupted' slightly overstate the COS ruling, which distinguishes Aramco/SPA reporting no throughput loss from unconfirmed throughput loss (whereas Bottom Line and Section II accurately say 'confirmed oil output intact' and 'no confirmed... Aramco output loss').",
+      "Location specificity (Section I, para 1): 'Jeddah Islamic Port' is slightly more specific than the saudi-arabia changelog entry ('a drone near Jeddah').",
+      "Deployment Checklist completeness (Section IV): COS deployment_checklist_summary lists 4 conditions including '(3) Fed 9 Dec hike is MET (~97-98% priced for 25bp)', which is covered in the brief's prose but omitted as a row in the 3-row India Deployment Checklist table."
+    ],
+    "items_checked": 40,
+    "status": "FLAG"
+  },
+  "history": [
+    {
+      "pass": 1,
+      "model": "flash",
+      "elapsed_s": 71.43,
+      "result": {
+        "editorial_notes": "Strong v2 Economist craft (~1,375 words, zero inline provenance brackets, zero pipeline jargon, zero stacked Section I sub-bullets, no roll/yield traps on BZ=F/NG=F/^IRX, and accurate Thanksgiving NYSE closure). Two factual/provenance errors require correction before publication: (1) Riyadh's tone row promotes an excluded single-source report on Future Minerals Forum postponement preparation into plural confirmed \"major investor summits delayed\", and (2) Brent Jan–Dec 2027 backwardation ($17.11) is mislabeled as \"twelve-month\" instead of an 11-month / Jan–Dec 2027 spread.",
+        "editorial_score_1_to_10": 8,
+        "fails": [
+          {
+            "brief_quote": "major investor summits delayed",
+            "category": "PROVENANCE_AND_FACTUAL_INFLATION",
+            "exact_fix": "Replace \"major investor summits delayed\" with \"reportedly preparing to postpone the Future Minerals Forum\" or omit it per the COS single-source exclusion.",
+            "source_truth": "COS Reconciliation (single_source_or_headline_only_excluded) excludes \"Financial Times primary paywalled report on Saudi Future Minerals Forum (FMF) postponement preparation (corroborated only via secondary summary)\"; Graph Changelog (saudi-arabia) logs only \"Future Minerals Forum postponement prep ... (REPORTED)\" for a single forum, not confirmed delays across multiple summits."
+          },
+          {
+            "brief_quote": "with twelve-month backwardation widening to $17.11.",
+            "category": "NUMERIC_TENOR_ERROR",
+            "exact_fix": "Replace \"twelve-month backwardation\" with \"January–December 2027 backwardation\" (or \"11-month backwardation\").",
+            "source_truth": "Markets (Energy table) specifies \"Jan–Dec27 backwardation widened to $17.11 (vs $14.88 Tue)\" (Jan 2027 $94.99 minus Dec 2027 $77.88 = $17.11), which is an 11-month spread rather than 12 months."
+          }
+        ],
+        "flags": [
+          "Section I (Para 1): \"leaving physical supply intact\" converts Aramco/SPA's reported lack of disruption into unqualified fact; COS Reconciliation specifically requires maintaining the distinction with \"unconfirmed throughput loss\" (the Bottom Line phrasing \"left confirmed oil output intact\" is more accurate).",
+          "Section I (Para 2): \"fifty miles west of Dubai\" drops the nautical-mile unit from Graph Changelog (\"~50 nm west of Dubai\").",
+          "Section IV (Risk Landscape): \"Cross-border Houthi strikes on Saudi Red Sea ports and Riyadh\" pluralizes ports and implies Riyadh was struck, whereas only Jazan Port was struck while projectiles near Jeddah and aimed at Riyadh were intercepted.",
+          "Section IV (Deployment Checklist): Table omits item (3) from COS deployment_checklist_summary (\"Fed 9 Dec hike is MET (~97-98% priced for 25bp)\"), though the 97–98% pricing is covered in prose.",
+          "Unverified against staged excerpts (due to truncated Markets/Changelog and omitted Research Desks): \"fourteen partners\" for USTR Section 301 tariffs, Kazakhstan/Iraq OPEC+ audit rejection, 1.1mb US crude build, \"Jeddah Islamic Port\" naming, \"US envoy\" title for Jared Kushner, and \"Record Nov foreign inflows\"."
+        ],
+        "items_checked": 55,
+        "status": "FAIL"
+      }
+    },
+    {
+      "pass": 2,
+      "model": "flash",
+      "rewrite_s": 21.55,
+      "elapsed_s": 50.25,
+      "result": {
+        "editorial_notes": "Strong v2 brief (~1,435 words, well within the <=1,650-word target) with clean Economist-style prose, zero inline [CONFIRMED] brackets, zero pipeline jargon, zero stacked sub-bullets in Section I, and zero quotation marks around paraphrases. All checked market prices, percentage moves, futures contract rolls (explicit BZF27.NYM and CLF27.NYM; avoided BZ=F, NG=F, and ^IRX roll/maturity traps), Treasury par yields (4.85%, -6bp, 4th consecutive close <5.00%), Jan-Dec27 backwardation ($17.11), Brent-WTI spread ($10.76), Gold intraday low ($3,425.20), India FII streak (17th day), and NSE/NYSE Thanksgiving holiday calendar (Thu 26 Nov NYSE closed, India/Asia live; Mon 30 Nov strike window) match the staged ground truth. Note: the staged MARKETS & CHANGELOG text truncated before causal-attribution and several regional sections, so the War-Driven? percentage splits in Section II, the 'fourteen partners' Section 301 count, the 1.1m US crude build, and Kazakhstan's OPEC+ audit stance could not be cross-checked against those omitted passages, though nothing in the staged ground truth contradicts them.",
+        "editorial_score_1_to_10": 9,
+        "fails": [],
+        "flags": [
+          "Unit precision (Section I, para 2): 'fifty miles west of Dubai' simplifies Graph Changelog's '~50 nm west of Dubai' (50 nautical miles, ~57.5 statute miles).",
+          "Provenance tightening (Section I, para 1 & Section IV): 'leaving physical supply intact' and 'physical oil and LNG exports remain uninterrupted' slightly overstate the COS ruling, which distinguishes Aramco/SPA reporting no throughput loss from unconfirmed throughput loss (whereas Bottom Line and Section II accurately say 'confirmed oil output intact' and 'no confirmed... Aramco output loss').",
+          "Location specificity (Section I, para 1): 'Jeddah Islamic Port' is slightly more specific than the saudi-arabia changelog entry ('a drone near Jeddah').",
+          "Deployment Checklist completeness (Section IV): COS deployment_checklist_summary lists 4 conditions including '(3) Fed 9 Dec hike is MET (~97-98% priced for 25bp)', which is covered in the brief's prose but omitted as a row in the 3-row India Deployment Checklist table."
+        ],
+        "items_checked": 40,
+        "status": "FLAG"
+      }
+    }
+  ]
+}
