@@ -3,12 +3,13 @@
  "name": "S&P 500",
  "type": "index",
  "created": "2026-03-23",
- "last_updated": "2026-11-26",
+ "last_updated": "2026-11-27",
  "summary": "S&P 500, Day 266. 7,175.83 on 19 Nov after a −2.02% day, its sixth straight loss and −5.1% on the week, with the Nasdaq in correction and the Dow below 50,000 for the first time since June. The drivers are AI and chips, not the war: the AMD short report, the 'sell the rally' trade around Anthropic's record IPO, US export curbs hitting TSMC and Samsung, and a weak Philly Fed — no outlet read names Iran, and Trump's 'no rush' on Iran came after the falls. The war's route into US equities is indirect — energy-led inflation keeping the Fed hiking — and that route is weakening as oil falls and the market drops the 50bp tail. Credit spreads are widening (HY OAS 3.52%), so the falling 10-year reads as a growth/AI scare, not an all-clear. Watch: 20% bear market — not fired.",
  "current": {
-  "price": "7,182.78 (25 Nov close, −0.25%); VIX 28.29 (+7.32%); NYSE closed Thu 26 Nov",
+  "price": "7,182.78 (Wed 25 Nov cash); ES=F 7,319.75 (+1.72% Fri live)",
   "driver": "AI/semiconductor whipsaw (Huang reinstatement bounce fading); old-economy rotation into Dow; ~0–5% war share.",
-  "regime": "AI/tech-led drawdown (−5.1% w/w; Nasdaq in correction), not war-led; HY spreads widening"
+  "regime": "AI/tech-led drawdown (−5.1% w/w; Nasdaq in correction), not war-led; HY spreads widening",
+  "vix": "26.80 (-5.27%)"
  },
  "active_triggers": [
   {
@@ -72,6 +73,11 @@
  ],
  "recent_signals": [
   {
+   "date": "2026-11-27",
+   "headline": "US equity futures rallied sharply into Black Friday (ES=F +1.72% to 7,319.75; NQ=F +2.89% to 26,854.25; VIX -5.27% to 26.80) following Wed cash close 7,182.78 (-0.25%), decoupling from $97 Brent on global tariff-cap relief (15% allied USTR cap), ECB continuity (Hernández de Cos), and China Oct industrial profits returning to growth (DAX +2.08%, KOSPI +4.09%, Shanghai +3.19%). War share ~0-5%. (Sources: market-data.json, yfinance ES=F/NQ=F, CNBC)",
+   "verification": "CONFIRMED"
+  },
+  {
    "date": "2026-11-26",
    "headline": "CONFIRMED (War share ~5–10%): S&P 500 dipped −0.25% to 7,182.78 (Nasdaq −0.62%, Dow +0.33%, VIX +7.32% to 28.29) on Wed 25 Nov (NYSE closed Thu Thanksgiving), recovering from an ES=F 6,982.50 morning flush triggered by hot Core PCE (3.3%), sweeping White House tariff proposals, and S&P's governance warning on Nvidia (−3.91%). (Sources: market-data.json, yfinance ES=F, CNBC)",
    "verification": "CONFIRMED"
@@ -100,11 +106,6 @@
    "date": "2026-11-13",
    "headline": "12 Nov: S&P 500 7,592.40 (−0.35%); Nasdaq 25,366.09 (−0.39%); Dow 52,297.09 (−0.36%). Nvidia's 8-K (accepted 08:52:41 ET = 19:22 IST): Jensen Huang resigned as CEO, president and director, effective immediately; CFO Colette Kress interim CEO. NVDA −4.3% (−13% early); Broadcom +5.5%. The post's −0.3% in futures reversed by evening. War share ~10%.",
    "verification": "CONFIRMED"
-  },
-  {
-   "date": "2026-11-12",
-   "headline": "11 Nov: S&P 500 7,619.38 (+1.31%); Nasdaq 25,466.19 (+1.60%); Dow 52,486.49 (+0.49%); CoreWeave +24.7%, Micron +11.9%, AMD +7.3% (CNBC). After hours the WSJ reported Nvidia's board is preparing to remove CEO Jensen Huang (unnamed people; no company comment); NVDA −8.6% after hours; ES −0.4% Thu. War share ~0%.",
-   "verification": "CONFIRMED (prices) / REPORTED (WSJ)"
   }
  ],
  "historical_summaries": [
@@ -140,7 +141,7 @@
   },
   {
    "period": "2026-11",
-   "summary": "1 signals archived. [2026-11-11] Tue 10 Nov close 7,520.93 (−0.38%; low 7,470.43); Nasdaq 25,065.87 (−0.74%); Dow 52,231.89 (−0.30%) — 'dragged down by Nvidia sell-off and rate-hike fears after hot inflation...",
+   "summary": "1 signals archived. [2026-11-12] 11 Nov: S&P 500 7,619.38 (+1.31%); Nasdaq 25,466.19 (+1.60%); Dow 52,486.49 (+0.49%); CoreWeave +24.7%, Micron +11.9%, AMD +7.3% (CNBC). After hours the WSJ reported Nvidia's...",
    "signal_count": 1,
    "auto": true
   }

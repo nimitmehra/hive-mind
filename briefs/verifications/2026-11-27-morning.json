@@ -1,0 +1,45 @@
+{
+  "date": "2026-11-27",
+  "edition": "morning",
+  "mode": "production",
+  "writer_model": "inherit",
+  "total_elapsed_s": 155.2,
+  "brief_words": 1625,
+  "brief_lines": 75,
+  "rewrites": 0,
+  "final_verify": {
+    "editorial_notes": "Strong v2 Economist-style brief (~1,450 words, well under the 1,650-word ceiling) with clean narrative prose, zero inline [CONFIRMED]/[REPORTED] brackets, zero pipeline jargon, and zero stacked sub-bullets in Section I. Crucially, the brief avoided all five script roll/proxy traps (used explicit BZF27.NYM $97.24/+2.78% instead of BZ=F $92.61/-2.11%, NGF27.NYM $3.61/-1.39% instead of NG=F +10.37%, GCZ26/SIZ26 instead of roll-distorted GC=F/SI=F, and official Treasury 10Y par 4.85%). Cross-desk hedges (Kuwait attribution vs. Iran denial, Ras Tanura shipping reports vs. Aramco silence, Kun Peng unknown projectile vs. unverified IRGC mine claims) and the India deployment checklist (Brent Breached, 10Y/Credit Mixed/Pending, Fed Met) are accurate. Flagged for minor wording/tenor precision fixes (11-month Jan–Dec27 backwardation labeled \"twelve-month\", \"holding at 4.85%\" ambiguity after a 6 bp drop, HY OAS \"steady at 3.72%\" after a +9 bp prior-day move) and to confirm items whose source files were omitted/truncated in this prompt's staged payload.",
+    "editorial_score_1_to_10": 8.5,
+    "fails": [],
+    "flags": [
+      "Contract tenor label (Sections I, II, IV): Brief refers three times to \"twelve-month backwardation\" at $19.66/bbl. Per MARKETS, $19.66/bbl ($97.24 - $77.58) is the Jan–Dec27 calendar spread (11 months apart across 12 monthly contracts), not 12-month backwardation. Change to \"Jan–Dec 2027 backwardation\" (or \"eleven-month Jan–Dec 2027 backwardation\").",
+      "US 10Y par yield wording (Sections I & IV): Brief says \"holding at 4.85 percent for a fourth straight session below 5 percent\" (Section I) and \"10Y par yield held at 4.85% (4th straight close <5.00%)\" (Section IV). Per market_data_compact.macro.treasury_par_yields, 10Y par fell 6 bps on 11/25 (4.91% -> 4.85%) after 4.92% (11/20), 4.92% (11/23), and 4.91% (11/24), and only held at 4.85% because Treasury was closed Thu 11/26. Clarify to \"fell 6 bps to 4.85 percent on Wednesday—its fourth straight close below 5 percent—before Thursday's holiday\".",
+      "HY OAS wording (Section IV checklist): Brief says \"credit spreads steady at 3.72% (prior print; live feed timed out)\". Per MARKETS, HY OAS (REPORTED via YCharts) widened 9 bps from 3.63% (23 Nov) to 3.72% (24 Nov) with 25 Nov not posted and FRED timed out. Clarify to \"HY OAS last reported at 3.72% on Nov 24 (up from 3.63% on Nov 23; FRED timed out)\".",
+      "Risk Landscape placement (Section IV): Brief places \"Kuwait air-defense escalation risk after fatal drone debris incident\" under \"Holding steady\", whereas Graph Changelog moved the `kuwait` military-site trigger to `fired` on 26 Nov (`fired_with_debris_and_iran_denial_nuance`). Consider moving Kuwait escalation risk to \"Rising\" or noting the trigger fired while Iran denies responsibility.",
+      "Unverifiable against truncated staged packet (require verification against full Desk 06 & Research Desks): (a) Section II `War-Driven?` numeric causal splits (`~85–90%`, `~10–15%`, `~15–20%`, `~0–5%`) and TTF driver `\"Weather/Norway consolidation\"`—because MARKETS Section B was truncated in this prompt, confirm these percentages come directly from Desk 06 or replace with qualitative labels (`Yes`, `Minimal`, `Partial`, `No`) so no causal split is fabricated; (b) Trump's quote `\"whenever I want it to be.\"`, `\"near Natanz\"`, `\"if fighting resumes or Tehran rebuilds\"`, Ras Tanura's `550,000-barrel-per-day` capacity, Iraq/Kazakhstan audit rejections, and Iran/Seoul naval warnings were not present in the staged CoS Reconciliation or truncated Graph Changelog (Research Desks were omitted from the prompt)."
+    ],
+    "items_checked": 51,
+    "status": "FLAG"
+  },
+  "history": [
+    {
+      "pass": 1,
+      "model": "flash",
+      "elapsed_s": 88.02,
+      "result": {
+        "editorial_notes": "Strong v2 Economist-style brief (~1,450 words, well under the 1,650-word ceiling) with clean narrative prose, zero inline [CONFIRMED]/[REPORTED] brackets, zero pipeline jargon, and zero stacked sub-bullets in Section I. Crucially, the brief avoided all five script roll/proxy traps (used explicit BZF27.NYM $97.24/+2.78% instead of BZ=F $92.61/-2.11%, NGF27.NYM $3.61/-1.39% instead of NG=F +10.37%, GCZ26/SIZ26 instead of roll-distorted GC=F/SI=F, and official Treasury 10Y par 4.85%). Cross-desk hedges (Kuwait attribution vs. Iran denial, Ras Tanura shipping reports vs. Aramco silence, Kun Peng unknown projectile vs. unverified IRGC mine claims) and the India deployment checklist (Brent Breached, 10Y/Credit Mixed/Pending, Fed Met) are accurate. Flagged for minor wording/tenor precision fixes (11-month Jan–Dec27 backwardation labeled \"twelve-month\", \"holding at 4.85%\" ambiguity after a 6 bp drop, HY OAS \"steady at 3.72%\" after a +9 bp prior-day move) and to confirm items whose source files were omitted/truncated in this prompt's staged payload.",
+        "editorial_score_1_to_10": 8.5,
+        "fails": [],
+        "flags": [
+          "Contract tenor label (Sections I, II, IV): Brief refers three times to \"twelve-month backwardation\" at $19.66/bbl. Per MARKETS, $19.66/bbl ($97.24 - $77.58) is the Jan–Dec27 calendar spread (11 months apart across 12 monthly contracts), not 12-month backwardation. Change to \"Jan–Dec 2027 backwardation\" (or \"eleven-month Jan–Dec 2027 backwardation\").",
+          "US 10Y par yield wording (Sections I & IV): Brief says \"holding at 4.85 percent for a fourth straight session below 5 percent\" (Section I) and \"10Y par yield held at 4.85% (4th straight close <5.00%)\" (Section IV). Per market_data_compact.macro.treasury_par_yields, 10Y par fell 6 bps on 11/25 (4.91% -> 4.85%) after 4.92% (11/20), 4.92% (11/23), and 4.91% (11/24), and only held at 4.85% because Treasury was closed Thu 11/26. Clarify to \"fell 6 bps to 4.85 percent on Wednesday—its fourth straight close below 5 percent—before Thursday's holiday\".",
+          "HY OAS wording (Section IV checklist): Brief says \"credit spreads steady at 3.72% (prior print; live feed timed out)\". Per MARKETS, HY OAS (REPORTED via YCharts) widened 9 bps from 3.63% (23 Nov) to 3.72% (24 Nov) with 25 Nov not posted and FRED timed out. Clarify to \"HY OAS last reported at 3.72% on Nov 24 (up from 3.63% on Nov 23; FRED timed out)\".",
+          "Risk Landscape placement (Section IV): Brief places \"Kuwait air-defense escalation risk after fatal drone debris incident\" under \"Holding steady\", whereas Graph Changelog moved the `kuwait` military-site trigger to `fired` on 26 Nov (`fired_with_debris_and_iran_denial_nuance`). Consider moving Kuwait escalation risk to \"Rising\" or noting the trigger fired while Iran denies responsibility.",
+          "Unverifiable against truncated staged packet (require verification against full Desk 06 & Research Desks): (a) Section II `War-Driven?` numeric causal splits (`~85–90%`, `~10–15%`, `~15–20%`, `~0–5%`) and TTF driver `\"Weather/Norway consolidation\"`—because MARKETS Section B was truncated in this prompt, confirm these percentages come directly from Desk 06 or replace with qualitative labels (`Yes`, `Minimal`, `Partial`, `No`) so no causal split is fabricated; (b) Trump's quote `\"whenever I want it to be.\"`, `\"near Natanz\"`, `\"if fighting resumes or Tehran rebuilds\"`, Ras Tanura's `550,000-barrel-per-day` capacity, Iraq/Kazakhstan audit rejections, and Iran/Seoul naval warnings were not present in the staged CoS Reconciliation or truncated Graph Changelog (Research Desks were omitted from the prompt)."
+        ],
+        "items_checked": 51,
+        "status": "FLAG"
+      }
+    }
+  ]
+}

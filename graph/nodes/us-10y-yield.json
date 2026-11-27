@@ -3,15 +3,16 @@
  "name": "US 10-Year Treasury Yield",
  "type": "index",
  "created": "2026-03-23",
- "last_updated": "2026-11-26",
+ "last_updated": "2026-11-27",
  "summary": "US 10-year, Day 266. The 10-year fell to 5.04% (par, 19 Nov) from 5.15% a week earlier and traded just below 5% intraday on 20 Nov, while high-yield spreads widened to 3.52% (+29bp since 13 Nov) as US tech sold off — the 'yields down, credit wider' pattern of a growth scare, not a benign oil-led rally. The drivers are weak US data (Philly Fed 6.3), flight to quality in the AI rout and a market dropping the 50bp December hike tail; oil's fall contributes through lower breakevens (2.16%). Deployment condition 2 (10Y below 5% with credit not widening) still fails: even a sub-5% close would fail the credit leg. The rally spilled into Indian bonds (~7.19%). Watch: HY OAS above 3.75% with the 10Y below 5% by 30 Nov — closer on both legs, not fired (needs +23bp).",
  "current": {
-  "price": "4.85% par (25 Nov, −6bp — 4th straight close <5.00%); 2Y 4.61%; 30Y 5.24%",
+  "price": "4.85% (25 Nov Treasury par; closed Thu Thanksgiving; 4th straight close <5.00%)",
   "driver": "Flight-to-quality bid during morning equity/tariff sell-off outweighed hot PCE/GDP; HYG/LQD orderly.",
   "regime": "YIELDS DOWN, CREDIT WIDER: the growth/AI-scare pattern the HY OAS watch is built for — neither threshold met yet",
   "delta_1d": "−3bp (19 Nov par)",
   "level": "5.04% par (19 Nov); 5.07 (18 Nov); 5.15 (13 Nov)",
-  "note": "Condition 2 FAILS: 10Y par 5.04% and HY OAS widening (3.43 → 3.47 → 3.52%, 17–19 Nov)"
+  "note": "Condition 2 FAILS: 10Y par 5.04% and HY OAS widening (3.43 → 3.47 → 3.52%, 17–19 Nov)",
+  "hy_oas": "3.72% (24 Nov YCharts REPORTED; FRED timed out)"
  },
  "active_triggers": [
   {
@@ -114,11 +115,6 @@
    "date": "2026-11-13",
    "headline": "Treasury.gov par 12 Nov (first print after Veterans Day): 2Y 4.86% (+13bp vs 10 Nov), 10Y 5.10% (+12bp; largest daily rise since 23 Sep; highest close since 21 Oct), 30Y 5.43%. ~30% of the 10Y-futures fall came at Trump's 18:37 IST post (half reversed before the cash open); the rest in US hours on Fed-hike repricing (CNBC: oil, CPI, Goldman's March call; Daly/Williams/Hammack). 30Y auction 5.441%, 0.4bp tail — not the driver; claims 200k and weak home sales ignored. HY OAS 3.30% (11 Nov), tighter. Deployment condition 2 FAILS (10Y ≥5.00%); credit leg fine. ~5.13% in Asia Fri (summary).",
    "verification": "CONFIRMED (data) / REPORTED (attribution)"
-  },
-  {
-   "date": "2026-11-12",
-   "headline": "US cash bond market shut 11 Nov (Veterans Day): no par print; ^TNX's 4.998 is a flat untraded carry-forward (every 30-min bar O=H=L=C). Treasury futures traded (ZNZ26 settle 106.031, ≈+3bp). Cash reopened in Asia Thu (Bloomberg relay): 10Y ~4.99%, 2Y +3bp to ~4.77%, 30Y −2bp (Nvidia haven buying, 30Y auction Thu). Deployment condition 2 untestable today; met on the last prints (par 4.98% on 10 Nov; HY OAS 3.34% on 9 Nov). First post-holiday close ~02:30 IST Fri.",
-   "verification": "CONFIRMED (data) / REPORTED (Thursday levels)"
   }
  ],
  "historical_summaries": [
@@ -154,7 +150,7 @@
   },
   {
    "period": "2026-11",
-   "summary": "1 signals archived. [2026-11-11] Treasury par 10 Nov: 2Y 4.73% (+17bp), 10Y 4.98% (+10bp), 30Y 5.35%; 2s10s 32 → 25bp (bear flattener). ^TNX ≥5.00% from ~21:30 to ~23:30 IST (high 5.021%) and closed 4.983%....",
+   "summary": "1 signals archived. [2026-11-12] US cash bond market shut 11 Nov (Veterans Day): no par print; ^TNX's 4.998 is a flat untraded carry-forward (every 30-min bar O=H=L=C). Treasury futures traded (ZNZ26 settle...",
    "signal_count": 1,
    "auto": true
   }
