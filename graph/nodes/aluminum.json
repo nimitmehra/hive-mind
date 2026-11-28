@@ -3,10 +3,10 @@
  "name": "Aluminum",
  "type": "commodity",
  "created": "2026-03-31",
- "last_updated": "2026-11-25",
+ "last_updated": "2026-11-28",
  "summary": "Aluminium, Day 266. Down with the metals complex, not up on the Gulf: −10.2% in the week to 20 Nov (2,815 live) in the same liquidation that took silver −14% and copper −8%. There is no new ALBA or EGA supply news, and the Iranian drone waves at Bahrain (home of ALBA) on 13–18 Nov were all intercepted with no site hit; none has been found since 18 Nov. The only visible war-adjacent channel this week ran the other way: cheaper metals lifted Indian autos and durables (inverse sign on the aluminium → India link). Off the critical path unless a Gulf smelter is hit. Watches: Gulf output −25% sustained; ALBA/EGA non-restart or re-hit — not fired.",
  "current": {
-  "price": "$2,872.50 ALI=F (24 Nov close, −0.86%); no Gulf smelter disruption news.",
+  "price": "$2,822.25/mt (ALI=F Fri 27 Nov FINAL, -0.02%; -13.90% 1M)",
   "delta_1d": "−0.9% live (20 Nov); −2.7% (19 Nov)",
   "delta_1m": "−10.2% w/w (vs 3,133.3 on 13 Nov)",
   "driver": "Broad metals liquidation (AI/equity sell-off); no Gulf supply news; ALBA/EGA unchanged"
@@ -34,8 +34,8 @@
    ],
    "added": "2026-03-31",
    "notes": "REVIEWED 2026-10-13 — STAYS WATCHING — no re-hit; prices falling.",
-   "note_2026-11-19": "[reviewed, stays watching] NO CHANGE — no Gulf smelter news; aluminium −4.0% Wed (2,919) is part of the global metals rout, not a Gulf supply event. (intel MAC A-6)",
-   "note_2026-11-20": "[reviewed, stays watching] NOT FIRED — no ALBA/EGA news; aluminium −10.2% w/w (2,815 live) in the broad metals liquidation, not a Gulf supply event. (markets.md A, C3)"
+   "note_2026-11-20": "[reviewed, stays watching] NOT FIRED — no ALBA/EGA news; aluminium −10.2% w/w (2,815 live) in the broad metals liquidation, not a Gulf supply event. (markets.md A, C3)",
+   "note_2026-11-28": "[reviewed, stays watching] NOT FIRED (2026-11-28): ALI=F flat at $2,822.25 (-0.02%); no Gulf smelter disruption."
   },
   {
    "condition": "ALBA/EGA confirmed non-restart OR a Gulf smelter re-hit -> aluminum re-prices violently upward (cleanest physical-supply proxy in the graph)",
@@ -100,6 +100,11 @@
  ],
  "recent_signals": [
   {
+   "date": "2026-11-28",
+   "headline": "LME Aluminum (ALI=F) settled flat at $2,822.25/mt (-0.02% d/d, -13.90% 1M) on Fri 27 Nov, confirming zero Gulf smelter supply shock despite Jazan refinery strikes. (Sources: market-data.json)",
+   "verification": "CONFIRMED"
+  },
+  {
    "date": "2026-11-20",
    "headline": "Aluminium (ALI=F) 2,839.5 (Thu 19 Nov, −2.7%) / 2,815.0 live (Fri, −0.9%, thin): −10.2% on the week (from 3,133.3 on 13 Nov), inside a broad metals liquidation (copper −8.3% w/w, platinum −11.7%); no Gulf supply story found (MAC) — no ALBA/EGA news, no Iranian fire at Bahrain since 18 Nov. Inverse channel into India: cheaper metals lifted Indian autos (+4.40%) and consumer durables (+3.64%) on Thu 19 Nov (Kotak Neo; Vijayakumar: 'The sharp correction in metal prices have attracted buying in auto stocks and consumer durables') — logged on `aluminum → india` with the INVERSE sign, no weight change. (Sources: yfinance ALI=F; Kotak Neo; Geojit; markets.md A, B, C3, E4)",
    "verification": "CONFIRMED (prices) / REPORTED (India channel)"
@@ -108,20 +113,9 @@
    "date": "2026-11-19",
    "headline": "Aluminium, Wed 18 Nov: 2,919 (−4.0%) from 3,124.5 (16 Nov) and 3,040.8 (17 Nov), inside a broad metals rout (copper −5.3%, silver −4.9%; Bloomberg via relays: AI-investment worries, Chinese demand, US trade policy). No Gulf smelter news (ALBA, EGA); Bahrain's fire was intercepted with no site hit reported. Crisis share ~0%.",
    "verification": "CONFIRMED (prices) / REPORTED (causes)"
-  },
-  {
-   "date": "2026-11-10",
-   "headline": "ALI=F $3,141 (−2.8%) Tue; no driver found; no ALBA/EGA news.",
-   "verification": "CONFIRMED (price)"
   }
  ],
  "historical_summaries": [
-  {
-   "period": "2026-04",
-   "summary": "5 signals. Aluminum LME at $3,422/mt (-0 | Gulf aluminum exposure unchanged: ALBA (Bahrain) and EGA (UAE) remain in the cumulative damage envelope | Day 50",
-   "signal_count": 5,
-   "auto": true
-  },
   {
    "period": "2026-05",
    "summary": "3 signals archived. [2026-05-30] **ALUMINUM +13% MoM / +26% 3M — A DUAL AI/GRID-DEMAND + RESIDUAL GULF-PREMIUM BID, MOSTLY NON-CRISIS.** LME aluminum $3,917.75/mt (+0.2% 1D, +13.0% MoM). ~75% structural... | [2026-05-28] **ALUMINUM AT A 4-YEAR HIGH ~$3,640-3,680 (+0.4% 1D, +2.6% MoM, +17.4% 3M) — DUAL DRIVER: GULF NAVAL BLOCKADE (~9% OF GLOBAL SUPPLY OFFLINE) + GUINEA BAUXITE EXPORT CONTROLS... | [2026-05-19] **ALUMINUM yfinance ALI=F -8.4% IS A DATA ARTIFACT — LIKELY -1% TO -2% REAL MOVE.** May 20, 2026 = third Wednesday = LME monthly prompt date; May 19 is when continuous-contract...",
@@ -150,6 +144,12 @@
    "period": "2026-10",
    "summary": "2 signals archived. [2026-10-26] COMEX aluminium $3,127.75 (13 Oct) → $3,268.50 (23 Oct, +4.5%); the script's 26-Oct −4.9% is a contract roll. No new Gulf smelter news (ALBA/EGA). (CONFIRMED; markets A) | [2026-10-31] COMEX aluminium $3,310.50 (30 Oct; +2.7% since 26 Oct); LME cash ~$3,043/t (23 Oct), ~21% below early June despite LME stocks at their lowest since 1990. EGA has restarted 631...",
    "signal_count": 2,
+   "auto": true
+  },
+  {
+   "period": "2026-11",
+   "summary": "1 signals archived. [2026-11-10] ALI=F $3,141 (−2.8%) Tue; no driver found; no ALBA/EGA news.",
+   "signal_count": 1,
    "auto": true
   }
  ]

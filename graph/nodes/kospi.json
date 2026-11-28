@@ -3,19 +3,14 @@
  "name": "KOSPI (Korea Composite Stock Index)",
  "type": "index",
  "created": "2026-05-12",
- "last_updated": "2026-11-25",
+ "last_updated": "2026-11-28",
  "summary": "KOSPI, Day 266. Korea's 5,000 floor has broken twice in four sessions on the AI cycle, not the war. After the first close below 5,000 on 17 Nov (4,968.48, which fired the graph's watch) and a rebound to 5,137.89 on 19 Nov, the index fell 5.21% to 4,869.96 on 20 Nov — the lowest since 16 January — as the US AI/chip rout, worries about AMD's China exposure and the Samsung/TSMC China-shipment pause hit the memory makers (Samsung −7%, SK hynix −6%) and foreigners sold ₩1.14trn. The memory makers have not guided prices down. The war's channels into Korea (energy costs, helium) are not visible in the numbers; the foreign money leaving Korea's AI trade is going partly to India, whose market rose the same day.",
  "current": {
-  "price": "4,708 live (25 Nov, −5.96%; 4,697.55 in market-data.json)",
-  "driver": "Wall Street AI/SOX −7.88% spillover; Samsung −9.53%, SK hynix −10.54%, sell-side sidecar; ~0% war share.",
+  "price": "4,915.68 (Fri 27 Nov FINAL, +4.34%; -17.21% 1M)",
+  "driver": "US allied 15% tariff-cap relief + global AI/memory chip rebound.",
   "level": "4,869.96 (20 Nov) — second close below 5,000 (first 4,968.48 on 17 Nov, when the watch FIRED); 5,137.89 (19 Nov)"
  },
  "price_snapshots": [
-  {
-   "date": "2026-10-13",
-   "price": "6,035.35 (−5.46%, 13 Oct) — sidecar triggered",
-   "trigger": "AI/memory selloff (CXMT + OpenAI revenue report); foreigners −₩4.52trn"
-  },
   {
    "date": "2026-10-26",
    "price": "5,554.22 (−7.57%, 15 Oct) — circuit breaker; 5,469.47 (26 Oct)",
@@ -50,6 +45,11 @@
    "date": "2026-11-25",
    "price": "4,708 live (25 Nov, −5.96%)",
    "trigger": "Sell-side sidecar triggered on Wall Street AI/SOX −7.88% spillover (Samsung −9.53%, SK hynix −10.54%); ~0% war share."
+  },
+  {
+   "date": "2026-11-28",
+   "price": "4,915.68 (+4.34%)",
+   "trigger": "Allied 15% tariff-cap relief + AI/memory chip rebound (Samsung +4.55%, SK hynix +5.41%)."
   }
  ],
  "active_triggers": [
@@ -126,6 +126,11 @@
   }
  ],
  "recent_signals": [
+  {
+   "date": "2026-11-28",
+   "headline": "KOSPI surged +4.34% on Fri 27 Nov to 4,915.68 (Samsung +4.55%, SK hynix +5.41%) on US allied 15% tariff-cap relief and global AI/memory chip rebound. (Sources: market-data.json)",
+   "verification": "CONFIRMED"
+  },
   {
    "date": "2026-11-25",
    "headline": "KOSPI plunged −5.96% live Wed 25 Nov to 4,708 (4,697.55 in market-data.json, −6.16%), triggering a sell-side sidecar as Samsung (−9.53%) and SK hynix (−10.54%) reversed Tuesday's Huang bounce in direct spillover from Wall Street's SOX −7.88% rout. War share ~0%. (Source: yfinance, CNBC, Business Insider)",

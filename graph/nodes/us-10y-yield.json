@@ -3,21 +3,22 @@
  "name": "US 10-Year Treasury Yield",
  "type": "index",
  "created": "2026-03-23",
- "last_updated": "2026-11-27",
+ "last_updated": "2026-11-28",
  "summary": "US 10-year, Day 266. The 10-year fell to 5.04% (par, 19 Nov) from 5.15% a week earlier and traded just below 5% intraday on 20 Nov, while high-yield spreads widened to 3.52% (+29bp since 13 Nov) as US tech sold off — the 'yields down, credit wider' pattern of a growth scare, not a benign oil-led rally. The drivers are weak US data (Philly Fed 6.3), flight to quality in the AI rout and a market dropping the 50bp December hike tail; oil's fall contributes through lower breakevens (2.16%). Deployment condition 2 (10Y below 5% with credit not widening) still fails: even a sub-5% close would fail the credit leg. The rally spilled into Indian bonds (~7.19%). Watch: HY OAS above 3.75% with the 10Y below 5% by 30 Nov — closer on both legs, not fired (needs +23bp).",
  "current": {
-  "price": "4.85% (25 Nov Treasury par; closed Thu Thanksgiving; 4th straight close <5.00%)",
+  "price": "4.94% (Fri 27 Nov Treasury par FINAL, +9 bps; 2Y 4.69%, 30Y 5.33%)",
   "driver": "Flight-to-quality bid during morning equity/tariff sell-off outweighed hot PCE/GDP; HYG/LQD orderly.",
   "regime": "YIELDS DOWN, CREDIT WIDER: the growth/AI-scare pattern the HY OAS watch is built for — neither threshold met yet",
   "delta_1d": "−3bp (19 Nov par)",
   "level": "5.04% par (19 Nov); 5.07 (18 Nov); 5.15 (13 Nov)",
   "note": "Condition 2 FAILS: 10Y par 5.04% and HY OAS widening (3.43 → 3.47 → 3.52%, 17–19 Nov)",
-  "hy_oas": "3.72% (24 Nov YCharts REPORTED; FRED timed out)"
+  "hy_oas": "3.77% (FRED BAMLH0A0HYM2, 25-26 Nov — >3.75% trigger FIRED)",
+  "status": "5th straight close <5.00% (6 bps buffer), but FRED HY OAS 3.77% fired the >3.75% credit-widening trigger."
  },
  "active_triggers": [
   {
    "condition": "HY OAS (FRED) prints above 3.75% on any day by 30 Nov while the US 10Y stays below 5% — the yield rally turns from benign (oil, tighter credit) to stressed (flight to safety, wider credit)",
-   "status": "watching",
+   "status": "fired",
    "cascade": [
     "sp-500",
     "fii-flows",
@@ -26,8 +27,10 @@
    ],
    "added": "2026-11-06",
    "notes": "Successor to the fired 'three closes below 5% with HY OAS not widening' (fired 6 Nov on 2–4 Nov data, OAS 3.32%). Thursday's 4.84% came with the AI crash and HYG −0.3%. Base: 3.32% (4 Nov). (intel MAC-A4)",
-   "note_2026-11-25": "[reviewed, stays watching] 2026-11-25: WATCHING (POTENTIALLY FIRED ON 20 NOV — PENDING FRED). 10Y par CONFIRMED <5% (4.92/4.92/4.91%); secondary aggregators report HY OAS 3.76% on 20 Nov (3.63% on 23 Nov), but FRED CSV timed out. Do not fire until FRED directly confirms.",
-   "note_2026-11-26": "[reviewed, stays watching] NOT FIRED (2026-11-26): 10Y par 4.85% (4th close <5.00%); FRED timed out, secondary YCharts HY OAS 3.72% (24 Nov, REPORTED), HYG/LQD orderly."
+   "note_2026-11-26": "[reviewed, stays watching] NOT FIRED (2026-11-26): 10Y par 4.85% (4th close <5.00%); FRED timed out, secondary YCharts HY OAS 3.72% (24 Nov, REPORTED), HYG/LQD orderly.",
+   "status_changed": "2026-11-28",
+   "status_detail": "FRED BAMLH0A0HYM2 confirmed 3.77% (>3.75%) with 10Y par <5.00% (4.94%)",
+   "note_2026-11-28": "[watching → fired] FIRED (2026-11-28): Official FRED BAMLH0A0HYM2 printed 3.77% (25-26 Nov, >3.75% threshold) while US 10Y Treasury par stayed <5.00% (4.85% on 25 Nov, 4.94% on 27 Nov). HYG ($76.61, +0.12%) remains orderly, so stress is modest/early rather than disorderly."
   }
  ],
  "top_edges": [
@@ -87,6 +90,11 @@
  ],
  "recent_signals": [
   {
+   "date": "2026-11-28",
+   "headline": "Official US Treasury par yields jumped across the curve on Fri 27 Nov: 2Y +8 bps to 4.69%, 10Y +9 bps to 4.94%, 30Y +9 bps to 5.33% on risk-on equity rotation and morning $98 Brent inflation spillover. While 4.94% is the 5th straight close <5.00% (margin narrowed to 6 bps), official FRED HY OAS (BAMLH0A0HYM2) in market-data.json confirmed 3.77% (25-26 Nov, +5 bps vs 3.72% on 24 Nov), FIRING the HY OAS >3.75% while 10Y <5.00% trigger (HYG $76.61, +0.12% remains orderly). (Sources: US Treasury par CSV, FRED BAMLH0A0HYM2, market-data.json)",
+   "verification": "CONFIRMED"
+  },
+  {
    "date": "2026-11-26",
    "headline": "CONFIRMED (par yields) / REPORTED (HY OAS): Official US Treasury 10Y par yield fell −6bp Wed 25 Nov to 4.85% (2Y 4.61% −2bp, 30Y 5.24% −6bp) — the 4th consecutive close below 5.00% — as flight-to-quality buying during the morning equity/tariff sell-off outweighed hot Oct Core PCE (3.3%) and Q3 GDP (4.3%). Direct FRED CSV fetches timed out again; secondary YCharts prints put 24 Nov HY OAS at 3.72% (REPORTED, up from 3.63% on 23 Nov, below 3.76% on 20 Nov), while live credit ETFs stayed orderly (HYG $76.52 +0.12%, LQD $104.29 +0.48%, TLT $82.24 +0.92%). (Sources: US Treasury, YCharts, yfinance)",
    "verification": "CONFIRMED"
@@ -109,11 +117,6 @@
   {
    "date": "2026-11-15",
    "headline": "Treasury.gov par 13 Nov: 2Y 4.88% (+2bp), 10Y 5.15% (+5bp; the highest close since 19 Oct — CoS re-checked the CSV; 2026 high 5.31% on 5 Oct), 30Y 5.47% (+4bp); 2s10s 27bp from 24bp. Most of the 10Y rise came in Asian/European hours BEFORE the PPI (ZN 105.344 at 11:00 IST → 105.14–105.17 by 18:30); PPI's rally reversed by 20:10 IST; CNBC: a December hike 'certain', Thursday's momentum; yen ~160 context. Oil flat — not oil (~10% crisis share). HY OAS 3.20% (12 Nov), tighter. Deployment condition 2 FAILS; credit leg fine.",
-   "verification": "CONFIRMED (data) / REPORTED (attribution)"
-  },
-  {
-   "date": "2026-11-13",
-   "headline": "Treasury.gov par 12 Nov (first print after Veterans Day): 2Y 4.86% (+13bp vs 10 Nov), 10Y 5.10% (+12bp; largest daily rise since 23 Sep; highest close since 21 Oct), 30Y 5.43%. ~30% of the 10Y-futures fall came at Trump's 18:37 IST post (half reversed before the cash open); the rest in US hours on Fed-hike repricing (CNBC: oil, CPI, Goldman's March call; Daly/Williams/Hammack). 30Y auction 5.441%, 0.4bp tail — not the driver; claims 200k and weak home sales ignored. HY OAS 3.30% (11 Nov), tighter. Deployment condition 2 FAILS (10Y ≥5.00%); credit leg fine. ~5.13% in Asia Fri (summary).",
    "verification": "CONFIRMED (data) / REPORTED (attribution)"
   }
  ],
@@ -150,7 +153,7 @@
   },
   {
    "period": "2026-11",
-   "summary": "1 signals archived. [2026-11-12] US cash bond market shut 11 Nov (Veterans Day): no par print; ^TNX's 4.998 is a flat untraded carry-forward (every 30-min bar O=H=L=C). Treasury futures traded (ZNZ26 settle...",
+   "summary": "1 signals archived. [2026-11-13] Treasury.gov par 12 Nov (first print after Veterans Day): 2Y 4.86% (+13bp vs 10 Nov), 10Y 5.10% (+12bp; largest daily rise since 23 Sep; highest close since 21 Oct), 30Y 5.43%....",
    "signal_count": 1,
    "auto": true
   }

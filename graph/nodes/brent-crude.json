@@ -3,11 +3,11 @@
  "name": "Brent Crude",
  "type": "commodity",
  "created": "2026-03-23",
- "last_updated": "2026-11-27",
+ "last_updated": "2026-11-28",
  "summary": "Brent, Day 266. January Brent settled $91.95 and $91.98 on 18–19 Nov and traded ~$90.9 on Friday 20 Nov after a low of $90.06 — four straight settles (16–19 Nov) below the investor's $95 bar, with the physical premium about zero, so deployment condition 1 is met. The fall is a war premium unwinding on supply evidence rather than on peace: Reuters attributes Friday's oil-specific drop to strong Middle East export flows and Hormuz crude shipments 'roughly pre-war' (Kpler's 'about half' conflicts), and the front of the curve is falling faster than 2027. War headlines add a dollar or so intraday and fade — Thursday's Houthi hit on Riyadh's PIF Tower lifted Asian hours to ~$93.5 — and the market did not price the Houthi threat to Saudi Red Sea ports (Yanbu, the Hormuz-bypass outlet) after the coalition struck Hodeidah. Repricing would come from an actual hit on a Saudi Red Sea port or a stall in Gulf flows; the surplus narrative (2027 at ~$76) caps the rest. OPEC+ meets 29 Nov. Watches: settle above $100 or below $85 (5–30 Nov) — not fired, $85 closer; $130 on a Houthi Red Sea entry — not fired.",
  "current": {
-  "price": "$97.24/bbl (Jan BZF27.NYM live 27 Nov; Feb BZG27 $92.61)",
-  "delta_1d": "+2.78% vs Wed $94.61",
+  "price": "$95.44/bbl (Jan BZF27.NYM Fri 27 Nov FINAL; Hi $98.00 / Lo $93.54; Feb $90.84)",
+  "delta_1d": "+0.88% vs Wed $94.61 (WTI Jan -0.72% to $83.08; Brent-WTI spread $12.36)",
   "delta_1m": "+1.7% (script, front-month continuous)",
   "delta_vs_4jul": "n/a",
   "regime": "EXPORT RECOVERY + SURPLUS OUTWEIGH WAR HEADLINES (19–20 Nov): Friday's drop oil-specific on 'export flows' (Reuters); Houthi Saudi-port threat not priced; condition 1 MET; Jan–Dec27 spread $14.57",
@@ -16,7 +16,9 @@
   "driver": "Tue Hormuz tanker-strike rally fading Wed on IEA surplus outlook + API +126k bbl build despite IRGC mine claims.",
   "note": "Deployment gate (<$95) AT THRESHOLD; Jan–Dec27 backwardation $17.11; Brent–WTI $10.76.",
   "backwardation_jan_dec27": "$19.66/bbl",
-  "wti_jan": "$86.17/bbl"
+  "wti_jan": "$86.17/bbl",
+  "backwardation": "$18.42/bbl (Jan $95.44 vs Dec-27 $77.02)",
+  "gate_status": "BREACHED (+$0.44 above $95.00 India deployment gate)"
  },
  "price_snapshots": [
   {
@@ -89,8 +91,8 @@
    ],
    "added": "2026-11-05",
    "notes": "Set 5 Nov after the event-premium unwind test fired on the 4-Nov settle ($94.62). The fall came on rhetoric (Vance's post), not on a deal; CIBC calls it 'overdone'. Count only the contract front on the settle date (January expires ~30 Nov). (intel MAC-A1; CoS R1)",
-   "note_2026-11-26": "[reviewed, stays watching] NOT FIRED (2026-11-26): Jan Brent settled $94.61 (+3.51% Wed), high $95.32 Thu, live $94.99 (+5.3% below $100; deployment gate <$95 at threshold).",
-   "note_2026-11-27": "[reviewed, stays watching] NOT FIRED — CLOSER (2026-11-27): Jan Brent (BZF27.NYM) jumped +2.78% to $97.24 live (breaching $95 deployment gate; 2.8% below $100 with 3 days to 30 Nov)."
+   "note_2026-11-27": "[reviewed, stays watching] NOT FIRED — CLOSER (2026-11-27): Jan Brent (BZF27.NYM) jumped +2.78% to $97.24 live (breaching $95 deployment gate; 2.8% below $100 with 3 days to 30 Nov).",
+   "note_2026-11-28": "[reviewed, stays watching] NOT FIRED (2026-11-28): Settled $95.44 (intraday high $98.00); $4.56 below $100 gate with 1 NYSE trading session left (Mon 30 Nov)."
   }
  ],
  "top_edges": [
@@ -99,9 +101,9 @@
    "type": "relief_leg_fired_oil_down_rupee_firmer_inr9522_minus1pct_import_bill_relief",
    "weight": 10.0,
    "directness": 1,
-   "last_activated": "2026-11-20",
-   "activation_count": 14,
-   "context": "19–20 Nov: lower crude (Brent ~$90.9) named by BS among the rupee's supports through 93. [formula 10.0; CONFIRMED → max(old, formula)]"
+   "last_activated": "2026-11-28",
+   "activation_count": 15,
+   "context": "Brent >$95 drove INR down 60 paise to ₹92.98 PTI close (₹92.99 spot), testing ₹93.00."
   },
   {
    "to": "fed",
@@ -168,6 +170,11 @@
  ],
  "recent_signals": [
   {
+   "date": "2026-11-28",
+   "headline": "Jan Brent (BZF27.NYM) spiked to $98.00/bbl intraday Fri on the Jazan refinery strike and IRGC Hormuz mine claims, before fading during the shortened US Black Friday session to settle at $95.44/bbl (+0.88% vs Wed $94.61) on profit-taking ahead of Sunday's 29 Nov OPEC+ Q1 rollover meeting. Crucially, Jan WTI (CLF27.NYM) settled DOWN -0.72% at $83.08/bbl, blowing the Brent-WTI spread out to $12.36/bbl (pure seaborne Gulf risk); Jan-Dec27 backwardation stood at $18.42/bbl. Brent remains +$0.44 above the $95.00 India deployment gate (breached) and $4.56 below the $100 trigger with 1 trading session left in Nov (Mon 30 Nov). Second-order casualty: unhedged carrier Norse Atlantic Airways filed for bankruptcy on 27 Nov citing doubled Iran-war jet-fuel costs. (Sources: market-data.json, yfinance 5m bars, CNBC, The Guardian)",
+   "verification": "CONFIRMED"
+  },
+  {
    "date": "2026-11-27",
    "headline": "January Brent (BZF27.NYM) surged +2.78% (+$2.63) over the Thanksgiving holiday window to $97.24/bbl live on 27 Nov, decisively breaching the $95 deployment gate (+8.8% off Monday's $89.37 low) on Thursday's Houthi strike on Aramco's 400k bpd Jazan refinery, Ras Tanura precautionary loading halt reports, and ongoing Hormuz tanker/mine disruptions (~85-90% war share). Jan-Dec27 backwardation blew out to $19.66/bbl (vs $17.11 Wed) and Brent-WTI Jan widened to $11.07/bbl (WTI Jan $86.17, +2.98%). Note: continuous BZ=F ($92.61) is a Feb-contract roll artifact. (Sources: yfinance BZF27.NYM/BZG27.NYM/BZZ27.NYM, OilPrice.com, CNBC)",
    "verification": "CONFIRMED"
@@ -196,11 +203,6 @@
    "date": "2026-11-19",
    "headline": "BRENT FELL THROUGH THE BUSIEST WAR WEEK IN WEEKS — the market priced the supply recovery and the surplus, not the sirens. Jan (BZF27) settles: Fri 13 $95.84 → Mon 16 $92.44 (−3.55%) / Tue 17 $93.14 (+0.76%) / Wed 18 $91.95 (−1.28%); $92.13 live 13:16 IST Thu (CONFIRMED, yfinance CME data matched to wires). Window high $96.62 (14:00 IST Mon), low $90.35 (22:34 IST Wed). MON: a grind lower on 'recovering Middle East exports', the IEA's Q4 surplus call (1.7 mb/d), Goldman's 2027 path ($88 avg, $78 end-2027) and China's refinery runs −8.1% (Reuters, CNBC); ~40% war share (the flow recovery unwinding). TUE: a swing 'as Gulf attacks continue' (Bloomberg headline) — an afternoon grind with the Bahrain wave and the Tara Gas second hit, and an 18:30–18:50 IST step coincident with the first Qeshm-strike reports (FT stamp 18:32 IST; KIN's earliest Iranian report ~19:03 IST — coincident, not proven causal); ~70% war. WED: EIA crude +3.4m bbl vs a ~+58k poll (API +5.28m), main leg 21:30–22:40 IST, oil-specific; ~15% war (attacks capped the loss). THU: $91.23 (06:30 IST) → $93.05 (07:24 IST), attributed by the Economic Times and Investing.com to the NYT's 'Trump Weighs New Strikes on Iran' report (first stamp 04:43 IST); the ramp began exactly at the ICE/INE open; Trump's Fox 'finish it off — soon' (06:44 IST stamp) and a Riyadh missile alert (07:12 IST) fall inside it; no outlet ties the minutes to one headline; most faded within the hour. Flynn: 'the market is trading the supply recovery, not the sirens.'",
    "verification": "CONFIRMED (prices) / REPORTED (causes, outlet attributions)"
-  },
-  {
-   "date": "2026-11-16",
-   "headline": "Mon 16 Nov (live): reopened $95.29 at 04:30 IST, $0.55 below Friday's $95.84 settle, despite the weekend salvos and Iran's 'sunk supertanker' claim; low $94.46 (08:30 bar). Wires: investingLive 'oil slips despite Iran tanker claims'; Reuters (07:30 IST) 'Oil prices fall on expectations of coming supply surplus'; Goldman 2027: ~2 mb/d surplus, $78 by end-2027. From 11:17 IST Brent rose in steps to $96.73 (12:10 bar), $96.40 at 12:35 — gold fell ~$27 in the same minutes (11:15–11:20 IST); dollar flat. Cause NOT ESTABLISHED: Iran's new mine claims were on the wires ~1 hour before the first step; no outlet links them. Jan–Dec27 spread ~$16.3 (from $15.86).",
-   "verification": "CONFIRMED (prices) / cause unproven"
   }
  ],
  "historical_summaries": [
@@ -236,7 +238,7 @@
   },
   {
    "period": "2026-11",
-   "summary": "1 signals archived. [2026-11-15] 13-Nov January settle $95.84 (+$0.02; Reuters via Euronext, CNBC, yfinance); WTI Dec $88.56 (−0.2%); both ~−2.5% on the week, a second weekly loss (Reuters). Range...",
+   "summary": "1 signals archived. [2026-11-16] Mon 16 Nov (live): reopened $95.29 at 04:30 IST, $0.55 below Friday's $95.84 settle, despite the weekend salvos and Iran's 'sunk supertanker' claim; low $94.46 (08:30 bar)....",
    "signal_count": 1,
    "auto": true
   }
