@@ -3,16 +3,18 @@
  "name": "FII (Foreign Institutional Investor) Flows — India",
  "type": "institution",
  "created": "2026-05-12",
- "last_updated": "2026-11-28",
+ "last_updated": "2026-11-29",
  "summary": "FII flows, Day 266. Foreign investors have bought Indian cash equities for fifteen straight regular sessions (30 Oct–20 Nov; exchange provisional), including +₹7,411 cr on 19 Nov and +₹10,308 cr on 20 Nov — the largest since 11 Nov — for +₹32,647 cr in the week; NSDL calls 1–15 Nov a record half-month (₹84,291 cr), with half of it in financial services. Every outlet read attributes it to a rotation out of AI-heavy markets: on the days Korea and Taiwan saw heavy foreign selling in the AI/chip crash, India took the money, mostly into the large banks (Bank Nifty records). That is the mechanism of the graph's `semiconductors → fii-flows` edge, now seen on four sessions. It is not a war signal: an AI rebound can pull the money back, and domestic funds are selling into it (−₹12,698 cr this week). It meets the buying half of deployment condition 3 (inflation half still fails). Watch: three consecutive selling sessions by 30 Nov — further (0 of 3).",
  "current": {
-  "status": "Day 274: 19th straight FII buying session (+₹1,634.33 cr on 27 Nov; DIIs -₹556.42 cr); Nov NSDL inflows at all-time record; 3-day sell trigger mathematically impossible by 30 Nov.",
+  "status": "3-session selling trigger by Nov 30 mathematically impossible",
   "september": "−₹35,861 cr",
   "price": "20 Nov +₹10,308.42 cr; 19 Nov +₹7,411.41 cr (prov.); week +₹32,646.67 cr",
   "driver": "AI-trade rotation out of Korea/Taiwan/Japan into Indian banks (Vijayakumar, HDFC Sky) + softer crude",
   "streak": "18 consecutive buying sessions",
   "last_day": "+₹5,843.33 cr (Thu 26 Nov)",
-  "nov_cumulative": "₹1.12-1.22 lakh cr+"
+  "nov_cumulative": "₹1.12-1.22 lakh cr+",
+  "daily": "+₹1,634.33 cr (Fri 27 Nov provisional; 19th consecutive buy session)",
+  "monthly": "~₹1,53,705 cr cumulative Nov NSDL FPI net inflows (monthly record)"
  },
  "active_triggers": [
   {
@@ -25,8 +27,8 @@
    ],
    "added": "2026-11-06",
    "notes": "Successor to the fired five-session test. The 5-Nov day (the largest single-day FII buy in nearly six years, Reuters) (+₹14,974.68 cr) was tied to rotation out of AI-heavy Korea/Taiwan as much as to oil; FIIs remain net short ~1.37 lakh index-futures contracts (hedged). (intel IND-A1/B1)",
-   "note_2026-11-27": "[reviewed, stays watching] NOT FIRED — MATHEMATICALLY IMPOSSIBLE BY 30 NOV (2026-11-27): 18th straight buying session (+₹5,843.33 cr Thu); only 2 NSE sessions remain in Nov (Fri 27 Nov, Mon 30 Nov); earliest possible 3-session streak is Wed 2 Dec per market_calendar.py.",
-   "note_2026-11-28": "[reviewed, stays watching] NOT FIRED / MATHEMATICALLY IMPOSSIBLE (2026-11-28): 19th straight buy session (+₹1,634.33 cr) on 27 Nov; only 1 NSE session left in Nov (Mon 30 Nov)."
+   "note_2026-11-28": "[reviewed, stays watching] NOT FIRED / MATHEMATICALLY IMPOSSIBLE (2026-11-28): 19th straight buy session (+₹1,634.33 cr) on 27 Nov; only 1 NSE session left in Nov (Mon 30 Nov).",
+   "note_2026-11-29": "[reviewed, stays watching] 19th straight buy session on 27 Nov; 1 NSE session left (Mon 30 Nov) -> mathematically impossible by Nov 30. Stays watching."
   }
  ],
  "top_edges": [
@@ -69,6 +71,11 @@
  ],
  "recent_signals": [
   {
+   "date": "2026-11-29",
+   "headline": "FIIs logged 19th straight cash-equity buy session on Fri 27 Nov (+₹1,634.33 cr provisional), bringing cumulative Nov NSDL FPI net inflows to a monthly record ~₹1,53,705 cr (~$1.54 lakh cr) — making the 3-session selling trigger by Nov 30 mathematically impossible with 1 NSE session left (Mon 30 Nov). (Source: NSDL, NDTV Profit)",
+   "verification": "CONFIRMED"
+  },
+  {
    "date": "2026-11-28",
    "headline": "FIIs extended their cash-market buying streak to a 19th consecutive trading session on Fri 27 Nov (+₹1,634.33 cr provisional) despite the Nifty's -1.07% drop, while DIIs turned net sellers (-₹556.42 cr). Cumulative Nov NSDL FPI equity inflows stand at a record ₹1.15-1.22 lakh cr (broader provisional ₹1,45,308 cr through 26 Nov, shattering the Nov 2020 record of ₹70,896 cr). With only 1 NSE session left in Nov (Mon 30 Nov per market_calendar.py), the 3-consecutive-session selling trigger is mathematically impossible to fire. (Sources: NSE/BSE provisional via Groww, NSDL)",
    "verification": "CONFIRMED"
@@ -97,11 +104,6 @@
    "date": "2026-11-19",
    "headline": "THIRTEEN STRAIGHT REGULAR SESSIONS OF FII BUYING; A RECORD MONTH. Provisional (exchange, PTI): Mon 16 +₹4,864.68 cr, Tue 17 +₹4,195.38 cr (the smallest since 2 Nov), Wed 18 +₹5,866.78 cr; DII −3,519 / +197 / −3,160 cr (aggregators). Run counted from 30 Oct, excluding the 8-Nov Muhurat ₹0.25-cr sale (with it, seven). Our exchange sum for 2–18 Nov: ₹94,229.72 cr; Vijayakumar: 'a record Rs 94,299 crore so far this month'. NSDL: ₹99,158 cr through 17 Nov, 'the highest-ever monthly inflow' (prior record ₹70,896 cr, Nov 2020; BS via Angel One); ~$10.07bn (vs $8.4bn, Dec 2020, CNBC-TV18). CORRECTION: 'the biggest since 2002' (our 16-Nov wording) is in no source — use 'a record monthly inflow (NSDL data)'. FPIs are still net sellers for 2026 (~$21bn). Drivers (attributed): a rotation out of AI stocks in the US, Korea, Taiwan and Japan; lower crude; US 10Y easing from 5.3% to 5.1%; a reported FPI capital-gains tax review for the February 2027 Budget (one relay, untraced). DIIs offset much of it — Kotak Neo: 'Why Isn't Foreign Buying Lifting Stocks?'",
    "verification": "REPORTED (exchange provisional via PTI; NSDL via BS relay)"
-  },
-  {
-   "date": "2026-11-16",
-   "headline": "COUNT CORRECTION (16 Nov): Friday 13 Nov was the TENTH straight regular session of FII buying, not the ninth — 30 Oct +3,598.54; 2 Nov +3,114.68; 3 Nov +6,836.81; 4 Nov +7,284.03; 5 Nov +14,974.68; 6 Nov +13,750; 9 Nov +7,212.20; 11 Nov +12,563.33; 12 Nov +7,830.60; 13 Nov +5,736.55 (₹ cr, exchange provisional; 29 Oct −944; excl. the 8-Nov Muhurat session). The 11-Nov brief dropped 30 Oct and later briefs carried it. PTI (NSDL basis): ₹84,290 cr for 2–13 Nov; relays call November's ~$8.9bn the largest monthly inflow since 2002 (history not checked).",
-   "verification": "REPORTED (our own tables re-read; PTI)"
   }
  ],
  "historical_summaries": [
@@ -137,7 +139,7 @@
   },
   {
    "period": "2026-11",
-   "summary": "1 signals archived. [2026-11-15] Fri 13 Nov exchange provisional: FII +₹5,736.55 cr, DII −₹2,254 cr — the ninth straight regular session of FII buying (excluding Muhurat); November to date ~+₹79,302 cr. The...",
+   "summary": "1 signals archived. [2026-11-16] COUNT CORRECTION (16 Nov): Friday 13 Nov was the TENTH straight regular session of FII buying, not the ninth — 30 Oct +3,598.54; 2 Nov +3,114.68; 3 Nov +6,836.81; 4 Nov...",
    "signal_count": 1,
    "auto": true
   }

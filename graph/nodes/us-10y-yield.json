@@ -3,7 +3,7 @@
  "name": "US 10-Year Treasury Yield",
  "type": "index",
  "created": "2026-03-23",
- "last_updated": "2026-11-28",
+ "last_updated": "2026-11-29",
  "summary": "US 10-year, Day 266. The 10-year fell to 5.04% (par, 19 Nov) from 5.15% a week earlier and traded just below 5% intraday on 20 Nov, while high-yield spreads widened to 3.52% (+29bp since 13 Nov) as US tech sold off — the 'yields down, credit wider' pattern of a growth scare, not a benign oil-led rally. The drivers are weak US data (Philly Fed 6.3), flight to quality in the AI rout and a market dropping the 50bp December hike tail; oil's fall contributes through lower breakevens (2.16%). Deployment condition 2 (10Y below 5% with credit not widening) still fails: even a sub-5% close would fail the credit leg. The rally spilled into Indian bonds (~7.19%). Watch: HY OAS above 3.75% with the 10Y below 5% by 30 Nov — closer on both legs, not fired (needs +23bp).",
  "current": {
   "price": "4.94% (Fri 27 Nov Treasury par FINAL, +9 bps; 2Y 4.69%, 30Y 5.33%)",
@@ -12,8 +12,9 @@
   "delta_1d": "−3bp (19 Nov par)",
   "level": "5.04% par (19 Nov); 5.07 (18 Nov); 5.15 (13 Nov)",
   "note": "Condition 2 FAILS: 10Y par 5.04% and HY OAS widening (3.43 → 3.47 → 3.52%, 17–19 Nov)",
-  "hy_oas": "3.77% (FRED BAMLH0A0HYM2, 25-26 Nov — >3.75% trigger FIRED)",
-  "status": "5th straight close <5.00% (6 bps buffer), but FRED HY OAS 3.77% fired the >3.75% credit-widening trigger."
+  "hy_oas": "3.77% (FRED BAMLH0A0HYM2, 26 Nov, +5 bps vs 24 Nov)",
+  "status": "5th straight close <5.00%, only 6 bps below deployment gate",
+  "yield_10y": "4.94% (US Treasury par Fri 27 Nov FINAL, +9 bps; 2Y 4.69% +8 bps, 30Y 5.33% +9 bps)"
  },
  "active_triggers": [
   {
@@ -44,6 +45,15 @@
    "context": "4–5 Nov: 10Y below 5% for six closes (4.84%) with HY OAS 3.32% (4 Nov) — the US-rates headwind to EM flows eased as FII buying posted its largest single day in nearly six years (Reuters). Held at 6.5."
   },
   {
+   "to": "sp-500",
+   "type": "discount_rate",
+   "weight": 5.0,
+   "directness": 1,
+   "last_activated": "2026-11-29",
+   "activation_count": 1,
+   "context": "CONFIRMED ACTION: US 10Y par jumped +9 bps to 4.94% (6 bps below 5.00% gate) and OCC/FDIC seized $5.9B United Fidelity Bank Fri evening (largest US bank failure since 2024, absorbed by First Citizens), underscoring regional-bank rate-regime stress."
+  },
+  {
    "to": "fed",
    "type": "in_line_core_pce_caps_yields_cuts_priced_out_hikes_being_priced",
    "weight": 3.9,
@@ -51,15 +61,6 @@
    "last_activated": "2026-06-10",
    "activation_count": 0,
    "context": "2026-06-10: the Fed-path -> yield channel is the engine under the window — oil-fed inflation + hot May jobs pushed market-implied December Fed-HIKE odds to ~70% (from ~45% a week ago), pinning the 10Y at 4.52% and lifting DXY to ~99.9, which crushed metals (gold -2.1%) and explains why the war-risk complex did not bid."
-  },
-  {
-   "to": "sp-500",
-   "type": "discount_rate",
-   "weight": 3.7,
-   "directness": 1,
-   "last_activated": "2026-06-06",
-   "activation_count": 0,
-   "context": "2026-06-06: the discount-rate channel fired — the hot May jobs print pushed the 10Y to 4.54% (highest since 21 May), compressing equity multiples and co-driving the broad 5-June risk-off (S&P -2.6%, NASDAQ -4.2%) alongside the Broadcom AI crack. Weight stays 10 (formula caps; already at ceiling)."
   },
   {
    "to": "gold",
@@ -89,6 +90,11 @@
   }
  ],
  "recent_signals": [
+  {
+   "date": "2026-11-29",
+   "headline": "US 10Y Treasury par jumped +9 bps to 4.94% (2Y 4.69%, 30Y 5.33%; 6 bps below 5.00% gate) and FRED HY OAS edged up to 3.77%. Fri evening, OCC/FDIC seized $5.9B United Fidelity Bank (Evansville, IN; absorbed by First Citizens with zero depositor loss; largest US bank failure since 2024; first appearance in graph) — a rate-regime stress signal unpriced by Fri close. (Source: US Treasury, FRED, FDIC, First Citizens, CNBC)",
+   "verification": "CONFIRMED"
+  },
   {
    "date": "2026-11-28",
    "headline": "Official US Treasury par yields jumped across the curve on Fri 27 Nov: 2Y +8 bps to 4.69%, 10Y +9 bps to 4.94%, 30Y +9 bps to 5.33% on risk-on equity rotation and morning $98 Brent inflation spillover. While 4.94% is the 5th straight close <5.00% (margin narrowed to 6 bps), official FRED HY OAS (BAMLH0A0HYM2) in market-data.json confirmed 3.77% (25-26 Nov, +5 bps vs 3.72% on 24 Nov), FIRING the HY OAS >3.75% while 10Y <5.00% trigger (HYG $76.61, +0.12% remains orderly). (Sources: US Treasury par CSV, FRED BAMLH0A0HYM2, market-data.json)",

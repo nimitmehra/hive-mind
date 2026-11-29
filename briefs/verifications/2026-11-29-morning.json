@@ -1,0 +1,103 @@
+{
+  "date": "2026-11-29",
+  "edition": "morning",
+  "mode": "production",
+  "writer_model": "inherit",
+  "total_elapsed_s": 161.0,
+  "brief_words": 1113,
+  "brief_lines": 83,
+  "lint_status": "CLEAN",
+  "lint_metrics": {
+    "total_words": 1113,
+    "section_i_subheadings": 6,
+    "section_i_paragraphs": 6,
+    "max_paragraph_words": 72,
+    "max_sentence_words": 25,
+    "avg_sentence_words": 17.0
+  },
+  "rewrites": 1,
+  "final_verify": {
+    "editorial_notes": "Strong v3 brief: exact numeric fidelity across all contracts (no BZ=F/NG=F/metal roll distortions, official US Treasury par yields, exact HY OAS, Nifty, INR, RBI, and United Fidelity figures), strict provenance hedging on Hormuz mine claims and Houthi strikes, clean exchange-calendar alignment (Mon Nov 30 final November session), accurate 3-gate deployment checklist scoring, and full adherence to v3 scannable craft (every narrative paragraph in Sections I and IV has a crisp ### subheading, avg sentence 17.0w, max paragraph 72w, zero inline brackets or pipeline jargon). Three minor polish flags noted below; no blocking factual failures.",
+    "editorial_score_1_to_10": 9,
+    "fails": [],
+    "flags": [
+      "Section II WTI driver (\"Ample US supply widens Brent spread\"): ground-truth Markets attributes the $12.36 Brent-WTI spread to an \"acute seaborne Gulf premium\" and does not cite US supply levels; tighten to \"Seaborne Gulf risk widens Brent-WTI spread\".",
+      "Section I Para 1 (\"Coalition spokespeople confirmed falling debris caused no civilian casualties or verified oil facility damage\"): COS Reconciliation cites a single coalition spokesperson (Maj. Gen. Turki Al-Maliki) confirming zero civilian casualties, while absence of oil facility throughput loss rests on no Aramco/SPA confirmation; also consider tightening wording slightly.",
+      "Word count is 1,113w—13 words over the 800–1,100w soft target (well below the 1,300w hard cap).",
+      "Section IV Deployment Checklist omits the \"(with physical premium < $10)\" sub-clause from the Brent < $95 gate label, though the gate is already breached on price ($95.44) and the $12.36/$18.42 spreads are noted elsewhere."
+    ],
+    "items_checked": 45,
+    "status": "FLAG"
+  },
+  "history": [
+    {
+      "pass": 1,
+      "model": "flash",
+      "elapsed_s": 47.1,
+      "lint_metrics": {
+        "total_words": 1131,
+        "section_i_subheadings": 6,
+        "section_i_paragraphs": 6,
+        "max_paragraph_words": 72,
+        "max_sentence_words": 25,
+        "avg_sentence_words": 17.0
+      },
+      "lint_fails": 0,
+      "result": {
+        "editorial_notes": "Strong structural execution and numeric fidelity overall: the draft avoids all continuous-ticker roll traps (correctly using Brent Jan $95.44, WTI Jan $83.08, Gold Dec $3,639.60, TTF €84.85), uses official Treasury par yields (10Y 4.94%, +9 bps), gets the NSE/NYSE Monday Nov 30 calendar right, scores the India Deployment Checklist accurately against COS thresholds, and places ### subheadings above every narrative paragraph in Sections I and IV with crisp 17.0w average sentences. Two clear factual/provenance errors require fixes before publication: (1) misstating that the RBI's ₹21,200 crore state bond (SGS) auction is meant \"to steady short-term funding\" (that is the role of the ₹50,000 crore overnight VRR liquidity injection, whereas SGS is regular state borrowing), and (2) promoting the Washington Post Starlink/Starshield item into Section I despite COS Reconciliation explicitly marking it [HEADLINE ONLY — DO NOT PROMOTE]. Removing the Starlink sentence and tightening the SGS line will also bring the 1,131-word body down into the 800–1,100w target range.",
+        "editorial_score_1_to_10": 7.5,
+        "fails": [
+          {
+            "brief_quote": "The central bank also announced ₹21,200 crore in state bond auctions to steady short-term funding.",
+            "category": "Causal / Factual Error",
+            "exact_fix": "Replace with: \"The central bank also scheduled ₹21,200 crore in state government bond auctions alongside its liquidity operations.\" (Or drop the second sentence to help bring total words under 1,100w.)",
+            "source_truth": "Desk 05-India (B1) and COS Reconciliation state the RBI scheduled a ₹50,000 crore 1-day Overnight Variable Rate Repo (VRR) auction for Nov 30 alongside an aggregate ₹21,200 crore State Government Securities (SGS) auction. Desk 05 specifies that \"The VRR injection continues the RBI's tactical fine-tuning of tight short-term banking-system liquidity,\" whereas the SGS auction is state-government debt issuance, not a short-term funding stabilization measure."
+          },
+          {
+            "brief_quote": "Meanwhile, a Washington Post report alleged Iran used Starlink for drone command, though the Pentagon has not confirmed it.",
+            "category": "Provenance / COS Exclusion Violation",
+            "exact_fix": "Delete this sentence from Section I (which also trims ~18 words toward the 800–1,100w target).",
+            "source_truth": "COS Reconciliation (`single_source_or_headline_only_excluded`) explicitly labels this item: \"[HEADLINE ONLY — DO NOT PROMOTE] Washington Post classified summer update to SecDef Hegseth reporting Iran used Starlink for C2/drones and US military used Starshield (unconfirmed by Pentagon).\" In addition, the reported update was a summer assessment rather than a fresh Nov 28–29 event."
+          }
+        ],
+        "flags": [
+          "Word count is 1,131w, 31w above the 800–1,100w target (though within the 1,300w hard cap). Deleting the excluded Starlink sentence and trimming minor phrasing will put it inside 800–1,100w.",
+          "Section I Para 1 (\"Coalition spokespeople confirmed falling debris caused no civilian casualties or verified oil facility damage\") uses plural \"spokespeople\" when only Maj. Gen. Turki Al-Maliki is cited, and folds the absence of Aramco/SPA throughput-loss confirmation into the coalition's statement. Clarify as: \"Coalition spokesperson Maj. Gen. Turki Al-Maliki confirmed falling debris caused no civilian casualties, and Aramco reported no facility damage.\"",
+          "Section I Para 4 and Section IV Para 1 describe United Fidelity Bank as \"$5.9 billion United Fidelity Bank\" without specifying \"in assets\" (COS Reconciliation and Markets state \"~$5.9 billion in total assets\"). Clarify as \"$5.9 billion-asset United Fidelity Bank\" on first use.",
+          "Section II table uses \"HY OAS\" without expanding OAS (Option-Adjusted Spread) on first use, and Section I Para 5 uses \"VRR\" without expanding it (Variable Rate Repo). Consider plain-English labels (\"High-Yield Credit Spread\" and \"overnight cash injection\").",
+          "Section IV Deployment Checklist Condition 1 lists \"Brent crude < $95\" and omits the secondary COS condition \"(with physical premium < $10)\"; both are breached ($95.44 settle and $12.36 Brent-WTI spread / $18.42 backwardation), so scoring is unaffected."
+        ],
+        "items_checked": 36,
+        "status": "FAIL"
+      }
+    },
+    {
+      "pass": 2,
+      "model": "flash",
+      "rewrite_s": 22.44,
+      "elapsed_s": 35.05,
+      "lint_metrics": {
+        "total_words": 1113,
+        "section_i_subheadings": 6,
+        "section_i_paragraphs": 6,
+        "max_paragraph_words": 72,
+        "max_sentence_words": 25,
+        "avg_sentence_words": 17.0
+      },
+      "lint_fails": 0,
+      "result": {
+        "editorial_notes": "Strong v3 brief: exact numeric fidelity across all contracts (no BZ=F/NG=F/metal roll distortions, official US Treasury par yields, exact HY OAS, Nifty, INR, RBI, and United Fidelity figures), strict provenance hedging on Hormuz mine claims and Houthi strikes, clean exchange-calendar alignment (Mon Nov 30 final November session), accurate 3-gate deployment checklist scoring, and full adherence to v3 scannable craft (every narrative paragraph in Sections I and IV has a crisp ### subheading, avg sentence 17.0w, max paragraph 72w, zero inline brackets or pipeline jargon). Three minor polish flags noted below; no blocking factual failures.",
+        "editorial_score_1_to_10": 9,
+        "fails": [],
+        "flags": [
+          "Section II WTI driver (\"Ample US supply widens Brent spread\"): ground-truth Markets attributes the $12.36 Brent-WTI spread to an \"acute seaborne Gulf premium\" and does not cite US supply levels; tighten to \"Seaborne Gulf risk widens Brent-WTI spread\".",
+          "Section I Para 1 (\"Coalition spokespeople confirmed falling debris caused no civilian casualties or verified oil facility damage\"): COS Reconciliation cites a single coalition spokesperson (Maj. Gen. Turki Al-Maliki) confirming zero civilian casualties, while absence of oil facility throughput loss rests on no Aramco/SPA confirmation; also consider tightening wording slightly.",
+          "Word count is 1,113w—13 words over the 800–1,100w soft target (well below the 1,300w hard cap).",
+          "Section IV Deployment Checklist omits the \"(with physical premium < $10)\" sub-clause from the Brent < $95 gate label, though the gate is already breached on price ($95.44) and the $12.36/$18.42 spreads are noted elsewhere."
+        ],
+        "items_checked": 45,
+        "status": "FLAG"
+      }
+    }
+  ]
+}

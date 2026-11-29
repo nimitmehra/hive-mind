@@ -3,16 +3,17 @@
  "name": "European TTF Natural Gas",
  "type": "commodity",
  "created": "2026-03-28",
- "last_updated": "2026-11-28",
+ "last_updated": "2026-11-29",
  "summary": "European gas (TTF), Day 266. TTF had given back most of its October war premium — from above €100 in late October to €80.85 on 18 Nov on mild weather and record US LNG — but rose 8% in two days to ~€87 on 20 Nov, and the reason is winter supply, not the war: Norwegian outages (Troll, Aasgard, and Visund out to 1 January), a cold snap and EU storage near 70%, the lowest for the date since at least 2011. Hormuz is background (~15–25% of the move by estimate). That leaves Europe exposed into January–February: Qatar's force majeure runs to at least end-December, market reporting says Europe receives no Qatari cargoes, and US cargoes are turning to Asia as JKM rises. The ECB is watching ('very significant pressures'; gas 'concerns us'). Watches: settle above €120 or below €80 by 31 Dec — not fired, below-€80 leg further; €70 sustained (active) — stays active.",
  "current": {
-  "price": "€83.20/MWh (Fri 27 Nov FINAL, -4.70% d/d; -17.40% 1M)",
+  "price": "€84.85/MWh (TTF=F Fri 27 Nov post-settle, -2.81% 1D, -15.76% 1M; front-month ~€82.43-€83.20)",
   "driver": "Milder NW Europe weather + Norwegian pipeline rebound (+167 GWh/day); decoupled from $95+ Brent; EU storage <69%.",
   "delta_1m": "+8.0% in two days (18→20 Nov); −4.0% w/w",
   "regime": "WINTER SUPPLY SQUEEZE (NON-WAR) REVERSES THE PREMIUM UNWIND: from €80.85 back to ~€87 on Norway and cold; storage lowest for the date since 2011",
-  "storage": "68.9% EU (GIE, ~20pp below 5-yr avg)",
+  "storage": "67.2% EU full (GIE, multi-year late-Nov low)",
   "delta_1d": "+0.28%",
-  "eu_storage": "68-70% (vs ~86% 5Y avg)"
+  "eu_storage": "68-70% (vs ~86% 5Y avg)",
+  "status": "Decoupling from Brent on Norwegian flow recovery, €4.85 above €80 floor"
  },
  "price_snapshots": [
   {
@@ -84,8 +85,8 @@
    ],
    "added": "2026-10-31",
    "notes": "Dec ~€103.6 (30 Oct); storage ~75% (record-low for season); Qatar FM to end-Dec; BofA had Q4 ~€100, Citi €56 (Citi falsified in practice). (intel ISR-A7/D)",
-   "note_2026-11-26": "[reviewed, stays watching] NOT FIRED (2026-11-26): Settled €87.30/MWh (−4.76% Wed), closer to €80 floor than €120 ceiling.",
-   "note_2026-11-28": "[reviewed, stays watching] NOT FIRED / CLOSER TO €80 FLOOR (2026-11-28): Dropped -4.70% to €83.20/MWh (€3.20 above €80 floor)."
+   "note_2026-11-28": "[reviewed, stays watching] NOT FIRED / CLOSER TO €80 FLOOR (2026-11-28): Dropped -4.70% to €83.20/MWh (€3.20 above €80 floor).",
+   "note_2026-11-29": "[reviewed, stays watching] Post-settle €84.85/MWh (€4.85 above €80 floor, intraday low €80.65). Stays watching."
   }
  ],
  "top_edges": [
@@ -127,6 +128,11 @@
  ],
  "recent_signals": [
   {
+   "date": "2026-11-29",
+   "headline": "TTF=F settled post-adjust at €84.85/MWh (-2.81% 1D; front-month ~€82.43-€83.20, intraday low ~€80.65) on Norwegian supply recovery (post-Troll/Visund outages) and moderated near-term cold, yet GIE EU gas storage hit 67.2% (lowest late-Nov fill since 2011), maintaining a structural floor near €80. (Source: market-data.json, Anadolu Agency, Trading Economics, GIE)",
+   "verification": "CONFIRMED"
+  },
+  {
    "date": "2026-11-28",
    "headline": "Front-month Dutch TTF (TTF=F) dropped -4.70% on Fri 27 Nov to €83.20/MWh (prev €87.30; -17.40% 1M, +24.21% 3M), its sharpest drop of the week, decoupling completely from $95+ Brent. Despite roll_warning:true, Investing.com/Trading Economics confirm €82.60-€84.50 range on two non-war drivers: milder NW Europe weather forecasts and Norwegian pipeline exports rebounding (+167 GWh/day). Now only €3.20 above the €80 floor trigger, though EU storage remains <69% (vs ~87% 5Y norm). (Sources: market-data.json, Investing.com, Trading Economics)",
    "verification": "CONFIRMED"
@@ -155,11 +161,6 @@
    "date": "2026-11-19",
    "headline": "TTF −11.1% Fri → Wed: €90.95 (13 Nov) → €84.75 (Mon 16, −6.8%) → €85.40 (Tue) → €80.85 (Wed 18, −5.3%; intraday low €80.385) → €82.45 live 13:16 IST Thu (+2.0%) — yfinance front month, not the ICE Endex settlement file (ADVFN's €84.71 for Wed is an early-session print). Causes: mild weather and record US LNG feedgas of 21.8 bcf/d (OilPrice/BloombergNEF, Mon); US cargoes turning toward Europe on weak Asian demand (SoldiOnline citing Bloomberg, Wed); storage 'blunting' Iran's strikes (BigGo). Tuesday's bounce: Hormuz ship attacks, Iran at Bahrain, a cold-spell forecast from ~20 Nov. War share of the fall ~0–20% (desks differ; the war was the brake, not the cause). EU storage ~70.15% (gas day 16 Nov, AGSI+ via MacroMicro), ~18 points below the 2021–25 average. Thursday's rise has no attributed cause (candidates: Bloomberg 06:53 IST 'LNG Exports Through Hormuz Appear to Slow After More Attacks'; cold forecasts). The <€80 leg came closest (€80.85) and is moving away. Euro-area October HICP final 4.0% (energy 21.0%, core 2.6%).",
    "verification": "CONFIRMED (prices, yfinance) / REPORTED (causes)"
-  },
-  {
-   "date": "2026-11-16",
-   "headline": "TTF had not opened for Monday at the pull (ICE Endex 12:30 IST); Friday €90.95. EU storage ~71.0–71.6% (11–12 Nov), ~17.5 points below the five-year average. Europe silent on Iran (no EEAS statement 13–16 Nov).",
-   "verification": "REPORTED"
   }
  ],
  "historical_summaries": [
@@ -195,7 +196,7 @@
   },
   {
    "period": "2026-11",
-   "summary": "1 signals archived. [2026-11-15] TTF €90.95 (−1.4%) on 13 Nov (yfinance; Trading Economics €90.96), range €89.5–92.7 — gave back ~a quarter of Thursday's +6.5%. No single cause named; Trading Economics: a fall...",
+   "summary": "1 signals archived. [2026-11-16] TTF had not opened for Monday at the pull (ICE Endex 12:30 IST); Friday €90.95. EU storage ~71.0–71.6% (11–12 Nov), ~17.5 points below the five-year average. Europe silent on...",
    "signal_count": 1,
    "auto": true
   }

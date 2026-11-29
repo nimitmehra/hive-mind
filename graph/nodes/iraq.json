@@ -3,7 +3,7 @@
  "name": "Iraq",
  "type": "country",
  "created": "2026-03-23",
- "last_updated": "2026-11-28",
+ "last_updated": "2026-11-29",
  "summary": "Iraq, Day 241. Pulled toward Washington's pressure campaign rather than serving as a neutral courier. No confirmed second Iraq-origin attack on Saudi energy since 10 Sep (an anonymous Saudi source claims attempts); Baghdad shut the al-Sheeb crossing with Iran (21 Oct) under reported US pressure and denies hosting Houthi offices; tankers were hit off Al Faw and Basrah; the targeted Kurdish opposition party says Iran fired four ballistic missiles at its base in the Kurdistan Region (21 Oct; unclaimed by Iran). Baghdad floats a '6+1' GCC–Iran meeting.",
  "current": {
   "production": "~900K bpd (force majeure)",
@@ -37,8 +37,8 @@
    ],
    "added": "2026-10-31",
    "notes": "On 30–31 Oct the coalition called Riyadh-region drones only 'hostile' while the Houthis denied any 30-Oct operation; Saudi security sources had pointed to Iraq-origin drones (~22 Oct). Wording drift from 'Houthi' to 'hostile' is the leading indicator. (intel SAU-B1)",
-   "note_2026-11-19": "[reviewed, stays watching] NOT FIRED — the coalition attributes every launch 16–19 Nov to 'the Houthi militia'. (intel SAU A1)",
-   "note_2026-11-20": "[reviewed, stays watching] NOT FIRED — coalition statements 19–20 Nov name only 'the Houthi militia'; no Saudi strike inside Iraq. (intel SAU A1, B1)"
+   "note_2026-11-20": "[reviewed, stays watching] NOT FIRED — coalition statements 19–20 Nov name only 'the Houthi militia'; no Saudi strike inside Iraq. (intel SAU A1, B1)",
+   "note_2026-11-29": "[reviewed, stays watching] No Iraqi-origin launch against Saudi Arabia attributed; 1 day left to Nov 30 deadline. Stays watching."
   }
  ],
  "top_edges": [
@@ -61,6 +61,15 @@
    "context": "17 Nov: Iraq restarted federal Kirkuk–Ceyhan crude exports at 120 kb/d, rising to 500 kb/d (oil minister, INA) — a bearish supply addition. [activation at unchanged weight: reported/preparation/rhetoric or tangential]"
   },
   {
+   "to": "iran",
+   "type": "patronage_transit_permits_iraqi_tankers_aug22_plus_maysan_launch_pad",
+   "weight": 6.0,
+   "directness": 1,
+   "last_activated": "2026-11-29",
+   "activation_count": 2,
+   "context": "CONFIRMED ACTION: Iraqi PM al-Zaidi escalated federal border/oil-smuggling crackdown on northern crossings, squeezing Tehran's overland sanctions-evasion arteries alongside US naval blockade."
+  },
+  {
    "to": "india",
    "type": "trade",
    "weight": 6.0,
@@ -68,15 +77,6 @@
    "last_activated": "2026-11-28",
    "activation_count": 1,
    "context": "Iraq overtook Saudi Arabia in Nov as India's #2 crude supplier at ~0.82 mb/d on steep SOMO discounts (Kpler/ET EnergyWorld)."
-  },
-  {
-   "to": "iran",
-   "type": "patronage_transit_permits_iraqi_tankers_aug22_plus_maysan_launch_pad",
-   "weight": 4.7,
-   "directness": 1,
-   "last_activated": "2026-09-14",
-   "activation_count": 1,
-   "context": "Iran granted Iraqi tankers Hormuz transit permits (22 Aug, Al Jazeera) while Iranian-aligned Maysan militias are the confirmed launch origin of the Saudi pipeline drones (Saudi FM + Baghdad). Iraq as client and launch pad. 1st order; 5.0."
   },
   {
    "to": "strait-of-hormuz",
@@ -96,6 +96,11 @@
   }
  ],
  "recent_signals": [
+  {
+   "date": "2026-11-29",
+   "headline": "PM Ali al-Zaidi escalated a federal crackdown on unofficial northern/Kurdish border crossings and illicit oil-smuggling networks into Iran (first appearance of this border crackdown in graph; praised by Trump on social media). Senior Iranian adviser Mokhber warned Baghdad; Iraqi NSA Qasim al-Aboudi visited Tehran Nov 28, defending closures as sovereign anti-corruption enforcement. (Source: Al Jazeera, Times of Israel, Anadolu Agency)",
+   "verification": "CONFIRMED"
+  },
   {
    "date": "2026-11-28",
    "headline": "Kpler data (ET EnergyWorld, 28 Nov) shows Iraq overtook Saudi Arabia in November as India's #2 crude supplier behind Russia, nearly doubling shipments m/m to ~0.82 mb/d on steep SOMO discounts. Ahead of tomorrow's 29 Nov OPEC+ ministerial, Baghdad formally objected to its ~4.9 mb/d MSC audit. Reuters (27 Nov) reported Washington pressured Iraq (citing its NY Fed oil-revenue account) to consider leaving OPEC, which Iraq's Oil Ministry resisted; Trump separately backed PM Ali al-Zaidi on Truth Social for curbing smuggling and militia power. Zero Iraq-origin launches at Saudi Arabia (26-28 Nov strikes attributed to Houthis). (Sources: ET EnergyWorld/Kpler, Reuters/Jerusalem Post, CNN)",

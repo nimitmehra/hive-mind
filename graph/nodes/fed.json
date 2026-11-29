@@ -3,17 +3,18 @@
  "name": "Federal Reserve",
  "type": "institution",
  "created": "2026-03-23",
- "last_updated": "2026-11-28",
+ "last_updated": "2026-11-29",
  "summary": "Federal Reserve, Day 266. The Fed is still the main channel through which the war reaches US and global markets — its October minutes said inflation is 'largely reflecting rises in energy prices this year due to the Middle East conflict' and that almost all participants expect further rises, with a move above 25bp 'could warrant consideration' on 9 Dec. A December 25bp hike remains fully priced, but the 50bp tail has gone: odds fell from ~10% on 19 Nov to ~0–2% on 20 Nov (our math), despite Governor Waller's half-point case, after a weak Philly Fed and higher claims and as the AI rout drove a bond rally. With Brent near $91 and breakevens falling, the war's push on the Fed is weakening while the growth scare grows. Watches: Fed signals a hike (active) — reinforced; 28-Oct hold + 9-Dec hike — on course; 50bp on 9 Dec — further.",
  "current": {
-  "status": "Day 274: ZQZ26 95.945 (-0.01%) keeps 9 Dec +25bp hike ~97-98% priced (50bp ~0-2%) despite +8-9 bps Treasury yield jump.",
+  "status": "25bp Dec 9 hike locked in; regional bank failure absorbed cleanly",
   "price": "3.75–4.00%",
   "delta_1d": "hold",
   "regime": "HIKING ON CORE SERVICES AND FOOD, NOT OIL: the October beat was core and food; Logan wants two more hikes; the 2Y +17bp on 10 Nov.",
   "aug_2026": "Held 3.50-3.75% (29 Jul, 9-3, three hike-dissents); markets price ~63% odds of a SEPTEMBER hike and two hikes for 2026. NFP + ISM PMI this week are the near-term US catalysts. The war-inflation channel is easing at the margin as oil crashes (-7% to $84) — a durable ceasefire that keeps oil low would vindicate the 9-member hold; a restrike re-arms the hike case.",
   "zqz26": "95.945 (27 Nov live)",
   "dec_9_25bp_odds": "~97-98%",
-  "dec_9_50bp_odds": "~0-2%"
+  "dec_9_50bp_odds": "~0-2%",
+  "dec_pricing": "ZQZ26 95.945 (~97-98% priced for +25bp on 9 Dec; 50bp tail ~0-2%)"
  },
  "active_triggers": [
   {
@@ -54,8 +55,8 @@
    ],
    "added": "2026-11-10",
    "notes": "Added 10 Nov. Futures (CoS/MAC ZQZ26 math, EFFR 3.88): ~18% at the 19:00 IST CPI extreme, ~7% by 19:15 IST; 25bp fully priced. Waller: 'Hiking only 25 basis points would put our credibility at risk.' Goldman's Fox: 'hedging'. Resolves 9 Dec. (intel MAC-A5)",
-   "note_2026-11-26": "[reviewed, stays watching] NOT FIRED (2026-11-26): Even after Core PCE 3.3% and Q3 GDP 4.3%, ZQZ26 95.945 keeps 50bp odds ~0–2% (25bp ~97–98%).",
-   "note_2026-11-28": "[reviewed, stays watching] NOT FIRED (2026-11-28): ZQZ26 95.945 prices ~97-98% for 25bp, ~0-2% for 50bp."
+   "note_2026-11-28": "[reviewed, stays watching] NOT FIRED (2026-11-28): ZQZ26 95.945 prices ~97-98% for 25bp, ~0-2% for 50bp.",
+   "note_2026-11-29": "[reviewed, stays watching] ZQZ26 95.945 prices 50bp tail at ~0-2%; 25bp ~97-98%. Stays watching."
   }
  ],
  "top_edges": [
@@ -133,6 +134,11 @@
  ],
  "recent_signals": [
   {
+   "date": "2026-11-29",
+   "headline": "Fed funds futures (ZQZ26 95.945) keep +25bp on Dec 9 ~97-98% priced (50bp tail ~0-2%). Fri evening FDIC seizure of $5.9B United Fidelity Bank (orderly First Citizens P&A, zero depositor loss) underscores higher-for-longer regional-bank stress near 5% yields without altering the Dec hike path. (Source: market-data.json, FDIC, CNBC)",
+   "verification": "CONFIRMED"
+  },
+  {
    "date": "2026-11-28",
    "headline": "Fed funds futures (ZQZ26.CBT) settled virtually unchanged at 95.945 (-0.01%) despite +8 bps on US 2Y par (4.69%), keeping a 25bp hike on 9 Dec ~97-98% priced with negligible (~0-2%) 50bp tail risk. (Sources: yfinance ZQZ26.CBT, US Treasury par CSV)",
    "verification": "CONFIRMED"
@@ -161,11 +167,6 @@
    "date": "2026-11-16",
    "headline": "Mon 16 Nov: ZQZ26 95.930 → December 25bp fully priced; 50bp ~7% (from ~10%; our math, EFFR 3.88%); January ~73%, March ~72%. FedWatch via Investing.com: 94% on 25bp. Warsh speaks 12:00 ET (22:30 IST) at the SF Fed productivity conference (previews: productivity/AI). Retail sales Tue 19:00 IST (consensus +0.1–0.2%); FOMC minutes Wed.",
    "verification": "CONFIRMED (futures) / REPORTED (calendar)"
-  },
-  {
-   "date": "2026-11-15",
-   "headline": "Fri 13 Nov: US October PPI +0.3% m/m vs +0.4% expected; 6.5% y/y ('largest since Nov 2022', relays); core +0.3% (in line); ex food, energy and trade +0.5% (REPORTED; BLS not read). Bonds rallied ~1 hour then gave it back by 20:10 IST. Our math (EFFR 3.88%): ZQZ26 95.925 → 27.5bp — 25bp fully priced, 50bp ~10% (from ~18% Thu); January ~74% (ZQG27 95.660), March ~72% (ZQJ27 95.480) — ~2.6 hikes priced by April. FedWatch via CNBC: 50bp 'about 14%'. No Fed official spoke on policy Friday (Logan's opening remarks excluded policy; Yahoo's Bowman quote is from 10 Nov). Goldman's March call holding.",
-   "verification": "CONFIRMED (pricing, our math) / REPORTED (PPI)"
   }
  ],
  "historical_summaries": [
@@ -201,7 +202,7 @@
   },
   {
    "period": "2026-11",
-   "summary": "1 signals archived. [2026-11-13] Thursday 12 Nov: Daly — 'My bias is that further tightening will be needed'; Williams — more increases likely (summary); Hammack — 'we need to move to a restrictive stance',...",
+   "summary": "1 signals archived. [2026-11-15] Fri 13 Nov: US October PPI +0.3% m/m vs +0.4% expected; 6.5% y/y ('largest since Nov 2022', relays); core +0.3% (in line); ex food, energy and trade +0.5% (REPORTED; BLS not...",
    "signal_count": 1,
    "auto": true
   }
