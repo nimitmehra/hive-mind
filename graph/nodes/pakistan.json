@@ -3,10 +3,10 @@
  "name": "Pakistan",
  "type": "country",
  "created": "2026-03-30",
- "last_updated": "2026-11-28",
+ "last_updated": "2026-11-30",
  "summary": "Pakistan, Day 241. The hub of the regional channel. Field Marshal Munir went to Tehran on 20 Oct (his fifth visit) and returned on 26 Oct with the Saudi defence minister and Türkiye's intelligence chief — a meeting Iran says he proposed. Pakistan carries papers between Washington and Tehran, guarantees Saudi Arabia under the activated Mecca pact (its forces' role 'defensive' and classified), and hosts Iran's ambassador, whose 'reopen Hormuz for the blockade' line was disowned by the IRGC press within hours. No US–Iran face-to-face in Pakistan.",
  "current": {
-  "status": "Day 274: Hosted 3rd Makkah Defence Alliance SPDC (Saudi-Pakistan-Turkey) in Islamabad; advancing Riyadh Secretariat, air-defense SOPs & expansion criteria; no US-Iran breakthrough."
+  "status": "Day 276: Officially deployed army troops to Saudi Arabia under Mecca Defense Alliance (first formal deployment under pact; strictly defensive inside KSA); remains diplomatic conduit per Araghchi but neutrality challenged."
  },
  "active_triggers": [
   {
@@ -26,6 +26,15 @@
  ],
  "top_edges": [
   {
+   "to": "saudi-arabia",
+   "type": "related",
+   "weight": 10.0,
+   "directness": 1,
+   "last_activated": "2026-11-30",
+   "activation_count": 4,
+   "context": "CONFIRMED: First formal Pakistani troop deployment to KSA under Mecca Defense Alliance (Nov 29)"
+  },
+  {
    "to": "iran",
    "type": "related",
    "weight": 10.0,
@@ -33,15 +42,6 @@
    "last_activated": "2026-10-31",
    "activation_count": 2,
    "context": "2026-10-31: activation — Munir in Tehran (26 Oct) with a proposal for both sides (Reuters). (intel DIP-A1)"
-  },
-  {
-   "to": "saudi-arabia",
-   "type": "related",
-   "weight": 10.0,
-   "directness": 1,
-   "last_activated": "2026-10-26",
-   "activation_count": 3,
-   "context": "CONFIRMED: Munir accompanies the Saudi DM to Tehran as a Mecca-pact member (26 Oct). At cap; activation logged."
   },
   {
    "to": "united-states",
@@ -78,6 +78,11 @@
   }
  ],
  "recent_signals": [
+  {
+   "date": "2026-11-30",
+   "headline": "Pakistan's military (ISPR) officially announced the deployment of Pakistani army troops to Saudi Arabia under the trilateral Mecca Defense Alliance (Saudi Arabia, Pakistan, Turkey) following a Nov 28 send-off attended by Defence Minister Khawaja Asif and Saudi Ambassador Rajeh Tami Albugamy — the first formal troop deployment under the pact. Islamabad stressed the contingent is strictly defensive inside Saudi territory. Araghchi still acknowledged Pakistan alongside Qatar as a diplomatic conduit, but the deployment challenges Pakistan's neutral-mediator role-claim. (Source: ISPR, Reuters, Al Jazeera, Arab News)",
+   "verification": "CONFIRMED"
+  },
   {
    "date": "2026-11-28",
    "headline": "Islamabad hosted the 3rd Strategic Political and Defence Committee (SPDC) of the Makkah Defence Alliance (Saudi Arabia, Pakistan, Turkey) on 27-28 Nov following Turkey's 27 Nov ratification. DPM/FM Ishaq Dar, Saudi DM Khalid bin Salman, Turkish FM Hakan Fidan, and SecGen Lt. Gen. (ret.) Nauman Mahmood advanced air-defense cooperation, SOPs, a permanent Riyadh Secretariat, and future-member criteria while condemning Houthi attacks on Saudi infrastructure. (Sources: Turkish MFA, Arab News, The Hindu)",

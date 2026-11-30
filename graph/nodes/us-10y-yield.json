@@ -3,10 +3,10 @@
  "name": "US 10-Year Treasury Yield",
  "type": "index",
  "created": "2026-03-23",
- "last_updated": "2026-11-29",
+ "last_updated": "2026-11-30",
  "summary": "US 10-year, Day 266. The 10-year fell to 5.04% (par, 19 Nov) from 5.15% a week earlier and traded just below 5% intraday on 20 Nov, while high-yield spreads widened to 3.52% (+29bp since 13 Nov) as US tech sold off — the 'yields down, credit wider' pattern of a growth scare, not a benign oil-led rally. The drivers are weak US data (Philly Fed 6.3), flight to quality in the AI rout and a market dropping the 50bp December hike tail; oil's fall contributes through lower breakevens (2.16%). Deployment condition 2 (10Y below 5% with credit not widening) still fails: even a sub-5% close would fail the credit leg. The rally spilled into Indian bonds (~7.19%). Watch: HY OAS above 3.75% with the 10Y below 5% by 30 Nov — closer on both legs, not fired (needs +23bp).",
  "current": {
-  "price": "4.94% (Fri 27 Nov Treasury par FINAL, +9 bps; 2Y 4.69%, 30Y 5.33%)",
+  "price": "4.94% (Fri 27 Nov Treasury par FINAL; 2Y 4.69%, 30Y 5.33%; HY OAS 3.77%)",
   "driver": "Flight-to-quality bid during morning equity/tariff sell-off outweighed hot PCE/GDP; HYG/LQD orderly.",
   "regime": "YIELDS DOWN, CREDIT WIDER: the growth/AI-scare pattern the HY OAS watch is built for — neither threshold met yet",
   "delta_1d": "−3bp (19 Nov par)",
@@ -91,6 +91,11 @@
  ],
  "recent_signals": [
   {
+   "date": "2026-11-30",
+   "headline": "US Treasury par yields hold Fri Nov 27 final closes ahead of NY open: 2Y 4.69%, 10Y 4.94% (6 bps below 5.00% deployment gate; 5th straight close <5.00%), 30Y 5.33%; FRED HY OAS 3.77% (26 Nov). (Source: US Treasury par CSV, FRED via market-data.json)",
+   "verification": "CONFIRMED"
+  },
+  {
    "date": "2026-11-29",
    "headline": "US 10Y Treasury par jumped +9 bps to 4.94% (2Y 4.69%, 30Y 5.33%; 6 bps below 5.00% gate) and FRED HY OAS edged up to 3.77%. Fri evening, OCC/FDIC seized $5.9B United Fidelity Bank (Evansville, IN; absorbed by First Citizens with zero depositor loss; largest US bank failure since 2024; first appearance in graph) — a rate-regime stress signal unpriced by Fri close. (Source: US Treasury, FRED, FDIC, First Citizens, CNBC)",
    "verification": "CONFIRMED"
@@ -119,11 +124,6 @@
    "date": "2026-11-19",
    "headline": "US 10-year, 16–18 Nov: par 5.12% / 5.10% / 5.07% (Treasury CSV; ^TNX 5.066 Wed) — still above 5%, easing 8bp from 13 Nov's 5.15% while credit widened: HY OAS (FRED) 3.23% (13 Nov) → 3.34% (16 Nov) → 3.43% (17 Nov), +23bp from 12 Nov's 3.20%; 18 Nov not posted. 2Y 4.83 / 4.80 / 4.80; 30Y 5.46 / 5.46 / 5.41. The pattern the watch is built for (yields down, credit wider) has started, but neither leg is met (OAS needs +32bp; 10Y >5%). Deployment condition 2 now FAILS on both legs. The Fed minutes tie the rate path to war energy inflation (share unknown); no outlet ties the credit move to the war.",
    "verification": "CONFIRMED (Treasury, FRED)"
-  },
-  {
-   "date": "2026-11-15",
-   "headline": "Treasury.gov par 13 Nov: 2Y 4.88% (+2bp), 10Y 5.15% (+5bp; the highest close since 19 Oct — CoS re-checked the CSV; 2026 high 5.31% on 5 Oct), 30Y 5.47% (+4bp); 2s10s 27bp from 24bp. Most of the 10Y rise came in Asian/European hours BEFORE the PPI (ZN 105.344 at 11:00 IST → 105.14–105.17 by 18:30); PPI's rally reversed by 20:10 IST; CNBC: a December hike 'certain', Thursday's momentum; yen ~160 context. Oil flat — not oil (~10% crisis share). HY OAS 3.20% (12 Nov), tighter. Deployment condition 2 FAILS; credit leg fine.",
-   "verification": "CONFIRMED (data) / REPORTED (attribution)"
   }
  ],
  "historical_summaries": [
@@ -159,7 +159,7 @@
   },
   {
    "period": "2026-11",
-   "summary": "1 signals archived. [2026-11-13] Treasury.gov par 12 Nov (first print after Veterans Day): 2Y 4.86% (+13bp vs 10 Nov), 10Y 5.10% (+12bp; largest daily rise since 23 Sep; highest close since 21 Oct), 30Y 5.43%....",
+   "summary": "1 signals archived. [2026-11-15] Treasury.gov par 13 Nov: 2Y 4.88% (+2bp), 10Y 5.15% (+5bp; the highest close since 19 Oct — CoS re-checked the CSV; 2026 high 5.31% on 5 Oct), 30Y 5.47% (+4bp); 2s10s 27bp from...",
    "signal_count": 1,
    "auto": true
   }

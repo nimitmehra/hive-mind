@@ -1,0 +1,174 @@
+{
+  "date": "2026-11-30",
+  "edition": "morning",
+  "mode": "production",
+  "writer_model": "inherit",
+  "total_elapsed_s": 187.19,
+  "brief_words": 1113,
+  "brief_lines": 91,
+  "lint_status": "CLEAN",
+  "lint_metrics": {
+    "total_words": 1113,
+    "section_i_subheadings": 6,
+    "section_i_paragraphs": 6,
+    "max_paragraph_words": 73,
+    "max_sentence_words": 28,
+    "avg_sentence_words": 18.5
+  },
+  "rewrites": 1,
+  "final_verify": {
+    "editorial_notes": "Strong numeric, roll-handling, and structural execution: all explicit futures contracts (Jan Brent BZF27 $96.50, Jan WTI CLF27 $84.28, TTF Fri post-settle €84.85) avoid BZ=F/TTF=F roll distortions, US 10Y uses official Treasury par (4.94%), deployment checklist scoring is exact, and v3 scannability (6/6 Section I subheadings, 18.5w avg sentence) is clean. Five surgical provenance/wording fixes are recommended before publication, plus trimming ~15–20 words to bring total length from 1,113w into the 800–1,100w target band and glossing \"backwardation\" in plain English.",
+    "editorial_score_1_to_10": 8,
+    "fails": [
+      {
+        "brief_quote": "Japan and India brace for December rate hikes",
+        "category": "PROVENANCE_EXCLUSION_AND_FRAMING",
+        "exact_fix": "Narrow the subheading to \"Japan eyes December hike as SBI calls for 50 bps in India\" and change Section III \"economists debate\" to \"SBI Research forecasts a half-point December rate hike\" (or drop the single-source call per COS exclusion).",
+        "source_truth": "COS Reconciliation places \"SBI Research's hawkish shift to a 50 bps RBI rate hike call for Dec 2-4 MPC\" in single_source_or_headline_only_excluded; plural \"economists\" and \"India brace[s]\" overstate a single institution's forecast shift."
+      },
+      {
+        "brief_quote": "Hours earlier, the Saudi-led coalition struck Houthi targets at Yemen's Ras Isa fuel port",
+        "category": "UNVERIFIED_TEMPORAL_CLAIM",
+        "exact_fix": "Replace \"Hours earlier,\" with \"On the same day,\" or \"Separately on November 29,\".",
+        "source_truth": "Both the coalition strikes at Ras Isa and Pakistan's ISPR deployment announcement occurred on Nov 29 (following a Nov 28 send-off ceremony); no staged ground-truth source establishes an \"hours earlier\" sequence."
+      },
+      {
+        "brief_quote": "In Washington, Senate Republicans and Democrats are negotiating limits on offensive Iran funding ahead of a December 11 shutdown deadline.",
+        "category": "PROVENANCE_HEDGE_FIDELITY",
+        "exact_fix": "Add attribution/hedging: \"In Washington, Senate Republicans and Democrats are reportedly negotiating limits on offensive Iran funding ahead of a December 11 shutdown deadline.\"",
+        "source_truth": "Desk 01-diplomacy (A1) classifies the Senate funding-restriction talks as Verification: REPORTED (CNN, Jewish Insider), not CONFIRMED."
+      },
+      {
+        "brief_quote": "Rebounded off 93 mark on equity inflows",
+        "category": "UNVERIFIED_CAUSAL_ATTRIBUTION",
+        "exact_fix": "Change Section II USD/INR driver to \"Rebounded off ₹93 early weakness\" and Section III New Delhi tone to \"Equities rebound with regional tech\".",
+        "source_truth": "Staged MARKETS states \"Rebounded off ₹93; pointer to 05-india\" for USD/INR and attributes India's equity bounce to easing front-month oil and regional tech carry-over; FII/equity-inflow attribution is absent from the staged packet (and USD/INR at 92.59 is +0.15% vs Friday's 92.45 INR=X close)."
+      },
+      {
+        "brief_quote": "Friday's seizure of a mid-sized US bank.",
+        "category": "UNVERIFIED_DESCRIPTOR",
+        "exact_fix": "Replace \"a mid-sized US bank\" with \"a US bank (United Fidelity Bank)\" or \"United Fidelity Bank\".",
+        "source_truth": "Staged MARKETS references \"United Fidelity Bank seizure\" without specifying asset tier or \"mid-sized\" classification."
+      }
+    ],
+    "flags": [
+      "Word count is 1,113w — 13 words above the 800–1,100w target (well within the 1,300w hard cap).",
+      "Jargon check: \"$4.44 Jan–Feb backwardation\" in Section III (Energy & Shipping) is not explained simply on first use; gloss as \"near-term futures trading $4.44 above February contracts\".",
+      "Section II European Gas (TTF) lists \"Holds above €80 on Gulf LNG risk\" and \"Mostly\" war-driven; MARKETS confirms €4.85 above the €80 trigger but does not list \"Gulf LNG risk\" or a numeric war-share percentage for TTF."
+    ],
+    "items_checked": 39,
+    "status": "FLAG"
+  },
+  "history": [
+    {
+      "pass": 1,
+      "model": "flash",
+      "elapsed_s": 56.83,
+      "lint_metrics": {
+        "total_words": 1135,
+        "section_i_subheadings": 6,
+        "section_i_paragraphs": 6,
+        "max_paragraph_words": 83,
+        "max_sentence_words": 28,
+        "avg_sentence_words": 18.6
+      },
+      "lint_fails": 0,
+      "result": {
+        "editorial_notes": "Strong v3 scannable brief: all 6 Section I paragraphs and the Section IV narrative paragraph have crisp ### subheadings, roll traps on BZ=F ($92.06) and TTF=F (€83.20) are cleanly avoided in favor of Jan Brent ($96.50) and TTF post-settle (€84.85), official Treasury 10Y par (4.94%) and Deployment Checklist gates are scored accurately, and no pipeline jargon or inline provenance brackets appear. Fix one factual direction error (the Brent–WTI spread narrowed from $12.36 to $12.22, rather than widening) and remove/tighten the two [HEADLINE ONLY — DO NOT PROMOTE] claims in Section I—which also brings the 1,135w body down inside the 800–1,100w target.",
+        "editorial_score_1_to_10": 7.5,
+        "fails": [
+          {
+            "brief_quote": "January Brent crude rose 1.11 percent to $96.50 a barrel on Monday, widening its premium over US crude to $12.22.",
+            "category": "Numeric / Market Attribution",
+            "exact_fix": "Replace with: \"January Brent crude rose 1.11 percent to $96.50 a barrel on Monday, holding its premium over US crude at $12.22 (down slightly from $12.36 on Friday).\"",
+            "source_truth": "In Markets Section A (Energy table), Brent Jan (BZF27.NYM) was $95.44 and WTI Jan (CLF27.NYM) was $83.08 on Fri 27 Nov ($12.36 spread). On Mon 30 Nov LIVE, Brent Jan rose 1.11% to $96.50 while WTI Jan rose 1.44% to $84.28, narrowing the Brent–WTI spread to $12.22 (\"Brent Jan − WTI Jan spread $12.22 (vs $12.36 Fri)\")."
+          },
+          {
+            "brief_quote": "Separately, Iran's navy claimed a third tanker hit a mine off Umm Al Ghanam Island, though maritime monitors have not confirmed it.",
+            "category": "Provenance / Excluded Claim",
+            "exact_fix": "Delete this sentence from Section I (removing it also trims 21 words toward the 800–1,100w target).",
+            "source_truth": "CoS Reconciliation `single_source_or_headline_only_excluded` explicitly marks: \"IRGC Navy's claim that a third oil tanker struck a naval mine ~2 km off Umm Al Ghanam Island [HEADLINE ONLY — DO NOT PROMOTE]\"."
+          },
+          {
+            "brief_quote": "Houthi spokesmen claimed strikes on Jeddah port and Saudi gas plants, but Saudi Aramco confirmed zero damage.",
+            "category": "Provenance / Excluded Claim & Hedge Fidelity",
+            "exact_fix": "Delete this sentence from Section I (Houthi claims are excluded from promotion in Reconciliation), or if retained only in *What didn't happen*, state that Aramco and Saudi state media did not confirm any strike impact rather than saying Aramco confirmed/reported zero damage.",
+            "source_truth": "CoS Reconciliation `single_source_or_headline_only_excluded` marks: \"Houthi spokesman Yahya Saree's claims of 5 strikes inside Saudi Arabia (Jeddah port, Aramco Al-Uthmaniyah and Shadqam gas plants, Riyadh National Guard signals, Khamis Mushait radar) [HEADLINE ONLY — DO NOT PROMOTE]\". Additionally, `what_didnt_happen`, `saudi-arabia` changelog, and `cross_desk_conflicts` side_b state \"Zero Aramco or SPA confirmation\" / \"reported zero confirmation\" (only the reconciliation `ruling` loosely summarizes \"confirm zero impact\")."
+          },
+          {
+            "brief_quote": "and Saudi Aramco reported zero damage from claimed Houthi attacks.",
+            "category": "Provenance / Hedge Fidelity",
+            "exact_fix": "Replace with: \"and Saudi Aramco and state media gave zero confirmation of claimed Houthi attacks on Jeddah port or Eastern Province gas plants.\"",
+            "source_truth": "CoS Reconciliation `what_didnt_happen` states: \"Zero Aramco or SPA confirmation of Houthi claims on Jeddah port or Eastern Province gas plants (Al-Uthmaniyah, Shadqam).\" Turning non-confirmation into \"Saudi Aramco reported zero damage\" overstates silence as an affirmative damage report."
+          }
+        ],
+        "flags": [
+          "Word count: Total body is 1,135w, slightly above the 800–1,100w target (though well under the 1,300w hard cap). Removing the two [HEADLINE ONLY — DO NOT PROMOTE] sentences in Section I (~38 words) brings it under 1,100w.",
+          "Unverified temporal link (Section I, Para 2): \"Hours earlier, the Saudi-led coalition struck Houthi targets...\"—both the coalition strikes and Pakistan's announcement occurred on Nov 29 (after a Nov 28 troop send-off), but no ground-truth source establishes an \"Hours earlier\" sequence.",
+          "Label inconsistency (Section II table): KOSPI is tagged \"None (0–5%)\" while S&P 500 is tagged \"Minimal (0–5%)\" for the same Markets attribution bucket (\"~0–5%\"). Standardize KOSPI to \"Minimal (0–5%)\" or \"Negligible (0–5%)\".",
+          "Detail not present in staged excerpts: \"mid-sized US bank\" (Section I, Para 5) characterizes United Fidelity Bank without bank-size confirmation in the provided Markets/Desk snippets; similarly, \"equity inflows\" / \"foreign inflows\" driving USD/INR and Nifty rebound cannot be directly verified in the truncated Desk 05 excerpt (Markets notes only \"Rebounded off ₹93; pointer to 05-india\")."
+        ],
+        "items_checked": 39,
+        "status": "FAIL"
+      }
+    },
+    {
+      "pass": 2,
+      "model": "flash",
+      "rewrite_s": 24.46,
+      "elapsed_s": 50.9,
+      "lint_metrics": {
+        "total_words": 1113,
+        "section_i_subheadings": 6,
+        "section_i_paragraphs": 6,
+        "max_paragraph_words": 73,
+        "max_sentence_words": 28,
+        "avg_sentence_words": 18.5
+      },
+      "lint_fails": 0,
+      "result": {
+        "editorial_notes": "Strong numeric, roll-handling, and structural execution: all explicit futures contracts (Jan Brent BZF27 $96.50, Jan WTI CLF27 $84.28, TTF Fri post-settle €84.85) avoid BZ=F/TTF=F roll distortions, US 10Y uses official Treasury par (4.94%), deployment checklist scoring is exact, and v3 scannability (6/6 Section I subheadings, 18.5w avg sentence) is clean. Five surgical provenance/wording fixes are recommended before publication, plus trimming ~15–20 words to bring total length from 1,113w into the 800–1,100w target band and glossing \"backwardation\" in plain English.",
+        "editorial_score_1_to_10": 8,
+        "fails": [
+          {
+            "brief_quote": "Japan and India brace for December rate hikes",
+            "category": "PROVENANCE_EXCLUSION_AND_FRAMING",
+            "exact_fix": "Narrow the subheading to \"Japan eyes December hike as SBI calls for 50 bps in India\" and change Section III \"economists debate\" to \"SBI Research forecasts a half-point December rate hike\" (or drop the single-source call per COS exclusion).",
+            "source_truth": "COS Reconciliation places \"SBI Research's hawkish shift to a 50 bps RBI rate hike call for Dec 2-4 MPC\" in single_source_or_headline_only_excluded; plural \"economists\" and \"India brace[s]\" overstate a single institution's forecast shift."
+          },
+          {
+            "brief_quote": "Hours earlier, the Saudi-led coalition struck Houthi targets at Yemen's Ras Isa fuel port",
+            "category": "UNVERIFIED_TEMPORAL_CLAIM",
+            "exact_fix": "Replace \"Hours earlier,\" with \"On the same day,\" or \"Separately on November 29,\".",
+            "source_truth": "Both the coalition strikes at Ras Isa and Pakistan's ISPR deployment announcement occurred on Nov 29 (following a Nov 28 send-off ceremony); no staged ground-truth source establishes an \"hours earlier\" sequence."
+          },
+          {
+            "brief_quote": "In Washington, Senate Republicans and Democrats are negotiating limits on offensive Iran funding ahead of a December 11 shutdown deadline.",
+            "category": "PROVENANCE_HEDGE_FIDELITY",
+            "exact_fix": "Add attribution/hedging: \"In Washington, Senate Republicans and Democrats are reportedly negotiating limits on offensive Iran funding ahead of a December 11 shutdown deadline.\"",
+            "source_truth": "Desk 01-diplomacy (A1) classifies the Senate funding-restriction talks as Verification: REPORTED (CNN, Jewish Insider), not CONFIRMED."
+          },
+          {
+            "brief_quote": "Rebounded off 93 mark on equity inflows",
+            "category": "UNVERIFIED_CAUSAL_ATTRIBUTION",
+            "exact_fix": "Change Section II USD/INR driver to \"Rebounded off ₹93 early weakness\" and Section III New Delhi tone to \"Equities rebound with regional tech\".",
+            "source_truth": "Staged MARKETS states \"Rebounded off ₹93; pointer to 05-india\" for USD/INR and attributes India's equity bounce to easing front-month oil and regional tech carry-over; FII/equity-inflow attribution is absent from the staged packet (and USD/INR at 92.59 is +0.15% vs Friday's 92.45 INR=X close)."
+          },
+          {
+            "brief_quote": "Friday's seizure of a mid-sized US bank.",
+            "category": "UNVERIFIED_DESCRIPTOR",
+            "exact_fix": "Replace \"a mid-sized US bank\" with \"a US bank (United Fidelity Bank)\" or \"United Fidelity Bank\".",
+            "source_truth": "Staged MARKETS references \"United Fidelity Bank seizure\" without specifying asset tier or \"mid-sized\" classification."
+          }
+        ],
+        "flags": [
+          "Word count is 1,113w — 13 words above the 800–1,100w target (well within the 1,300w hard cap).",
+          "Jargon check: \"$4.44 Jan–Feb backwardation\" in Section III (Energy & Shipping) is not explained simply on first use; gloss as \"near-term futures trading $4.44 above February contracts\".",
+          "Section II European Gas (TTF) lists \"Holds above €80 on Gulf LNG risk\" and \"Mostly\" war-driven; MARKETS confirms €4.85 above the €80 trigger but does not list \"Gulf LNG risk\" or a numeric war-share percentage for TTF."
+        ],
+        "items_checked": 39,
+        "status": "FLAG"
+      }
+    }
+  ]
+}

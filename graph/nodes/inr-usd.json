@@ -3,10 +3,10 @@
  "name": "INR/USD Exchange Rate",
  "type": "index",
  "created": "2026-03-23",
- "last_updated": "2026-11-29",
+ "last_updated": "2026-11-30",
  "summary": "Rupee, Day 266. The rupee broke through 93: PTI closes of 93.32 on 19 Nov and 92.67 on 20 Nov (provisional), the first close stronger than 93 since 10 April and, per BS, on course for its best month in eight years. The driver is money, not the war: record foreign equity inflows (about $13bn in November, much of it a rotation out of the AI trade in Korea and Taiwan), plus lower crude and exporter sales; no report says the RBI bought dollars into the move, though dealers think it could. The same week's reserves print fell $14.2bn (mostly gold valuation and FX-swap maturities, per Reuters), which is not a run on the rupee. The oil link now runs mostly through flows. Watches: stronger than 93 with Brent below $103 for three sessions — session 1 of 3 (earliest Wed 25 Nov; Tue 24 Nov is an NSE/currency holiday, Guru Nanak Jayanti); weaker than 95 by 30 Nov — further; RBI OMC facility wind-down — not fired.",
  "current": {
-  "price": "₹92.98 PTI / ₹92.99 spot (Fri 27 Nov FINAL, +0.58%)",
+  "price": "₹92.59 spot (INR=X Mon 30 Nov LIVE) / ₹92.81 PTI early trade (off ₹92.99 Fri close)",
   "note": "Tested ₹93.00 mark on $95+ Brent & firmer DXY; ₹2.02 inside ₹95.00 trigger.",
   "driver": "~$13bn November inflows (AI rotation) + lower crude + exporter sales (BS); no RBI buying reported",
   "delta_1d": "+0.69%",
@@ -55,8 +55,8 @@
    ],
    "added": "2026-11-06",
    "notes": "Successor to the fired two-close test (94.41, 93.89 PTI). Friday's +52 paise came mainly on flows (see the fired two-close note). The `brent-crude → inr-usd` edge (10.0, asymmetric) says an oil spike reaches the rupee in full. (intel IND-A2)",
-   "note_2026-11-28": "[reviewed, stays watching] NOT FIRED (2026-11-28): Closed ₹92.98 PTI (₹92.99 spot) on 27 Nov; ₹2.02 buffer with 1 NSE session left (Mon 30 Nov).",
-   "note_2026-11-29": "[reviewed, stays watching] Closed ₹92.98 PTI on 27 Nov (₹2.02 buffer) with 1 NSE session left (Mon 30 Nov). Stays watching."
+   "note_2026-11-29": "[reviewed, stays watching] Closed ₹92.98 PTI on 27 Nov (₹2.02 buffer) with 1 NSE session left (Mon 30 Nov). Stays watching.",
+   "note_2026-11-30": "[reviewed, stays watching] NOT FIRED as of 12:05 IST Mon 30 Nov (final day of window): Rebounded to ₹92.81 PTI / ₹92.59 spot (₹2.41 buffer)."
   }
  ],
  "top_edges": [
@@ -98,6 +98,11 @@
  ],
  "recent_signals": [
   {
+   "date": "2026-11-30",
+   "headline": "Rupee rebounded 19 paise to ₹92.81 in early Monday interbank trade (PTI, off Fri ₹92.99 close) and traded firmer at ₹92.59 live spot (INR=X), supported by domestic equity rebound and record Nov FII inflows; ₹2.41 buffer inside ₹95.00 Nov 30 trigger. (Source: PTI via Business Standard, market-data.json)",
+   "verification": "CONFIRMED"
+  },
+  {
    "date": "2026-11-28",
    "headline": "INR tumbled 60 paise on Fri 27 Nov to ₹92.98 PTI provisional close (intraday low ₹93.01; INR=X spot ₹92.99, +0.58% d/d), reversing mid-week strength on $95+ Brent, firmer DXY (104.01), and domestic equity profit-booking. Remains ₹2.02 inside the ₹95.00 trigger with 1 session left. (Sources: PTI/The Hindu, market-data.json)",
    "verification": "CONFIRMED"
@@ -126,11 +131,6 @@
    "date": "2026-11-19",
    "headline": "Rupee at a seven-month high, not through 93: PTI closes 93.94 (Mon 16) / 93.51 (Tue 17, +43 paise, 'seven-month high', the level of 21 April) / 93.41 (Wed 18, +10 paise); intraday best 93.255 Wed (Reuters: 'reversing course from a seven-month peak'); Thursday PTI open 93.40, 93.49 early, ~93.33 yfinance 13:16 IST. Drivers: softer crude, ~$10bn of November equity inflows and NDF bearish positions unwinding, capped by a firm dollar (DXY 103.8–103.9, highest since April 2025) (Reuters; PTI). No RBI intervention reported; DBS: 'the Reserve Bank of India's curbs remain in place' (the October NDF/hedging measures — not new). Bhansali (Finrex): gains may run to 92.80. The <93 watch is closer (41 paise on closes; Brent leg met); the 95 watch further.",
    "verification": "REPORTED (PTI, Reuters — two origins)"
-  },
-  {
-   "date": "2026-11-16",
-   "headline": "Mon 16 Nov: PTI open 94.22, range 94.13–94.25; ~94.07 at 12:35 IST (yfinance) — firmer on foreign inflows; PTI restates Friday's close as 94.19. No RBI intervention reported. PTI's copy states as fact 'Iran attacked a US military base in Bahrain' — Bahrain says it intercepted; no hit confirmed.",
-   "verification": "REPORTED"
   }
  ],
  "historical_summaries": [
@@ -166,7 +166,7 @@
   },
   {
    "period": "2026-11",
-   "summary": "1 signals archived. [2026-11-15] Rupee closed Fri 13 Nov at 94.20 (PTI provisional, −8 paise; range 94.05–94.28; relays 94.19/94.24; Reuters close not found). PTI's relay cites a firmer dollar, US yields,...",
+   "summary": "1 signals archived. [2026-11-16] Mon 16 Nov: PTI open 94.22, range 94.13–94.25; ~94.07 at 12:35 IST (yfinance) — firmer on foreign inflows; PTI restates Friday's close as 94.19. No RBI intervention reported....",
    "signal_count": 1,
    "auto": true
   }

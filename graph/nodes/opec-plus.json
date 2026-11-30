@@ -3,7 +3,7 @@
  "name": "OPEC+",
  "type": "institution",
  "created": "2026-03-23",
- "last_updated": "2026-11-29",
+ "last_updated": "2026-11-30",
  "summary": "OPEC+, Day 241. No decision in the window; the seven meet on 1 Nov on December output. The IEA sees a deficit through year-end with diesel tight into 2027; OPEC cut its 2026 growth estimate. Saudi Arabia's export capacity is under Houthi fire and tracker estimates of its exports conflict by up to 2.6 mb/d; the UAE, outside OPEC since May, pumped a record in September. The cartel's spare capacity is irrelevant while the constraint is safe passage.",
  "current": {
   "uae_status": "EXITING — effective May 1, 2026 (CONFIRMED Apr 28)",
@@ -11,12 +11,13 @@
   "saudi_position": "carrying more burden post-UAE; MBS publicly silent; needs higher revenue post-Sadara damage",
   "russia_position": "faces normalization",
   "sept_2026": "OPEC+ agreed to raise SEPTEMBER output by +188,000 bpd, COMPLETING the rollback of its 2023 voluntary cuts — a genuine supply addition that, with the Iran strike pause, drove Brent -7.1% to $83.71 / WTI below $80 on 3 Aug. A structural bearish driver: if the war re-escalates, the premium now builds on top of a market ADDING barrels, not the tight-inventory setup of mid-July.",
-  "status": "Day 274 (T-1 day to 29 Nov ministerial): Iraq & Kazakhstan MSC audit revolt + reported US exit pressure push delegates toward Q1 2027 quota rollover and 2027 baseline deferral."
+  "status": "Day 276: 29 Nov Ministerial deferred 2027 baselines to June 6, 2027 (consultants deadline end-March 2027) and rolled over Q1 2027 quotas amid Iraq (4.9 mb/d) & Kazakhstan MSC pushback.",
+  "next_meeting": "2027-06-06 (2027 baselines decision)"
  },
  "active_triggers": [
   {
    "condition": "29 Nov full OPEC+ meeting POSTPONES 2027 baselines or adopts them without the capacity-review numbers — OR adopts capacity-based 2027 baselines (Saudi pressing for share as the war premium deflates)",
-   "status": "watching",
+   "status": "fired",
    "cascade": [
     "opec-plus",
     "saudi-arabia",
@@ -25,8 +26,10 @@
    ],
    "added": "2026-11-03",
    "notes": "Capacity review due mid-November (Reuters source); Rystad's Leon expects an 'extremely difficult call for 2027'. Gulf exports near pre-war (Bloomberg) make 2027 share the live question. (intel SAU-A1, MAC-A3)",
-   "note_2026-11-28": "[reviewed, stays watching] PENDING T-1 DAY (2026-11-28): Iraq & Kazakhstan audit revolt pushes delegates toward Q1 2027 rollover tomorrow (29 Nov).",
-   "note_2026-11-29": "[reviewed, stays watching] Meeting convenes today Sun 29 Nov; communique pending as of 12:02 IST, consensus leans Q1 2027 rollover. Stays watching."
+   "note_2026-11-29": "[reviewed, stays watching] Meeting convenes today Sun 29 Nov; communique pending as of 12:02 IST, consensus leans Q1 2027 rollover. Stays watching.",
+   "status_changed": "2026-11-30",
+   "status_detail": "Postponed 2027 baselines to June 6, 2027; Q1 2027 quotas rolled over.",
+   "note_2026-11-30": "[watching → fired] FIRED 2026-11-30 (morning): Official 29 Nov OPEC+ communiqué confirmed Q1 2027 rollover and deferral of 2027 baselines to June 6, 2027 (end-March 2027 consultant deadline) amid Iraq/Kazakhstan MSC disputes."
   }
  ],
  "top_edges": [
@@ -35,9 +38,9 @@
    "type": "supply_management_deal_anticipation_brent_sub100_repricing_toward_opec_floor",
    "weight": 10.0,
    "directness": 1,
-   "last_activated": "2026-11-28",
-   "activation_count": 3,
-   "context": "T-1 day Q1 2027 rollover consensus faded Friday's $98 Brent spike back to $95.44 settle."
+   "last_activated": "2026-11-30",
+   "activation_count": 4,
+   "context": "CONFIRMED: OPEC+ Nov 29 ministerial rolled over Q1 2027 quotas and deferred 2027 baselines to June 6, 2027; Brent Jan +1.11% to $96.50"
   },
   {
    "to": "saudi-arabia",
@@ -65,6 +68,11 @@
   }
  ],
  "recent_signals": [
+  {
+   "date": "2026-11-30",
+   "headline": "OPEC+ Ministerial (29 Nov) postponed binding 2027 production baselines to June 6, 2027 (consultant MSC deliberations extended to end-March 2027) and rolled over Q1 2027 output targets after Iraq (objecting to its 4.9 mb/d preliminary MSC audit) and Kazakhstan pushed back. Algeria confirmed existing levels maintained temporarily. (Source: OPEC official communiqué, Reuters, Algerian Energy Ministry)",
+   "verification": "CONFIRMED"
+  },
   {
    "date": "2026-11-29",
    "headline": "T-0 ahead of Sun Nov 29 42nd ONOMM / 69th JMMC ministerial (communique pending 12:02 IST). Formal objections from Iraq (audited ~4.9 mb/d vs 5.2-6.0 mb/d claim) and Kazakhstan to DeGolyer & MacNaughton MSC audits pushed delegate consensus toward a Q1 2027 quota rollover and deferring 2027 baselines. (Source: Rigzone, Straits Times, NST Online)",
@@ -94,11 +102,6 @@
    "date": "2026-11-20",
    "headline": "OPEC+, 19–20 Nov: no pre-29-Nov leak on 2027 baselines found (SAU); Goldman puts Gulf oil exports at 15–16m b/d (EnergyNow, 19 Nov); Reuters attributes Brent's Friday drop to strong Middle East export flows; the 2027 surplus narrative caps the curve (Dec-27 Brent $76.32; Mirae: $75–85 in 2027). Russian refinery runs −45% since late October on Ukrainian drones (Reuters, Wed). Meeting 29 Nov — PENDING. (intel SAU B3; markets.md C4, D)",
    "verification": "REPORTED"
-  },
-  {
-   "date": "2026-11-19",
-   "headline": "OPEC, Mon 16 Nov: an online meeting on its review of members' maximum sustainable capacity (MSC); Secretary General Haitham Al Ghais called it a 'historic milestone'; assessors DeGolyer & MacNaughton (most members) and Shri Chandra (Russia, Venezuela); no numbers published; not a supply decision, and no outlet tied Monday's Brent slide to it. No member statement or 'sources' story on 2027 baselines before the 29-Nov meeting; Saudi January OSPs not out (~5 Dec). Saudi Arabia reported 10.56 mb/d to OPEC for October (already on record).",
-   "verification": "CONFIRMED (meeting via OPEC's X) / absence"
   }
  ],
  "historical_summaries": [
@@ -134,7 +137,7 @@
   },
   {
    "period": "2026-11",
-   "summary": "1 signals archived. [2026-11-15] IEA OMR (13 Nov; REPORTED via Reuters/The National/Benzinga relays; primary not read): Q4 2026 supply ~105 mb/d, ~1.7 mb/d above demand — a surplus 'for the first time since...",
+   "summary": "1 signals archived. [2026-11-19] OPEC, Mon 16 Nov: an online meeting on its review of members' maximum sustainable capacity (MSC); Secretary General Haitham Al Ghais called it a 'historic milestone'; assessors...",
    "signal_count": 1,
    "auto": true
   }

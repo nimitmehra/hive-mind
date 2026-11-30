@@ -3,10 +3,10 @@
  "name": "Saudi Arabia",
  "type": "country",
  "created": "2026-03-23",
- "last_updated": "2026-11-29",
+ "last_updated": "2026-11-30",
  "summary": "Saudi Arabia, Day 266. The Houthi war is now Riyadh's own long war and it moved to the ports this week. On Thu 19 Nov a strike damaged 'several floors' of the PIF Tower in Riyadh's financial district (damage confirmed by Saudi Civil Defence; that a Houthi missile hit it directly is reported by three Reuters sources) — the second Riyadh landmark damaged in under two weeks after the Aramco building (8 Nov), and a financial, not an energy, site. The foreign ministry reserves 'all necessary measures'. On Fri 20 Nov the coalition ordered Hodeidah port evacuated and then announced strikes on 'operational capabilities' there — the condition the Houthis had set hours earlier for striking Jeddah and 'all Saudi ports along the Red Sea coast', which includes Yanbu, the East–West pipeline's outlet and the kingdom's Hormuz bypass. No Houthi strike on a Saudi port had been found by Friday evening, and Brent did not price the threat. Riyadh is reorganised for duration (new Joint Forces commander, 16 Nov; Reuters: a campaign of up to six months with ground gains before talks) and still lacks US offensive support (CENTCOM's commander met MBS (reported by SPA early 19 Nov; NBC: Wednesday); no US strike on the Houthis). Houthi claims on SADAF petrochemicals (Jubail), King Khalid airport and East–West pumping stations remain unconfirmed by Aramco or the government. Watches: capacity loss at Abqaiq/Ras Tanura/Yanbu/East–West — not fired; talks/truce — further; Egypt and Syria deployments — not fired; NEW (20 Nov): a Houthi strike on a Saudi Red Sea port or the Shuqaiq power station by 15 Dec.",
  "current": {
-  "status": "Day 274: Riyadh air defenses intercepted Houthi cruise missile/drones; Jazan 400k bpd refinery in partial suspension (CONFIRMED); Ras Tanura tank damage/loading pause REPORTED (no Aramco/SPA confirmation); 3rd Makkah Defence Alliance SPDC in Islamabad; Vision 2030 fiscal-efficiency pivot.",
+  "status": "Day 276: Struck Ras Isa port & intercepted Houthi salvos (Nov 29); Pakistan deployed defensive troops under Mecca Pact; declared Aden 'red line'; zero confirmed Aramco/port throughput loss.",
   "pipeline": "East-West running (minister 5.8 mb/d throughput, 6 Oct) but Kpler puts Yanbu EXPORTS ~2.3 mb/d (1–15 Oct); total exports disputed 5.55 (Kpler) vs 8.165 (TankerTrackers) mb/d.",
   "security": "KKIA reopened formally 25 Oct after missing 17 Oct; UK Typhoons, Greek Patriot, Egypt vote, Mecca pact to Turkish parliament; no US strike on the Houthis.",
   "diplomacy": "Mecca-pact channel to Tehran ('continue talks'; no text); Faisal–Rubio and Faisal–Lavrov (Atlanta, 30 Oct); Manama: Houthis named, Iran not."
@@ -22,8 +22,8 @@
    ],
    "added": "2026-10-26",
    "notes": "Egypt's defence council approved support 18 Oct; roll-call vote 26 Oct (result not found). No egypt node — routed via saudi-arabia. (intel SAU-B2)",
-   "note_2026-11-28": "[reviewed, stays watching] NOT FIRED (2026-11-28): No parliamentary vote or deployment reported (2 days to 30 Nov deadline).",
-   "note_2026-11-29": "[reviewed, stays watching] No Egyptian parliamentary vote or air-defense deployment; 1 day left to Nov 30 deadline. Stays watching."
+   "note_2026-11-29": "[reviewed, stays watching] No Egyptian parliamentary vote or air-defense deployment; 1 day left to Nov 30 deadline. Stays watching.",
+   "note_2026-11-30": "[reviewed, stays watching] NOT FIRED as of 12:05 IST Mon 30 Nov (final day of window): Pakistan deployed under Mecca Pact, but no Egyptian parliament authorization or Egyptian air-defense deployment confirmed."
   },
   {
    "condition": "Syrian military units are confirmed deployed in Saudi Arabia, OR Syria formally joins the Saudi–Turkey–Pakistan mutual-defence ('Mecca') pact, by 31 Dec",
@@ -84,9 +84,9 @@
    "type": "saudi_escalates_alone_sanaa_strikes_mecca_pact_ground_offensive_oct2026",
    "weight": 10.0,
    "directness": 1,
-   "last_activated": "2026-11-29",
-   "activation_count": 8,
-   "context": "CONFIRMED ACTION: Saudi-led coalition counter-struck Houthi ballistic missile launch platforms and military assets in Saada and Hodeidah."
+   "last_activated": "2026-11-30",
+   "activation_count": 9,
+   "context": "CONFIRMED: Coalition airstrikes on Ras Isa fuel port & Aden 'red line' declaration (Nov 29)"
   },
   {
    "to": "brent-crude",
@@ -105,6 +105,15 @@
    "last_activated": "2026-10-26",
    "activation_count": 1,
    "context": "CONFIRMED: first Saudi attribution to Iran of 'encouraging' the Houthis (15–16 Oct) and the Saudi DM-led Mecca-pact delegation in Tehran (26 Oct). Held 9.5; activation logged (intel SAU-A9/B1, DIP-A12)."
+  },
+  {
+   "to": "pakistan",
+   "type": "related",
+   "weight": 6.0,
+   "directness": 1,
+   "last_activated": "2026-11-30",
+   "activation_count": 1,
+   "context": "CONFIRMED: Pakistan officially deployed army troops to Saudi Arabia under Mecca Defense Alliance (ISPR, Reuters, Al Jazeera, Nov 29)"
   },
   {
    "to": "india",
@@ -140,17 +149,14 @@
    "last_activated": "2026-05-13",
    "activation_count": 0,
    "context": "Saudi covert kinetic disclosure (Newsweek+WSJ late-March strikes) moves Saudi from 'distancing from UAE military track' to 'partial convergence' with UAE's confirmed combatant role; structural Gulf-row re-encoding."
-  },
-  {
-   "to": "opec-plus",
-   "type": "related",
-   "weight": 2.1,
-   "directness": 1,
-   "last_activated": "2026-04-28",
-   "activation_count": 0
   }
  ],
  "recent_signals": [
+  {
+   "date": "2026-11-30",
+   "headline": "Saudi-led coalition issued an evacuation warning and struck Houthi military targets at Ras Isa fuel port (Hodeidah) on Nov 29, while intercepting Houthi cruise missiles and drones targeting western KSA and Riyadh. Separately, Pakistan officially announced defensive troop deployment to KSA under the Mecca Defense Alliance. Coalition spokesman Maj. Gen. Turki al-Maliki rejected the Houthi bilateral ceasefire bypass (demanding UN/PLC track) and drew a 'red line' around Aden. Zero Aramco/SPA confirmation of Houthi claims on Jeddah port or Eastern Province gas plants (Al-Uthmaniyah, Shadqam). (Source: France 24, Anadolu Agency, Arab News, ISPR)",
+   "verification": "CONFIRMED"
+  },
   {
    "date": "2026-11-29",
    "headline": "Overnight Nov 28-29, Saudi air defenses intercepted a multi-axis Houthi ballistic/cruise missile barrage targeting Riyadh, Eastern Province (Al-Ahsa/Abqaiq sectors), and Al-Shuqaiq (zero civilian casualties per Maj. Gen. Turki Al-Maliki); coalition counter-struck Houthi launch platforms in Saada and Hodeidah. No Aramco/SPA confirmation of throughput loss at Abqaiq, Ras Tanura, Yanbu, or East-West pipeline. (Source: Arab News, The National, Asharq Al-Awsat)",
@@ -179,11 +185,6 @@
   {
    "date": "2026-11-25",
    "headline": "Saudi cabinet approved the 2027 state budget on 24 Nov: SAR 1.39T spending ($371.2B), SAR 1.20T revenue, deficit narrowing to 3.6% of GDP (from 4.9% in 2026), with non-oil GDP at a record 57.7%, signaling fiscal continuity despite Houthi escalation. Aramco-backed S-Oil completed its $6.9B Shaheen petrochemical project in South Korea (25 Nov). Saudi TASI slipped below 10,000 to 9,977 (24 Nov). (Source: Gulf News, Argaam, Korea JoongAng Daily)",
-   "verification": "CONFIRMED"
-  },
-  {
-   "date": "2026-11-25",
-   "headline": "Riyadh's KAFD PIF Tower was struck a second time in six days on 24 Nov, injuring 11 (4 Egyptians, 3 Nepalese, 2 Indians, 2 Saudis; Saudi Civil Defense). Coalition airstrikes continued on Hodeidah and Sanaa through 24–25 Nov; Saudi air defenses intercepted a drone (25 Nov) and ballistic missiles toward Shuqaiq/Jazan (21–22 Nov, debris only). No energy capacity loss at Aramco facilities. Saudi FM Faisal bin Farhan and US Sec. Rubio underscored Hormuz and Bab el-Mandab freedom of navigation (24–25 Nov). (Source: Arab News, Asharq Al-Awsat, Al-Monitor)",
    "verification": "CONFIRMED"
   }
  ],
@@ -220,7 +221,7 @@
   },
   {
    "period": "2026-11",
-   "summary": "1 signals archived. [2026-11-20] THE PORT WAR OPENS — Fri 20 Nov. The coalition urged civilians 'to evacuate areas of the Hodeidah port for their safety' (~17:00 IST), then announced 'a qualitative operation...",
+   "summary": "1 signals archived. [2026-11-25] Riyadh's KAFD PIF Tower was struck a second time in six days on 24 Nov, injuring 11 (4 Egyptians, 3 Nepalese, 2 Indians, 2 Saudis; Saudi Civil Defense). Coalition airstrikes...",
    "signal_count": 1,
    "auto": true
   }

@@ -3,16 +3,16 @@
  "name": "Reserve Bank of India",
  "type": "institution",
  "created": "2026-03-23",
- "last_updated": "2026-11-29",
+ "last_updated": "2026-11-30",
  "summary": "RBI, Day 266. The weekly reserves print for the week to 13 Nov fell $14.2bn to $705.342bn, the lowest in about three months: $6.2bn of it is gold valuation (the gold rout), and the $7.9bn foreign-currency fall is put down by Reuters to currency revaluation and maturing FX swaps written during earlier market interventions, with no amounts; about $4–5bn is unexplained on our rough arithmetic. No source says the RBI sold dollars, and the rupee hardly moved that week while record foreign money arrived — so this is a reserve-accounting story more than a rupee defence. Since then the rupee has firmed through 93 on inflows with no reported RBI buying. The gold link now matters: on our arithmetic gold's further ~8% fall points to a sub-$700bn print on 27 Nov, which would be valuation, not stress. Policy: CPI above 6% has a December +25bp to 5.75% priced; bonds rallied to ~7.19% on the Treasury spillover. The forward book from the summer defence (record net short) is the legacy cost. Watches: FCA >$3bn in a week ex-valuation — closest, not fired; <$700bn by 30 Nov — closer; MPC +25bp — pending; emergency hike, OMC window/facility changes — not fired.",
  "current": {
-  "forex_reserves": "$700.90bn (wk to 20 Nov, -$4.44bn; 92.2% gold valuation; FCA -$266mn)",
+  "forex_reserves": "$700.90bn (wk to 20 Nov; final Nov print — both Nov 30 reserve triggers expired unfired)",
   "india_10y": "7.21%–7.22% (26 Nov morning, 6.94% GS 2036)",
   "policy_event": "MPC minutes 21 Oct: more hikes on the table; next MPC 2–4 Dec",
   "rupee_trigger": "USD/INR firmed off the early-June lows: 95.71 Mon 8 Jun (escalation) -> ~95.40 Wed 10 Jun (Trump's tone). The Rs96 'RBI direct-intervention' trigger STAYS WATCHING — pressed but NOT breached; the package is credited with holding the rupee clear of the 96-97 record-low zone.",
   "directive": "The June 5 MPC macro-prudential PACKAGE is the new directive — a regulatory toolbox (FCNR(B) hedging subsidies + concessional ECB swaps + FPI G-sec tax exemptions + expanded Fully Accessible Route) working BEFORE it shows in prices = a stabilising signal, the inverse of a stress signal.",
   "aug_2026": "HELD repo at 5.25% (5 Aug MPC, UNANIMOUS, neutral stance) and CUT its FY inflation forecast to 5.0% (from 5.1%), GDP 6.7%. Governor Malhotra: 'neither dovish nor hawkish.' A constructive, stable outcome — markets took it as 'RBI-led stability' (Nifty/Sensex up 6 Aug). Next MPC 5-7 Oct. Pairs with the US Fed pivot to cuts as a benign rates backdrop for Indian equities.",
-  "status": "Day 266: reserves −$14.2bn (cause not split: gold valuation + FCA revaluation/FX-swap maturities per Reuters); no RBI dollar buying or selling reported; MPC 2–4 Dec +25bp priced",
+  "status": "Day 276: Injected ₹1.25L cr via two overnight VRR auctions (Nov 30); SBI reversed back to +50bp call for Dec 2–4 MPC (consensus +25bp); 10Y G-Sec 7.26%–7.29%; FX reserves $700.90bn.",
   "policy": "Repo 5.25%; MPC 5–7 Oct — six houses call +25bp. ₹1trn Sept OMO sales (₹75k cr done, ₹25k cr 28 Sep) draining ₹6.05 lakh cr surplus from FCNR(B)/swap inflows (~$133–144bn). Reserves $780.8bn.",
   "liquidity": "Two ₹50,000 cr Overnight VRR auctions on 25 Nov (5.66% cut-off); 10Y G-Sec ~7.20–7.22% ahead of 2–4 Dec MPC.",
   "gsec_10y": "7.28% (27 Nov, +7 bps; ₹33k cr auction nil devolvement)",
@@ -67,7 +67,7 @@
   },
   {
    "condition": "India's reserves fall below $700bn (weekly RBI print) by 30 Nov",
-   "status": "watching",
+   "status": "expired",
    "cascade": [
     "rbi",
     "inr-usd",
@@ -76,12 +76,14 @@
    ],
    "added": "2026-10-26",
    "notes": "$721.02bn at 16 Oct (−$64.7bn from record). Prints Fridays; ~$5–9bn/week pace in October.",
-   "note_2026-11-28": "[reviewed, stays watching] NOT FIRED (2026-11-28): Held at $700.90bn on final Nov weekly print (wk to 20 Nov).",
-   "note_2026-11-29": "[reviewed, stays watching] Final Nov print (wk ended 20 Nov) held at $700.90bn; stays watching."
+   "note_2026-11-29": "[reviewed, stays watching] Final Nov print (wk ended 20 Nov) held at $700.90bn; stays watching.",
+   "status_changed": "2026-11-30",
+   "status_detail": "Expired unfired — held $700.90bn floor on final Nov print.",
+   "note_2026-11-30": "[watching → expired] EXPIRED UNFIRED 2026-11-30: Final November RBI WSS print (27 Nov, wk ended 20 Nov) held at $700.90bn; no further print before Dec 4."
   },
   {
    "condition": "RBI foreign-currency assets fall by more than $3bn in any single week by 30 Nov (heavy intervention confirmed, ex-valuation) — first test: the 6-Nov print for the week to 30 Oct",
-   "status": "watching",
+   "status": "expired",
    "cascade": [
     "rbi",
     "inr-usd",
@@ -90,11 +92,22 @@
    ],
    "added": "2026-10-31",
    "notes": "Headline reserves mix in gold valuation (wk to 23 Oct: total −$1.27bn but FCA +$1.36bn). FCA is the cleaner intervention gauge; the forward book ($200bn short, end-Aug) is the slower one. (intel IND-A2/B2)",
-   "note_2026-11-28": "[reviewed, stays watching] NOT FIRED (2026-11-28): FCA fell only $266mn (92.2% of -$4.44bn drop was gold valuation).",
-   "note_2026-11-29": "[reviewed, stays watching] FCA fell only $266mn on final Nov print; stays watching."
+   "note_2026-11-29": "[reviewed, stays watching] FCA fell only $266mn on final Nov print; stays watching.",
+   "status_changed": "2026-11-30",
+   "status_detail": "Expired unfired — FCA -$266mn on final Nov print.",
+   "note_2026-11-30": "[watching → expired] EXPIRED UNFIRED 2026-11-30: Final November RBI WSS print showed FCA fell only -$266mn (92.2% of -$4.44bn headline drop was gold valuation)."
   }
  ],
  "top_edges": [
+  {
+   "to": "india",
+   "type": "monetary_policy_inr_undervalued_jawboning_pre_swap_auction",
+   "weight": 10.0,
+   "directness": 1,
+   "last_activated": "2026-11-30",
+   "activation_count": 3,
+   "context": "CONFIRMED: RBI injected ₹1.25L cr via two overnight VRR auctions (Nov 30) amid liquidity tightness ahead of Dec 2–4 MPC"
+  },
   {
    "to": "inr-usd",
    "type": "intervention_macroprudential_escalation_deep_in_toolbox_yet_inr_wont_hold_95_stress_signal",
@@ -103,15 +116,6 @@
    "last_activated": "2026-11-13",
    "activation_count": 7,
    "context": "12 Nov: rupee −33–41 paise to ~94.04–94.12; no RBI action reported"
-  },
-  {
-   "to": "india",
-   "type": "monetary_policy_inr_undervalued_jawboning_pre_swap_auction",
-   "weight": 10.0,
-   "directness": 1,
-   "last_activated": "2026-10-26",
-   "activation_count": 2,
-   "context": "CONFIRMED: FX defence drained the liquidity surplus to ~₹542 cr (REPORTED) and lifted the 10Y to 7.48%. At cap; activation logged (markets C7)."
   },
   {
    "to": "indian-oil-marketing",
@@ -142,6 +146,11 @@
  ],
  "recent_signals": [
   {
+   "date": "2026-11-30",
+   "headline": "Banking liquidity tightened sharply into month-end: RBI conducted back-to-back overnight VRR auctions on Nov 30 totaling ₹1.25 lakh crore (first ₹50,000 cr drew ₹1.27L cr bids, 2.55x cover, 5.68% cut-off; second ₹75,000 cr announced immediately). Separately, SBI Research reversed its Nov 13 call back to a 'certain' 50bp RBI rate hike (to 6.00%) for the Dec 2–4 MPC, warning 10Y G-Sec (currently 7.26%–7.29%) could hit 7.4%–7.5%. Final Nov RBI WSS (released Nov 27) held reserves at $700.90bn (FCA -$266mn; 92.2% gold valuation), expiring both Nov 30 reserve triggers unfired. (Source: RBI PR 64063/64064/64065/64068, ANI, Business Standard)",
+   "verification": "CONFIRMED"
+  },
+  {
    "date": "2026-11-29",
    "headline": "RBI WSS (wk ended 20 Nov) showed FX reserves fell $4.44bn to $700.90bn (holding above $700bn floor; 92% gold valuation -$4.095bn, FCA -$266mn). RBI announced ₹50,000 cr 1-day overnight VRR auction for Mon 30 Nov and ₹21,200 cr SGS auction ahead of Dec 2-4 MPC (+25bp to 5.75% consensus). (Source: RBI Press Releases prid=64060/64061, Livemint, Business Standard)",
    "verification": "CONFIRMED"
@@ -170,11 +179,6 @@
    "date": "2026-11-20",
    "headline": "RESERVES −$14.205BN TO $705.342BN in the week to 13 Nov (RBI via ANI 18:12 IST; Reuters via Business Recorder 17:03 IST; CONFIRMED print) — 'the lowest in about three months' (Reuters): foreign-currency assets −$7.897bn, gold −$6.183bn, SDR −$92m, IMF position −$32m. CAUSE NOT SPLIT: the gold fall is valuation (gold Dec −4.6% that week); for FCA, Reuters cites currency revaluation and 'the maturity of the central bank's FX swaps' ('as part of its market interventions'), with no amounts; IND's rough strip (an assumed ~25% non-dollar share ≈ −$2.4bn plus ~−$1bn Treasury mark-to-market) leaves ~$4–5bn unexplained — our estimate. Against 'the RBI defended the rupee': the rupee weakened only 0.3% that week to 94.24 while record FII money came in. DO NOT WRITE 'the RBI sold dollars'. Watches: FCA >$3bn in a week (heavy intervention confirmed, ex-valuation) — CLOSEST, NOT fired (no source confirms intervention); <$700bn — closer ($5.3bn away; on IND's arithmetic gold's ~8% fall since 13 Nov is ≈ −$8bn more and points to ~$697bn on the 27-Nov print unless FCA rises >$2.6bn — our estimate). India 10Y ~7.19% Fri (BS: 'settling at 7.19 per cent against the previous close of 7.25 per cent'), −23bp in November; December MPC +25bp to 5.75% priced (IND). No RBI speaker found. (Sources: RBI via ANI; Reuters via Business Recorder; BS; markets.md A, C8; intel IND-A4, IND-A5; CoS R8, R11)",
    "verification": "CONFIRMED (print) / REPORTED (causes) / estimate"
-  },
-  {
-   "date": "2026-11-19",
-   "headline": "RBI, 16–19 Nov: no policy speaker found. The 16-Nov relayed rate story is Business Standard: 'Economists see 50-75 bps more RBI rate hikes, terminal rate at 6-6.25%' — Barclays +25bp in December and February to 6.00%; Morgan Stanley +25bp in December, February and April to 6.25% with a 'non-trivial risk' of 50bp in December; ICRA calls December +25bp 'all but certain' (relays). Repo 5.50%. Reserves unchanged at $719.547bn (week to 6 Nov; FCA $591.35bn; gold $104.8bn); next print Fri 20 Nov. Gold's −3.2% (18 Nov) would cut ~$3bn of gold-line valuation in the 27-Nov print (our arithmetic) — not FCA. India 10Y 7.318% / 7.253% / 7.289% / ~7.277% (Thu 10:00 IST; Reuters: foreign investors kept buying). The October rupee curbs remain in place; no intervention reported.",
-   "verification": "REPORTED"
   }
  ],
  "historical_summaries": [
@@ -210,7 +214,7 @@
   },
   {
    "period": "2026-11",
-   "summary": "1 signals archived. [2026-11-16] WPI 12.29% (fuel & power 32.84%) adds pipeline pressure before the 2–4 Dec MPC; no MPC member or governor spoke. A relayed wire story (wire unidentified; LOW) says economists...",
+   "summary": "1 signals archived. [2026-11-19] RBI, 16–19 Nov: no policy speaker found. The 16-Nov relayed rate story is Business Standard: 'Economists see 50-75 bps more RBI rate hikes, terminal rate at 6-6.25%' — Barclays...",
    "signal_count": 1,
    "auto": true
   }

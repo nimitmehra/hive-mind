@@ -3,10 +3,10 @@
  "name": "Semiconductors (SMH/SOX)",
  "type": "sector",
  "created": "2026-04-25",
- "last_updated": "2026-11-29",
+ "last_updated": "2026-11-30",
  "summary": "Semiconductors / AI complex, Day 266. The AI scare turned into a crash on 19–20 Nov, and it has nothing to do with the war. In the US on Thursday, Hunterbrook's short report on AMD (−7.7%) and the 'sell the news' trade around Anthropic's record IPO took the SOX down 2.4% and Nvidia to a 52-week low, after the FT reported TSMC and Samsung pausing some chip shipments to China under new US export rules. Asia followed on Friday: TAIEX −6.2% (−17.5% on the week), KOSPI −5.2% back below 5,000, Nikkei −5.1% (SoftBank −14.5%), Samsung −7%, SK hynix −6%, TSMC −4.8%; the SOX was −3.6% live. Earlier in the week Nvidia's beat had not stopped the slide. The strand that matters for this graph is where the money went: foreigners sold Korea and Taiwan and bought India (+₹17,720 cr on Thu–Fri), the rotation the `semiconductors → fii-flows` edge describes — so an AI rebound is now a risk to India's inflows. No helium or fab-gas story; no hyperscaler capex cut (the credit/capex watch stays open). Watches: hyperscaler capex cut or AI-basket CDS >100bp — not fired; Texas data-centre moratorium — not searched.",
  "current": {
-  "price": "SOX 9,186.71 (+4.69% Fri); SMH $440.06 (+4.17%); Samsung +4.55%; SK hynix +5.41%; TSMC +1.63%",
+  "price": "SOX 9,186.71 (+4.69% Fri); Mon LIVE: SK hynix +8.29%, Samsung +4.97%, TSMC +4.59%",
   "driver": "AI capex/monetization doubts + Nvidia governance whipsaw; ~0% war share.",
   "status": "Broad chip rebound on AI bargain-hunting & allied tariff-cap relief",
   "sox": "9,186.71 (+4.69% Fri 27 Nov FINAL, -21.4% m/m; SMH $440.06 +4.17%)",
@@ -50,6 +50,24 @@
  ],
  "top_edges": [
   {
+   "to": "south-korea",
+   "type": "related",
+   "weight": 10.0,
+   "directness": 1,
+   "last_activated": "2026-11-30",
+   "activation_count": 2,
+   "context": "CONFIRMED: SK hynix (+8.29%) and Samsung (+4.97%) drove KOSPI +4.88% Mon Nov 30"
+  },
+  {
+   "to": "taiwan",
+   "type": "related",
+   "weight": 10.0,
+   "directness": 1,
+   "last_activated": "2026-11-30",
+   "activation_count": 6,
+   "context": "CONFIRMED: TSMC (+4.59%) drove TAIEX +4.61% Mon Nov 30"
+  },
+  {
    "to": "kospi",
    "type": "index_heavyweights_memory_cycle",
    "weight": 10.0,
@@ -66,24 +84,6 @@
    "last_activated": "2026-11-20",
    "activation_count": 8,
    "context": "19 Nov: S&P −2.02% in two legs minute-matched to the AMD short report and the Anthropic IPO open (MAC bars; CNBC) — CONFIRMED close; no Iran link. [formula 10.0; CONFIRMED → max(old, formula)]"
-  },
-  {
-   "to": "taiwan",
-   "type": "related",
-   "weight": 10.0,
-   "directness": 1,
-   "last_activated": "2026-11-20",
-   "activation_count": 5,
-   "context": "20 Nov: TAIEX −6.23% to 36,033.29 (TWSE; −17.5% w/w) on the AI rout and TSMC China-curbs story — CONFIRMED close. [formula 10.0; CONFIRMED → max(old, formula)]"
-  },
-  {
-   "to": "south-korea",
-   "type": "related",
-   "weight": 9.5,
-   "directness": 1,
-   "last_activated": "2026-11-20",
-   "activation_count": 1,
-   "context": "20 Nov: KOSPI second break below 5,000 on chip-export curbs and the AI rout; foreigners −₩1.14trn. [activation at unchanged weight: reported/preparation/rhetoric or tangential]"
   },
   {
    "to": "nifty-50",
@@ -124,6 +124,11 @@
  ],
  "recent_signals": [
   {
+   "date": "2026-11-30",
+   "headline": "North Asian semiconductor equities surged Mon Nov 30 on non-war AI/chip bargain-hunting: SK hynix +8.29% (₩1,202k), Samsung +4.97% (₩188k), TSMC +4.59% (NT$2,280), extending Friday's SOX +4.69% (9,186.71) / SMH +4.17% ($440.06) rally; zero helium or fab-gas disruption priced. (Source: market-data.json, markets.md)",
+   "verification": "CONFIRMED"
+  },
+  {
    "date": "2026-11-29",
    "headline": "SOX surged +4.69% to 9,186.71 (SMH +4.17% to $440.06) on Fri 27 Nov Black Friday half-day alongside KOSPI +4.34% (Samsung +4.55%, SK hynix +5.41%) on non-war AI bargain-hunting and 15% allied tariff-cap relief, though SOX remains -21.4% m/m. (Source: market-data.json)",
    "verification": "CONFIRMED"
@@ -152,11 +157,6 @@
    "date": "2026-11-20",
    "headline": "THE AI/CHIP CRASH, 19–20 Nov — NOT THE WAR (war share ~0–5%). US Thu 19 Nov: SOX −2.41% (9,419.72), Nvidia −3.30% ($145.98; a 52-week low on Fri, CNBC), AMD −7.72% ($489.19) on Hunterbrook's short report (21:00 IST; AMD says the claims 'Misrepresent AMD's Business Practices And Relationships', Bloomberg relay) — leg 1 of the S&P's fall 20:40–21:05 IST; leg 2, 22:20–22:35 IST, as Anthropic's IPO opened at $111.50 vs $83 ('largest IPO on record' is CNBC's word) and investors 'sell the rally'; earlier, the FT's 15:51 IST report that TSMC and Samsung suspended some chip shipments to China under new US rules (Reuters 18:18 IST: 'TSMC tightens China AI chip curbs as new US rules close manufacturing loophole'). Asia Fri 20 Nov (closes CONFIRMED at exchanges): TAIEX −6.23% (36,033.29; −17.5% w/w), KOSPI −5.21% (4,869.96), Nikkei −5.06% (SoftBank −14.5% on OpenAI exposure as Anthropic lists; Advantest −10.3%); Samsung −7.01%, SK hynix −5.92%, TSMC −4.76%. NOT 'record' — TAIEX fell 6.03% on 16 Nov. SOX −3.59% live Fri (9,081.84; −10.5% w/w). No helium, fab-gas or yen story; no Iran link in any outlet read. The money left for India: foreigners sold ₩1.14trn in Korea and NT$9.51bn in Taiwan on Fri while India took +₹10,308.42 cr (Thu: Taiwan −NT$76.6bn vs India +₹7,411.41 cr) — `semiconductors → fii-flows` activated. (Sources: CNBC; Hunterbrook; FT/Reuters; TWSE; SBS; IBTimes AU; yfinance; markets.md A, B, C1, C2, E1; intel MAC B-1, B-2, A-6, A-7; CoS R6)",
    "verification": "CONFIRMED (closes) / REPORTED (causes)"
-  },
-  {
-   "date": "2026-11-19",
-   "headline": "AI/chips, 16–19 Nov: Monday's US leg of the Asian chip rout — SOX −5.28% to 9,611, Nvidia −4.1% — on the 16-Nov US interim export-control rule (licences for advanced chips to Singapore, Malaysia, Thailand, Indonesia and Brazil; tighter rules on overseas data centres serving Chinese firms) and caution before results. Nvidia Q3 FY27 (Tue after the close; 8-K): revenue $115.8bn (+103% y/y) vs ~$109.1bn expected; Q4 guide $130bn ±3% (LSEG $125.1bn) assuming no China data-centre compute revenue; gross-margin guide 71–72% vs 74.9%; Colette Kress interim CEO — the stock rose >3% after hours, then closed −2.9% Wed at $150.96 (~36% below its 6-Oct record; CNBC: 'Nvidia sinks after earnings, dragging down neoclouds'). Software sold before Anthropic's IPO (reported pricing $83/share, unverified). TAIEX −4.40% Thu; KOSPI broke 5,000 Tue. No hyperscaler capex cut. Crisis share ~0–5%. Rotation channel: Indian brokers (Angel One citing BS; HDFC Sky: 'investors dump global AI stocks for India') name the AI unwind as a driver of India's record November inflow.",
-   "verification": "CONFIRMED (prices; Nvidia 8-K) / REPORTED (causes)"
   }
  ],
  "historical_summaries": [
@@ -192,7 +192,7 @@
   },
   {
    "period": "2026-11",
-   "summary": "1 signals archived. [2026-11-16] Asian chip rout Mon 16 Nov (closes): TAIEX 41,040.08 (−6.03%), KOSPI 5,100.50 (−3.59%), SK hynix −7.9%, Samsung −4.5%, TSMC −5.7%; NQ futures −1.7% from the reopen. Reported...",
+   "summary": "1 signals archived. [2026-11-19] AI/chips, 16–19 Nov: Monday's US leg of the Asian chip rout — SOX −5.28% to 9,611, Nvidia −4.1% — on the 16-Nov US interim export-control rule (licences for advanced chips to...",
    "signal_count": 1,
    "auto": true
   }
@@ -222,6 +222,11 @@
    "date": "2026-11-29",
    "price": "SOX 9,186.71 (+4.69%)",
    "trigger": "Non-war AI/chip bargain-hunting and 15% allied tariff-cap relief (>3% daily move)"
+  },
+  {
+   "date": "2026-11-30",
+   "price": "SK hynix +8.29%, Samsung +4.97%, TSMC +4.59%",
+   "trigger": "Non-war AI/semiconductor bargain-hunting surge across Seoul & Taipei"
   }
  ]
 }
