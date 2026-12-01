@@ -1,0 +1,11 @@
+# Verification Report — 2026-12-01 (Morning, Day 277)
+Final Verdict: **FLAG** | Claims checked: 44 | Fails remaining: 0 | Flags: 3 | Editorial tone: 9/10
+Rewrites executed: 0 | Brief: `2026-12-01-morning.md`
+
+## Editorial Assessment
+Strong v3 Crisp Scannable execution (1,056w; 6/6 subheadings in Section I; crisp ### subheadings in Section IV; 17.9w avg sentence; zero pipeline jargon or inline provenance brackets). All numeric data, futures roll handling (Brent Feb BZG27.NYM at $92.36 vs expired Jan BZF27.NYM at $95.66, avoiding the BZ=F -6.17% roll distortion), official US Treasury 10Y par yield (4.93%), NSE/NYSE calendar dates (Dec 4 RBI, Dec 9 Fed), and India deployment checklist gates are verified accurate. Flagging three minor hedge-consistency and session-timestamp items for optional pre-publish polish; zero hard factual errors.
+
+## Minor Flags
+1. Provenance hedge consistency (Hormuz): Section I properly hedges Omani coastal transits ('Early Tuesday reports indicated') and tanker/tugboat strikes ('Regional outlets also reported... though UK maritime monitors have not verified them'), but the Bottom Line ('Hormuz ships hugged Oman's coast'), Section II ('Hormuz attacks and Houthi missiles'), and Section IV ('While Hormuz tanker attacks pushed February oil up over 2%') omit 'reported' despite COS Reconciliation marking hedge_required: true and UKMTO status as unverified.
+2. Session-date clarity in Section IV & Section II: In Section IV ('The Signal You Might Miss'), Tuesday Dec 1 live Brent (+2.12%) is contrasted with Friday Nov 27 final HY OAS (3.68%, -9 bps; Nov 30/Dec 1 pending) and Monday Nov 30 final VIX (21.96, -7.77%) without noting prior-session timestamps. Similarly, Section II marks 'S&P 500 (Mon)' while leaving Monday Nov 30 final closes 'European Gas (TTF)', 'US 10Y Treasury', and 'VIX (Fear Index)' unmarked.
+3. Section II TTF attribution: The driver 'Persistent Middle East LNG supply fear' and 'Mostly yes' war attribution for European Gas (TTF) (+3.17% Mon) is plausible context (consistent with Cheniere LNG +2.01% on Hormuz stress in Markets), but TTF's specific Monday driver is not explicitly documented in the staged Markets Section B or Desk 04 excerpts.

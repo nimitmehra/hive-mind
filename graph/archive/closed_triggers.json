@@ -526,6 +526,21 @@
    "note_2026-11-05": "[reviewed, stays watching] NOT FIRED — 4 of 5 (30 Oct, 2, 3, 4 Nov; Wed +₹7,284.03 cr exchange provisional, DIIs −₹3,712.23 cr). Thursday's print (~18:00 IST) decides. (intel IND-A1; CoS R6)",
    "status_changed": "2026-11-06",
    "note_2026-11-06": "[watching → fired] FIRED. Fifth straight positive session: Thu 5 Nov FII +₹14,974.68 cr (gross buy ₹31,798 cr / sell ₹16,823 cr; exchange provisional), the largest single-day net purchase in nearly six years per Reuters (~$1.6bn). Run: 30 Oct, 2, 3, 4, 5 Nov = +₹35,808.74 cr. DIIs −₹10,444.54 cr (fifth day of selling). FIIs also cut their index-futures net short ~1.86 → ~1.37 lakh contracts (still net short: hedged). CAVEAT: the trigger's premise is 'India deployment-zone re-entry'; Friday's named engine was rotation out of AI-heavy Korea/Taiwan ('reverse AI'), which does not depend on the war. (intel IND-A1/B1)"
+  },
+  {
+   "condition": "FIIs turn net SELLERS in Indian cash equities for 3 consecutive sessions by 30 Nov (exchange provisional) — the rotation into India reverses",
+   "status": "expired",
+   "cascade": [
+    "nifty-50",
+    "inr-usd",
+    "india"
+   ],
+   "added": "2026-11-06",
+   "notes": "Successor to the fired five-session test. The 5-Nov day (the largest single-day FII buy in nearly six years, Reuters) (+₹14,974.68 cr) was tied to rotation out of AI-heavy Korea/Taiwan as much as to oil; FIIs remain net short ~1.37 lakh index-futures contracts (hedged). (intel IND-A1/B1)",
+   "note_2026-11-29": "[reviewed, stays watching] 19th straight buy session on 27 Nov; 1 NSE session left (Mon 30 Nov) -> mathematically impossible by Nov 30. Stays watching.",
+   "status_changed": "2026-11-30",
+   "status_detail": "Expired unfired — 19-session buy streak.",
+   "note_2026-11-30": "[watching → expired] EXPIRED UNFIRED 2026-11-30: 19th consecutive FII buy session on Fri 27 Nov (+₹1,634.33 cr; record ₹1,53,705 cr Nov NSDL inflow); mathematically impossible to log 3 consecutive sell sessions by 30 Nov."
   }
  ],
  "france": [
@@ -1988,6 +2003,38 @@
    "notes": "Added 2026-10-13 ($734.6bn wk to 2 Oct).",
    "status_changed": "2026-10-26",
    "note_2026-10-26": "[watching → fired] FIRES on the fifth-fall leg: $726.03bn (wk to 9 Oct, −$8.58bn) was the fifth straight weekly fall; $721.02bn (wk to 16 Oct, −$5.01bn) the sixth. The <$700bn leg not met. CONFIRMED on the 9-Oct print (two digests); 16-Oct print REPORTED (PTI). (intel IND-A2)"
+  },
+  {
+   "condition": "India's reserves fall below $700bn (weekly RBI print) by 30 Nov",
+   "status": "expired",
+   "cascade": [
+    "rbi",
+    "inr-usd",
+    "india",
+    "fii-flows"
+   ],
+   "added": "2026-10-26",
+   "notes": "$721.02bn at 16 Oct (−$64.7bn from record). Prints Fridays; ~$5–9bn/week pace in October.",
+   "note_2026-11-29": "[reviewed, stays watching] Final Nov print (wk ended 20 Nov) held at $700.90bn; stays watching.",
+   "status_changed": "2026-11-30",
+   "status_detail": "Expired unfired — held $700.90bn floor on final Nov print.",
+   "note_2026-11-30": "[watching → expired] EXPIRED UNFIRED 2026-11-30: Final November RBI WSS print (27 Nov, wk ended 20 Nov) held at $700.90bn; no further print before Dec 4."
+  },
+  {
+   "condition": "RBI foreign-currency assets fall by more than $3bn in any single week by 30 Nov (heavy intervention confirmed, ex-valuation) — first test: the 6-Nov print for the week to 30 Oct",
+   "status": "expired",
+   "cascade": [
+    "rbi",
+    "inr-usd",
+    "nifty-50",
+    "fii-flows"
+   ],
+   "added": "2026-10-31",
+   "notes": "Headline reserves mix in gold valuation (wk to 23 Oct: total −$1.27bn but FCA +$1.36bn). FCA is the cleaner intervention gauge; the forward book ($200bn short, end-Aug) is the slower one. (intel IND-A2/B2)",
+   "note_2026-11-29": "[reviewed, stays watching] FCA fell only $266mn on final Nov print; stays watching.",
+   "status_changed": "2026-11-30",
+   "status_detail": "Expired unfired — FCA -$266mn on final Nov print.",
+   "note_2026-11-30": "[watching → expired] EXPIRED UNFIRED 2026-11-30: Final November RBI WSS print showed FCA fell only -$266mn (92.2% of -$4.44bn headline drop was gold valuation)."
   }
  ],
  "russia": [

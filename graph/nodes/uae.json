@@ -3,7 +3,7 @@
  "name": "United Arab Emirates",
  "type": "country",
  "created": "2026-03-23",
- "last_updated": "2026-11-30",
+ "last_updated": "2026-12-01",
  "summary": "UAE, Day 266. Hit at sea through its national champion, not on its soil. The ADNOC L&S tanker struck in the strait north of Khasab on 17 Nov — one crew member missing (a Jordanian), 11 injured — is NAVIG8 MESSI per JMIC and Maritime Executive, a ship on Iran's November non-compliance list, which fired the graph's blacklist watch on its letter; ADNOC has confirmed the hit but not named the ship, and neither ADNOC nor the UAE government has named an attacker. Earlier ADNOC L&S hits: a Navig8-managed tanker off Oman (8 Nov) and Al Dhannah in the Gulf (15 Nov; on the list, ownership contested). Earlier still, AD Ports-linked ships and a tug off Khor Fakkan (October). Abu Dhabi condemns Iran's fire at Bahrain and Kuwait and the Houthi strike on Riyadh but is not a combatant. Watches: attribution, or a hit inside UAE waters/port, by 30 Nov — not fired (the 17-Nov hit was on the Omani side); combatant — not fired.",
  "current": {
   "status": "Day 271: FinCEN exposed ~$11.3B Iranian shadow-banking flows via UAE institutions (23 Nov); CTI Helen struck at anchor off Dibba OPL (23 nm, outside 12 nm) on 22 Nov; ADNOC Habshan–Fujairah bypass ongoing."
@@ -24,7 +24,7 @@
   },
   {
    "condition": "The UAE government or ADNOC attributes the 10-Nov attack in UAE territorial waters (or a later one) on the record, OR a further owner- or government-confirmed hit inside UAE territorial waters or at a UAE port after 10 Nov, by 30 Nov",
-   "status": "watching",
+   "status": "expired",
    "cascade": [
     "uae",
     "strait-of-hormuz",
@@ -34,8 +34,10 @@
    ],
    "added": "2026-11-11",
    "notes": "Added 11 Nov. ADNOC L&S (WAM, 10 Nov): one of its vessels 'sustained damage following an attack in the UAE's territorial waters, in the Arabian Gulf'; no ship or attacker named. India names MT Fujairah Energy (Ruwais → Dubai; four crew hurt). An on-record UAE attribution would move a state whose own waters are hit toward the `uae` combatant question; a second hit would show the ship war has moved inside the Gulf, away from the strait. (intel KIN-B1; CoS header) Wording tightened after fact-check L9 ('after 10 Nov': if Fujairah Energy proves distinct from the ADNOC ship, Tuesday's own events do not fire it).",
-   "note_2026-11-28": "[reviewed, stays watching] NOT FIRED (2026-11-28): No UAE/ADNOC attribution or new territorial-waters hit (2 days to 30 Nov deadline).",
-   "note_2026-11-30": "[reviewed, stays watching] NOT FIRED as of 12:05 IST Mon 30 Nov (final day of window): No UAE/ADNOC attribution of 10 Nov hit and no new territorial-waters/port hit."
+   "note_2026-11-30": "[reviewed, stays watching] NOT FIRED as of 12:05 IST Mon 30 Nov (final day of window): No UAE/ADNOC attribution of 10 Nov hit and no new territorial-waters/port hit.",
+   "status_changed": "2026-12-01",
+   "status_detail": "Expired unfired 30 Nov",
+   "note_2026-12-01": "[watching → expired] Window closed 30 Nov NOT FIRED: zero UAE/ADNOC attribution of 10-Nov waters hit and no new owner/government-confirmed hit inside UAE territorial waters or ports."
   }
  ],
  "top_edges": [
@@ -47,6 +49,15 @@
    "last_activated": "2026-10-13",
    "activation_count": 1,
    "context": "CONFIRMED re-alignment: Mansour bin Zayed in Riyadh (29 Sep, first senior visit since 2025 rift); Gargash 'joint Gulf action' against Iran and allies (12 Oct); UAE-built Giants Brigades lead the offensive. 7.0→7.5."
+  },
+  {
+   "to": "brent-crude",
+   "type": "related",
+   "weight": 3.5,
+   "directness": 1,
+   "last_activated": "2026-12-01",
+   "activation_count": 1,
+   "context": "Confirmed ADNOC-Japan 24M bbl crude stockpile pact pre-positioning UAE crude outside Hormuz"
   },
   {
    "to": "iran",
@@ -94,14 +105,6 @@
    "context": "B6 from intel.md: WSJ May 11 revelation (REPORTED via single primary, multi-amplified) that UAE Air Force secretly carried out airstrikes inside Iran during the war, including April 8 strike on Lavan Island oil refinery using Mirage 2000-9 (55,000 bpd capacity offline months). UAE moves from passive US host to ONLY thi"
   },
   {
-   "to": "brent-crude",
-   "type": "related",
-   "weight": 2.2,
-   "directness": 1,
-   "last_activated": "2026-04-29",
-   "activation_count": 0
-  },
-  {
    "to": "opec-plus",
    "type": "related",
    "weight": 2.1,
@@ -111,6 +114,11 @@
   }
  ],
  "recent_signals": [
+  {
+   "date": "2026-12-01",
+   "headline": "Nov 30 UAE/ADNOC 10-Nov attribution or new territorial-waters/port hit trigger expired unfired. On Nov 30/Dec 1, ADNOC and Japan's METI finalized a crude stockpile pact—Japan to buy up to 8M bbl and ADNOC gaining 16M bbl additional Japanese storage (tripling footprint to 24M bbl outside Hormuz; Japan Times, gCaptain). Separately, UAE diplomat Lana Nusseibeh gained ground in UNSG straw polling (Jerusalem Post, Times of Israel).",
+   "verification": "CONFIRMED"
+  },
   {
    "date": "2026-11-28",
    "headline": "No new Iranian fire or territorial-waters hit on 27-28 Nov. UAE condemned the 26 Nov Kuwait strike as a 'flagrant violation of sovereignty.' Commercially, SCMP reported state-owned Chinese firm Honghua Group navigated Hormuz disruptions to deliver and install two AI-enabled drilling rigs for ADNOC Drilling's offshore Zakum field under a $1.54B contract (REPORTED). (Sources: Gulf News, SCMP via UA.NEWS)",

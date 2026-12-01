@@ -3,7 +3,7 @@
  "name": "US 10-Year Treasury Yield",
  "type": "index",
  "created": "2026-03-23",
- "last_updated": "2026-11-30",
+ "last_updated": "2026-12-01",
  "summary": "US 10-year, Day 266. The 10-year fell to 5.04% (par, 19 Nov) from 5.15% a week earlier and traded just below 5% intraday on 20 Nov, while high-yield spreads widened to 3.52% (+29bp since 13 Nov) as US tech sold off — the 'yields down, credit wider' pattern of a growth scare, not a benign oil-led rally. The drivers are weak US data (Philly Fed 6.3), flight to quality in the AI rout and a market dropping the 50bp December hike tail; oil's fall contributes through lower breakevens (2.16%). Deployment condition 2 (10Y below 5% with credit not widening) still fails: even a sub-5% close would fail the credit leg. The rally spilled into Indian bonds (~7.19%). Watch: HY OAS above 3.75% with the 10Y below 5% by 30 Nov — closer on both legs, not fired (needs +23bp).",
  "current": {
   "price": "4.94% (Fri 27 Nov Treasury par FINAL; 2Y 4.69%, 30Y 5.33%; HY OAS 3.77%)",
@@ -12,9 +12,12 @@
   "delta_1d": "−3bp (19 Nov par)",
   "level": "5.04% par (19 Nov); 5.07 (18 Nov); 5.15 (13 Nov)",
   "note": "Condition 2 FAILS: 10Y par 5.04% and HY OAS widening (3.43 → 3.47 → 3.52%, 17–19 Nov)",
-  "hy_oas": "3.77% (FRED BAMLH0A0HYM2, 26 Nov, +5 bps vs 24 Nov)",
+  "hy_oas": "3.68% (Nov 27)",
   "status": "5th straight close <5.00%, only 6 bps below deployment gate",
-  "yield_10y": "4.94% (US Treasury par Fri 27 Nov FINAL, +9 bps; 2Y 4.69% +8 bps, 30Y 5.33% +9 bps)"
+  "yield_10y": "4.94% (US Treasury par Fri 27 Nov FINAL, +9 bps; 2Y 4.69% +8 bps, 30Y 5.33% +9 bps)",
+  "us_10y": "4.93%",
+  "us_2y": "4.74%",
+  "us_30y": "5.31%"
  },
  "active_triggers": [
   {
@@ -65,11 +68,11 @@
   {
    "to": "gold",
    "type": "real_yield_suppression_caps_zero_yield_gold",
-   "weight": 2.0,
+   "weight": 3.0,
    "directness": 2,
-   "last_activated": "2026-10-31",
-   "activation_count": 3,
-   "context": "2026-10-31: activation, weight held; relationship INVERTED again — 30 Oct real yield −3bp, gold −3.3% (as on 22–23 Oct). Gold trades Fed-hike pricing and liquidity, not the real-yield level. (markets C4)"
+   "last_activated": "2026-12-01",
+   "activation_count": 4,
+   "context": "Confirmed US 2Y jump to 4.74% capping gold at $3,659 (-0.19%) despite Hormuz/Riyadh escalations"
   },
   {
    "to": "semiconductors",
@@ -90,6 +93,11 @@
   }
  ],
  "recent_signals": [
+  {
+   "date": "2026-12-01",
+   "headline": "Official US Treasury par yields flattened Mon Nov 30: US 2Y jumped +5bp to 4.74% (+13bp in 3 sessions), while 10Y edged -1bp to 4.93% (6th straight close <5.00% gate) and 30Y dipped -2bp to 5.31%. FRED HY OAS tightened -9bp to 3.68% (Nov 27; HYG $76.62), confirming zero bank-seizure contagion (US Treasury, FRED).",
+   "verification": "CONFIRMED"
+  },
   {
    "date": "2026-11-30",
    "headline": "US Treasury par yields hold Fri Nov 27 final closes ahead of NY open: 2Y 4.69%, 10Y 4.94% (6 bps below 5.00% deployment gate; 5th straight close <5.00%), 30Y 5.33%; FRED HY OAS 3.77% (26 Nov). (Source: US Treasury par CSV, FRED via market-data.json)",
@@ -119,11 +127,6 @@
    "date": "2026-11-20",
    "headline": "US 10-year, 19–20 Nov: Treasury par 5.04% on 19 Nov (2Y 4.76%, 30Y 5.40%) from 5.07% (18 Nov) and 5.15% (13 Nov); ^TNX ~4.98 intraday Fri (below 5% — not a close; Friday's par posts after the US close). HY OAS (FRED) 3.47% (18 Nov) → 3.52% (19 Nov), +29bp since 13 Nov — WIDENING. 10Y breakeven 2.16% (19 Nov) from 2.24% (13 Nov), −8bp as oil fell. Drivers: weak data (Philly Fed 6.3; claims 203k vs 197k), flight to quality in the AI rout (TLT +0.6%, LQD +0.4% Fri; HYG flat), and the 50bp December tail vanishing. A falling 10Y with widening spreads is a growth/AI scare, not an all-clear. Crisis share ~20–30% of the week's yield fall via oil → breakevens (estimate). Spillover: India's 10Y ~7.19% from 7.25% (Reuters: 'Treasury rally spills over to Indian bonds'). DEPLOYMENT CONDITION 2 FAILS — the 10Y par is still 5.04% and the credit leg fails on widening even if Friday closes below 5%. Watch (HY OAS >3.75% with the 10Y <5%): closer on both legs, not fired. (Sources: Treasury par CSV; FRED BAMLH0A0HYM2, T10YIE; yfinance; Reuters; markets.md A, C7, G; intel MAC A-3; CoS R12)",
    "verification": "CONFIRMED (prints) / REPORTED (causes)"
-  },
-  {
-   "date": "2026-11-19",
-   "headline": "US 10-year, 16–18 Nov: par 5.12% / 5.10% / 5.07% (Treasury CSV; ^TNX 5.066 Wed) — still above 5%, easing 8bp from 13 Nov's 5.15% while credit widened: HY OAS (FRED) 3.23% (13 Nov) → 3.34% (16 Nov) → 3.43% (17 Nov), +23bp from 12 Nov's 3.20%; 18 Nov not posted. 2Y 4.83 / 4.80 / 4.80; 30Y 5.46 / 5.46 / 5.41. The pattern the watch is built for (yields down, credit wider) has started, but neither leg is met (OAS needs +32bp; 10Y >5%). Deployment condition 2 now FAILS on both legs. The Fed minutes tie the rate path to war energy inflation (share unknown); no outlet ties the credit move to the war.",
-   "verification": "CONFIRMED (Treasury, FRED)"
   }
  ],
  "historical_summaries": [
@@ -159,7 +162,7 @@
   },
   {
    "period": "2026-11",
-   "summary": "1 signals archived. [2026-11-15] Treasury.gov par 13 Nov: 2Y 4.88% (+2bp), 10Y 5.15% (+5bp; the highest close since 19 Oct — CoS re-checked the CSV; 2026 high 5.31% on 5 Oct), 30Y 5.47% (+4bp); 2s10s 27bp from...",
+   "summary": "1 signals archived. [2026-11-19] US 10-year, 16–18 Nov: par 5.12% / 5.10% / 5.07% (Treasury CSV; ^TNX 5.066 Wed) — still above 5%, easing 8bp from 13 Nov's 5.15% while credit widened: HY OAS (FRED) 3.23% (13...",
    "signal_count": 1,
    "auto": true
   }

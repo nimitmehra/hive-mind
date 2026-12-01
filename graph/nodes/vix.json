@@ -3,13 +3,14 @@
  "name": "VIX (CBOE Volatility Index)",
  "type": "index",
  "created": "2026-05-13",
- "last_updated": "2026-11-29",
+ "last_updated": "2026-12-01",
  "summary": "VIX, Day 266. 28.44 at the 19-Nov close (+15.8%), ~28.5 live on 20 Nov with a high near 29.7 — the highest since March (CNBC) and well above the graph's 25 'kinetic' marker for a second straight day. But the crossing came at 21:00 IST Thursday with the AMD short report and the peak at ~22:35 IST with Anthropic's IPO open; no Trump strike order, Iranian ballistic launch or Israeli enrichment strike falls in those minutes, so it is logged as a non-kinetic spike and the watch stays closest, not fired. Equity volatility is pricing the AI unwind and the growth scare, not Hormuz.",
  "current": {
-  "price": "23.81 (Fri 27 Nov FINAL, -11.16% 1D)",
+  "price": "21.96",
   "read": "Broke cleanly back below 25 kinetic marker on Black Friday AI/chip relief rally.",
   "driver": "AI unwind + weak data; war a minor contributor",
-  "status": "Back below 25 kinetic marker"
+  "status": "Back below 25 kinetic marker",
+  "daily_change": "-7.77%"
  },
  "active_triggers": [
   {
@@ -68,6 +69,11 @@
   }
  ],
  "recent_signals": [
+  {
+   "date": "2026-12-01",
+   "headline": "VIX fell -7.77% to 21.96 on Mon Nov 30, comfortably below the 25 stress threshold as Wall Street closed November with a tech rebound (market-data.json).",
+   "verification": "CONFIRMED"
+  },
   {
    "date": "2026-11-28",
    "headline": "VIX plunged -11.16% on Fri 27 Nov to 23.81 (vs 26.80 on 26 Nov / 28.29 on 25 Nov), breaking cleanly back below the 25 kinetic marker as US equities posted their best week since Apr 2025. (Sources: market-data.json)",
@@ -137,6 +143,11 @@
    "date": "2026-11-28",
    "price": "23.81 (-11.16%)",
    "trigger": "Broke back below 25 kinetic marker during Black Friday AI/chip relief rally."
+  },
+  {
+   "date": "2026-12-01",
+   "price": "21.96 (-7.77% Mon)",
+   "trigger": "Daily move >3%: Wall Street Nov 30 tech rebound pushed VIX well below 25"
   }
  ]
 }

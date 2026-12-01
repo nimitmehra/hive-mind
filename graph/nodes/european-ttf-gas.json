@@ -3,24 +3,20 @@
  "name": "European TTF Natural Gas",
  "type": "commodity",
  "created": "2026-03-28",
- "last_updated": "2026-11-30",
+ "last_updated": "2026-12-01",
  "summary": "European gas (TTF), Day 266. TTF had given back most of its October war premium — from above €100 in late October to €80.85 on 18 Nov on mild weather and record US LNG — but rose 8% in two days to ~€87 on 20 Nov, and the reason is winter supply, not the war: Norwegian outages (Troll, Aasgard, and Visund out to 1 January), a cold snap and EU storage near 70%, the lowest for the date since at least 2011. Hormuz is background (~15–25% of the move by estimate). That leaves Europe exposed into January–February: Qatar's force majeure runs to at least end-December, market reporting says Europe receives no Qatari cargoes, and US cargoes are turning to Asia as JKM rises. The ECB is watching ('very significant pressures'; gas 'concerns us'). Watches: settle above €120 or below €80 by 31 Dec — not fired, below-€80 leg further; €70 sustained (active) — stays active.",
  "current": {
-  "price": "€84.85/MWh Fri post-settle (€83.20 prelim, roll_warning) / ~€85.95 Mon rebound",
+  "price": "€85.83/MWh",
   "driver": "Milder NW Europe weather + Norwegian pipeline rebound (+167 GWh/day); decoupled from $95+ Brent; EU storage <69%.",
   "delta_1m": "+8.0% in two days (18→20 Nov); −4.0% w/w",
   "regime": "WINTER SUPPLY SQUEEZE (NON-WAR) REVERSES THE PREMIUM UNWIND: from €80.85 back to ~€87 on Norway and cold; storage lowest for the date since 2011",
   "storage": "67.2%–67.8% full (GIE; ~10pp below 2025, ~18pp below 5Y norm)",
   "delta_1d": "+0.28%",
-  "eu_storage": "68-70% (vs ~86% 5Y avg)",
-  "status": "Decoupling from Brent on Norwegian flow recovery, €4.85 above €80 floor"
+  "eu_storage": "66-68%",
+  "status": "Decoupling from Brent on Norwegian flow recovery, €4.85 above €80 floor",
+  "daily_change": "+3.17%"
  },
  "price_snapshots": [
-  {
-   "date": "2026-10-13",
-   "price": "€84.74 close 12 Oct (+4.05%); €86.65 13 Oct — +18% since 22 Sep",
-   "trigger": "Hormuz LNG-carrier attacks + Qatar Oct LNG 0.6 Mt + cold forecast; storage 73.6%"
-  },
   {
    "date": "2026-10-26",
    "price": "€97.19 intraday 26 Oct (highest since late 2022); €93.85 close 23 Oct",
@@ -55,6 +51,11 @@
    "date": "2026-11-28",
    "price": "€83.20/MWh (-4.70%)",
    "trigger": "Sharpest weekly drop on milder NW Europe weather & +167 GWh/d Norway rebound; approaching €80 floor trigger despite <69% EU storage."
+  },
+  {
+   "date": "2026-12-01",
+   "price": "€85.83/MWh (+3.17% Mon)",
+   "trigger": "Daily move >3%: cold snap through Dec 10, 66-68% EU storage, Norway Visund/Troll outages"
   }
  ],
  "active_triggers": [
@@ -102,11 +103,11 @@
   {
    "to": "ecb",
    "type": "ttf_4_63_percent_acceleration_creeping_pricing_in_lagarde_new_energy_shock_framework",
-   "weight": 7.5,
+   "weight": 8.0,
    "directness": 1,
-   "last_activated": "2026-11-28",
-   "activation_count": 4,
-   "context": "TTF dropped -4.70% to €83.20/MWh on mild weather & Norway rebound, easing acute energy-spike tail while 17 Dec +25bp remains >90% priced."
+   "last_activated": "2026-12-01",
+   "activation_count": 5,
+   "context": "Confirmed TTF +3.17% to €85.83/MWh with >90% swaps pricing Dec 17 25bp ECB hike"
   },
   {
    "to": "qatar",
@@ -127,6 +128,11 @@
   }
  ],
  "recent_signals": [
+  {
+   "date": "2026-12-01",
+   "headline": "Front-month TTF settled Mon Nov 30 at €85.83/MWh (+3.17% d/d; €5.83 above €80 floor, active >€70) on a cold snap through Dec 10, EU storage at 66–68% (~10pp below prior year; GIE), and Norway Visund/Troll outages. Structurally, Argentina greenlit a $24B gas export project accelerated by Iran-war LNG disruptions (first in graph; AP News, market-data.json).",
+   "verification": "CONFIRMED"
+  },
   {
    "date": "2026-11-30",
    "headline": "Front-month Dutch TTF settled Fri Nov 27 at €83.20/MWh prelim / €84.85 post-settle (roll_warning: true), rebounding ~3.55% Monday toward €85.95/MWh on north-west European cold-snap revisions. GIE places EU underground storage at 67.2%–67.8% (~10pp below prior year, well below ~86% 5Y norm); Norwegian flows partially recovered from earlier Nov outages. (Source: market-data.json, Trading Economics, Hellenic Shipping News/GIE)",
@@ -156,11 +162,6 @@
    "date": "2026-11-25",
    "headline": "European TTF front-month (TTF=F) climbed +2.15% on Tue 24 Nov to €91.67/MWh (+8.5% since 19 Nov's €84.46, after intraday €93–96 on 23 Nov), driven by a northwest Europe cold snap (3–5°C below norm), Norwegian outages (Visund extended to 1 Jan, Troll/Åsgard reductions), and EU gas storage falling to 68.9% (~20pp below 5-yr avg, Germany near/below 60%). War share ~15–25% (structural Qatari LNG absence removes winter cushion). (Source: yfinance TTF=F, GIE/AGSI+, OilPrice, TradingEconomics)",
    "verification": "CONFIRMED"
-  },
-  {
-   "date": "2026-11-20",
-   "headline": "TTF +8% IN TWO DAYS — NORWAY AND THE WEATHER, NOT THE WAR (19–20 Nov): €80.85 (Wed) → €84.46 (Thu, +4.5%) → ~€87.30 (Fri 19:30 IST bar, thin prints, +3.4%) — yfinance front month, not the ICE Endex settlement. Drivers (REPORTED; Reuters headline 'Norwegian outage, cooler weather forecast'; trade-press relays): Norwegian outages (Troll, Aasgard; Visund out to 1 Jan; exports 285.7 mcm/d vs ~335), a NW Europe cold snap (~3.9°C lower over the weekend), and EU storage ~69.8% — the lowest for the date since at least 2011 (secondary relays; an oilpriceapi blog citing AGSI+ has 71.24% on gas day 11 Nov, also the lowest for the date; AGSI+ not read directly). Hormuz is background (OilPrice headline 'as Hormuz Risks Resurface'; Tradingpedia adds the Riyadh missiles and IRGC mine claims for Friday) — war share ~15–25% (estimate). EnergyNow: 'US LNG Exports to Europe Decline as Asia Prices Surge' (headline; JKM number not found). ECB's Santos Pereira (Fri): 'very significant pressures'; gas 'concerns us'. The below-€80 leg of the €120/€80 watch moves FURTHER. (Sources: yfinance TTF=F; Reuters via TradingView; EnergyRiskIQ; oilpriceapi.com; markets.md A, B, C5, F; intel ISR B-4, B-5, MAC A-8; CoS R7)",
-   "verification": "CONFIRMED (prices) / REPORTED (causes)"
   }
  ],
  "historical_summaries": [
@@ -196,7 +197,7 @@
   },
   {
    "period": "2026-11",
-   "summary": "1 signals archived. [2026-11-19] TTF −11.1% Fri → Wed: €90.95 (13 Nov) → €84.75 (Mon 16, −6.8%) → €85.40 (Tue) → €80.85 (Wed 18, −5.3%; intraday low €80.385) → €82.45 live 13:16 IST Thu (+2.0%) — yfinance...",
+   "summary": "1 signals archived. [2026-11-20] TTF +8% IN TWO DAYS — NORWAY AND THE WEATHER, NOT THE WAR (19–20 Nov): €80.85 (Wed) → €84.46 (Thu, +4.5%) → ~€87.30 (Fri 19:30 IST bar, thin prints, +3.4%) — yfinance front...",
    "signal_count": 1,
    "auto": true
   }
