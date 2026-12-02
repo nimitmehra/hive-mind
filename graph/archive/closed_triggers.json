@@ -29,6 +29,23 @@
    "note_2026-06-03": "RESOLVED untripped. The 14-day window (by 2026-05-24) closed with no second Gulf-state IRGC-network arrest sweep following Bahrain's May 9 detentions — the predicted US-led intel-sharing-and-disruption campaign against IRGC funding architecture did not materialise across the Gulf. Marked resolved on overdue-node refresh (node had been stale since 12 May).",
    "note_2026-06-06": "Unchanged — STAYS RESOLVED. The 5-6 June overnight salvo against Bahrain (intercepted/missed, zero casualties) is a kinetic event, not an internal IRGC-network arrest sweep; it does not bear on this trigger.",
    "note_2026-06-10": "Unchanged — STAYS RESOLVED. The June 10 IRGC strike on the Fifth Fleet HQ (intercepted, zero damage per US official; IRGC hit-claim denied) is a kinetic performative-deterrence event, not an internal IRGC-network arrest sweep; it does not bear on this trigger."
+  },
+  {
+   "condition": "Bahrain, the US or CENTCOM confirms (on the record, or 2+ outlets with their own officials) Iranian fire hitting a US or Bahraini military site in Bahrain, by 30 Nov",
+   "status": "expired",
+   "cascade": [
+    "bahrain",
+    "united-states",
+    "iran",
+    "brent-crude",
+    "strait-of-hormuz"
+   ],
+   "added": "2026-11-13",
+   "notes": "Added 13 Nov. The IRGC claims it 'targeted and destroyed' a US early-warning radar 'on the island of Bahrain' in response to the 'enemy's air attack on a telecommunications tower in Sirik' (first relays 07:42–07:45 IST Fri; Mehr English). Reuters (via Al Jazeera) and ToI: the first Iranian claim of an attack on US military assets in a Gulf state 'since early September'. Bahrain, the US and CENTCOM silent. A confirmed hit would be the first confirmed Iranian fire on a Gulf state hosting US forces since September; the hold rule's resets name only Oman — a reset on this is a USER decision, not applied. Does NOT fire on IRGC statements or relays alone. (intel KIN-A2; CoS R5)",
+   "note_2026-11-30": "[reviewed, stays watching] NOT FIRED as of 12:05 IST Mon 30 Nov (final day of window): Quiet 48h across GCC hosts; no confirmation of Iranian fire hitting a US/Bahraini military site.",
+   "status_changed": "2026-12-01",
+   "status_detail": "Expired unfired 30 Nov",
+   "note_2026-12-01": "[watching → expired] Window closed 30 Nov NOT FIRED: zero US, Bahraini, or CENTCOM confirmation of Iranian fire hitting a US or Bahraini military site in Bahrain."
   }
  ],
  "brent-crude": [
@@ -229,6 +246,23 @@
    "note_2026-11-11": "[reviewed, stays watching] NOT FIRED — the 10-Nov leg failed ($91.49 vs >$103.24); only tonight's 11-Nov settle (~01:00 IST Thu) remains, needing ~+12% — effectively dead; expires then. (intel MAC-A1)",
    "status_changed": "2026-11-12",
    "note_2026-11-12": "[watching → expired] EXPIRED — NOT FIRED. Settles 9–11 Nov: $92.57, $91.49, $92.76 (11-Nov settle: Reuters relay, Kitco, yfinance) — none above $103.24; no Monday open above $100. (intel MAC-A1/A5)"
+  },
+  {
+   "condition": "Front-month Brent settles back ABOVE $100 on any day 5–30 Nov (the war premium re-enters: a qualifying US strike, or the deal track visibly collapsing) — OR settles BELOW $85 (Goldman's relayed fair value; a deal or Hormuz volumes reprice fundamentals)",
+   "status": "expired",
+   "cascade": [
+    "brent-crude",
+    "inr-usd",
+    "india",
+    "nifty-50",
+    "fed"
+   ],
+   "added": "2026-11-05",
+   "notes": "Set 5 Nov after the event-premium unwind test fired on the 4-Nov settle ($94.62). The fall came on rhetoric (Vance's post), not on a deal; CIBC calls it 'overdone'. Count only the contract front on the settle date (January expires ~30 Nov). (intel MAC-A1; CoS R1)",
+   "note_2026-11-30": "[reviewed, stays watching] NOT FIRED as of 12:05 IST Mon 30 Nov (final NYSE session of window): Jan BZF27.NYM live at $96.50 (+1.11%), $3.50 below $100 gate.",
+   "status_changed": "2026-12-01",
+   "status_detail": "Expired unfired 30 Nov",
+   "note_2026-12-01": "[watching → expired] Window closed 30 Nov NOT FIRED: Jan Brent (BZF27.NYM) expired 30 Nov at $95.66/bbl (+0.23%), never settling >$100 or <$85 across 5–30 Nov."
   }
  ],
  "cf-industries": [
@@ -319,6 +353,23 @@
    "note_2026-11-19": "[reviewed, stays watching] PENDING to 20 Nov — CLOSER, not fired. Trump–Xi met ~11:06–12:15 IST Thu at Kylin Villa; Trump at the table: 'Both the United States and China have an interest in ensuring that energy flows through the Strait of Hormuz' and 'Iran cannot have a nuclear weapon, we both feel that very strongly' (REPORTED, NBC/Fox). Those are a US president's words, not a Chinese or joint readout; no Xinhua/MFA readout of the talks published at ~13:00 IST; the trilateral is still 'later today'. Re-check the Chinese readouts after the trilateral. (intel DIP A-3)",
    "status_changed": "2026-11-20",
    "note_2026-11-20": "[watching → expired] EXPIRED UNFIRED at its 20-Nov deadline (CoS R8). Its own 19-Nov test: a CHINESE or JOINT readout naming Iran or Hormuz — not a US president's words. China's MFA readouts (CONFIRMED, read on fmprc.gov.cn): the Xi–Trump readout (updated 19 Nov 18:00 Beijing) covers Taiwan, trade, fentanyl, AI security and cooperation in 'farm products, energy, super intelligence and other fields' — no Iran, Hormuz or Middle East; the trilateral readout (updated 22:15 Beijing) names only 'the Ukraine crisis, preventing the proliferation of nuclear weapons, the Middle East situation, and the Korean Peninsula', with Xi on keeping energy supply chains 'stable and unimpeded'. The joint four-point 'China-Russia-U.S. Heads of State Declaration Toward Peace' (UN reform; refined-product supply; nuclear risk; the ICC) omits Iran (ABC: it 'made no mention of' Ukraine or the war with Iran; read via relays, full text not read). 'The Middle East situation' is not 'Iran'; the declaration's oil point is not 'Hormuz'. The only Shenzhen words naming Hormuz and Iran remain Trump's own at the table (REPORTED, NBC/Fox, 19 Nov). (intel DIP A-4; CoS R8)"
+  },
+  {
+   "condition": "China is named as a guarantor in any US–Iran or Iran–Saudi paper, OR a joint Iran–Saudi–China statement comes out of envoy Zhai Jun's November tour, by 30 Nov",
+   "status": "expired",
+   "cascade": [
+    "china",
+    "iran",
+    "saudi-arabia",
+    "oman",
+    "brent-crude"
+   ],
+   "added": "2026-11-03",
+   "notes": "2 Nov: Wang Yi met Bagheri Kani and al-Aiban the same day; Xi received Sultan Haitham; Zhai Jun tours Iran/Oman/Saudi early–mid Nov. Leaked drafts (Al Arabiya 30 Oct; Al-Araby Al-Jadeed 31 Oct) name China as a possible guarantor — unconfirmed by any party. (intel DIP-B1, DIP-A3)",
+   "note_2026-11-30": "[reviewed, stays watching] NOT FIRED as of 12:05 IST Mon 30 Nov (final day of window): Zhai Jun tour concluded with People's Daily op-ed only; no joint Iran–Saudi–China statement or guarantor naming.",
+   "status_changed": "2026-12-01",
+   "status_detail": "Expired unfired 30 Nov",
+   "note_2026-12-01": "[watching → expired] Window closed 30 Nov NOT FIRED: no China guarantor naming or joint Iran–Saudi–China statement; Beijing focus on Kim Jong Un state visit."
   }
  ],
  "defense-sector": [
@@ -826,6 +877,23 @@
    "status_changed": "2026-11-03",
    "note_2026-11-03": "[watching → failed] FAILED (2 Nov) on the reading applied since 26 Oct (any coalition-announced interception over Riyadh city or region): 'Two drones intercepted and destroyed in the Riyadh region' (al-Maliki/SPA, 2 Nov); the only windows ending before 9 Nov (1–7, 2–8 Nov) contain 2 Nov. CAVEAT: the 30 Oct, 31 Oct and 2 Nov Riyadh-area drones were UNATTRIBUTED and UNCLAIMED — what fails is 'Riyadh got seven quiet days', not proof that the Houthis themselves kept firing at Riyadh; on a Houthi-attributed-only reading the last Riyadh launch was 29 Oct. Implication NOT established: the test failed on unattributed launches, so it shows Riyadh got no quiet week, not that the Houthis kept firing (Bahrain's FM points to attacks 'from Iraq'). (intel SAU-A2/A4; CoS reconciliation)",
    "status_detail": "failed"
+  },
+  {
+   "condition": "Houthi forces enter Aden governorate's city limits, OR take the Tur al-Bahah camp or the heights overlooking Bab el-Mandeb, confirmed by Reuters/AFP/AP, by 30 Nov",
+   "status": "expired",
+   "cascade": [
+    "houthis",
+    "red-sea",
+    "saudi-arabia",
+    "shipping-tankers",
+    "brent-crude"
+   ],
+   "added": "2026-11-04",
+   "notes": "Reuters (2 Nov, four military sources): ~80 km from Aden, closest since 2015; Maqatirah taken; fighting reached Tur al-Bahah. Control of the Bab el-Mandeb heights would put the Red Sea lane under land-based Houthi guns from both shores of Perim. (intel SAU-B1)",
+   "note_2026-11-30": "[reviewed, stays watching] NOT FIRED as of 12:05 IST Mon 30 Nov (final day of window): Coalition drew 'red line' around Aden; no Reuters/AFP/AP confirmation of Houthi entry into Aden city limits or Tur al-Bahah.",
+   "status_changed": "2026-12-01",
+   "status_detail": "Expired unfired 30 Nov",
+   "note_2026-12-01": "[watching → expired] Window closed 30 Nov NOT FIRED: zero Reuters/AFP/AP confirmation of Houthi entry into Aden city limits or capture of Tur al-Bahah."
   }
  ],
  "india": [
@@ -967,6 +1035,22 @@
    "note_2026-11-12": "[reviewed, stays watching] PENDING today ~16:00 IST — new polls: Mint 6.0% (5.9–6.2%), Informist 6.0%, Bloomberg Economics 6.1%, ICRA 6.1%, Nirmal Bang 6%; BS 6.05%; Reuters 5.93% the only median below 6.0. Near a coin-flip that leans to fire. (intel IND-A7)",
    "status_changed": "2026-11-13",
    "note_2026-11-13": "[watching → fired] FIRED — October CPI 6.09% (provisional; PIB 16:00 IST 12 Nov; Reuters, Xinhua, BusinessToday, ThePrint, Tribune carry the same figure). The trigger's 12-Nov note set the test at ≥6.0%. September 5.54% (final, unrevised); food 8.94%; rural 6.63%, urban 5.41%. Reuters: 'breaching the central bank's 6% limit for the first time under the new series'. Cascade: a 4 Dec RBI hike now consensus (ICRA 'almost certain'); India 10Y 7.31% Fri; deployment condition 3's inflation leg fails on both readings. Caveat: one monthly breach is not a formal target failure (three quarters averaging >6%). (intel IND-A1/A2; CoS R7)"
+  },
+  {
+   "condition": "India publicly ATTRIBUTES the Al Jusufi attack (MEA names Iran or any party) OR suspends/advises against India-flagged dhow and coastal trade through Hormuz/Musandam waters, by 30 Nov",
+   "status": "expired",
+   "cascade": [
+    "india",
+    "strait-of-hormuz",
+    "iran",
+    "oman"
+   ],
+   "added": "2026-11-03",
+   "notes": "MEA (3 Nov) 'condemns' and calls for 'conclusion of ongoing negotiations' but names no attacker — the line New Delhi has held all war. An attribution would end India's studied neutrality; a trade advisory would show the campaign now constrains Indian coastal commerce, not just tanker crews. (intel KIN-B2, IND-B1)",
+   "note_2026-11-30": "[reviewed, stays watching] NOT FIRED as of 12:05 IST Mon 30 Nov (final day of window): No MEA attribution or dhow-trade advisory issued.",
+   "status_changed": "2026-12-01",
+   "status_detail": "Expired unfired 30 Nov",
+   "note_2026-12-01": "[watching → expired] Window closed 30 Nov NOT FIRED: neither MEA nor DG Shipping attributed MSV Al Jusufi or issued a Hormuz dhow advisory."
   }
  ],
  "indian-oil-marketing": [
@@ -1098,6 +1182,21 @@
    "notes": "Set 5 Nov after the single-close cap trigger fired on PTI's final 94.46 (4 Nov) and the rupee was re-capped at 94.50 on Thursday despite a ~$9 oil fall. A STRICTER test than the fired single-close trigger: separates a defended ceiling from a broken one. (intel IND-A2; CoS R4)",
    "status_changed": "2026-11-06",
    "note_2026-11-06": "[watching → fired] FIRED on the first leg. PTI closes: Thu 5 Nov 94.41 (final); Fri 6 Nov 93.89 (provisional, +52 paise). Reuters 94.4750 and 93.9050 agree on side. Friday is the rupee's strongest since 22 Apr (Reuters). The cap is gone, not merely pierced. LOG THE CAUSE: mainly flows (FII ₹14,975 cr Thu; Parmar: 'a flow-driven strength'), with softer crude a named secondary factor (Parmar 'softer crude oil, easing yields'; Reuters 'post-midterm oil fall'; PTI). At India's 15:30 IST rupee closes January Brent was ~$102.3 (Wed), ~$96.0 (Thu), ~$97 (Fri): Thu→Fri Brent ~+$1 while the rupee gained 52 paise, but Friday's intraday rally tracked a ~$4 Brent slide. Wednesday's $94.62 settle came after Wednesday's rupee close and is the wrong comparator. Confirm Friday's PTI final (~20:45 IST). No RBI action named. Friday's PTI figure is provisional (61 paise inside the line). Successor watch added (a PTI close weaker than 95.00 by 30 Nov). (intel IND-A2)"
+  },
+  {
+   "condition": "USD/INR posts a PTI close weaker than 95.00 by 30 Nov — the flow-driven gain reverses (a qualifying strike or an AI-trade rebound pulling money out)",
+   "status": "expired",
+   "cascade": [
+    "nifty-50",
+    "rbi",
+    "india"
+   ],
+   "added": "2026-11-06",
+   "notes": "Successor to the fired two-close test (94.41, 93.89 PTI). Friday's +52 paise came mainly on flows (see the fired two-close note). The `brent-crude → inr-usd` edge (10.0, asymmetric) says an oil spike reaches the rupee in full. (intel IND-A2)",
+   "note_2026-11-30": "[reviewed, stays watching] NOT FIRED as of 12:05 IST Mon 30 Nov (final day of window): Rebounded to ₹92.81 PTI / ₹92.59 spot (₹2.41 buffer).",
+   "status_changed": "2026-12-01",
+   "status_detail": "Expired unfired 30 Nov",
+   "note_2026-12-01": "[watching → expired] Window closed 30 Nov NOT FIRED: USD/INR rallied 65p to ₹92.35 PTI close on 30 Nov (₹2.65 buffer below ₹95.00), best month in 8 years."
   }
  ],
  "iran": [
@@ -1489,6 +1588,23 @@
    "note_2026-11-06": "[reviewed, stays watching] PENDING, STRONGER — consultations closed Thu 5 Nov: Eisenkot 67, Netanyahu 46, all 7 UTJ MKs no one (CONFIRMED). Herzog announces Sunday 8 Nov (11 Nov is the legal deadline); he said forming a government is 'not entirely clear'. Liberman lifted his Haredi veto (X, 6 Nov) but kept 'no Arab-list props' and 'no new election'. (intel ISR-A1/A2)",
    "status_changed": "2026-11-08",
    "note_2026-11-08": "[watching → fired] FIRED. Herzog announced Sat 7 Nov ~21:46–21:49 Israel that he will give Gadi Eisenkot the first mandate to form a government (consultations: Eisenkot 67, Netanyahu 46); the formal hand-over is at 17:00 Israel Sun 8 Nov (20:30 IST). Netanyahu called for a 'national unity government' that 'will permanently remove the nuclear threat from Iran'; Eisenkot's Yashar: 'pathetic spin'. Shas: reports it will join Eisenkot are 'total fake news'. Haaretz (one unnamed source): Ra'am would vote him in without a coalition deal; Liberman still refuses reliance on Arab parties. Knesset sworn in Tue 10 Nov (Speaker fight). CONFIRMED. (intel ISR-A1/A2)"
+  },
+  {
+   "condition": "Israel's security cabinet approves military action against Iran (reported by two independent Israeli outlets with their own sources, or confirmed by the PMO or IDF), OR an Israeli strike on Iranian territory is confirmed, by 30 Nov",
+   "status": "expired",
+   "cascade": [
+    "israel",
+    "iran",
+    "brent-crude",
+    "united-states",
+    "strait-of-hormuz"
+   ],
+   "added": "2026-11-12",
+   "notes": "Added 12 Nov. Kan (Gili Cohen, 11 Nov; single origin): the security cabinet/'political echelon' instructed the IDF to raise readiness toward a strike in Iran, and the cabinet has not met for a month; Ynet (Eichner): the cabinet meets Sun 15 Nov, its first since 4 Oct, and 'may now approve action against Iran'; N12: Zamir opposes; Eisenkot wrote to the PM and AG; Section 40 requires a cabinet decision. No open trigger covered an Israeli non-nuclear strike on Iran. Dated tell: 15 Nov. Does NOT fire on readiness reports or relays ('Netanyahu orders…'). (intel ISR-A1; CoS header)",
+   "note_2026-11-30": "[reviewed, stays watching] NOT FIRED as of 12:05 IST Mon 30 Nov (final day of window): Cabinet approved Gaza ISF pilot, not Iran strike; Night 10 quiet.",
+   "status_changed": "2026-12-01",
+   "status_detail": "Expired unfired 30 Nov",
+   "note_2026-12-01": "[watching → expired] Window closed 30 Nov NOT FIRED: Night 11 quiet on mainland Iran; no security cabinet strike vote; Trump publicly blocked unilateral strike until new government forms."
   }
  ],
  "kospi": [
@@ -1787,6 +1903,17 @@
    "notes": "REVIEWED 2026-09-22 — STAYS WATCHING — no toll; Salalah meeting undated.\n[prior] REVIEWED 2026-09-17 — STAYS WATCHING — Iran still seeks fees; Oman rejects (Iranian official via Reuters). No mechanism announced.",
    "status_changed": "2026-10-26",
    "note_2026-10-26": "[watching → expired] Window (by 13 Jun) lapsed; Rezaei's 21-Oct corridor claim is unconfirmed. Housekeeping."
+  },
+  {
+   "condition": "Oman, the US or UKMTO confirms that navigation aids on Omani territory or in Omani waters were destroyed or damaged (the IRGC Navy's 9-Nov claim, first made 23 Oct), OR any other Iranian fire on Omani territory is confirmed, by 30 Nov — Iranian fire at a state (timing unknown; would end, or show the earlier end of, the ~60-day no-salvo count since ~10 Sep)",
+   "status": "expired",
+   "cascade": "Iran fires on a mediator's territory → Oman's channel (Muscat's IMO southern route vs Iran's April routing rules) is contested by force → Gulf states lose the 'no Iranian fire at states' floor that has held ~60 days → `strait-of-hormuz` enforcement, `marine-war-risk-insurance`, `brent-crude` prompt premium re-price up.",
+   "added": "2026-11-09",
+   "notes": "Added 9 Nov from KIN-A3: the IRGC Navy CLAIMS (unnamed official to Fars/state TV; Reuters ~09:53 IST) it destroyed 'enemy' nav aids in the southern strait; location unnamed; the southern side is Omani (Musandam) waters. No Omani, US or UKMTO comment found. Oman has been publicly silent (it did not condemn the 8-Nov Riyadh attack either). A near-identical claim ran 23 Oct (Mehr via Shafaq News, 13:08 UTC: unauthorised traffic 'stopped completely after navigational aid systems were destroyed'), so the 9-Nov line may be a repeat; when the aids were destroyed, if they were, is unknown. (fact-check H10/G3)",
+   "note_2026-11-30": "[reviewed, stays watching] NOT FIRED as of 12:05 IST Mon 30 Nov (final day of window): Zero Omani, US, or UKMTO confirmation of nav-aid damage or Iranian fire on Oman.",
+   "status_changed": "2026-12-01",
+   "status_detail": "Expired unfired 30 Nov",
+   "note_2026-12-01": "[watching → expired] Window closed 30 Nov NOT FIRED: zero Omani, US, or UKMTO confirmation of destroyed/damaged nav aids or Iranian fire on Omani territory."
   }
  ],
  "opec-plus": [
@@ -1952,6 +2079,23 @@
    "added": "2026-05-10",
    "status_changed": "2026-09-14",
    "notes": "REVIEWED 2026-09-14 — EXPIRED (May window)."
+  },
+  {
+   "condition": "Iran delivers a written answer to the Qatari 'interim agreement' draft, acknowledged on the record by Qatar or the US — OR a US or Qatari official confirms the draft's terms on the record — by 30 Nov",
+   "status": "expired",
+   "cascade": [
+    "qatar",
+    "iran",
+    "united-states",
+    "strait-of-hormuz",
+    "brent-crude"
+   ],
+   "added": "2026-11-04",
+   "notes": "Replaces the expired Vance-reply watch with the channel that is actually live. Reuters (3 Nov): feedback 'within 36 hours'; Gulf outlets: US approved the draft (unconfirmed); Rezaei: US response 'not convincing'. (intel DIP-A4/A5/B2)",
+   "note_2026-11-30": "[reviewed, stays watching] NOT FIRED as of 12:05 IST Mon 30 Nov (final day of window): Araghchi reported 'no progress'; no written acceptance acknowledged on record.",
+   "status_changed": "2026-12-01",
+   "status_detail": "Expired unfired 30 Nov",
+   "note_2026-12-01": "[watching → expired] Window closed 30 Nov NOT FIRED: no written Iranian answer to Qatari interim draft; Araghchi cited no progress."
   }
  ],
  "rbi": [
@@ -2285,6 +2429,21 @@
    "note_2026-11-05": "[reviewed, stays watching] PENDING — not out at ~08:45 Riyadh 5 Nov (searched Argaam, Attaqa, Asharq Business, Arab News, Reuters, Bloomberg). (intel SAU-A6)",
    "status_changed": "2026-11-06",
    "note_2026-11-06": "[watching → fired] FIRED on the CUT leg (exporter chasing volume). Aramco cut December Arab Light to Asia by $2: −$7.00 vs Oman/Dubai per Argaam's reproduction of the Aramco grade table and Attaqa (5 Nov); Newsquawk has −$6.50 and 'lowest since May 2020'. Either is below −$5.00. The $2 cut is consistent across all three (all trace to Aramco's sheet); the exact level is REPORTED — the SAU desk judges −$7.00 better supported (−$6.50 matches Argaam's Extra Light line). Europe cut $1 (−$0.15 vs ICE Brent); US held. Context: Dubai in contango (Bloomberg, 3 Nov); Attaqa: Middle East supply 'ample'. Riyadh cut Asian prices into a futures rebound. No Reuters/Bloomberg wire read directly — fact-checker to re-verify. (intel SAU-A6)"
+  },
+  {
+   "condition": "Egyptian parliament authorises the deployment AND Egyptian air-defence units are confirmed in the kingdom by 30 Nov",
+   "status": "expired",
+   "cascade": [
+    "saudi-arabia",
+    "houthis",
+    "red-sea"
+   ],
+   "added": "2026-10-26",
+   "notes": "Egypt's defence council approved support 18 Oct; roll-call vote 26 Oct (result not found). No egypt node — routed via saudi-arabia. (intel SAU-B2)",
+   "note_2026-11-30": "[reviewed, stays watching] NOT FIRED as of 12:05 IST Mon 30 Nov (final day of window): Pakistan deployed under Mecca Pact, but no Egyptian parliament authorization or Egyptian air-defense deployment confirmed.",
+   "status_changed": "2026-12-01",
+   "status_detail": "Expired unfired 30 Nov",
+   "note_2026-12-01": "[watching → expired] Window closed 30 Nov NOT FIRED: no Egyptian parliamentary authorization or air-defense deployment to KSA (Pakistan deployed under Mecca Pact)."
   }
  ],
  "semiconductors": [
@@ -2897,6 +3056,23 @@
    "added": "2026-04-29",
    "status_changed": "2026-10-26",
    "note_2026-10-26": "[watching → expired] Window (by 12 May) lapsed. Housekeeping."
+  },
+  {
+   "condition": "The UAE government or ADNOC attributes the 10-Nov attack in UAE territorial waters (or a later one) on the record, OR a further owner- or government-confirmed hit inside UAE territorial waters or at a UAE port after 10 Nov, by 30 Nov",
+   "status": "expired",
+   "cascade": [
+    "uae",
+    "strait-of-hormuz",
+    "shipping-tankers",
+    "marine-war-risk-insurance",
+    "brent-crude"
+   ],
+   "added": "2026-11-11",
+   "notes": "Added 11 Nov. ADNOC L&S (WAM, 10 Nov): one of its vessels 'sustained damage following an attack in the UAE's territorial waters, in the Arabian Gulf'; no ship or attacker named. India names MT Fujairah Energy (Ruwais → Dubai; four crew hurt). An on-record UAE attribution would move a state whose own waters are hit toward the `uae` combatant question; a second hit would show the ship war has moved inside the Gulf, away from the strait. (intel KIN-B1; CoS header) Wording tightened after fact-check L9 ('after 10 Nov': if Fujairah Energy proves distinct from the ADNOC ship, Tuesday's own events do not fire it).",
+   "note_2026-11-30": "[reviewed, stays watching] NOT FIRED as of 12:05 IST Mon 30 Nov (final day of window): No UAE/ADNOC attribution of 10 Nov hit and no new territorial-waters/port hit.",
+   "status_changed": "2026-12-01",
+   "status_detail": "Expired unfired 30 Nov",
+   "note_2026-12-01": "[watching → expired] Window closed 30 Nov NOT FIRED: zero UAE/ADNOC attribution of 10-Nov waters hit and no new owner/government-confirmed hit inside UAE territorial waters or ports."
   }
  ],
  "united-states": [
@@ -3051,6 +3227,24 @@
    "notes": "As of 3 Nov no US official has confirmed Qeshm (2 Nov) or the WSJ's 'series of limited strikes' on the record. An on-record acknowledgment is the cleanest single tell that the undeclared phase is over. (intel DIP suggested watch)",
    "note_2026-11-04": "[watching → fired] FIRED on its letter (3 Nov): the President is the White House, and he acknowledged the 2-Nov strike on air hours after this watch was set (3 Nov ~03:43 ET). CAVEAT: he acknowledged a strike without declaring a campaign ('minor attack', 'wasn't war'), so this fire does NOT mark the end of the undeclared phase in the sense intended. The separating job now sits with leg (a) of the 'resume 4–30 Nov' trigger and the 14-Sep 'DECLARED sustained campaign' trigger. No replacement watch: leg (a) already covers an on-record acknowledgement other than a single response to fire, and Trump's 'watched it get built' framing would not qualify for that carve-out. (intel KIN-A1, DIP-A3; CoS R2)",
    "status_changed": "2026-11-04"
+  },
+  {
+   "condition": "A US official owns a strike on Iranian territory on 3 consecutive nights, OR on 2+ sites in one night (the night-five Qeshm/Jask/Sirik/Bandar Abbas pattern), by 30 Nov — the owned 'minor' strikes become a campaign in fact",
+   "status": "expired",
+   "cascade": [
+    "brent-crude",
+    "iran",
+    "irgc",
+    "strait-of-hormuz",
+    "inr-usd",
+    "nifty-50"
+   ],
+   "added": "2026-11-08",
+   "notes": "Successor test after the 'resume' trigger fired on leg (a) alone (one owned 'minor' strike, Suza/Qeshm, 7 Nov). Night five's blasts in four Hormozgan counties are unattributed (CENTCOM declined to confirm). (intel KIN-A1/A2)",
+   "note_2026-11-30": "[reviewed, stays watching] NOT FIRED as of 12:05 IST Mon 30 Nov (final day of window): Night 10 quiet on Iranian mainland; maritime USV strike does not qualify.",
+   "status_changed": "2026-12-01",
+   "status_detail": "Expired unfired 30 Nov",
+   "note_2026-12-01": "[watching → expired] Window closed 30 Nov NOT FIRED: mainland Iran strike pause reached Night 11 (Nov 20–Dec 1); Nov 29 USV strike was maritime, not mainland."
   }
  ],
  "uranium-sector": [
@@ -3135,6 +3329,23 @@
    "added": "2026-04-11",
    "note_2026-05-14": "May 13 Vance public 'still making progress' line is softer than Trump's pre-Beijing 'TOTALLY UNACCEPTABLE / massive life support' framing. Cleanest publicly-visible US-internal tone gap of cycle. Per staging file CRITICAL TAG-DISCIPLINE FLAG 6: 'do NOT over-encode as broken administration — encode as visible internal tone gap.' Trigger reclassified to nuance-fired (tone gap visible, not policy split — both Vance/Pentagon/Trump signaling consistent with one optionality-spread strategy not three competing positions).",
    "status_detail": "nuance_fired_tone_not_policy"
+  },
+  {
+   "condition": "Vance or Witkoff is confirmed ON THE RECORD meeting an Iranian official (in person or a named call) by 30 Nov — the operational test of the Axios 'deal camp'",
+   "status": "expired",
+   "cascade": [
+    "vance",
+    "iran",
+    "qatar",
+    "brent-crude",
+    "trump"
+   ],
+   "added": "2026-11-05",
+   "notes": "Set 5 Nov: Vance blamed the midterm loss on the war (4 Nov); Axios puts him and Witkoff at the head of a deal camp; the Qatari '36-hour' window closed with no answer and no meeting scheduled (Gulf News). (intel DIP-B1/A2/A3)",
+   "note_2026-11-30": "[reviewed, stays watching] NOT FIRED as of 12:05 IST Mon 30 Nov (final day of window): No confirmed Vance or Witkoff meeting/call with an Iranian official.",
+   "status_changed": "2026-12-01",
+   "status_detail": "Expired unfired 30 Nov",
+   "note_2026-12-01": "[watching → expired] Window closed 30 Nov NOT FIRED: zero on-record Vance or Witkoff meeting/call with an Iranian official."
   }
  ],
  "vix": [
@@ -3164,6 +3375,24 @@
    "note": "Per markets dossier C1: summit is binary digital; Trump returns either with kinetic order (VIX +30% / Brent $115-120) or without (VIX 16-handle / Brent $97-100).",
    "status_changed": "2026-09-14",
    "notes": "REVIEWED 2026-09-14 — EXPIRED (May window)."
+  }
+ ],
+ "iraq": [
+  {
+   "condition": "The Saudi-led coalition publicly attributes any launch at Saudi Arabia to Iraqi territory or an Iraqi faction, OR Saudi Arabia strikes inside Iraq, by 30 Nov (the second-front tell)",
+   "status": "expired",
+   "cascade": [
+    "iraq",
+    "saudi-arabia",
+    "houthis",
+    "brent-crude"
+   ],
+   "added": "2026-10-31",
+   "notes": "On 30–31 Oct the coalition called Riyadh-region drones only 'hostile' while the Houthis denied any 30-Oct operation; Saudi security sources had pointed to Iraq-origin drones (~22 Oct). Wording drift from 'Houthi' to 'hostile' is the leading indicator. (intel SAU-B1)",
+   "note_2026-11-30": "[reviewed, stays watching] NOT FIRED as of 12:05 IST Mon 30 Nov (final day of window): All Nov 29 launches at KSA attributed to Houthis; no KSA strike inside Iraq.",
+   "status_changed": "2026-12-01",
+   "status_detail": "Expired unfired 30 Nov",
+   "note_2026-12-01": "[watching → expired] Window closed 30 Nov NOT FIRED: all Nov 29–Dec 1 launches at KSA attributed to Houthis; zero Saudi strikes in Iraq."
   }
  ]
 }

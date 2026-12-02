@@ -1,0 +1,13 @@
+# Verification Report — 2026-12-02 (Morning, Day 278)
+Final Verdict: **FLAG** | Claims checked: 44 | Fails remaining: 0 | Flags: 5 | Editorial tone: 8.5/10
+Rewrites executed: 0 | Brief: `2026-12-02-morning.md`
+
+## Editorial Assessment
+Strong, scannable v3 brief with exact numeric fidelity across all checked assets and macro data: correctly uses front-month February Brent (BZG27.NYM at $95.60, +0.85%) and January WTI (CLF27.NYM at $87.21, +0.93%) while avoiding BZ=F and ZW=F contract-roll distortions, uses CBOE ^TNX Tue Dec 1 close (5.054%, +13.1 bps) with the official Treasury Par CSV returning HTTP 404, scores the 3-leg India deployment checklist accurately, and enforces v3 craft (6/6 subheadings in Section I, ### subheadings above narrative in Section IV, plain-English explanations on first use, zero pipeline jargon, zero inline provenance brackets). Five light provenance/precision tightenings and a 22-word trim are flagged below to bring it inside the 800-1,100w target.
+
+## Minor Flags
+1. Section I ('Hormuz Drone Hit and Rival Gulf Pacts'): 'A drone struck the Liberia-flagged tanker MT Leader' upgrades Desk 02/05/Changelog wording ('targeted by a drone' / 'targeted in a drone attack'); change 'struck' to 'targeted' so no unverified hull impact is implied.
+2. Section IV ('Risk Landscape'): 'Saudi-Houthi border casualties' drops the provenance hedge on the AFP/Yemeni-reported Al-Thuwaylah strike, which COS Reconciliation explicitly classifies as REPORTED and unconfirmed by Riyadh; tighten to 'Reported Saudi-Houthi border casualties' or 'Escalating Saudi-Houthi border fighting'.
+3. Section I ('What didn't happen'): 'Red Sea shipping stayed clear for 81 days' omits the COS Reconciliation qualifier ('non-Saudi merchant hulls in Bab el-Mandeb / Red Sea (Day 81 clean)'); specify 'non-Saudi Red Sea shipping stayed clear for 81 days'.
+4. Bottom Line ('Portfolio stance'): 'while both oil and US yields stay above trigger ceilings' implies the pause lifts if just one falls below; align with Section IV by changing 'while both... stay above' to 'until both... fall below'. Also consider naming 'Nifty 50' instead of 'Indian stocks' for the exact -1.33% figure (Sensex fell 1.26%).
+5. Length & minor phrasing: Body word count is 1,122w (22w above the 800-1,100w target, though under the 1,300w hard cap), and the Section I subheading 'Deployment Gate' slightly echoes internal checklist phrasing ('Threshold' or 'Ceiling' is cleaner). Also note 'Washington blocks an Israeli strike' in the subtitle/Bottom Line summarizes a confirmed US rejection of a unilateral strike request whose AP operational details remain disputed by Netanyahu's office (properly attributed in Section I).

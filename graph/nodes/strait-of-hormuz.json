@@ -3,7 +3,7 @@
  "name": "Strait of Hormuz",
  "type": "trade_route",
  "created": "2026-03-23",
- "last_updated": "2026-12-01",
+ "last_updated": "2026-12-02",
  "summary": "Strait of Hormuz, Day 266. The ship war moved to the strait's Omani side and turned lethal on 16–18 Nov: at least four merchant ships in transit were hit by projectiles 3–13 nm north of Khasab, with an Indian missing from the abandoned LPG carrier Tara Gas and a Jordanian missing from the ADNOC L&S tanker NAVIG8 MESSI (11 injured). NAVIG8 MESSI is row 17 of Iran's 2/3-Nov non-compliance list, so the graph's blacklist watch FIRED on its letter (dated 17 Nov) — but that shows only that a listed ADNOC tanker was struck and identified, not who fired: no official names an attacker (JMIC: 'no attributions'), the list is often applied after ships are hit, and most listed ships have never been attacked. No new UKMTO-logged hit was found on 19–20 Nov; Iran's navies keep claiming 'mine' hits on unnamed tankers that no tracker confirms. Traffic evidence conflicts: Reuters says crude shipments are 'roughly pre-war' and Brent fell on Gulf 'export flows', while Kpler has crude transits at about half the early-November level and Windward's AIS-visible counts are single digits. Selective Iranian control and enforcement by fire remain active watches. No November war-risk quote. Watches: blacklist — FIRED 17 Nov; enforcement and selective control (active); limpet/anchorage — closer (unconfirmed sightings); 15+/day lane test, Salalah meeting, 0.5% insurance — not fired.",
  "current": {
   "status": "Day 276: SEVERE — AIS-visible transits 4–5/day (~608 queued); CENTCOM destroyed IRGC mine-laying USV (Nov 29); IRGC 3-tanker mine claim unverified; zero limpets at anchor.",
@@ -23,8 +23,8 @@
    "added": "2026-04-16",
    "reframed": "2026-05-06",
    "notes": "REVIEWED 2026-09-22 — STAYS WATCHING — no September premium print (4th brief GAP); last Marsh 7.5–10% (22 Jul).\n[prior] REVIEWED 2026-09-17 — STAYS WATCHING — no Gulf AWRP print since July (7.5–10%); GAP for a third brief.\n[prior] REVIEWED 2026-09-14 — STAYS WATCHING — no fresh Sep print (GAP); last hard print 7.5–10% of hull; direction worse (air-cover rationing, TD3C doubling).",
-   "note_2026-11-19": "[reviewed, stays watching] NOT FIRED — NO DATA: no November percentage quote; latest mid-October 6–10% of hull; an Al Jazeera headline 'US official says Hormuz insurance hits $64m' (18 Nov) unread, unit unknown. Direction: attacks with casualties argue against normalisation. (intel KIN A9, MAC B-1)",
-   "note_2026-11-20": "[reviewed, stays watching] NOT FIRED — NO DATA: no November percentage quote (latest mid-October 6–10% of hull); Acting Navy Secretary Cao's '$64 million' per crossing (Senate, 17 Nov) is questioned by Windward (unit unclear); MARAD memo headline warns of further spikes. Direction: the 16–18 Nov casualties argue against normalisation. (markets.md F; intel KIN A9)"
+   "note_2026-11-20": "[reviewed, stays watching] NOT FIRED — NO DATA: no November percentage quote (latest mid-October 6–10% of hull); Acting Navy Secretary Cao's '$64 million' per crossing (Senate, 17 Nov) is questioned by Windward (unit unclear); MARAD memo headline warns of further spikes. Direction: the 16–18 Nov casualties argue against normalisation. (markets.md F; intel KIN A9)",
+   "note_2026-12-02": "[reviewed, stays watching] NOT FIRED — War-risk hull rates remain 7.5%–12.5% per voyage (Splash247)."
   },
   {
    "condition": "Iran-permitted Chinese transit exceeds 50 vessels/week sustained 2 weeks (the selective-transit instrument becomes a structural rather than diplomatic-event signal)",
@@ -82,8 +82,8 @@
    "notes": "REVIEWED 2026-10-13 — STAYS WATCHING — FURTHER AWAY: 15+ reached on some late-Sep/early-Oct days but never with zero attacks; Kpler 7 on 6 Oct; attacks on ~15 of the last 21 days.\n[prior] REVIEWED 2026-09-22 — STAYS WATCHING — NOT MET on either leg: counts 8–17/day (gCaptain/PortWatch/Windward) and five UKMTO-logged attacks in the window. Cooper's 'six-month-high FLOWS' is barrels via escorted VLCCs, not vessel count.\n[prior] REVIEWED 2026-09-17 — STAYS WATCHING — independent counts ",
    "status": "watching",
    "added": "2026-09-14",
-   "note_2026-11-25": "[reviewed, stays watching] 2026-11-25: NOT FIRED — FAR. ~7 AIS transits/day and ~10 tanker hits in one week.",
-   "note_2026-11-28": "[reviewed, stays watching] NOT FIRED (2026-11-28): AIS-visible commercial transits remain in single digits daily; 17 tankers struck in Nov."
+   "note_2026-11-28": "[reviewed, stays watching] NOT FIRED (2026-11-28): AIS-visible commercial transits remain in single digits daily; 17 tankers struck in Nov.",
+   "note_2026-12-02": "[reviewed, stays watching] NOT FIRED — AIS transits stuck in single-to-low-double digits; MT Leader drone targeting confirmed; earliest 5-session recovery now Wed 2026-12-09 (verified via market_calendar.py)."
   },
   {
    "condition": "The postponed Salalah Iran–Gulf Hormuz meeting CONVENES with Saudi Arabia AND Bahrain attending and a signed lane text",
@@ -135,13 +135,22 @@
  ],
  "top_edges": [
   {
+   "to": "brent-crude",
+   "type": "stanchart_130_145_path_active_2_session_sustain_fired_may18",
+   "weight": 10.0,
+   "directness": 1,
+   "last_activated": "2026-12-02",
+   "activation_count": 19,
+   "context": "MT Leader drone targeting + IRGC 3-tanker mine claims drove Feb Brent (BZG27) +0.85% to $95.60, breaching $95 deployment gate (+0.2 to cap 10.0)"
+  },
+  {
    "to": "shipping-tankers",
    "type": "related",
    "weight": 10.0,
    "directness": 1,
-   "last_activated": "2026-11-28",
-   "activation_count": 15,
-   "context": "CENTCOM disabled 6th blockade-runner (M/V Pacific Archer), JMIC Nov tally hit 17 tankers, EOS Risk documented 'double-tapping' on 6+ ships."
+   "last_activated": "2026-12-02",
+   "activation_count": 16,
+   "context": "MT Leader drone targeting; $120k/day tugboat hire; FRO +2.09%"
   },
   {
    "to": "india",
@@ -151,15 +160,6 @@
    "last_activated": "2026-11-19",
    "activation_count": 6,
    "context": "16–17 Nov: Tara Gas (24 of 25 crew Indian) hit twice and abandoned off Khasab; one Indian missing; MEA: attacks 'must end' (no attacker named). [formula 10.0; CONFIRMED → max(old, formula)]"
-  },
-  {
-   "to": "brent-crude",
-   "type": "stanchart_130_145_path_active_2_session_sustain_fired_may18",
-   "weight": 9.8,
-   "directness": 1,
-   "last_activated": "2026-12-01",
-   "activation_count": 18,
-   "context": "Confirmed +2.12% Feb Brent rally to $92.36 on Hormuz tanker/tugboat attacks (~85-90% war share)"
   },
   {
    "to": "iran",
@@ -206,6 +206,26 @@
  ],
  "recent_signals": [
   {
+   "date": "2026-12-02",
+   "headline": "Eight international shipping bodies (ICS, BIMCO, INTERTANKO, INTERCARGO, WSC, ECSA, INTERFERRY, CLIA) sent an open letter to EU HR Kaja Kallas backing the 60+-nation EU 'No Fees, No Tolls' initiative against Iran's mandatory PGSA transit charges, while Iran's Nov 24 blacklisting of 26 support vessels pushed regional tugboat hire to $120,000/day. Separately, Japan enacted legislation to diversify crude oil supply routes away from Hormuz. (Source: Splash247, Yieh Corp., PortNews, Kyodo News)",
+   "verification": "CONFIRMED"
+  },
+  {
+   "date": "2026-12-02",
+   "headline": "Liberia-flagged crude tanker MT Leader (Dynacom) was targeted by a drone exiting Hormuz (Nov 27–Dec 1 cluster); India's Shipping Minister Sonowal confirmed all 10 Indian seafarers and crew are safe. Separately, IRGC claimed 3 tankers hit mines Dec 1 (unverified by UKMTO/CENTCOM). UKMTO/JMIC keep threat level SEVERE with AIS transits stuck in single-to-low-double digits. (Source: New Indian Express, Ship & Bunker, Data Portuaria, UKMTO/JMIC)",
+   "verification": "CONFIRMED"
+  },
+  {
+   "date": "2026-12-02",
+   "headline": "Eight international shipping bodies (ICS, BIMCO, INTERTANKO, INTERCARGO, WSC, ECSA, INTERFERRY, CLIA) sent an open letter to EU HR Kaja Kallas backing the 60+-nation EU 'No Fees, No Tolls' initiative against Iran's mandatory PGSA transit charges, while Iran's Nov 24 blacklisting of 26 support vessels pushed regional tugboat hire to $120,000/day. Separately, Japan enacted legislation to diversify crude oil supply routes away from Hormuz. (Source: Splash247, Yieh Corp., PortNews, Kyodo News)",
+   "verification": "CONFIRMED"
+  },
+  {
+   "date": "2026-12-02",
+   "headline": "Liberia-flagged crude tanker MT Leader (Dynacom) was targeted by a drone exiting Hormuz (Nov 27–Dec 1 cluster); India's Shipping Minister Sonowal confirmed all 10 Indian seafarers and crew are safe. Separately, IRGC claimed 3 tankers hit mines Dec 1 (unverified by UKMTO/CENTCOM). UKMTO/JMIC keep threat level SEVERE with AIS transits stuck in single-to-low-double digits. (Source: New Indian Express, Ship & Bunker, Data Portuaria, UKMTO/JMIC)",
+   "verification": "CONFIRMED"
+  },
+  {
    "date": "2026-12-01",
    "headline": "Cumulative November JMIC/UKMTO tally reached 17 verified commercial tanker strikes (threat level Severe); Nov 30 limpet-mine-at-anchor trigger expired unfired. CENTCOM confirmed Nov 29 destruction of an IRGC mine-laying USV, contradicting Iranian mine-hit claims near Khasab/Ghanam Island (CLAIMED). Early Dec 1, 3 commercial vessels reportedly exited by hugging Omani territorial waters (\"Oman Coast Route\") amid 4–5/day depressed transits (~608 queued; EnergyNow, Seatrade). Regional reporting also cited projectile strikes on an unidentified tugboat and Saudi tanker Dorra following Nov 24 PGSA blacklisting of 26 tugs (REPORTED, unverified by UKMTO).",
    "verification": "CONFIRMED"
@@ -218,26 +238,6 @@
   {
    "date": "2026-11-29",
    "headline": "JMIC/UKMTO maintain SEVERE threat level (17 tankers struck in Nov, commercial transits ~65-70% below pre-war, pervasive GNSS jamming); no new UKMTO-verified vessel strike or limpet-at-anchor incident Nov 28-29. Artesh claimed a tanker hit a mine and caught fire (unverified by UKMTO/JMIC). (Source: UKMTO/JMIC, Splash247, Gulf News)",
-   "verification": "CONFIRMED"
-  },
-  {
-   "date": "2026-11-28",
-   "headline": "JMIC cumulative tally puts commercial tankers struck in Hormuz since 1 Nov at 17 vessels, keeping AIS-visible transits in single digits daily. CENTCOM confirmed disabling the Chinese-owned, Palau-flagged M/V Pacific Archer in the Gulf of Oman on 26 Nov (6th vessel disabled; 158 complied). IRGC claimed 2 tankers struck mines near Ghanam Island (UNVERIFIED by JMIC/UKMTO). EOS Risk (via FT) documented 'double-tapping' on at least 6 vessels over 2 months. Meanwhile, SCMP reported China's Honghua Group navigated Hormuz to deliver AI drilling rigs to Abu Dhabi's Zakum field. (Sources: CENTCOM/Maritime Executive, Splash247/JMIC, FT/EOS Risk, SCMP)",
-   "verification": "CONFIRMED"
-  },
-  {
-   "date": "2026-11-27",
-   "headline": "Hong Kong-flagged, China-managed tanker Kun Peng (IMO 9272503, previously US-sanctioned for Iranian crude) was struck in the engine room by an unknown projectile outbound in Hormuz on 26 Nov, igniting a fire (extinguished) and severely injuring 1 seafarer (REPORTED: UKMTO, Seatrade Maritime/Vanguard Tech). Separately, ADNOC L&S confirmed the recovery of the body of missing Jordanian third officer Mohammad Hussam Al Din Al Otaibi from the 17 Nov NAVIG8 MESSI attack. IRGC claimed 2 'violating' tankers hit mines north of Khasab (CLAIMED; explicitly unconfirmed by JMIC/UKMTO). Commercial transits remain at near-standstill in single digits/day (UNCTAD, Kpler, IMF PortWatch). (Sources: UKMTO, Seatrade Maritime, WAM, UNCTAD, Tasnim)",
-   "verification": "CONFIRMED"
-  },
-  {
-   "date": "2026-11-26",
-   "headline": "CONFIRMED (UKMTO near-miss) / CLAIMED (Iranian mine hits): Late 25 Nov, UKMTO logged an unknown projectile explosion in close proximity to a commercial oil tanker ~50 nm west of Dubai (UAE) inside the Persian Gulf (no damage, crew safe), extending verified projectile activity further west. Separately, IRGC Navy and Artesh Navy issued parallel statements claiming an LNG carrier and 2–3 oil tankers hit naval mines and caught fire in Hormuz; Reuters could not independently verify and no UKMTO/JMIC confirmation exists (CLAIMED). Windward sweeps (24–25 Nov) show sanctioned LPG/crude carriers turning back at Chabahar/Shinas; PGSA's 26 blacklisted tugboats confirmed across 6 flags (>260 total). (Sources: UKMTO via Anadolu, Reuters via Arab News, Windward, Marine Insight)",
-   "verification": "CONFIRMED"
-  },
-  {
-   "date": "2026-11-25",
-   "headline": "Hormuz ship war escalated sharply across 21–25 Nov to ~10 tanker strikes in one week: UKMTO/JMIC confirmed unknown-projectile hits on Torkel and Arina (21 Nov), anchored bulk carrier CTI Helen at Dibba OPL (22 Nov, Warning 218-26), and three Sinokor-managed VLCCs in eastbound convoy within 17 minutes (Bahrain Prosperity, Cameroon Prosperity, Romania Prosperity, 22–23 Nov; no crew injuries). AIS-visible transits averaged ~7/day (~8% of baseline). Iran's PGSA expanded its blacklist for the first time to 26 maritime support/salvage tugboats. On 25 Nov, IRGC Navy claimed two 'violating' tankers hit naval mines (unconfirmed by UKMTO). (Source: UKMTO, Maritime Executive, Riviera, Windward, gCaptain)",
    "verification": "CONFIRMED"
   }
  ],
@@ -274,8 +274,8 @@
   },
   {
    "period": "2026-11",
-   "summary": "1 signals archived. [2026-11-20] Strait of Hormuz, 19–20 Nov: NO NEW UKMTO-LOGGED HIT found in the window (UKMTO site blocked — moderate confidence); the last logged hit stays the outbound tanker ~6 nm north...",
-   "signal_count": 1,
+   "summary": "4 signals archived. [2026-11-28] JMIC cumulative tally puts commercial tankers struck in Hormuz since 1 Nov at 17 vessels, keeping AIS-visible transits in single digits daily. CENTCOM confirmed disabling the... | [2026-11-27] Hong Kong-flagged, China-managed tanker Kun Peng (IMO 9272503, previously US-sanctioned for Iranian crude) was struck in the engine room by an unknown projectile outbound in... | [2026-11-26] CONFIRMED (UKMTO near-miss) / CLAIMED (Iranian mine hits): Late 25 Nov, UKMTO logged an unknown projectile explosion in close proximity to a commercial oil tanker ~50 nm west...",
+   "signal_count": 4,
    "auto": true
   }
  ],

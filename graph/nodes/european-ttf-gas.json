@@ -3,18 +3,19 @@
  "name": "European TTF Natural Gas",
  "type": "commodity",
  "created": "2026-03-28",
- "last_updated": "2026-12-01",
+ "last_updated": "2026-12-02",
  "summary": "European gas (TTF), Day 266. TTF had given back most of its October war premium — from above €100 in late October to €80.85 on 18 Nov on mild weather and record US LNG — but rose 8% in two days to ~€87 on 20 Nov, and the reason is winter supply, not the war: Norwegian outages (Troll, Aasgard, and Visund out to 1 January), a cold snap and EU storage near 70%, the lowest for the date since at least 2011. Hormuz is background (~15–25% of the move by estimate). That leaves Europe exposed into January–February: Qatar's force majeure runs to at least end-December, market reporting says Europe receives no Qatari cargoes, and US cargoes are turning to Asia as JKM rises. The ECB is watching ('very significant pressures'; gas 'concerns us'). Watches: settle above €120 or below €80 by 31 Dec — not fired, below-€80 leg further; €70 sustained (active) — stays active.",
  "current": {
-  "price": "€85.83/MWh",
+  "price": "€83.74/MWh (Tue Dec 1 settle, −2.44%; 5m last €83.00)",
   "driver": "Milder NW Europe weather + Norwegian pipeline rebound (+167 GWh/day); decoupled from $95+ Brent; EU storage <69%.",
   "delta_1m": "+8.0% in two days (18→20 Nov); −4.0% w/w",
   "regime": "WINTER SUPPLY SQUEEZE (NON-WAR) REVERSES THE PREMIUM UNWIND: from €80.85 back to ~€87 on Norway and cold; storage lowest for the date since 2011",
   "storage": "67.2%–67.8% full (GIE; ~10pp below 2025, ~18pp below 5Y norm)",
   "delta_1d": "+0.28%",
-  "eu_storage": "66-68%",
+  "eu_storage": "~65.0%–65.5% full (~19–20pp below 5-yr avg)",
   "status": "Decoupling from Brent on Norwegian flow recovery, €4.85 above €80 floor",
-  "daily_change": "+3.17%"
+  "daily_change": "+3.17%",
+  "norway_outages": "~19–20 MSm³/d unplanned (Gassco)"
  },
  "price_snapshots": [
   {
@@ -86,8 +87,8 @@
    ],
    "added": "2026-10-31",
    "notes": "Dec ~€103.6 (30 Oct); storage ~75% (record-low for season); Qatar FM to end-Dec; BofA had Q4 ~€100, Citi €56 (Citi falsified in practice). (intel ISR-A7/D)",
-   "note_2026-11-28": "[reviewed, stays watching] NOT FIRED / CLOSER TO €80 FLOOR (2026-11-28): Dropped -4.70% to €83.20/MWh (€3.20 above €80 floor).",
-   "note_2026-11-29": "[reviewed, stays watching] Post-settle €84.85/MWh (€4.85 above €80 floor, intraday low €80.65). Stays watching."
+   "note_2026-11-29": "[reviewed, stays watching] Post-settle €84.85/MWh (€4.85 above €80 floor, intraday low €80.65). Stays watching.",
+   "note_2026-12-02": "[reviewed, stays watching] NOT FIRED — Settled €83.74/MWh Tue Dec 1 (€3.74 above €80 floor; stays active >€70)."
   }
  ],
  "top_edges": [
@@ -129,6 +130,11 @@
  ],
  "recent_signals": [
   {
+   "date": "2026-12-02",
+   "headline": "Front-month European TTF gas eased −2.44% on Tue Dec 1 to settle at €83.74/MWh (5m last €83.00), €3.74 above the €80 floor trigger while staying active above €70. EU underground storage stands at ~65.0%–65.5% full (~19–20pp below 5-yr seasonal avg) amid early-Dec cold snaps and ~19–20 MSm³/d of Norwegian Gassco unplanned outages. (Source: market-data.json, Trading Economics/GIE AGSI, Anadolu Agency)",
+   "verification": "CONFIRMED"
+  },
+  {
    "date": "2026-12-01",
    "headline": "Front-month TTF settled Mon Nov 30 at €85.83/MWh (+3.17% d/d; €5.83 above €80 floor, active >€70) on a cold snap through Dec 10, EU storage at 66–68% (~10pp below prior year; GIE), and Norway Visund/Troll outages. Structurally, Argentina greenlit a $24B gas export project accelerated by Iran-war LNG disruptions (first in graph; AP News, market-data.json).",
    "verification": "CONFIRMED"
@@ -156,11 +162,6 @@
   {
    "date": "2026-11-26",
    "headline": "CONFIRMED (War share ~10–15%): Front-month Dutch TTF (TTF=F) fell −4.76% Wed 25 Nov to settle at €87.30/MWh (down from €91.67 Tue; edged toward €88.15 early Thu) as milder European weather forecasts and a +167 GWh/day Norwegian pipeline rebound eased near-term heating pressure. Structural vulnerability remains: EU gas storage sits below 70% (~69–70% vs 86–89% 5y avg) with constrained Gulf LNG keeping TTF well above the €70 active cascade threshold. (Sources: market-data.json, TradingEconomics, Investing.com, European Commission)",
-   "verification": "CONFIRMED"
-  },
-  {
-   "date": "2026-11-25",
-   "headline": "European TTF front-month (TTF=F) climbed +2.15% on Tue 24 Nov to €91.67/MWh (+8.5% since 19 Nov's €84.46, after intraday €93–96 on 23 Nov), driven by a northwest Europe cold snap (3–5°C below norm), Norwegian outages (Visund extended to 1 Jan, Troll/Åsgard reductions), and EU gas storage falling to 68.9% (~20pp below 5-yr avg, Germany near/below 60%). War share ~15–25% (structural Qatari LNG absence removes winter cushion). (Source: yfinance TTF=F, GIE/AGSI+, OilPrice, TradingEconomics)",
    "verification": "CONFIRMED"
   }
  ],
@@ -197,7 +198,7 @@
   },
   {
    "period": "2026-11",
-   "summary": "1 signals archived. [2026-11-20] TTF +8% IN TWO DAYS — NORWAY AND THE WEATHER, NOT THE WAR (19–20 Nov): €80.85 (Wed) → €84.46 (Thu, +4.5%) → ~€87.30 (Fri 19:30 IST bar, thin prints, +3.4%) — yfinance front...",
+   "summary": "1 signals archived. [2026-11-25] European TTF front-month (TTF=F) climbed +2.15% on Tue 24 Nov to €91.67/MWh (+8.5% since 19 Nov's €84.46, after intraday €93–96 on 23 Nov), driven by a northwest Europe cold...",
    "signal_count": 1,
    "auto": true
   }

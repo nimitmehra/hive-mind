@@ -3,7 +3,7 @@
  "name": "Saudi Arabia",
  "type": "country",
  "created": "2026-03-23",
- "last_updated": "2026-12-01",
+ "last_updated": "2026-12-02",
  "summary": "Saudi Arabia, Day 266. The Houthi war is now Riyadh's own long war and it moved to the ports this week. On Thu 19 Nov a strike damaged 'several floors' of the PIF Tower in Riyadh's financial district (damage confirmed by Saudi Civil Defence; that a Houthi missile hit it directly is reported by three Reuters sources) — the second Riyadh landmark damaged in under two weeks after the Aramco building (8 Nov), and a financial, not an energy, site. The foreign ministry reserves 'all necessary measures'. On Fri 20 Nov the coalition ordered Hodeidah port evacuated and then announced strikes on 'operational capabilities' there — the condition the Houthis had set hours earlier for striking Jeddah and 'all Saudi ports along the Red Sea coast', which includes Yanbu, the East–West pipeline's outlet and the kingdom's Hormuz bypass. No Houthi strike on a Saudi port had been found by Friday evening, and Brent did not price the threat. Riyadh is reorganised for duration (new Joint Forces commander, 16 Nov; Reuters: a campaign of up to six months with ground gains before talks) and still lacks US offensive support (CENTCOM's commander met MBS (reported by SPA early 19 Nov; NBC: Wednesday); no US strike on the Houthis). Houthi claims on SADAF petrochemicals (Jubail), King Khalid airport and East–West pumping stations remain unconfirmed by Aramco or the government. Watches: capacity loss at Abqaiq/Ras Tanura/Yanbu/East–West — not fired; talks/truce — further; Egypt and Syria deployments — not fired; NEW (20 Nov): a Houthi strike on a Saudi Red Sea port or the Shuqaiq power station by 15 Dec.",
  "current": {
   "status": "Day 276: Struck Ras Isa port & intercepted Houthi salvos (Nov 29); Pakistan deployed defensive troops under Mecca Pact; declared Aden 'red line'; zero confirmed Aramco/port throughput loss.",
@@ -12,21 +12,6 @@
   "diplomacy": "Mecca-pact channel to Tehran ('continue talks'; no text); Faisal–Rubio and Faisal–Lavrov (Atlanta, 30 Oct); Manama: Houthis named, Iran not."
  },
  "active_triggers": [
-  {
-   "condition": "Egyptian parliament authorises the deployment AND Egyptian air-defence units are confirmed in the kingdom by 30 Nov",
-   "status": "expired",
-   "cascade": [
-    "saudi-arabia",
-    "houthis",
-    "red-sea"
-   ],
-   "added": "2026-10-26",
-   "notes": "Egypt's defence council approved support 18 Oct; roll-call vote 26 Oct (result not found). No egypt node — routed via saudi-arabia. (intel SAU-B2)",
-   "note_2026-11-30": "[reviewed, stays watching] NOT FIRED as of 12:05 IST Mon 30 Nov (final day of window): Pakistan deployed under Mecca Pact, but no Egyptian parliament authorization or Egyptian air-defense deployment confirmed.",
-   "status_changed": "2026-12-01",
-   "status_detail": "Expired unfired 30 Nov",
-   "note_2026-12-01": "[watching → expired] Window closed 30 Nov NOT FIRED: no Egyptian parliamentary authorization or air-defense deployment to KSA (Pakistan deployed under Mecca Pact)."
-  },
   {
    "condition": "Syrian military units are confirmed deployed in Saudi Arabia, OR Syria formally joins the Saudi–Turkey–Pakistan mutual-defence ('Mecca') pact, by 31 Dec",
    "status": "watching",
@@ -50,8 +35,8 @@
    ],
    "added": "2026-11-06",
    "notes": "WSJ (5 Nov, REPORTED): Riyadh approached the Houthis; the Houthis asked $51bn plus recognition. Saudi official Rayed Krimly: 'pure fabrication' — he denied the demands, not (in the relays found) the approach. (intel SAU-B1)",
-   "note_2026-11-20": "[reviewed, stays watching] NOT FIRED — FURTHER (CoS R4, R8): the Saudi MFA (19 Nov) asserts 'its full and legitimate right to take all necessary measures' and 'will not tolerate any aggression'; the coalition opened a 'qualitative operation' and struck Hodeidah port (20 Nov); the Houthis threaten Saudi Red Sea ports. No talks, no truce. (intel SAU A1, B1; CoS R4)",
-   "note_2026-11-28": "[reviewed, stays watching] NOT FIRED / FURTHER (2026-11-28): Active capital-to-capital aerial exchanges (Riyadh interceptions, Sanaa/Saada airstrikes)."
+   "note_2026-11-28": "[reviewed, stays watching] NOT FIRED / FURTHER (2026-11-28): Active capital-to-capital aerial exchanges (Riyadh interceptions, Sanaa/Saada airstrikes).",
+   "note_2026-12-02": "[reviewed, stays watching] NOT FIRED — FURTHER: Active border missile strike (Al-Thuwaylah) and coalition airstrikes on Sanaa/Hodeidah/Taiz."
   },
   {
    "condition": "Aramco/SPA reports LOST throughput or processing at Abqaiq, Ras Tanura, Yanbu or the East-West line, OR a named imagery firm/Reuters confirms damage at Abqaiq or any East-West pumping station, by 31 Dec — a hit that costs capacity, not only a fire",
@@ -65,8 +50,8 @@
    ],
    "added": "2026-11-10",
    "notes": "Replaces the fired 31-Oct trigger (fired 10 Nov on the confirmed 9-Nov East-West hit: limited fire, operations unaffected, attacker unnamed). Capacity is the threshold now: a confirmed hit with operations 'unaffected' does NOT fire this. Abqaiq (Houthi claims 29 Oct, 8 Nov) and PS-8 (Houthi claim 7 Nov; RT Arabic's uncredited 8-Nov imagery) are unconfirmed. (intel SAU-A1/B1) Imagery leg widened from 'Pumping Station No. 8' to 'any East-West pumping station' on the fact-checker's Flag 17 (the 9-Nov hit was in the Madinah region).",
-   "note_2026-11-28": "[reviewed, stays watching] NOT FIRED (2026-11-28): Jazan partial suspension is outside the 4 enumerated facilities (Abqaiq, Ras Tanura, Yanbu, East-West); Ras Tanura loading pause is shipping-source REPORTED only, not Aramco/SPA confirmed.",
-   "note_2026-11-29": "[reviewed, stays watching] No Aramco/SPA confirmation of lost throughput at Abqaiq, Ras Tanura, Yanbu, or East-West pipeline; Jazan (Nov 26) remains outside the four enumerated sites. Stays watching."
+   "note_2026-11-29": "[reviewed, stays watching] No Aramco/SPA confirmation of lost throughput at Abqaiq, Ras Tanura, Yanbu, or East-West pipeline; Jazan (Nov 26) remains outside the four enumerated sites. Stays watching.",
+   "note_2026-12-02": "[reviewed, stays watching] NOT FIRED — Zero confirmed throughput loss at Abqaiq, Ras Tanura, Yanbu, or East–West Petroline."
   },
   {
    "condition": "A Houthi strike on a Saudi Red Sea port (Jeddah, Yanbu, Jizan, Rabigh or King Abdullah Port) or on the Shuqaiq power station, confirmed by Saudi authorities/the coalition or by a wire with its own sources, by 15 Dec — the Hodeidah-for-ports threat (Saree, 20 Nov) carried out",
@@ -86,9 +71,9 @@
    "type": "saudi_escalates_alone_sanaa_strikes_mecca_pact_ground_offensive_oct2026",
    "weight": 10.0,
    "directness": 1,
-   "last_activated": "2026-11-30",
-   "activation_count": 9,
-   "context": "CONFIRMED: Coalition airstrikes on Ras Isa fuel port & Aden 'red line' declaration (Nov 29)"
+   "last_activated": "2026-12-02",
+   "activation_count": 10,
+   "context": "Coalition destroyed 2 Houthi launchers Dec 1; Houthi media reported Sanaa/Hodeidah/Taiz airstrikes Dec 2"
   },
   {
    "to": "brent-crude",
@@ -136,24 +121,44 @@
    "context": "CONFIRMED both legs: Yanbu restart lengthened Saudi routes (Red Sea→Asia) while Hormuz STS demand rose; Aramco charters/delivers itself as Asian buyers refuse to load in Hormuz (Reuters/Bloomberg); TD3C record. 5.5→6.0."
   },
   {
+   "to": "qatar",
+   "type": "bilateral_defence_cooperation_pact_dec2026",
+   "weight": 4.5,
+   "directness": 1,
+   "last_activated": "2026-12-02",
+   "activation_count": 1,
+   "context": "Confirmed bilateral defence cooperation agreement signed in Riyadh Dec 1–2 by Saudi & Qatari defence ministers (Al Jazeera, The National, Arab News/SPA)"
+  },
+  {
    "to": "strait-of-hormuz",
    "type": "related",
    "weight": 2.4,
    "directness": 1,
    "last_activated": "2026-04-20",
    "activation_count": 0
-  },
-  {
-   "to": "uae",
-   "type": "intra_gulf_military_track_now_partial_convergence",
-   "weight": 2.2,
-   "directness": 1,
-   "last_activated": "2026-05-13",
-   "activation_count": 0,
-   "context": "Saudi covert kinetic disclosure (Newsweek+WSJ late-March strikes) moves Saudi from 'distancing from UAE military track' to 'partial convergence' with UAE's confirmed combatant role; structural Gulf-row re-encoding."
   }
  ],
  "recent_signals": [
+  {
+   "date": "2026-12-02",
+   "headline": "Yemeni military sources cited by AFP/Xinhua reported three Houthi missiles struck a coalition-aligned Yemeni military unit (Nation's Shield Forces) at Al-Thuwaylah in Saudi Arabia's Asir province overnight Dec 1, killing ~60 soldiers and wounding 150+ (unconfirmed by Saudi authorities). Coalition destroyed 2 Houthi launchers Dec 1; Houthi media reported fresh coalition airstrikes on Sanaa, Hodeidah, and Taiz early Dec 2. (Source: AFP via Guardian/New Indian Express, Xinhua, The Hindu)",
+   "verification": "REPORTED"
+  },
+  {
+   "date": "2026-12-02",
+   "headline": "Saudi Arabia and Qatar signed a bilateral defence cooperation agreement in Riyadh (Dec 1–2). Meanwhile, Aramco/SPA reported zero lost throughput at Abqaiq, Ras Tanura, Yanbu, or the East–West Petroline, and Energy Minister Prince Abdulaziz bin Salman affirmed 'OPEC will not fall apart.' (Source: Al Jazeera, Arab News/SPA, The Hindu, OilPrice)",
+   "verification": "CONFIRMED"
+  },
+  {
+   "date": "2026-12-02",
+   "headline": "Yemeni military sources cited by AFP/Xinhua reported three Houthi missiles struck a coalition-aligned Yemeni military unit (Nation's Shield Forces) at Al-Thuwaylah in Saudi Arabia's Asir province overnight Dec 1, killing ~60 soldiers and wounding 150+ (unconfirmed by Saudi authorities). Coalition destroyed 2 Houthi launchers Dec 1; Houthi media reported fresh coalition airstrikes on Sanaa, Hodeidah, and Taiz early Dec 2. (Source: AFP via Guardian/New Indian Express, Xinhua, The Hindu)",
+   "verification": "REPORTED"
+  },
+  {
+   "date": "2026-12-02",
+   "headline": "Saudi Arabia and Qatar signed a bilateral defence cooperation agreement in Riyadh (Dec 1–2). Meanwhile, Aramco/SPA reported zero lost throughput at Abqaiq, Ras Tanura, Yanbu, or the East–West Petroline, and Energy Minister Prince Abdulaziz bin Salman affirmed 'OPEC will not fall apart.' (Source: Al Jazeera, Arab News/SPA, The Hindu, OilPrice)",
+   "verification": "CONFIRMED"
+  },
   {
    "date": "2026-12-01",
    "headline": "Saudi-led coalition intercepted 2 Houthi cruise missiles targeting Riyadh and 6 drones aimed at the Eastern Province on Dec 1, following a confirmed Nov 30 Houthi drone hit on a civilian gas station in Khamis Mushait (limited fire, zero casualties, zero Aramco throughput loss; Anadolu, Arab News, Al Jazeera). Air India and Etihad extended Saudi flight suspensions through Dec 31. Aramco is poised to cut Jan 2027 Asia OSPs for a 3rd straight month (REPORTED). Nov 30 Egypt deployment trigger expired unfired.",
@@ -167,26 +172,6 @@
   {
    "date": "2026-11-29",
    "headline": "Overnight Nov 28-29, Saudi air defenses intercepted a multi-axis Houthi ballistic/cruise missile barrage targeting Riyadh, Eastern Province (Al-Ahsa/Abqaiq sectors), and Al-Shuqaiq (zero civilian casualties per Maj. Gen. Turki Al-Maliki); coalition counter-struck Houthi launch platforms in Saada and Hodeidah. No Aramco/SPA confirmation of throughput loss at Abqaiq, Ras Tanura, Yanbu, or East-West pipeline. (Source: Arab News, The National, Asharq Al-Awsat)",
-   "verification": "CONFIRMED"
-  },
-  {
-   "date": "2026-11-28",
-   "headline": "Saudi air defenses intercepted incoming Houthi threats (low-flying cruise missile and drones) toward Riyadh heading into 28 Nov, while the coalition struck Houthi military positions in Sanaa and Saada fuel depots. Saudi Ministry of Energy confirmed a temporary, partial operational suspension at the 400k bpd Jazan refinery (struck 26 Nov, 1 Nepalese worker killed). At Ras Tanura (550k bpd), MEES/CNN reported satellite imagery of likely damage to 2+ storage/export tanks and a precautionary loading pause (REPORTED; neither Aramco nor SPA confirmed lost throughput). In Islamabad (27-28 Nov), Saudi DM Prince Khalid bin Salman joined the 3rd Makkah Defence Alliance SPDC (Saudi-Pakistan-Turkey), advancing a Riyadh General Secretariat and expansion criteria (Syria has not joined). CNBC reported Riyadh is shifting Vision 2030 toward fiscal efficiency ('right cost'). (Sources: The Hindu, MEES, CNN, Turkish MFA/Arab News, CNBC)",
-   "verification": "CONFIRMED"
-  },
-  {
-   "date": "2026-11-27",
-   "headline": "Turkish President Erdogan signed into law the trilateral Mecca Joint Defence Agreement linking Turkey, Saudi Arabia, and Pakistan (published in Turkey's Official Gazette), completing ratification for all three signatories; Syria has not joined. (Sources: Investing.com, Turkiye Today)",
-   "verification": "CONFIRMED"
-  },
-  {
-   "date": "2026-11-27",
-   "headline": "Houthi aerial projectile struck Saudi Aramco's 400,000 bpd Jazan oil refinery (repeat strike after 8 Sep 2026), killing one Nepalese worker, injuring several others, sparking a fire brought under control, and forcing a temporary partial operational suspension; separately, shipping sources reported precautionary loading suspension at Ras Tanura after the 25 Nov attack, though Aramco/SPA have not confirmed processing damage. (Sources: QNA, India Today/OnlineKhabar, Arab News, CNN, Newsquawk)",
-   "verification": "CONFIRMED"
-  },
-  {
-   "date": "2026-11-26",
-   "headline": "CONFIRMED (Jazan Port strike — FIRES 20-Nov Red Sea Port trigger): On 25 Nov, Saudi-led coalition spokesperson Maj. Gen. Turki Al-Maliki confirmed on the record that a Houthi-launched projectile struck Jazan Port, causing minor material damage and no civilian casualties; coalition air defenses also intercepted a drone near Jeddah Islamic Port, two ballistic missiles targeting Riyadh, and 4–7 drones over the Eastern Province. Separately, a source confirmed to Reuters that Aramco's Ras Tanura refinery came under attack (NASA/Planet Labs showed smoke plumes; Houthis claimed direct hit), though neither Aramco nor SPA reported lost throughput (10-Nov capacity-loss trigger NOT fired). South Korea and Saudi Arabia also agreed (26 Nov) to expand joint crude stockpiling in Korea, while Saudi Arabia is reportedly preparing to postpone the Jan 2027 Future Minerals Forum (REPORTED, FT/Wisevoter) and US Congressional opposition clouds the Duwaihin nuclear tender (REPORTED). (Sources: Gulf News, Anadolu Agency, Arab News, Reuters via Nation Thailand, CBC, KED Global)",
    "verification": "CONFIRMED"
   }
  ],
@@ -223,8 +208,8 @@
   },
   {
    "period": "2026-11",
-   "summary": "1 signals archived. [2026-11-25] Saudi cabinet approved the 2027 state budget on 24 Nov: SAR 1.39T spending ($371.2B), SAR 1.20T revenue, deficit narrowing to 3.6% of GDP (from 4.9% in 2026), with non-oil GDP...",
-   "signal_count": 1,
+   "summary": "4 signals archived. [2026-11-28] Saudi air defenses intercepted incoming Houthi threats (low-flying cruise missile and drones) toward Riyadh heading into 28 Nov, while the coalition struck Houthi military... | [2026-11-27] Turkish President Erdogan signed into law the trilateral Mecca Joint Defence Agreement linking Turkey, Saudi Arabia, and Pakistan (published in Turkey's Official Gazette),... | [2026-11-27] Houthi aerial projectile struck Saudi Aramco's 400,000 bpd Jazan oil refinery (repeat strike after 8 Sep 2026), killing one Nepalese worker, injuring several others, sparking a...",
+   "signal_count": 4,
    "auto": true
   }
  ],

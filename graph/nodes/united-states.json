@@ -3,7 +3,7 @@
  "name": "United States",
  "type": "country",
  "created": "2026-03-23",
- "last_updated": "2026-12-01",
+ "last_updated": "2026-12-02",
  "summary": "United States, Day 266. The 4–30 Nov strike window opened with strikes Trump owned on camera ('We do minor strikes'), which fired the RESUME trigger; since then the only US strike on Iranian territory reported is a one-site 'self-defense' hit on an IRGC missile launcher on Qeshm on Tue 17 Nov, confirmed by Iran's Hormozgan governorate but owned only by unnamed US officials. On Thu 19 Nov Trump put his decision on any wider round past New Year in three interviews ('after the beginning of the year'; 'We've got time'; 'after January 1') — words, not a decision, and Axios says he could change his mind; on Fri 20 Nov CBS (one outlet, unnamed sources) reported the US and Israel 'considering' a new assault 'in the short term' that 'could be mounted within two to four days' of an order. Neither is an order. The hold rule has NOT reset: no on-record ownership of Qeshm (leg a — the live risk), no three-night run (night seventeen quiet; earliest new completion Mon 23 Nov), one site only, no nuclear/energy/leadership target. Congress has not constrained the war: the Senate rejected the Iran war-powers resolution 48–51 on 19 Nov. Two carriers remain after the George Washington's rotation out (18 Nov). CENTCOM's commander met MBS in Riyadh (reported by SPA early 19 Nov; NBC: Wednesday), with no US strike on the Houthis. Watches: RESUME stays fired (no revert, no reset); owned campaign and declared campaign — further; Congress — not fired; withdrawal, ground op, 5+ fatalities — not fired.",
  "current": {
   "status": "Day 276: Night 10 quiet on mainland Iran; CENTCOM destroyed IRGC mine-laying USV in Hormuz (Nov 29); Congress returned facing Dec 11 funding cliff & Iran war-funds talks.",
@@ -126,29 +126,20 @@
    ],
    "added": "2026-11-04",
    "notes": "Democrats won both chambers (projections, 3–4 Nov) but sit only from 3 Jan; Kpler calls it 'a two-month window'. Any curb faces a veto (Trump: 'will keep his veto', WSJ). Tests whether the vote constrains before January or only after. (intel DIP-A1, MAC-B1)",
-   "note_2026-11-28": "[reviewed, stays watching] ESCALATED / STAYS WATCHING (2026-11-28): Sen. Tim Kaine & Senate Democrats finalized proposal barring offensive Iran ops funding without war authorization; GOP leadership open to munitions-replenishment trade. Congress returns Mon 30 Nov; no floor vote yet (REPORTED).",
-   "note_2026-11-29": "[reviewed, stays watching] Congress returns Mon 30 Nov facing Dec 11 funding deadline; Senate Democrats finalized offensive-ops funding bar text. Stays watching."
-  },
-  {
-   "condition": "A US official owns a strike on Iranian territory on 3 consecutive nights, OR on 2+ sites in one night (the night-five Qeshm/Jask/Sirik/Bandar Abbas pattern), by 30 Nov — the owned 'minor' strikes become a campaign in fact",
-   "status": "expired",
-   "cascade": [
-    "brent-crude",
-    "iran",
-    "irgc",
-    "strait-of-hormuz",
-    "inr-usd",
-    "nifty-50"
-   ],
-   "added": "2026-11-08",
-   "notes": "Successor test after the 'resume' trigger fired on leg (a) alone (one owned 'minor' strike, Suza/Qeshm, 7 Nov). Night five's blasts in four Hormozgan counties are unattributed (CENTCOM declined to confirm). (intel KIN-A1/A2)",
-   "note_2026-11-30": "[reviewed, stays watching] NOT FIRED as of 12:05 IST Mon 30 Nov (final day of window): Night 10 quiet on Iranian mainland; maritime USV strike does not qualify.",
-   "status_changed": "2026-12-01",
-   "status_detail": "Expired unfired 30 Nov",
-   "note_2026-12-01": "[watching → expired] Window closed 30 Nov NOT FIRED: mainland Iran strike pause reached Night 11 (Nov 20–Dec 1); Nov 29 USV strike was maritime, not mainland."
+   "note_2026-11-29": "[reviewed, stays watching] Congress returns Mon 30 Nov facing Dec 11 funding deadline; Senate Democrats finalized offensive-ops funding bar text. Stays watching.",
+   "note_2026-12-02": "[reviewed, stays watching] WATCHING — Duckworth/Kaine/Merkley tabled amendment text to defund offensive ops and the Iran naval blockade in the Dec 11 CR; no floor vote yet (9 days to deadline), House GOP backs White House."
   }
  ],
  "top_edges": [
+  {
+   "to": "iran",
+   "type": "negotiation_hardening_jun7_bessent_inverts_iran_24bn_precondition",
+   "weight": 10.0,
+   "directness": 1,
+   "last_activated": "2026-12-02",
+   "activation_count": 14,
+   "context": "Operation Economic Outcast 100-day mark pushed rial past 3M/USD; Senate Dems tabled blockade-defunding amendment"
+  },
   {
    "to": "irgc",
    "type": "self_defence_strikes_jun6_centcom_struck_iranian_coastal_surveillance_radar_at_goruk_and_qeshm_island_after_defeating_4_",
@@ -157,15 +148,6 @@
    "last_activated": "2026-11-30",
    "activation_count": 4,
    "context": "CONFIRMED: CENTCOM aircraft destroyed IRGC mine-laying USV in Strait of Hormuz (Nov 29)"
-  },
-  {
-   "to": "iran",
-   "type": "negotiation_hardening_jun7_bessent_inverts_iran_24bn_precondition",
-   "weight": 10.0,
-   "directness": 1,
-   "last_activated": "2026-11-20",
-   "activation_count": 13,
-   "context": "19–20 Nov: no US strike on Iranian territory (night seventeen quiet); CBS (one outlet, unnamed sources): US and Israel 'considering' an assault 'in the short term' (REPORTED, PREPARATION); Axios: joint-operation options incl. Pickaxe (REPORTED). [activation at unchanged weight: reported/preparation/rhetoric or tangenti"
   },
   {
    "to": "israel",
@@ -222,38 +204,38 @@
  ],
  "recent_signals": [
   {
+   "date": "2026-12-02",
+   "headline": "Asst. USTR Brendan Lynch concludes 3-day New Delhi talks (Nov 30–Dec 2) on Phase 1 of the India–US Bilateral Trade Agreement (17% tariff cap vs 25% Section 301 baseline); MEA calls talks 'advanced stage' with no signed text yet. (Source: Business Standard, The Hindu)",
+   "verification": "CONFIRMED"
+  },
+  {
+   "date": "2026-12-02",
+   "headline": "Senate Democrats (Duckworth, Kaine, Merkley) tabled amendment text for the Dec 11 stopgap funding bill prohibiting Pentagon funds for offensive operations or the US naval blockade of Iranian ports without an AUMF; no floor vote yet and House GOP remains aligned with the White House. (Source: US Senate, Breaking Defense, IBTimes UK)",
+   "verification": "CONFIRMED"
+  },
+  {
+   "date": "2026-12-02",
+   "headline": "Trump administration rebuffed caretaker PM Netanyahu's request for US approval and air-defense backing for an independent Israeli strike on Iran this week, warning it could sever the bilateral relationship; mainland Iran strikes remain paused for a 12th consecutive quiet night (Nov 20–Dec 2). (Source: AP via The Hindu/Times of Israel, Al-Monitor)",
+   "verification": "CONFIRMED"
+  },
+  {
+   "date": "2026-12-02",
+   "headline": "Asst. USTR Brendan Lynch concludes 3-day New Delhi talks (Nov 30–Dec 2) on Phase 1 of the India–US Bilateral Trade Agreement (17% tariff cap vs 25% Section 301 baseline); MEA calls talks 'advanced stage' with no signed text yet. (Source: Business Standard, The Hindu)",
+   "verification": "CONFIRMED"
+  },
+  {
+   "date": "2026-12-02",
+   "headline": "Senate Democrats (Duckworth, Kaine, Merkley) tabled amendment text for the Dec 11 stopgap funding bill prohibiting Pentagon funds for offensive operations or the US naval blockade of Iranian ports without an AUMF; no floor vote yet and House GOP remains aligned with the White House. (Source: US Senate, Breaking Defense, IBTimes UK)",
+   "verification": "CONFIRMED"
+  },
+  {
+   "date": "2026-12-02",
+   "headline": "Trump administration rebuffed caretaker PM Netanyahu's request for US approval and air-defense backing for an independent Israeli strike on Iran this week, warning it could sever the bilateral relationship; mainland Iran strikes remain paused for a 12th consecutive quiet night (Nov 20–Dec 2). (Source: AP via The Hindu/Times of Israel, Al-Monitor)",
+   "verification": "CONFIRMED"
+  },
+  {
    "date": "2026-12-01",
    "headline": "Mainland Iran strike pause hit Night 11 (Nov 20–Dec 1; Nov 30 owned-strike trigger expired unfired). Congress returned Nov 30 facing a Dec 11 funding deadline with Senate Democrats pushing to bar offensive Iran-war funding while House Democratic appropriators warn against a shutdown. Treasury Sec. Scott Bessent thanked UK regulators for Bank Sepah UK administration and warned \"many more closures and seizures\" over the next two weeks under Operation Economic Outcast. Asst. USTR Brendan Lynch arrived in New Delhi Nov 30 for India–US trade talks (17% Section 301 cap).",
-   "verification": "CONFIRMED"
-  },
-  {
-   "date": "2026-11-30",
-   "headline": "CENTCOM confirmed US aircraft destroyed an IRGC mine-laying unmanned surface vessel (USV / sea drone) in the Strait of Hormuz on Nov 29 before mines were laid — first logged US kinetic destruction of an IRGC mine-laying sea drone. Mainland Iran strike pause extended to Night 10 (Nov 20–30). Congress returned Mon Nov 30 facing the Dec 11 funding cliff, with Senate GOP leaders (Collins, Thune) negotiating with Democrats over potential restrictions on future offensive Iran operations in exchange for defense appropriations. (Source: CENTCOM via Jerusalem Post/Anadolu/Arab News; CNN, Jewish Insider)",
-   "verification": "CONFIRMED"
-  },
-  {
-   "date": "2026-11-29",
-   "headline": "Washington Post investigation (relayed via Times of Israel, Jerusalem Post, New Indian Express; first appearance of Starlink in graph) reported a classified summer update to SecDef Hegseth found Iran used Starlink for C2/drones and the US military operated one-way drones on a cheaper ground-tier Starshield plan; SpaceX tightened validation and paused its Indirect Reseller Program. Pentagon did not confirm. (Source: Washington Post via relays)",
-   "verification": "REPORTED"
-  },
-  {
-   "date": "2026-11-29",
-   "headline": "Direct US/Israeli airstrikes on Iranian mainland paused for 9th consecutive night (Nov 28-29). Congress returns Mon Nov 30 facing Dec 11 funding deadline as Sen. Tim Kaine and Senate Democrats finalized text to bar offensive Iran-ops funding without authorization in any stopgap bill. (Source: The National, Washington Post/NPR, senate.gov)",
-   "verification": "CONFIRMED"
-  },
-  {
-   "date": "2026-11-28",
-   "headline": "Direct US and Israeli strikes inside Iran paused for an 8th consecutive quiet night (20-27/28 Nov), making the 3-consecutive-night leg of the 30 Nov strike trigger mathematically impossible (only 2+ sites in one night remains live). Simultaneously, CENTCOM confirmed disabling the Chinese-owned, Palau-flagged M/V Pacific Archer in the Gulf of Oman on 26 Nov (6th vessel disabled under the naval blockade; 158 complied) and posted a blunt X rebuttal dismissing Iranian Navy claims as 'fabricated lies.' Ahead of the 11 Dec CR deadline, Sen. Tim Kaine and Senate Democrats finalized a proposal barring funds for offensive Iran operations without war authorization while preserving troop defense/Hormuz protection, with GOP leaders open to trading limits for munitions replenishment (REPORTED). CNN/ANI reported ~6 Cabinet officials (incl. Bessent, Blanche) moved to military housing over Iran-linked threats (REPORTED). (Sources: CENTCOM/The Hill, Maritime Executive, The National, CNN/ANI)",
-   "verification": "CONFIRMED"
-  },
-  {
-   "date": "2026-11-27",
-   "headline": "Direct US strikes on Iranian soil remain paused for a 7th consecutive night (earliest 3-night campaign completion shifts to Mon 30 Nov). In Thanksgiving remarks at Mar-a-Lago, Trump declared 'victory at hand,' renewed conditional threats against Pickaxe Mountain if strikes resume, and downplayed Russian/Chinese intel support (RHETORIC). Lame-duck Dec 11 funding cliff remains primary Congressional lever with bipartisan Senate talks to restrict offensive Iran funds. Reuters exclusive (REPORTED) revealed Washington pressured Venezuela (blocking OPEC dues) and Iraq to consider leaving OPEC. (Sources: JPost, Washington Times, Washington Post, CNN, Reuters)",
-   "verification": "CONFIRMED"
-  },
-  {
-   "date": "2026-11-26",
-   "headline": "CONFIRMED (Night 23 quiet; CENTCOM F-16 denial; Kushner/Rutte; USTR 301): Night 23 (25–26 Nov) passed with zero US/Israeli strikes on Iranian territory (6th straight quiet night; earliest 3-night completion shifts to Sun 29 Nov). CENTCOM categorically denied Iran's F-16 damage claim and has not confirmed Iran's MQ-9 claim. Trump met NATO SecGen Mark Rutte at Mar-a-Lago (joint statement addressed Iran/Ukraine), while envoy Jared Kushner rebuked Netanyahu to exit a 'constant wartime mindset' and advance the Gaza Board of Peace. USTR unveiled Section 301 tariff proposals on 14 partners (India 25% baseline / 17% deal rate; ASEAN/BD 18%; VN/CN 20%; Greer called them 'not really additive'), and bipartisan Senate opposition clouded the US–Saudi 123 nuclear pact. (Sources: CENTCOM/WION, Anadolu, Times of Israel, CNBC, Chosunbiz)",
    "verification": "CONFIRMED"
   }
  ],
@@ -290,8 +272,8 @@
   },
   {
    "period": "2026-11",
-   "summary": "1 signals archived. [2026-11-25] Five consecutive nights (Nights 18–22, 20–25 Nov) passed with zero confirmed US/Israeli kinetic strikes on Iranian territory (Qeshm blasts on 20–21 Nov attributed by Hormozgan...",
-   "signal_count": 1,
+   "summary": "6 signals archived. [2026-11-30] CENTCOM confirmed US aircraft destroyed an IRGC mine-laying unmanned surface vessel (USV / sea drone) in the Strait of Hormuz on Nov 29 before mines were laid — first logged US... | [2026-11-29] Direct US/Israeli airstrikes on Iranian mainland paused for 9th consecutive night (Nov 28-29). Congress returns Mon Nov 30 facing Dec 11 funding deadline as Sen. Tim Kaine and... | [2026-11-28] Direct US and Israeli strikes inside Iran paused for an 8th consecutive quiet night (20-27/28 Nov), making the 3-consecutive-night leg of the 30 Nov strike trigger...",
+   "signal_count": 6,
    "auto": true
   }
  ]

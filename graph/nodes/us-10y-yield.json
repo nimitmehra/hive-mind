@@ -3,8 +3,8 @@
  "name": "US 10-Year Treasury Yield",
  "type": "index",
  "created": "2026-03-23",
- "last_updated": "2026-12-01",
- "summary": "US 10-year, Day 266. The 10-year fell to 5.04% (par, 19 Nov) from 5.15% a week earlier and traded just below 5% intraday on 20 Nov, while high-yield spreads widened to 3.52% (+29bp since 13 Nov) as US tech sold off — the 'yields down, credit wider' pattern of a growth scare, not a benign oil-led rally. The drivers are weak US data (Philly Fed 6.3), flight to quality in the AI rout and a market dropping the 50bp December hike tail; oil's fall contributes through lower breakevens (2.16%). Deployment condition 2 (10Y below 5% with credit not widening) still fails: even a sub-5% close would fail the credit leg. The rally spilled into Indian bonds (~7.19%). Watch: HY OAS above 3.75% with the 10Y below 5% by 30 Nov — closer on both legs, not fired (needs +23bp).",
+ "last_updated": "2026-12-02",
+ "summary": "US 10-year Treasury yield (^TNX) surged +13.1 bps to 5.054% on Dec 1 close, breaking its 6-session streak below 5.00%, breaching the 5.00% deployment gate, and invalidating the Nov 29 <5.05% cap call. Driven by stronger-than-expected US Oct JOLTS, resilient ISM manufacturing, and Brent crude breaking $95/bbl (~30–35% war share) ahead of the Dec 9 FOMC. Credit remains completely insulated (FRED HY OAS tightened to 3.60%).",
  "current": {
   "price": "4.94% (Fri 27 Nov Treasury par FINAL; 2Y 4.69%, 30Y 5.33%; HY OAS 3.77%)",
   "driver": "Flight-to-quality bid during morning equity/tariff sell-off outweighed hot PCE/GDP; HYG/LQD orderly.",
@@ -14,10 +14,11 @@
   "note": "Condition 2 FAILS: 10Y par 5.04% and HY OAS widening (3.43 → 3.47 → 3.52%, 17–19 Nov)",
   "hy_oas": "3.68% (Nov 27)",
   "status": "5th straight close <5.00%, only 6 bps below deployment gate",
-  "yield_10y": "4.94% (US Treasury par Fri 27 Nov FINAL, +9 bps; 2Y 4.69% +8 bps, 30Y 5.33% +9 bps)",
+  "yield_10y": "5.054% (^TNX Tue Dec 1 close, +13.1 bps; breached 5.00% gate)",
   "us_10y": "4.93%",
   "us_2y": "4.74%",
-  "us_30y": "5.31%"
+  "us_30y": "5.31%",
+  "tbill_3m": "4.207% (^IRX, +6.0 bps)"
  },
  "active_triggers": [
   {
@@ -48,6 +49,15 @@
    "context": "4–5 Nov: 10Y below 5% for six closes (4.84%) with HY OAS 3.32% (4 Nov) — the US-rates headwind to EM flows eased as FII buying posted its largest single day in nearly six years (Reuters). Held at 6.5."
   },
   {
+   "to": "fed",
+   "type": "in_line_core_pce_caps_yields_cuts_priced_out_hikes_being_priced",
+   "weight": 5.0,
+   "directness": 1,
+   "last_activated": "2026-12-02",
+   "activation_count": 1,
+   "context": "10Y >5.054% and ZQZ26 at 95.920 lock in 100% odds of 25bp Dec 9 hike and lift 50bp tail to ~13% (+1.1)"
+  },
+  {
    "to": "sp-500",
    "type": "discount_rate",
    "weight": 5.0,
@@ -57,22 +67,13 @@
    "context": "CONFIRMED ACTION: US 10Y par jumped +9 bps to 4.94% (6 bps below 5.00% gate) and OCC/FDIC seized $5.9B United Fidelity Bank Fri evening (largest US bank failure since 2024, absorbed by First Citizens), underscoring regional-bank rate-regime stress."
   },
   {
-   "to": "fed",
-   "type": "in_line_core_pce_caps_yields_cuts_priced_out_hikes_being_priced",
-   "weight": 3.9,
-   "directness": 1,
-   "last_activated": "2026-06-10",
-   "activation_count": 0,
-   "context": "2026-06-10: the Fed-path -> yield channel is the engine under the window — oil-fed inflation + hot May jobs pushed market-implied December Fed-HIKE odds to ~70% (from ~45% a week ago), pinning the 10Y at 4.52% and lifting DXY to ~99.9, which crushed metals (gold -2.1%) and explains why the war-risk complex did not bid."
-  },
-  {
    "to": "gold",
    "type": "real_yield_suppression_caps_zero_yield_gold",
-   "weight": 3.0,
+   "weight": 4.0,
    "directness": 2,
-   "last_activated": "2026-12-01",
-   "activation_count": 4,
-   "context": "Confirmed US 2Y jump to 4.74% capping gold at $3,659 (-0.19%) despite Hormuz/Riyadh escalations"
+   "last_activated": "2026-12-02",
+   "activation_count": 5,
+   "context": "5.054% US 10Y real-yield gravity capped gold flat at $3,624.90 (−0.08%) despite Hormuz mine/drone headlines (+1.0)"
   },
   {
    "to": "semiconductors",
@@ -93,6 +94,11 @@
   }
  ],
  "recent_signals": [
+  {
+   "date": "2026-12-02",
+   "headline": "US 10Y Treasury yield (^TNX) jumped +13.1 bps to 5.054% on Tue Dec 1 close (corroborated 5.05%–5.06% by TradingEconomics/Morningstar; Treasury par CSV 404), breaking its 6-session streak <5.00%, breaching the 5.00% deployment gate, and invalidating the Nov 29 US Rates Desk <5.05% cap call. Driven by hot Oct JOLTS, resilient ISM manufacturing, and Brent >$95 (~30–35% war share). (Source: market-data.json, TradingEconomics, Morningstar)",
+   "verification": "CONFIRMED"
+  },
   {
    "date": "2026-12-01",
    "headline": "Official US Treasury par yields flattened Mon Nov 30: US 2Y jumped +5bp to 4.74% (+13bp in 3 sessions), while 10Y edged -1bp to 4.93% (6th straight close <5.00% gate) and 30Y dipped -2bp to 5.31%. FRED HY OAS tightened -9bp to 3.68% (Nov 27; HYG $76.62), confirming zero bank-seizure contagion (US Treasury, FRED).",
@@ -122,11 +128,6 @@
    "date": "2026-11-25",
    "headline": "Official US Treasury 10Y par closed below 5.00% for three straight sessions: 4.92% (20 Nov) → 4.92% (23 Nov) → 4.91% (24 Nov) (2Y par 4.63%, 30Y 5.30%) on equity risk-off flight to quality. FRED CSV timed out on HY OAS (BAMLH0A0HYM2); secondary aggregators (govspending.org, equibles.com) report HY OAS hit 3.76% on 20 Nov before easing to 3.63% on 23 Nov (HYG $76.43 orderly). Because 3.76% is REPORTED pending direct FRED confirmation, the HY OAS >3.75% watch is NOT flipped to fired yet. (Source: US Treasury CSV, yfinance HYG, secondary aggregators)",
    "verification": "CONFIRMED"
-  },
-  {
-   "date": "2026-11-20",
-   "headline": "US 10-year, 19–20 Nov: Treasury par 5.04% on 19 Nov (2Y 4.76%, 30Y 5.40%) from 5.07% (18 Nov) and 5.15% (13 Nov); ^TNX ~4.98 intraday Fri (below 5% — not a close; Friday's par posts after the US close). HY OAS (FRED) 3.47% (18 Nov) → 3.52% (19 Nov), +29bp since 13 Nov — WIDENING. 10Y breakeven 2.16% (19 Nov) from 2.24% (13 Nov), −8bp as oil fell. Drivers: weak data (Philly Fed 6.3; claims 203k vs 197k), flight to quality in the AI rout (TLT +0.6%, LQD +0.4% Fri; HYG flat), and the 50bp December tail vanishing. A falling 10Y with widening spreads is a growth/AI scare, not an all-clear. Crisis share ~20–30% of the week's yield fall via oil → breakevens (estimate). Spillover: India's 10Y ~7.19% from 7.25% (Reuters: 'Treasury rally spills over to Indian bonds'). DEPLOYMENT CONDITION 2 FAILS — the 10Y par is still 5.04% and the credit leg fails on widening even if Friday closes below 5%. Watch (HY OAS >3.75% with the 10Y <5%): closer on both legs, not fired. (Sources: Treasury par CSV; FRED BAMLH0A0HYM2, T10YIE; yfinance; Reuters; markets.md A, C7, G; intel MAC A-3; CoS R12)",
-   "verification": "CONFIRMED (prints) / REPORTED (causes)"
   }
  ],
  "historical_summaries": [
@@ -162,17 +163,12 @@
   },
   {
    "period": "2026-11",
-   "summary": "1 signals archived. [2026-11-19] US 10-year, 16–18 Nov: par 5.12% / 5.10% / 5.07% (Treasury CSV; ^TNX 5.066 Wed) — still above 5%, easing 8bp from 13 Nov's 5.15% while credit widened: HY OAS (FRED) 3.23% (13...",
+   "summary": "1 signals archived. [2026-11-20] US 10-year, 19–20 Nov: Treasury par 5.04% on 19 Nov (2Y 4.76%, 30Y 5.40%) from 5.07% (18 Nov) and 5.15% (13 Nov); ^TNX ~4.98 intraday Fri (below 5% — not a close; Friday's par...",
    "signal_count": 1,
    "auto": true
   }
  ],
  "price_snapshots": [
-  {
-   "date": "2026-10-31",
-   "price": "4.94% close 30 Oct (second straight close <5%); 2Y 4.56%",
-   "trigger": "AI-credit flight to quality (Alphabet, Amazon, Intel) while oil rose 2.4%"
-  },
   {
    "date": "2026-11-05",
    "price": "4.90% (4 Nov)",
@@ -207,6 +203,11 @@
    "date": "2026-11-13",
    "price": "5.10% (12 Nov par)",
    "trigger": "+12bp in one session; Fed repricing ~70%, Trump post ~30%; condition 2 fails"
+  },
+  {
+   "date": "2026-12-02",
+   "price": "5.054% (+13.1 bps)",
+   "trigger": "Breached 5.00% deployment gate (ending 6-session streak <5.00%) on hot JOLTS/ISM and Brent >$95"
   }
  ]
 }

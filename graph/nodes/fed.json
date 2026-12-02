@@ -3,7 +3,7 @@
  "name": "Federal Reserve",
  "type": "institution",
  "created": "2026-03-23",
- "last_updated": "2026-12-01",
+ "last_updated": "2026-12-02",
  "summary": "Federal Reserve, Day 266. The Fed is still the main channel through which the war reaches US and global markets — its October minutes said inflation is 'largely reflecting rises in energy prices this year due to the Middle East conflict' and that almost all participants expect further rises, with a move above 25bp 'could warrant consideration' on 9 Dec. A December 25bp hike remains fully priced, but the 50bp tail has gone: odds fell from ~10% on 19 Nov to ~0–2% on 20 Nov (our math), despite Governor Waller's half-point case, after a weak Philly Fed and higher claims and as the AI rout drove a bond rally. With Brent near $91 and breakevens falling, the war's push on the Fed is weakening while the growth scare grows. Watches: Fed signals a hike (active) — reinforced; 28-Oct hold + 9-Dec hike — on course; 50bp on 9 Dec — further.",
  "current": {
   "status": "Day 276: ZQZ26.CBT 95.945 (~97–98% for 25bp Dec 9 hike); zero repricing from United Fidelity Bank; BOJ Ueda >3% CPI warning cements synchronized Dec central-bank hike cluster.",
@@ -11,11 +11,12 @@
   "delta_1d": "hold",
   "regime": "HIKING ON CORE SERVICES AND FOOD, NOT OIL: the October beat was core and food; Logan wants two more hikes; the 2Y +17bp on 10 Nov.",
   "aug_2026": "Held 3.50-3.75% (29 Jul, 9-3, three hike-dissents); markets price ~63% odds of a SEPTEMBER hike and two hikes for 2026. NFP + ISM PMI this week are the near-term US catalysts. The war-inflation channel is easing at the margin as oil crashes (-7% to $84) — a durable ceasefire that keeps oil low would vindicate the 9-member hold; a restrike re-arms the hike case.",
-  "zqz26": "95.933",
+  "zqz26": "95.920 (live Wed Dec 2; 25bp Dec 9 hike 100% priced, 50bp tail ~13%)",
   "dec_9_25bp_odds": "~97-98%",
   "dec_9_50bp_odds": "~0-2%",
   "dec_pricing": "ZQZ26 95.945 (~97-98% priced for +25bp on 9 Dec; 50bp tail ~0-2%)",
-  "dec9_hike_odds": "~100% (25bp), 5-8% (50bp)"
+  "dec9_hike_odds": "~100% (25bp), 5-8% (50bp)",
+  "effr": "3.88%"
  },
  "active_triggers": [
   {
@@ -56,8 +57,8 @@
    ],
    "added": "2026-11-10",
    "notes": "Added 10 Nov. Futures (CoS/MAC ZQZ26 math, EFFR 3.88): ~18% at the 19:00 IST CPI extreme, ~7% by 19:15 IST; 25bp fully priced. Waller: 'Hiking only 25 basis points would put our credibility at risk.' Goldman's Fox: 'hedging'. Resolves 9 Dec. (intel MAC-A5)",
-   "note_2026-11-28": "[reviewed, stays watching] NOT FIRED (2026-11-28): ZQZ26 95.945 prices ~97-98% for 25bp, ~0-2% for 50bp.",
-   "note_2026-11-29": "[reviewed, stays watching] ZQZ26 95.945 prices 50bp tail at ~0-2%; 25bp ~97-98%. Stays watching."
+   "note_2026-11-29": "[reviewed, stays watching] ZQZ26 95.945 prices 50bp tail at ~0-2%; 25bp ~97-98%. Stays watching.",
+   "note_2026-12-02": "[reviewed, stays watching] WATCHING — ZQZ26 at 95.920 prices 25bp hike at 100% and lifts 50bp tail to ~13% (up from ~5%–8%)."
   }
  ],
  "top_edges": [
@@ -135,6 +136,11 @@
  ],
  "recent_signals": [
   {
+   "date": "2026-12-02",
+   "headline": "December Fed Funds futures (ZQZ26.CBT) slipped to 95.920 in live Wed Dec 2 trading (down from 95.933 Tue), locking in 100% odds of a 25bp hike on Dec 9 (to 4.00%–4.25%) and lifting the 50bp tail to ~13% (from ~5%–8%) after US 10Y breached 5.054% and Brent topped $95. (Source: market-data.json 5m bars)",
+   "verification": "CONFIRMED"
+  },
+  {
    "date": "2026-12-01",
    "headline": "Dec Fed Funds futures (ZQZ26) ticked down to 95.933 on Dec 1, locking in ~100% probability of a 25bp hike (to 4.00–4.25%) at the Dec 9 FOMC and nudging the 50bp tail to ~5–8% (market-data.json, CFO Dive).",
    "verification": "CONFIRMED"
@@ -163,11 +169,6 @@
    "date": "2026-11-25",
    "headline": "Fed Dec futures (ZQZ26 95.94 vs EFFR 3.88%) price ~96% odds of a 25bp hike on 8–9 Dec and ~0–2% odds of 50bp, despite strong US consumer confidence (103.3) and hawkish Waller commentary, ahead of today's Oct PCE release (consensus 3.8% headline, 3.2% core). (Source: yfinance ZQZ26, CME FedWatch, Kotak Neo)",
    "verification": "CONFIRMED"
-  },
-  {
-   "date": "2026-11-20",
-   "headline": "Fed, 19–20 Nov: December 50bp odds collapsed from ~10% (Thu) to ~0–2% (Fri live; our math on ZQZ26 95.940–95.945 with EFFR 3.88%) despite Governor Waller's 18-Nov case for a half-point; 25bp remains fully priced for 9 Dec. Timing fits Thursday's weak data — Philly Fed 6.3 vs ~18–20 expected (prices received 47, highest since June 2022) and claims 203k vs 197k — and the bond rally; not established as caused by any one item. Relays: Goolsbee 'won't rule out larger December rate hike' (Quartz); Williams has 'pushed back'; Logan wants 'at least two more quarter-point increases' (dates not pinned). No major US release on Friday. The war's channel — energy inflation named in the October minutes — weakens as Brent sits ~$91 and breakevens fall. (Sources: CBOT ZQZ26 via yfinance; FRED EFFR; CNBC/Bloomberg headlines; markets.md A, B, D; intel MAC A-4)",
-   "verification": "CONFIRMED (prices) / REPORTED (speakers)"
   }
  ],
  "historical_summaries": [
@@ -203,7 +204,7 @@
   },
   {
    "period": "2026-11",
-   "summary": "1 signals archived. [2026-11-19] FOMC MINUTES (Oct 27–28; released 14:00 ET Wed = 00:30 IST Thu; Fed text, CONFIRMED): almost all participants judged 'further action to raise the target range for the federal...",
+   "summary": "1 signals archived. [2026-11-20] Fed, 19–20 Nov: December 50bp odds collapsed from ~10% (Thu) to ~0–2% (Fri live; our math on ZQZ26 95.940–95.945 with EFFR 3.88%) despite Governor Waller's 18-Nov case for a...",
    "signal_count": 1,
    "auto": true
   }

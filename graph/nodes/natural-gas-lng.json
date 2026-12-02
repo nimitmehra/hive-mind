@@ -3,14 +3,15 @@
  "name": "Natural Gas / LNG",
  "type": "commodity",
  "created": "2026-03-23",
- "last_updated": "2026-11-28",
+ "last_updated": "2026-12-02",
  "summary": "Natural gas / LNG, Day 266. The transatlantic squeeze that eased in mid-November is tightening again from the European side: TTF rose 8% in two days to ~€87 on Norwegian outages, a cold snap and EU storage near 70% (lowest for the date since 2011), while US LNG — the swing supply that pushed TTF down — is turning toward Asia as JKM rises. Qatar, a fifth of pre-war LNG, remains under force majeure to at least end-December and is reported to be sending Europe nothing. Henry Hub is steady (the apparent +10.7% on 20 Nov is a futures roll). The winners remain US exporters; Europe's buffer is thin going into January–February, and a Hormuz LNG disruption then would bite harder than the current Norway outage. War share of the latest TTF rise: ~15–25%.",
  "current": {
   "price": "TTF €83.20/MWh (-4.70% Fri); HH Jan NGF27 $3.491 (-4.57% vs Wed; NG=F +6.79% is roll distortion)",
   "driver_split": "CRITICAL (markets Section E): Henry Hub and TTF share elevated 1M prints but NOT a cause. HENRY HUB = DOMESTIC WEATHER (~0% crisis): US summer heat demand (above-normal temps through June 24) DESPITE ample storage (~5% above 5-yr avg) + softer LNG-export flows (seasonal maintenance Golden Pass/Freeport). Does NOT reverse on a Hormuz deal. EUROPEAN TTF = CRISIS gauge (~70% crisis): Qatar ~17% liquefaction (Ras Laffan) offline + Iran-Israel escalation; still sub-EUR70. Do NOT encode Henry Hub strength as crisis-driven — that would be a textbook attribution error.",
   "henry_hub_driver": "WEATHER (~0% crisis): US summer heat demand, above-normal temps forecast through June 24. Strength persists DESPITE ample storage (~5% above 5-yr avg) and softer LNG feedgas (seasonal maintenance). Do NOT let +10.7% MoM contaminate the energy-crisis read; does NOT reverse on a Hormuz deal.",
   "lng_premium": "Cheniere +4.3% (7 Aug) as a Hormuz-REOPENING proxy (the Iran-Oman route agreement raises odds LNG flows normalize) + Train 6 Corpus Christi completion + the structural Qatar-offline tailwind (US Gulf Coast captures share). TTF easing on the de-escalation but still elevated. The LNG trade is now pricing reopening odds, not just disruption.",
-  "status": "Qatar FM to at least end-December; US LNG at record feedgas, cargoes diverting to Europe; Hormuz LNG exports reported slowing after attacks"
+  "status": "Qatar FM to at least end-December; US LNG at record feedgas, cargoes diverting to Europe; Hormuz LNG exports reported slowing after attacks",
+  "henry_hub": "$3.520/MMBtu (NG=F live Wed Dec 2, +1.00%)"
  },
  "price_snapshots": [
   {
@@ -78,6 +79,11 @@
  ],
  "recent_signals": [
   {
+   "date": "2026-12-02",
+   "headline": "QatarEnergy Trading signed a 10-year 0.4 MTPA LNG SPA with India's Gujarat Energy Limited (GEL) starting 2028 (Henry Hub-indexed from global portfolio); Henry Hub (NG=F) edged +1.00% to $3.520/MMBtu. (Source: QNA, Energetica India, market-data.json)",
+   "verification": "CONFIRMED"
+  },
+  {
    "date": "2026-11-20",
    "headline": "Gas/LNG, 19–20 Nov: TTF €80.85 → €84.46 → ~€87.30 (+8% in two days) on Norwegian outages, cold and low EU storage (~69.8%), with Hormuz as background (~15–25%). Henry Hub: NO SPIKE — the script's +10.7% (3.62) is NG=F rolling from December to January; explicit contracts Dec $3.285 (+0.5%) / Jan $3.650 (−0.8%) (markets.md script note). JKM: no number found this week (EnergyNow headline 'US LNG Exports to Europe Decline as Asia Prices Surge'). Qatar: no new QatarEnergy statement; 'Europe currently receives no Qatari cargoes' (Serbia-Energy citing market reporting, not on record). Bloomberg (19 Nov) earlier reported LNG exports through Hormuz slowing after the 16–18 Nov attacks. (Sources: yfinance explicit contracts; EnergyNow; Serbia-Energy; markets.md A, C5; intel SAU A6, ISR B-4)",
    "verification": "CONFIRMED (prices) / REPORTED"
@@ -86,11 +92,6 @@
    "date": "2026-11-19",
    "headline": "Gas/LNG, 16–19 Nov: Henry Hub Dec 3.122 / 3.208 / 3.372 (+5.1% Wed, US cold forecasts) / 3.349 live; record US LNG feedgas (21.8 bcf/d, BloombergNEF) and US cargoes turning to Europe pushed TTF down 11% to €80.85 (Wed). JKM rolled to January (no print; Dec ~$31.30 week to 13 Nov). Bloomberg (19 Nov 06:53 IST): 'LNG Exports Through Hormuz Appear to Slow After More Attacks'. The IEA WEO (19 Nov) relays ~60 bcm of gas lost to the Hormuz crisis (not checked against the report). Qatar's force majeure still 'until the end of December 2026, at the very least'. Tara Gas, an LPG carrier, was hit and abandoned off Khasab (16–17 Nov).",
    "verification": "CONFIRMED (prices) / REPORTED (causes, Bloomberg headline)"
-  },
-  {
-   "date": "2026-11-16",
-   "headline": "JKM ~$31.30/MMBtu (Dec delivery, week to 13 Nov; Reuters survey relay); LNG carrier BLNG1 $54,600/day; Henry Hub Dec $3.12 (−3.3%) Mon. Qatar: nothing new.",
-   "verification": "REPORTED"
   }
  ],
  "historical_summaries": [
@@ -126,7 +127,7 @@
   },
   {
    "period": "2026-11",
-   "summary": "1 signals archived. [2026-11-12] Poland's Orlen terminated a 1 Mtpa 2009 oil-linked QatarEnergy contract (to 2034), citing the 'ongoing force majeure' — the first buyer to cancel (The National, 11 Nov 08:22...",
+   "summary": "1 signals archived. [2026-11-16] JKM ~$31.30/MMBtu (Dec delivery, week to 13 Nov; Reuters survey relay); LNG carrier BLNG1 $54,600/day; Henry Hub Dec $3.12 (−3.3%) Mon. Qatar: nothing new.",
    "signal_count": 1,
    "auto": true
   }
