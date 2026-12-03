@@ -3,11 +3,11 @@
  "name": "VIX (CBOE Volatility Index)",
  "type": "index",
  "created": "2026-05-13",
- "last_updated": "2026-12-02",
+ "last_updated": "2026-12-03",
  "summary": "VIX, Day 266. 28.44 at the 19-Nov close (+15.8%), ~28.5 live on 20 Nov with a high near 29.7 — the highest since March (CNBC) and well above the graph's 25 'kinetic' marker for a second straight day. But the crossing came at 21:00 IST Thursday with the AMD short report and the peak at ~22:35 IST with Anthropic's IPO open; no Trump strike order, Iranian ballistic launch or Israeli enrichment strike falls in those minutes, so it is logged as a non-kinetic spike and the watch stays closest, not fired. Equity volatility is pricing the AI unwind and the growth scare, not Hormuz.",
  "current": {
-  "price": "21.96",
-  "read": "Broke cleanly back below 25 kinetic marker on Black Friday AI/chip relief rally.",
+  "price": "18.38 (Wed Dec 2 close, -4.57%)",
+  "read": "Lowest in weeks; well below 25 kinetic-stress threshold",
   "driver": "AI unwind + weak data; war a minor contributor",
   "status": "Back below 25 kinetic marker",
   "daily_change": "-7.77%",
@@ -27,8 +27,8 @@
    "added": "2026-05-13",
    "notes": "REVIEWED 2026-10-13 — STAYS WATCHING — max close 16.39 in the window.\n[prior] REVIEWED 2026-09-22 — STAYS WATCHING — max 17.71 in the window; 14.87 now.\n[prior] REVIEWED 2026-09-14 — STAYS WATCHING — max 17.84 despite tanker sinkings and the pipeline shutdown; the paper-calm anomaly persists.",
    "condition_original": "VIX >25 intraday = kinetic-event marker (Trump strike order, Iran ballistic launch, Israeli enrichment strike)",
-   "note_2026-11-25": "[reviewed, stays watching] 2026-11-25: NOT FIRED. VIX >25 (35.89 on 20 Nov; 26.62 on 23 Nov; 26.36 on 24 Nov) is 100% AI-driven, with no coincident kinetic event.",
-   "note_2026-11-28": "[reviewed, stays watching] NOT FIRED (2026-11-28): Plunged -11.16% to 23.81, cleanly back below 25."
+   "note_2026-11-28": "[reviewed, stays watching] NOT FIRED (2026-11-28): Plunged -11.16% to 23.81, cleanly back below 25.",
+   "note_2026-12-03": "[reviewed, stays watching] 2026-12-03: WATCHING — Closed at 18.38 (-4.57%), well below 25 threshold."
   }
  ],
  "top_edges": [
@@ -70,6 +70,11 @@
   }
  ],
  "recent_signals": [
+  {
+   "date": "2026-12-03",
+   "headline": "CBOE VIX fell -4.57% to 18.38 at Wed Dec 2 close — its lowest reading in weeks — despite back-to-back Hormuz tanker strikes and 5.08% US 10Y yields, underscoring equity-market composure. (Source: market-data.json)",
+   "verification": "CONFIRMED"
+  },
   {
    "date": "2026-12-02",
    "headline": "VIX plunged −12.30% to 19.26 on Tue Dec 1 close, breaking cleanly below 20 alongside S&P 500's 3rd straight gain and SOX +4.71%. (Source: market-data.json)",
@@ -159,6 +164,11 @@
    "date": "2026-12-02",
    "price": "19.26 (−12.30%)",
    "trigger": "Daily move >3%: VIX broke cleanly below 20 on Wall Street AI/chip rally"
+  },
+  {
+   "date": "2026-12-03",
+   "price": "18.38 (-4.57% Wed Dec 2)",
+   "trigger": "Fell >3% (-4.57%) to multi-week low despite Hormuz tanker hits and 5.08% 10Y"
   }
  ]
 }

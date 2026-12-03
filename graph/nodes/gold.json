@@ -3,10 +3,10 @@
  "name": "Gold",
  "type": "commodity",
  "created": "2026-03-23",
- "last_updated": "2026-12-02",
+ "last_updated": "2026-12-03",
  "summary": "Gold, Day 266. The rout is continuing and gold is behaving as a source of cash, not a war hedge. COMEX December settled $3,685.5 on 19 Nov and traded ~$3,577 on 20 Nov (low $3,515) — about 8% down on the week, the lowest since September 2025 and roughly a third below January's record. Thursday's fall came in the same hour as the US AI/chip sell-off; Friday's came in Asian hours during the Asian stock crash while the dollar was flat, US yields fell and December 50bp Fed odds went to ~0% — so the driver is liquidation (Kitco: 'broad financial-market liquidation'), with the Fed's hiking path as the background, not rates or the dollar on the day. A missile hit on Riyadh's PIF Tower, IRGC mine claims and CBS's assault report brought no haven bid ('U.S.-Iran tensions failed to generate sustained safe-haven demand', Kitco). Silver fell harder (−14% on the week), so the gold/silver ratio, which fired the graph's 80:1 watch on 19 Nov, is ~83 on settles and ~85 live. Knock-on: the fall cut India's reserves by $6.2bn in the week to 13 Nov (valuation) and points to a sub-$700bn RBI print on 27 Nov on our arithmetic. A haven bid would need a financial-system scare or a hit on Gulf energy. Watches: $5,500 and $4,600×3 — further; ratio >80 — FIRED 19 Nov (83.08 on Thu settles, logged).",
  "current": {
-  "price": "$3,624.90/oz (GC=F live Wed Dec 2, −0.08%)",
+  "price": "$3,686.20/oz (GC=F live Thu Dec 3, +0.18%; capped <$3,700 by 5.08% 10Y)",
   "delta_1d": "+2.94% vs Wed $3,535.80 (Silver +7.76% to $43.17; GSR 84.31)",
   "delta_1m": "−8.0% w/w (vs $3,886.3 on 13 Nov)",
   "regime": "LIQUIDITY SOURCE IN AN AI/EQUITY LIQUIDATION + FED-HIKE VICTIM, NOT A HEDGE (19–20 Nov: fell with stocks while DXY flat and yields down; no haven bid on Riyadh hit or CBS report)",
@@ -14,7 +14,7 @@
   "driver": "Hawkish Fed + equity margin-call liquidation; zero Hormuz haven bid.",
   "status": "Short-covering rebound held despite +9 bps 10Y jump; ~$960 below $4,600 gate",
   "daily_change": "-0.19%",
-  "silver": "$43.42/oz (+1.44%)"
+  "silver": "$45.77/oz (+3.45%); gold/silver ratio compressed to 80.55"
  },
  "active_triggers": [
   {
@@ -57,8 +57,8 @@
    "activated": "2026-05-06",
    "activation_note": "$4,678.70 on May 6 = Day 1 above $4,600 in current cycle; rally is dominantly DXY-driven. If sustains 3 sessions, dollar-weakness regime confirmed → multi-quarter EM-bullish setup",
    "notes": "REVIEWED 2026-10-13 — STAYS WATCHING — gold $4,208, ratio ~69, real yields rising.\n[prior] REVIEWED 2026-09-22 — STAYS WATCHING — $4,374; no haven bid on Riyadh/Hormuz strikes; ratio ~66:1; no credit event.\n[prior] REVIEWED 2026-09-17 — STAYS WATCHING — gold −1.1% on the hike; $4,337; ratio ~67.5:1; no credit event. The regime test resolved AGAINST the haven branch.\n[prior] REVIEWED 2026-",
-   "note_2026-11-20": "[reviewed, stays watching] NOT FIRED — FURTHER ($3,685.5 settle; $3,576.6 live); no regime shift — gold fell with equities in a liquidation (DXY flat, yields down), no haven bid. (markets.md C3)",
-   "note_2026-11-28": "[reviewed, stays watching] NOT FIRED (2026-11-28): Settled $3,639.60 (+2.94%); ~$960 below $4,600 regime-shift threshold."
+   "note_2026-11-28": "[reviewed, stays watching] NOT FIRED (2026-11-28): Settled $3,639.60 (+2.94%); ~$960 below $4,600 regime-shift threshold.",
+   "note_2026-12-03": "[reviewed, stays watching] 2026-12-03: WATCHING — At $3,686.20/oz (~$914 below $4,600 gate); 5.08% US 10Y yield remains the binding ceiling."
   }
  ],
  "top_edges": [
@@ -101,6 +101,11 @@
  ],
  "recent_signals": [
   {
+   "date": "2026-12-03",
+   "headline": "Gold (GC=F) edged up +0.18% to $3,686.20/oz in live Thu Dec 3 trade (5m range $3,662.90-$3,697.40), remaining capped below $3,700 (~$914 below the $4,600 regime-shift gate) by 5.08% US 10Y yields and DXY >105 despite the MT Glasgow Hormuz strike and Riyadh missile debris. Silver (SI=F) outperformed sharply, jumping +3.45% to $45.77/oz (5m high $45.86), compressing the gold/silver ratio from 83.49 to 80.55 (testing the 80:1 fired threshold). War share ~15%. (Source: market-data.json, 5m bars)",
+   "verification": "CONFIRMED"
+  },
+  {
    "date": "2026-12-02",
    "headline": "Gold (GC=F) stayed flat at $3,624.90/oz (−0.08%, 5m range $3,594.80–$3,644.60, ~$975 below the $4,600 regime-shift gate) despite Brent >$95 and Hormuz mine claims, confirming 5.054% US 10Y real-yield gravity overrides haven bids. Silver (SI=F) rose +1.44% to $43.42/oz, keeping gold/silver ratio at 83.49 (stays fired >80:1). (Source: market-data.json)",
    "verification": "CONFIRMED"
@@ -128,11 +133,6 @@
   {
    "date": "2026-11-27",
    "headline": "Explicit Comex Gold Dec (GCZ26.CMX) rallied +3.01% to $3,642.20/oz (Feb GCG27.CMX +3.04% to $3,672.90) on 27 Nov alongside a violent holiday-liquidity short-covering squeeze across metals (Silver Dec SIZ26 +9.72% to $43.95, compressing gold/silver ratio -6.1% to 82.87; Copper +5.15%). Driven ~80-85% by oversold positioning from 15-month lows, lower US 10Y yields (4.85%), and tariff-cap risk-on, with only a secondary ~15-20% Gulf/tariff bid. Remains far below the $4,600 regime-shift trigger. (Sources: yfinance GCZ26.CMX/GCG27.CMX/SIZ26.CMX, NDTV Profit/Livemint)",
-   "verification": "CONFIRMED"
-  },
-  {
-   "date": "2026-11-26",
-   "headline": "CONFIRMED (War share ~0–5%): December Gold (GCZ26.CMX) plunged to a 15-month low of $3,425.20/oz at 20:45 IST Wed alongside the ES=F flush on hot Oct Core PCE (3.3%) — displaying zero war haven bid during Brent's +$4 spike — before settling $3,535.80 (−0.74%) and rebounding +1.02% live Thu to $3,572.00 (GC=F $3,600.50) as US 10Y yields fell 6bp. Silver (SIZ26) outperformed +2.61% to $41.11, compressing the gold/silver ratio from 88.26 to 86.89. Separately, RBI confirmed repatriating 60.08t gold to domestic vaults (now 740.13t / 84.06% of 880.52t total). (Sources: yfinance GCZ26/SIZ26, Kitco, NDTV Profit, RBI)",
    "verification": "CONFIRMED"
   }
  ],
@@ -169,7 +169,7 @@
   },
   {
    "period": "2026-11",
-   "summary": "1 signals archived. [2026-11-25] Gold Dec (GCZ26.CMX) extended its liquidation to $3,522/oz live Wed (−1.11% after −2.4% Tue to $3,562), while Silver Dec fell −5.5% Tue and −1.34% Wed to $40.24 (gold/silver...",
+   "summary": "1 signals archived. [2026-11-26] CONFIRMED (War share ~0–5%): December Gold (GCZ26.CMX) plunged to a 15-month low of $3,425.20/oz at 20:45 IST Wed alongside the ES=F flush on hot Oct Core PCE (3.3%) —...",
    "signal_count": 1,
    "auto": true
   }

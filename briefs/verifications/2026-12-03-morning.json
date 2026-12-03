@@ -1,0 +1,59 @@
+{
+  "date": "2026-12-03",
+  "edition": "morning",
+  "mode": "production",
+  "writer_model": "inherit",
+  "total_elapsed_s": 129.23,
+  "brief_words": 1054,
+  "brief_lines": 84,
+  "lint_status": "CLEAN",
+  "lint_metrics": {
+    "total_words": 1054,
+    "section_i_subheadings": 6,
+    "section_i_paragraphs": 6,
+    "max_paragraph_words": 61,
+    "max_sentence_words": 30,
+    "avg_sentence_words": 17.5
+  },
+  "rewrites": 0,
+  "final_verify": {
+    "editorial_notes": "Very strong, accurate, and disciplined v3 brief (1,054w; 6/6 Section I subheadings; 17.5w avg sentence). All market levels, 1D moves, contract-roll exclusions (BZG27.NYM $94.81/-0.55% used instead of BZ=F -3.33%; TTF=F +4.53% verified on 5m bars), ^TNX 5.076% fallback for the Treasury Par CSV 404, exchange calendar dates (Thu Dec 3, Fri Dec 4 RBI/US jobs, Wed Dec 9 Fed), causal war shares, and 3-leg India deployment checklist scores match ground truth exactly. Single-source exclusions (Ghawar OSINT flaring, Egypt Kan News conditions, Caspian smuggling) are respected, and Hegseth denials and Iranian mined-tanker claims are properly hedged. Three minor wording/provenance flags are noted for optional polish before release.",
+    "editorial_score_1_to_10": 9,
+    "fails": [],
+    "flags": [
+      "Provenance polish (Section III, Gulf & Hormuz bullet): 'Iran will keep targeting commercial shipping near Oman' presupposes confirmed Iranian attribution for the MT Glasgow / MT Leader strikes, whereas Section I accurately notes 'An unidentified projectile struck... without blaming Iran' and COS Reconciliation confirms zero official UKMTO/London/MEA attribution and no Iranian claim for MT Glasgow. Consider rewording to 'Commercial shipping attacks near Oman will persist rather than direct strikes on Gulf oil fields' or 'Iran-linked maritime targeting near Oman will continue...'.",
+      "Numeric wording ambiguity (Section I, Para 1): 'Tehran added 26 tugboats to its 266-vessel Hormuz blacklist' could be misread as 266 + 26 = 292. Graph Changelog (irgc) states the PGSA expanded its blacklist *to* 266 vessels by adding 26 tugboats; 'expanded its Hormuz blacklist to 266 vessels by adding 26 tugboats' removes ambiguity.",
+      "Minor hedge & repetition polish: (1) Section III Tone Shift ('Lawmakers float funding-for-restraint bargain') compresses a REPORTED Senate GOP signal while House GOP backs the White House—'Senate Republicans reportedly float...' is tighter. (2) '*What didn't happen:*' repeats the 13th-night mainland Iran strike pause already covered in Section I Para 3; keeping it focused on items not yet covered (e.g., no Mojtaba Khamenei video/audio appearance, no direct attribution of tanker strikes, Hegseth denial) would further reduce repetition."
+    ],
+    "items_checked": 56,
+    "status": "FLAG"
+  },
+  "history": [
+    {
+      "pass": 1,
+      "model": "flash",
+      "elapsed_s": 72.38,
+      "lint_metrics": {
+        "total_words": 1054,
+        "section_i_subheadings": 6,
+        "section_i_paragraphs": 6,
+        "max_paragraph_words": 61,
+        "max_sentence_words": 30,
+        "avg_sentence_words": 17.5
+      },
+      "lint_fails": 0,
+      "result": {
+        "editorial_notes": "Very strong, accurate, and disciplined v3 brief (1,054w; 6/6 Section I subheadings; 17.5w avg sentence). All market levels, 1D moves, contract-roll exclusions (BZG27.NYM $94.81/-0.55% used instead of BZ=F -3.33%; TTF=F +4.53% verified on 5m bars), ^TNX 5.076% fallback for the Treasury Par CSV 404, exchange calendar dates (Thu Dec 3, Fri Dec 4 RBI/US jobs, Wed Dec 9 Fed), causal war shares, and 3-leg India deployment checklist scores match ground truth exactly. Single-source exclusions (Ghawar OSINT flaring, Egypt Kan News conditions, Caspian smuggling) are respected, and Hegseth denials and Iranian mined-tanker claims are properly hedged. Three minor wording/provenance flags are noted for optional polish before release.",
+        "editorial_score_1_to_10": 9,
+        "fails": [],
+        "flags": [
+          "Provenance polish (Section III, Gulf & Hormuz bullet): 'Iran will keep targeting commercial shipping near Oman' presupposes confirmed Iranian attribution for the MT Glasgow / MT Leader strikes, whereas Section I accurately notes 'An unidentified projectile struck... without blaming Iran' and COS Reconciliation confirms zero official UKMTO/London/MEA attribution and no Iranian claim for MT Glasgow. Consider rewording to 'Commercial shipping attacks near Oman will persist rather than direct strikes on Gulf oil fields' or 'Iran-linked maritime targeting near Oman will continue...'.",
+          "Numeric wording ambiguity (Section I, Para 1): 'Tehran added 26 tugboats to its 266-vessel Hormuz blacklist' could be misread as 266 + 26 = 292. Graph Changelog (irgc) states the PGSA expanded its blacklist *to* 266 vessels by adding 26 tugboats; 'expanded its Hormuz blacklist to 266 vessels by adding 26 tugboats' removes ambiguity.",
+          "Minor hedge & repetition polish: (1) Section III Tone Shift ('Lawmakers float funding-for-restraint bargain') compresses a REPORTED Senate GOP signal while House GOP backs the White House—'Senate Republicans reportedly float...' is tighter. (2) '*What didn't happen:*' repeats the 13th-night mainland Iran strike pause already covered in Section I Para 3; keeping it focused on items not yet covered (e.g., no Mojtaba Khamenei video/audio appearance, no direct attribution of tanker strikes, Hegseth denial) would further reduce repetition."
+        ],
+        "items_checked": 56,
+        "status": "FLAG"
+      }
+    }
+  ]
+}
