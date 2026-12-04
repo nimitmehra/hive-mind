@@ -3,21 +3,17 @@
  "name": "KOSPI (Korea Composite Stock Index)",
  "type": "index",
  "created": "2026-05-12",
- "last_updated": "2026-12-03",
+ "last_updated": "2026-12-04",
  "summary": "KOSPI, Day 266. Korea's 5,000 floor has broken twice in four sessions on the AI cycle, not the war. After the first close below 5,000 on 17 Nov (4,968.48, which fired the graph's watch) and a rebound to 5,137.89 on 19 Nov, the index fell 5.21% to 4,869.96 on 20 Nov — the lowest since 16 January — as the US AI/chip rout, worries about AMD's China exposure and the Samsung/TSMC China-shipment pause hit the memory makers (Samsung −7%, SK hynix −6%) and foreigners sold ₩1.14trn. The memory makers have not guided prices down. The war's channels into Korea (energy costs, helium) are not visible in the numbers; the foreign money leaving Korea's AI trade is going partly to India, whose market rose the same day.",
  "current": {
-  "price": "5,481.81 (+2.49% live Thu Dec 3; SK hynix +2.79%, Samsung +1.84%)",
+  "price": "5,256.43 (live Dec 4)",
   "driver": "Strong Korean chip exports + local bank stabilization fund expansion",
   "level": "4,869.96 (20 Nov) — second close below 5,000 (first 4,968.48 on 17 Nov, when the watch FIRED); 5,137.89 (19 Nov)",
   "status": "Rebounded on tariff-cap relief & chip rally",
-  "daily_change": "+1.35%"
+  "daily_change": "+1.35%",
+  "change_1d": "-4.74% (sidecar triggered)"
  },
  "price_snapshots": [
-  {
-   "date": "2026-10-26",
-   "price": "5,554.22 (−7.57%, 15 Oct) — circuit breaker; 5,469.47 (26 Oct)",
-   "trigger": "Hot US CPI + AI-debt fears; foreigners −₩3.62trn that day"
-  },
   {
    "date": "2026-11-05",
    "price": "~5,382 (Thu 5 Nov intraday)",
@@ -52,26 +48,14 @@
    "date": "2026-11-28",
    "price": "4,915.68 (+4.34%)",
    "trigger": "Allied 15% tariff-cap relief + AI/memory chip rebound (Samsung +4.55%, SK hynix +5.41%)."
-  }
- ],
- "active_triggers": [
+  },
   {
-   "condition": "KOSPI closes below 5,000 OR SK hynix (28 Oct) / Samsung (29 Oct) guide memory pricing down",
-   "status": "fired",
-   "cascade": [
-    "kospi",
-    "samsung",
-    "sk-hynix",
-    "semiconductors",
-    "fii-flows"
-   ],
-   "added": "2026-10-26",
-   "notes": "26 Oct close 5,469.47; memory multiples at 3.0–3.3× forward.",
-   "status_changed": "2026-11-19",
-   "note_2026-11-19": "[watching → fired] FIRED on the close leg (CONFIRMED, data threshold): KOSPI closed 4,968.48 on Tue 17 Nov (−132.02, −2.59%; Korea Exchange figure via Korea Herald/Yonhap, JoongAng Daily; yfinance agrees) — its fourth straight fall and the first close below 5,000 since 2 Feb (4,949.67, per Yonhap's wording). Causes reported: the AI/chip sell-off, tighter US chip-export curbs (the 16-Nov interim rule), high US yields and ~₩1.4trn of foreign net selling. NOT war-linked (crisis share ~0–5%). It was a one-day breach: rebound to 5,067.44 Wed 18 and 5,137.89 Thu 19 Nov (KRX final via Naver; yfinance agrees; our 12:54–13:16 IST pulls of 5,112.97–5,118.96 came before the final print — corrected at fact-check; was pre-auction). The memory-guidance leg has NOT happened (no SK hynix or Samsung guidance cut found; KED Global: Goldman cut its KOSPI target again). (intel MAC A-10; CoS R10)",
-   "note_2026-11-20": "[logged; stays fired] LOGGED (fired 17 Nov; no new firing — CoS R6, R8): a SECOND close below 5,000 — 4,869.96 on Fri 20 Nov (−5.21%, −267.93; SBS), the lowest since 16 Jan, after 5,137.89 on Thu 19 Nov (+1.39%; corrects the 19-Nov file's pre-close 5,112.97). Causes: the US AI/chip rout, AMD China-sanction worries, the Samsung/TSMC shipment pause; foreigners −₩1.14trn. War share ~0%. The memory-guidance leg has not happened. (intel MAC A-6; markets.md A, H)"
+   "date": "2026-12-04",
+   "price": "5,256.43 (-4.74%)",
+   "trigger": "KOSPI 200 sell-side sidecar triggered on WSJ OpenAI Q4 revenue shortfall; Samsung -5.77%, SK hynix -5.83%"
   }
  ],
+ "active_triggers": [],
  "top_edges": [
   {
    "to": "nifty-50",
@@ -129,6 +113,11 @@
  ],
  "recent_signals": [
   {
+   "date": "2026-12-04",
+   "headline": "CONFIRMED: KOSPI plunged -4.74% to 5,256.43 on Fri Dec 4 (from 5,518.27 Thu), triggering a KOSPI 200 futures sell-side sidecar as Samsung (-5.77%) and SK hynix (-5.83%) sold off on the WSJ OpenAI Q4 revenue-shortfall report (~0–5% war share; USD/KRW steady at 1,322.58, -0.23%). (Source: market-data.json, Business Times, Kaohoon)",
+   "verification": "CONFIRMED"
+  },
+  {
    "date": "2026-12-03",
    "headline": "KOSPI surged +2.49% to 5,481.81 in live Thu Dec 3 trade (led by SK hynix +2.79% and Samsung +1.84%), lifted by strong Korean semiconductor exports and local bank market-stabilization fund expansion, while USD/KRW firmed -0.45% to 1,321.48. (Source: market-data.json, Investing.com)",
    "verification": "CONFIRMED"
@@ -152,11 +141,6 @@
    "date": "2026-11-20",
    "headline": "KOSPI BACK BELOW 5,000 — A SECOND BREAK: 4,869.96 on Fri 20 Nov (−5.21%, −267.93; SBS; CONFIRMED), the lowest since 16 Jan (24/7 Wall St), after 5,137.89 on Thu 19 Nov (+1.39%; this corrects the 19-Nov file's pre-close 5,112.97). Causes (REPORTED, SBS): Wall Street's fall, SOX on 'suspicions that AMD… was exposed to China-related sanction risks', the Samsung/TSMC shipment pause; foreigners sold a net ₩1.14trn (retail bought +₩1.6trn); a sell-side sidecar ~11:55 KST. Samsung −7.01% (₩183,100), SK hynix −5.92% (₩1,113,000), Samsung Electro-Mechanics −12.5%. War share ~0%. The <5,000 watch already FIRED on 17 Nov — this is logged, not a new firing. The Nifty rose +1.12% the same day: `kospi → nifty-50` ran inverse again (note only). (Sources: SBS; yfinance; markets.md A, B, C2, H; intel MAC A-6; CoS R6)",
    "verification": "CONFIRMED (close) / REPORTED (causes)"
-  },
-  {
-   "date": "2026-11-19",
-   "headline": "KOSPI BROKE 5,000 — THE WATCH FIRES (CONFIRMED). Closes: 5,100.50 (Mon 16) / 4,968.48 (Tue 17, −132.02, −2.59%; Korea Exchange via Korea Herald/Yonhap, JoongAng Daily) / 5,067.44 (Wed 18) / 5,137.89 (Thu 19, KRX final via Naver; yfinance agrees — corrected at fact-check from 5,112.97, a pre-final pull — the CoS's 5,115.80 at 12:54 IST was pre-auction). Tuesday was the fourth straight fall and 'the first close below the 5,000 threshold since Feb. 2' (4,949.67; consistent with our record — the 6-Nov intraday 4,911.28 closed at 5,059.69). Reported drivers: the AI sell-off, tighter US chip-export curbs (the 16-Nov interim rule), high US yields; foreign net selling ~₩1.4trn. Not war-linked (~0–5%). A one-day breach: SK hynix ₩1,098,000 → ₩1,183,000 and Samsung ₩190,300 → ₩196,900 by Thursday. No memory-pricing guidance cut (the second leg has not happened); KED Global: Goldman cut its KOSPI target again. Edge note: `kospi → nifty-50` ran INVERSE this week — on 17 Nov, as Korea saw ~₩1.4trn of foreign selling, India took +₹4,195 cr (rotation, not contagion).",
-   "verification": "CONFIRMED"
   }
  ],
  "historical_summaries": [
@@ -192,7 +176,7 @@
   },
   {
    "period": "2026-11",
-   "summary": "1 signals archived. [2026-11-16] KOSPI 5,100.50 (−3.59%) close Mon 16 Nov — 100.50 points above the 5,000 trigger; SK hynix −7.9%, Samsung −4.5% (corrected at fact-check: the first pull was pre-auction...",
+   "summary": "1 signals archived. [2026-11-19] KOSPI BROKE 5,000 — THE WATCH FIRES (CONFIRMED). Closes: 5,100.50 (Mon 16) / 4,968.48 (Tue 17, −132.02, −2.59%; Korea Exchange via Korea Herald/Yonhap, JoongAng Daily) /...",
    "signal_count": 1,
    "auto": true
   }

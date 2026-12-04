@@ -1,0 +1,119 @@
+{
+  "date": "2026-12-04",
+  "edition": "morning",
+  "mode": "production",
+  "writer_model": "inherit",
+  "total_elapsed_s": 192.88,
+  "brief_words": 1147,
+  "brief_lines": 84,
+  "lint_status": "CLEAN",
+  "lint_metrics": {
+    "total_words": 1147,
+    "section_i_subheadings": 6,
+    "section_i_paragraphs": 6,
+    "max_paragraph_words": 73,
+    "max_sentence_words": 28,
+    "avg_sentence_words": 18.7
+  },
+  "rewrites": 1,
+  "final_verify": {
+    "editorial_notes": "Strong, crisp v3 brief with high numeric and provenance fidelity. Roll distortions (BZ=F continuous -3.43% vs BZG27.NYM Feb -0.52% at $92.46) and Treasury yield traps (^IRX 3M vs official 2Y/10Y par yields at 4.86%/5.08%) were cleanly avoided, deployment checklist scoring matches COS ground truth, all Section I and IV narrative paragraphs carry ### subheadings, and sentences remain plain-English and concise (18.7w avg). Three minor items are flagged for optional tightening: (1) Section II footnote generalizes single ticker Frontline (FRO, -3.97%) to 'tanker stocks down 3.97%'; (2) Section I states the NYT drone count was 'revealed' without noting COS's baseline of zero formal CENTCOM cumulative loss announcements; (3) total body length is 1,147 words, 47 words above the 800–1,100w soft target (though well within the 1,300w hard cap). Note: Markets Section B war-share percentages for TTF (~80%) and US 10Y (~25–30%) fell below the provided excerpt truncation boundary, though no contradiction appears in visible inputs.",
+    "editorial_score_1_to_10": 9,
+    "fails": [],
+    "flags": [
+      "Precision (Section II footnote): 'tanker stocks down 3.97%' pluralizes a single stock—ground truth only shows Frontline (FRO) at $46.90 (-3.97%). Recommend 'tanker bellwether Frontline down 3.97%'.",
+      "Provenance nuance (Section I, Hormuz attrition): 'A New York Times investigation, citing US officials, revealed 69 US military drones lost' omits the COS ruling to retain official CENTCOM silence as baseline alongside reported investigative disclosures; 'reported' is preferable to 'revealed'.",
+      "Word count & acronym order: Body is 1,147w (47w over the 800–1,100w soft target, within the 1,300w hard cap), and Bottom Line uses 'RBI' before Section I spells out 'Reserve Bank of India'."
+    ],
+    "items_checked": 55,
+    "status": "FLAG"
+  },
+  "history": [
+    {
+      "pass": 1,
+      "model": "flash",
+      "elapsed_s": 56.43,
+      "lint_metrics": {
+        "total_words": 1131,
+        "section_i_subheadings": 6,
+        "section_i_paragraphs": 6,
+        "max_paragraph_words": 70,
+        "max_sentence_words": 28,
+        "avg_sentence_words": 18.3
+      },
+      "lint_fails": 0,
+      "result": {
+        "editorial_notes": "Strong v3 scannable structure, accurate futures contract selection (avoiding BZ=F roll distortion and ^IRX 2Y substitution), clean RBI/India/Asian equity numbers, and proper two-sided provenance on the Syrian naval officer casualties and Netanyahu strike lobbying. Fails on one factual misstatement (claiming US 10Y yields held at 5.08% for three straight sessions rather than closing above 5.00% for three straight sessions after rising +1 bp from 5.07%), one credit-streak overcount (fifth straight tightening session vs. four tightening moves across a five-session series), and unhedged phrasing of REPORTED single-source items (the NYT 15-vessel figure and the WSJ OpenAI revenue shortfall in the Bottom Line and Section II table, despite COS marking hedge_required=true).",
+        "editorial_score_1_to_10": 7.5,
+        "fails": [
+          {
+            "brief_quote": "US 10-year Treasury yields held at 5.08% for a third straight session ahead of tonight's US jobs report.",
+            "category": "Numeric / factual fidelity",
+            "exact_fix": "Replace with: \"US 10-year Treasury yields rose 1 basis point to 5.08%, holding above 5.00% for a third straight session ahead of tonight's US jobs report.\"",
+            "source_truth": "US Treasury par yields (market_data_compact.macro.treasury_par_yields & MARKETS): 12/01/2026 = 5.06%, 12/02/2026 = 5.07%, 12/03/2026 = 5.08% (+1 bp on Thu). COS RECONCILIATION states: \"3rd consecutive session >5.00%\"."
+          },
+          {
+            "brief_quote": "Iranian fire also struck 15 commercial vessels under US naval cover in late November.",
+            "category": "Provenance & hedge fidelity",
+            "exact_fix": "Replace with: \"According to the report, Iranian fire also struck at least 15 commercial vessels under US naval cover in late November.\"",
+            "source_truth": "Desk 02-kinetic-hormuz.md B1 marks this section Verification: REPORTED and states: \"A New York Times investigation... revealed... while Iranian fire still hit at least 15 commercial vessels under US protection in 2H November.\""
+          },
+          {
+            "brief_quote": "while an OpenAI revenue miss sank Asian chipmakers and gold.",
+            "category": "Provenance & hedge fidelity",
+            "exact_fix": "Replace with: \"while a reported OpenAI revenue miss sank Asian chipmakers and gold.\"",
+            "source_truth": "COS RECONCILIATION lists \"WSJ OpenAI Q4 revenue shortfall (~$50B ARR, flat for two months, -20% vs target)\" under single_source_or_headline_only_excluded and sets hedge_required: true on top_verified_drivers #5."
+          },
+          {
+            "brief_quote": "OpenAI revenue miss hits US futures",
+            "category": "Provenance & hedge fidelity",
+            "exact_fix": "Replace with: \"Reported OpenAI revenue miss hits US futures\" (and similarly change \"OpenAI shortfall triggers chipmaker selloff\" in the KOSPI row to \"Reported OpenAI shortfall triggers chipmaker selloff\").",
+            "source_truth": "COS RECONCILIATION requires hedging (hedge_required: true) on the single-source WSJ OpenAI Q4 revenue shortfall claim."
+          },
+          {
+            "brief_quote": "Meanwhile, high-yield credit spreads tightened for a fifth straight session even as 10-year Treasury yields stayed above 5.00%.",
+            "category": "Numeric / factual fidelity",
+            "exact_fix": "Replace with: \"Meanwhile, high-yield credit spreads tightened 29 basis points across five sessions even as 10-year Treasury yields stayed above 5.00%.\"",
+            "source_truth": "market_data_compact.macro.fred_hy_oas_pct shows five readings (11-26: 3.77%, 11-27: 3.68%, 11-30: 3.60%, 12-01: 3.51%, 12-02: 3.48%), which is 4 consecutive tightening moves across 5 sessions (\"Tightened 29 bps in 5 sessions (from 3.77%)\" in MARKETS). Nov 25 is not in ground truth."
+          }
+        ],
+        "flags": [
+          "Word count is 1,131w: slightly above the 800–1,100w target (+31w) though under the 1,300w hard cap.",
+          "Unexplained acronym on first use: \"RBI\" appears in the subtitle (\"while RBI shocks with a half-point hike\") before being expanded as \"Reserve Bank of India\" in Section I.",
+          "Section I *What didn't happen:* syntax (\"No US or Israeli strikes hit mainland Iran, nuclear sites, or Saudi oil flows\") grammatically attaches Saudi oil flows to US/Israeli strikes rather than Houthi claims; rephrase to separate Saudi oil throughput from US/Israeli strikes.",
+          "Section II *Physical & shipping check:* generalizes Frontline's (FRO) -3.97% move to \"tanker stocks down 3.97%\".",
+          "Section I Para 2 says \"intercepted Houthi missiles aimed at Riyadh for a second straight night early on December 4\"; Desk 03 specifies \"another Houthi missile targeting Riyadh early on December 4\" alongside additional projectiles and drones aimed at the Riyadh region and southern Saudi Arabia across Dec 3–4."
+        ],
+        "items_checked": 48,
+        "status": "FAIL"
+      }
+    },
+    {
+      "pass": 2,
+      "model": "flash",
+      "rewrite_s": 21.2,
+      "elapsed_s": 62.84,
+      "lint_metrics": {
+        "total_words": 1147,
+        "section_i_subheadings": 6,
+        "section_i_paragraphs": 6,
+        "max_paragraph_words": 73,
+        "max_sentence_words": 28,
+        "avg_sentence_words": 18.7
+      },
+      "lint_fails": 0,
+      "result": {
+        "editorial_notes": "Strong, crisp v3 brief with high numeric and provenance fidelity. Roll distortions (BZ=F continuous -3.43% vs BZG27.NYM Feb -0.52% at $92.46) and Treasury yield traps (^IRX 3M vs official 2Y/10Y par yields at 4.86%/5.08%) were cleanly avoided, deployment checklist scoring matches COS ground truth, all Section I and IV narrative paragraphs carry ### subheadings, and sentences remain plain-English and concise (18.7w avg). Three minor items are flagged for optional tightening: (1) Section II footnote generalizes single ticker Frontline (FRO, -3.97%) to 'tanker stocks down 3.97%'; (2) Section I states the NYT drone count was 'revealed' without noting COS's baseline of zero formal CENTCOM cumulative loss announcements; (3) total body length is 1,147 words, 47 words above the 800–1,100w soft target (though well within the 1,300w hard cap). Note: Markets Section B war-share percentages for TTF (~80%) and US 10Y (~25–30%) fell below the provided excerpt truncation boundary, though no contradiction appears in visible inputs.",
+        "editorial_score_1_to_10": 9,
+        "fails": [],
+        "flags": [
+          "Precision (Section II footnote): 'tanker stocks down 3.97%' pluralizes a single stock—ground truth only shows Frontline (FRO) at $46.90 (-3.97%). Recommend 'tanker bellwether Frontline down 3.97%'.",
+          "Provenance nuance (Section I, Hormuz attrition): 'A New York Times investigation, citing US officials, revealed 69 US military drones lost' omits the COS ruling to retain official CENTCOM silence as baseline alongside reported investigative disclosures; 'reported' is preferable to 'revealed'.",
+          "Word count & acronym order: Body is 1,147w (47w over the 800–1,100w soft target, within the 1,300w hard cap), and Bottom Line uses 'RBI' before Section I spells out 'Reserve Bank of India'."
+        ],
+        "items_checked": 55,
+        "status": "FLAG"
+      }
+    }
+  ]
+}

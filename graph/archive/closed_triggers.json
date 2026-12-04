@@ -699,6 +699,19 @@
    "added": "2026-05-06",
    "status_changed": "2026-09-14",
    "notes": "REVIEWED 2026-09-14 — EXPIRED — Warsh is chair and hawkish."
+  },
+  {
+   "condition": "Gold/silver ratio exceeds 80:1",
+   "status": "fired",
+   "cascade": [
+    "fed",
+    "sp-500"
+   ],
+   "added": "2026-04-02",
+   "notes": "REVIEWED 2026-10-13 — STAYS WATCHING — gold $4,208, ratio ~69, real yields rising.\n[prior] REVIEWED 2026-09-22 — STAYS WATCHING — $4,374; no haven bid on Riyadh/Hormuz strikes; ratio ~66:1; no credit event.\n[prior] REVIEWED 2026-09-17 — STAYS WATCHING — gold −1.1% on the hike; $4,337; ratio ~67.5:1; no credit event. The regime test resolved AGAINST the haven branch.\n[prior] REVIEWED 2026-",
+   "status_changed": "2026-11-19",
+   "note_2026-11-19": "[watching → fired] FIRED on settles (CONFIRMED, data threshold), as its own 16-Nov note required ('scored on settles… re-test on the 16-Nov settles'): COMEX Dec gold/silver 82.2 (Mon 16: $3,853.0 / $46.859), 81.6 (Tue 17: $3,864.2 / $47.357), 83.0 (Wed 18: $3,741.9 / $45.059); Kitco spot late Wed ~82.9. The move is SILVER'S FALL inside a broad metals rout (Wed: gold −3.2%, silver −4.9%, copper −5.3%, aluminium −4.0%), not a haven bid for gold: ~70% of gold's Wednesday fall came in Asian hours before the FOMC minutes, and Iranian fire at Kuwait/Bahrain that day brought no safe-haven demand. War share ~0–5%. Read it as liquidation and higher-for-longer rate expectations, not crisis stress. (intel MAC A-6; CoS R10)",
+   "note_2026-11-20": "[logged; stays fired] LOGGED (fired 19 Nov; no new firing — CoS R6, R8). Thursday 19 Nov settles: gold $3,685.5 / silver $44.359 = 83.08, flat on Wednesday's 83.04; Friday live ~84.7 (20:37 IST, $3,576.6 / $42.24) to ~85.3 (MAC, 20:24 IST) — the widening is silver-led (silver −4.78% vs gold −2.95% live). Still liquidation, not crisis stress. (intel MAC A-2; markets.md A, H)"
   }
  ],
  "helium": [
@@ -1636,6 +1649,22 @@
    "note_2026-06-10": "STAYS watching. Helium near-term cliff remains DEFUSED by SK Hynix's secured inventory (carry-forward); no production halt announced. Samsung/SK Hynix each +~6% Jun 9 was an AI-rotation rebound, not an input-supply event.",
    "status_changed": "2026-10-26",
    "note_2026-10-26": "[watching → expired] Window lapsed unfired. Housekeeping."
+  },
+  {
+   "condition": "KOSPI closes below 5,000 OR SK hynix (28 Oct) / Samsung (29 Oct) guide memory pricing down",
+   "status": "fired",
+   "cascade": [
+    "kospi",
+    "samsung",
+    "sk-hynix",
+    "semiconductors",
+    "fii-flows"
+   ],
+   "added": "2026-10-26",
+   "notes": "26 Oct close 5,469.47; memory multiples at 3.0–3.3× forward.",
+   "status_changed": "2026-11-19",
+   "note_2026-11-19": "[watching → fired] FIRED on the close leg (CONFIRMED, data threshold): KOSPI closed 4,968.48 on Tue 17 Nov (−132.02, −2.59%; Korea Exchange figure via Korea Herald/Yonhap, JoongAng Daily; yfinance agrees) — its fourth straight fall and the first close below 5,000 since 2 Feb (4,949.67, per Yonhap's wording). Causes reported: the AI/chip sell-off, tighter US chip-export curbs (the 16-Nov interim rule), high US yields and ~₩1.4trn of foreign net selling. NOT war-linked (crisis share ~0–5%). It was a one-day breach: rebound to 5,067.44 Wed 18 and 5,137.89 Thu 19 Nov (KRX final via Naver; yfinance agrees; our 12:54–13:16 IST pulls of 5,112.97–5,118.96 came before the final print — corrected at fact-check; was pre-auction). The memory-guidance leg has NOT happened (no SK hynix or Samsung guidance cut found; KED Global: Goldman cut its KOSPI target again). (intel MAC A-10; CoS R10)",
+   "note_2026-11-20": "[logged; stays fired] LOGGED (fired 17 Nov; no new firing — CoS R6, R8): a SECOND close below 5,000 — 4,869.96 on Fri 20 Nov (−5.21%, −267.93; SBS), the lowest since 16 Jan, after 5,137.89 on Thu 19 Nov (+1.39%; corrects the 19-Nov file's pre-close 5,112.97). Causes: the US AI/chip rout, AMD China-sanction worries, the Samsung/TSMC shipment pause; foreigners −₩1.14trn. War share ~0%. The memory-guidance leg has not happened. (intel MAC A-6; markets.md A, H)"
   }
  ],
  "lebanon": [
