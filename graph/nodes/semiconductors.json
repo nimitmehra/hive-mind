@@ -3,11 +3,11 @@
  "name": "Semiconductors (SMH/SOX)",
  "type": "sector",
  "created": "2026-04-25",
- "last_updated": "2026-12-04",
+ "last_updated": "2026-12-05",
  "summary": "Semiconductors / AI complex, Day 266. The AI scare turned into a crash on 19–20 Nov, and it has nothing to do with the war. In the US on Thursday, Hunterbrook's short report on AMD (−7.7%) and the 'sell the news' trade around Anthropic's record IPO took the SOX down 2.4% and Nvidia to a 52-week low, after the FT reported TSMC and Samsung pausing some chip shipments to China under new US export rules. Asia followed on Friday: TAIEX −6.2% (−17.5% on the week), KOSPI −5.2% back below 5,000, Nikkei −5.1% (SoftBank −14.5%), Samsung −7%, SK hynix −6%, TSMC −4.8%; the SOX was −3.6% live. Earlier in the week Nvidia's beat had not stopped the slide. The strand that matters for this graph is where the money went: foreigners sold Korea and Taiwan and bought India (+₹17,720 cr on Thu–Fri), the rotation the `semiconductors → fii-flows` edge describes — so an AI rebound is now a risk to India's inflows. No helium or fab-gas story; no hyperscaler capex cut (the credit/capex watch stays open). Watches: hyperscaler capex cut or AI-basket CDS >100bp — not fired; Texas data-centre moratorium — not searched.",
  "current": {
-  "price": "SOX 9,626.80 (-2.59% Wed), SMH $455.42 (-2.51%) on Nvidia China-chip probe; Thu Asian rebound: SK hynix +2.79%, Samsung +1.84%, TSMC +0.22%.",
-  "driver": "AI capex/monetization doubts + Nvidia governance whipsaw; ~0% war share.",
+  "price": "SOX 9,362.48 (-6.40%); SMH $440.79 (-6.05%); NVDA $138.81 (-7.81%)",
+  "driver": "Nvidia SEC 10-Q delay, Jensen Huang House testimony transcript, OpenAI ARR miss (non-war)",
   "status": "Broad chip rebound on AI bargain-hunting & allied tariff-cap relief",
   "sox": "10,002.29 (+3.90% Thu)",
   "samsung": "₩178,900 (+4.44% Fri)",
@@ -57,9 +57,18 @@
    "type": "related",
    "weight": 10.0,
    "directness": 1,
-   "last_activated": "2026-11-30",
-   "activation_count": 2,
-   "context": "CONFIRMED: SK hynix (+8.29%) and Samsung (+4.97%) drove KOSPI +4.88% Mon Nov 30"
+   "last_activated": "2026-12-05",
+   "activation_count": 3,
+   "context": "Global AI/chip rout dragged KOSPI -5.01%, Samsung -6.07%, SK hynix -6.28% (Dec 4, CONFIRMED)"
+  },
+  {
+   "to": "sp-500",
+   "type": "sector_component_systemic_risk_transmitter_ai_valuation_crack_drove_broad_us_risk_off",
+   "weight": 10.0,
+   "directness": 1,
+   "last_activated": "2026-12-05",
+   "activation_count": 9,
+   "context": "SOX -6.40% / NVDA -7.81% dragged S&P 500 -1.47% and Nasdaq -2.37% (Dec 4, CONFIRMED)"
   },
   {
    "to": "taiwan",
@@ -69,15 +78,6 @@
    "last_activated": "2026-11-30",
    "activation_count": 6,
    "context": "CONFIRMED: TSMC (+4.59%) drove TAIEX +4.61% Mon Nov 30"
-  },
-  {
-   "to": "sp-500",
-   "type": "sector_component_systemic_risk_transmitter_ai_valuation_crack_drove_broad_us_risk_off",
-   "weight": 10.0,
-   "directness": 1,
-   "last_activated": "2026-11-20",
-   "activation_count": 8,
-   "context": "19 Nov: S&P −2.02% in two legs minute-matched to the AMD short report and the Anthropic IPO open (MAC bars; CNBC) — CONFIRMED close; no Iran link. [formula 10.0; CONFIRMED → max(old, formula)]"
   },
   {
    "to": "kospi",
@@ -127,6 +127,11 @@
  ],
  "recent_signals": [
   {
+   "date": "2026-12-05",
+   "headline": "PHLX Semiconductor Index (^SOX) crashed -6.40% to 9,362.48 (SMH -6.05% to $440.79) on Fri Dec 4 as Nvidia plunged -7.81% ($138.81) on a delayed SEC Form 10-Q amid internal-control disclosures, the release of CEO Jensen Huang's closed-door House testimony transcript (Megaspeed/China links) ahead of a Dec 10 House Intelligence hearing, and OpenAI's ~$50B ARR miss. Zero Hormuz/helium catalyst (~0-5% war share). (Sources: market-data.json, CNBC, Anadolu, Nasdaq)",
+   "verification": "CONFIRMED"
+  },
+  {
    "date": "2026-12-04",
    "headline": "CONFIRMED: After PHLX Semiconductor (SOX) surged +3.90% to 10,002.29 (SMH +3.02%) on Thu Dec 3, Asian chip equities plunged Fri Dec 4 on the WSJ OpenAI Q4 revenue-shortfall report (~$50B ARR, -20% vs target): KOSPI -4.74% (sidecar triggered; Samsung -5.77%, SK hynix -5.83%), TAIEX -2.57% (TSMC -2.38%), Nikkei -2.45% (SoftBank -8–10%). War share ~0–5%; zero helium or Hormuz supply catalyst cited. (Source: market-data.json, CNBC, Business Times)",
    "verification": "CONFIRMED"
@@ -154,11 +159,6 @@
   {
    "date": "2026-11-29",
    "headline": "SOX surged +4.69% to 9,186.71 (SMH +4.17% to $440.06) on Fri 27 Nov Black Friday half-day alongside KOSPI +4.34% (Samsung +4.55%, SK hynix +5.41%) on non-war AI bargain-hunting and 15% allied tariff-cap relief, though SOX remains -21.4% m/m. (Source: market-data.json)",
-   "verification": "CONFIRMED"
-  },
-  {
-   "date": "2026-11-28",
-   "headline": "Broad chip rebound on Fri 27 Nov: SOX surged +4.69% to 9,186.71, SMH +4.17% to $440.06, led by memory/storage (SanDisk ~+16%, Micron >+7%) and Anthropic (+10.98% to $91.88 on backend efficiency gains). Asian semis rallied in tandem: Samsung +4.55%, SK hynix +5.41%, TSMC +1.63%. Non-war AI/tariff relief bounce (war share ~0-5%). (Sources: market-data.json, CNBC)",
    "verification": "CONFIRMED"
   }
  ],
@@ -195,17 +195,12 @@
   },
   {
    "period": "2026-11",
-   "summary": "1 signals archived. [2026-11-27] Asian semiconductor peers staged a sharp oversold/tariff-relief rebound on 27 Nov: Samsung +4.44% (₩178,900), SK hynix +4.84% (₩1,104,000), TSMC +1.63% (NT$2,180), lifting...",
+   "summary": "1 signals archived. [2026-11-28] Broad chip rebound on Fri 27 Nov: SOX surged +4.69% to 9,186.71, SMH +4.17% to $440.06, led by memory/storage (SanDisk ~+16%, Micron >+7%) and Anthropic (+10.98% to $91.88 on...",
    "signal_count": 1,
    "auto": true
   }
  ],
  "price_snapshots": [
-  {
-   "date": "2026-11-19",
-   "price": "SOX 9,611 (16 Nov close, −5.28%)",
-   "trigger": "US interim export-control rule + Nvidia pre-results caution; Asian chip rout; then Nvidia −2.9% after a beat (18 Nov)"
-  },
   {
    "date": "2026-11-20",
    "price": "SOX 9,081.84 live (20 Nov, −3.59%); 9,419.72 (19 Nov, −2.41%)",
@@ -240,6 +235,11 @@
    "date": "2026-12-04",
    "price": "SOX 10,002.29 (+3.90% Thu); Asian chips -2.4% to -5.8% Fri",
    "trigger": "Recurring AI-monetization shock (WSJ OpenAI Q4 revenue shortfall), ~0-5% war share"
+  },
+  {
+   "date": "2026-12-05",
+   "price": "SOX 9,362.48 (-6.40%) / NVDA $138.81 (-7.81%)",
+   "trigger": "Daily move >3%: Nvidia 10-Q delay + Huang House testimony transcript + OpenAI miss (non-war)"
   }
  ]
 }

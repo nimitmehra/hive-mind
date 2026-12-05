@@ -1,0 +1,63 @@
+{
+  "date": "2026-12-05",
+  "edition": "morning",
+  "mode": "production",
+  "writer_model": "inherit",
+  "total_elapsed_s": 129.58,
+  "brief_words": 1098,
+  "brief_lines": 83,
+  "lint_status": "CLEAN",
+  "lint_metrics": {
+    "total_words": 1098,
+    "section_i_subheadings": 6,
+    "section_i_paragraphs": 6,
+    "max_paragraph_words": 72,
+    "max_sentence_words": 24,
+    "avg_sentence_words": 16.5
+  },
+  "rewrites": 0,
+  "final_verify": {
+    "editorial_notes": "Strong, crisp v3 brief (1,098w; 6/6 Section I subheadings; short plain-English sentences; acronyms explained on first use; zero inline [CONFIRMED] tags or pipeline jargon). All key figures (Brent Feb $91.63 / -1.41%, WTI Jan $83.15 / -1.43%, $8.48 spread, $2.84 backwardation, TTF €80.20 / -1.53%, Gold $3,783.30 / +0.33%, S&P 500 7,297.07 / -1.47%, SOX 9,362.48 / -6.40%, NVDA $138.81 / -7.81%, VIX 21.67 / +17.39%, KOSPI -5.01%, Nifty 50 25,698.90 / +0.20%, USD/INR 92.98 / +0.79%, US 10Y ^TNX 5.022% / -5.4 bps / 4.996% intraday low, NFP -6,000, HY OAS 3.48%, FII -₹456 cr, RBI +50 bps), provenance hedges (Pentagon SAM suspicion, IRGC mine claim contradicted by CENTCOM/UKMTO), exchange calendar dates (Dec 9 Fed session), and India deployment checklist legs (Met / Not Met / Met) match the ground-truth inputs. Minor precision flags noted below for optional polish.",
+    "editorial_score_1_to_10": 9,
+    "fails": [],
+    "flags": [
+      "Chronological/causal precision (Section I, Para 6): The brief states South Korea's KOSPI fell 5.01% 'in sympathy' right after Nvidia's 7.81% drop on its delayed 10-Q and Jensen Huang's testimony transcript. Per Markets, Nvidia's cash-open liquidation occurred at 14:35–15:25 UTC on Dec 4 (hours after KOSPI closed), while KOSPI's -5.01% drop (Samsung -6.07%, SK hynix -6.28%) was driven by the broader OpenAI/AI sell-off during Asian trading.",
+      "Yield source precision (Section I, Para 5 & Section II): The 5.022% close and 4.996% intraday low are CBOE ^TNX figures for Dec 4; official US Treasury 10Y par yields for Dec 4 are still pending (latest posted Dec 3 is 5.08%). Noting ^TNX vs pending official par keeps yield provenance airtight.",
+      "Magnitude hedge precision (Section IV, Para 1): Brief writes CCC-rated corporate debt yields 'climbed above 18%', whereas Markets reports CCC yields 'topped ~18%' (~1,350 bps OAS, CNBC). Retaining 'roughly' or '~18%' preserves exact hedge fidelity.",
+      "FX driver clarity (Section II table): USD/INR (+0.79% to 92.98) is labeled 'Dollar firms slightly against rupee', though broad DXY actually slipped -0.13% to 104.90 on weak payrolls; phrasing as 'Rupee weakens against dollar' avoids implying broad USD strength.",
+      "Truncated desk excerpt caveat (Section III): Forward/regional items such as 'OPEC+ signals higher 2027 supply next week' ($88 target), 'lower January Asian oil prices', and 'fresh IRGC cyber sanctions' fall outside the truncated portions of Desks 03, 04, and 06 in the staged prompt and could not be independently verified from those excerpts alone (no contradiction found)."
+    ],
+    "items_checked": 48,
+    "status": "PASS"
+  },
+  "history": [
+    {
+      "pass": 1,
+      "model": "flash",
+      "elapsed_s": 67.91,
+      "lint_metrics": {
+        "total_words": 1098,
+        "section_i_subheadings": 6,
+        "section_i_paragraphs": 6,
+        "max_paragraph_words": 72,
+        "max_sentence_words": 24,
+        "avg_sentence_words": 16.5
+      },
+      "lint_fails": 0,
+      "result": {
+        "editorial_notes": "Strong, crisp v3 brief (1,098w; 6/6 Section I subheadings; short plain-English sentences; acronyms explained on first use; zero inline [CONFIRMED] tags or pipeline jargon). All key figures (Brent Feb $91.63 / -1.41%, WTI Jan $83.15 / -1.43%, $8.48 spread, $2.84 backwardation, TTF €80.20 / -1.53%, Gold $3,783.30 / +0.33%, S&P 500 7,297.07 / -1.47%, SOX 9,362.48 / -6.40%, NVDA $138.81 / -7.81%, VIX 21.67 / +17.39%, KOSPI -5.01%, Nifty 50 25,698.90 / +0.20%, USD/INR 92.98 / +0.79%, US 10Y ^TNX 5.022% / -5.4 bps / 4.996% intraday low, NFP -6,000, HY OAS 3.48%, FII -₹456 cr, RBI +50 bps), provenance hedges (Pentagon SAM suspicion, IRGC mine claim contradicted by CENTCOM/UKMTO), exchange calendar dates (Dec 9 Fed session), and India deployment checklist legs (Met / Not Met / Met) match the ground-truth inputs. Minor precision flags noted below for optional polish.",
+        "editorial_score_1_to_10": 9,
+        "fails": [],
+        "flags": [
+          "Chronological/causal precision (Section I, Para 6): The brief states South Korea's KOSPI fell 5.01% 'in sympathy' right after Nvidia's 7.81% drop on its delayed 10-Q and Jensen Huang's testimony transcript. Per Markets, Nvidia's cash-open liquidation occurred at 14:35–15:25 UTC on Dec 4 (hours after KOSPI closed), while KOSPI's -5.01% drop (Samsung -6.07%, SK hynix -6.28%) was driven by the broader OpenAI/AI sell-off during Asian trading.",
+          "Yield source precision (Section I, Para 5 & Section II): The 5.022% close and 4.996% intraday low are CBOE ^TNX figures for Dec 4; official US Treasury 10Y par yields for Dec 4 are still pending (latest posted Dec 3 is 5.08%). Noting ^TNX vs pending official par keeps yield provenance airtight.",
+          "Magnitude hedge precision (Section IV, Para 1): Brief writes CCC-rated corporate debt yields 'climbed above 18%', whereas Markets reports CCC yields 'topped ~18%' (~1,350 bps OAS, CNBC). Retaining 'roughly' or '~18%' preserves exact hedge fidelity.",
+          "FX driver clarity (Section II table): USD/INR (+0.79% to 92.98) is labeled 'Dollar firms slightly against rupee', though broad DXY actually slipped -0.13% to 104.90 on weak payrolls; phrasing as 'Rupee weakens against dollar' avoids implying broad USD strength.",
+          "Truncated desk excerpt caveat (Section III): Forward/regional items such as 'OPEC+ signals higher 2027 supply next week' ($88 target), 'lower January Asian oil prices', and 'fresh IRGC cyber sanctions' fall outside the truncated portions of Desks 03, 04, and 06 in the staged prompt and could not be independently verified from those excerpts alone (no contradiction found)."
+        ],
+        "items_checked": 48,
+        "status": "PASS"
+      }
+    }
+  ]
+}

@@ -3,16 +3,17 @@
  "name": "VIX (CBOE Volatility Index)",
  "type": "index",
  "created": "2026-05-13",
- "last_updated": "2026-12-04",
+ "last_updated": "2026-12-05",
  "summary": "VIX, Day 266. 28.44 at the 19-Nov close (+15.8%), ~28.5 live on 20 Nov with a high near 29.7 — the highest since March (CNBC) and well above the graph's 25 'kinetic' marker for a second straight day. But the crossing came at 21:00 IST Thursday with the AMD short report and the peak at ~22:35 IST with Anthropic's IPO open; no Trump strike order, Iranian ballistic launch or Israeli enrichment strike falls in those minutes, so it is logged as a non-kinetic spike and the watch stays closest, not fired. Equity volatility is pricing the AI unwind and the growth scare, not Hormuz.",
  "current": {
-  "price": "18.46 (Dec 3 close)",
-  "read": "Lowest in weeks; well below 25 kinetic-stress threshold",
+  "price": "21.67 (Fri Dec 4 FINAL; intraday high 22.42)",
+  "read": "Non-kinetic AI/Nvidia equity spike; below 25 kinetic-coincident trigger",
   "driver": "AI unwind + weak data; war a minor contributor",
   "status": "Back below 25 kinetic marker",
   "daily_change": "-7.77%",
   "level": "19.26 (Tue Dec 1 close, −12.30%; cleanly below 20)",
-  "change_1d": "+0.44%"
+  "change_1d": "+0.44%",
+  "delta_1d": "+17.39%"
  },
  "active_triggers": [
   {
@@ -28,8 +29,8 @@
    "added": "2026-05-13",
    "notes": "REVIEWED 2026-10-13 — STAYS WATCHING — max close 16.39 in the window.\n[prior] REVIEWED 2026-09-22 — STAYS WATCHING — max 17.71 in the window; 14.87 now.\n[prior] REVIEWED 2026-09-14 — STAYS WATCHING — max 17.84 despite tanker sinkings and the pipeline shutdown; the paper-calm anomaly persists.",
    "condition_original": "VIX >25 intraday = kinetic-event marker (Trump strike order, Iran ballistic launch, Israeli enrichment strike)",
-   "note_2026-11-28": "[reviewed, stays watching] NOT FIRED (2026-11-28): Plunged -11.16% to 23.81, cleanly back below 25.",
-   "note_2026-12-03": "[reviewed, stays watching] 2026-12-03: WATCHING — Closed at 18.38 (-4.57%), well below 25 threshold."
+   "note_2026-12-03": "[reviewed, stays watching] 2026-12-03: WATCHING — Closed at 18.38 (-4.57%), well below 25 threshold.",
+   "note_2026-12-05": "[reviewed, stays watching] Closed 21.67 (intraday high 22.42); non-kinetic AI/Nvidia selloff, below 25 trigger."
   }
  ],
  "top_edges": [
@@ -72,6 +73,11 @@
  ],
  "recent_signals": [
   {
+   "date": "2026-12-05",
+   "headline": "VIX jumped +17.39% to 21.67 on Fri Dec 4 (intraday 5m high 22.42 @ 20:25 UTC) during the Nvidia/AI equity liquidation. Remains below the 25 kinetic-coincident trigger and driven ~95% by non-war tech/governance stress. (Sources: market-data.json, yfinance 5m bars)",
+   "verification": "CONFIRMED"
+  },
+  {
    "date": "2026-12-04",
    "headline": "CONFIRMED: VIX closed at 18.46 (+0.44%) on Thu Dec 3 ahead of the overnight OpenAI futures selloff and Fri Nov NFP; remains well below the >25 kinetic trigger. (Source: market-data.json)",
    "verification": "CONFIRMED"
@@ -100,11 +106,6 @@
    "date": "2026-11-25",
    "headline": "VIX spiked to 35.89 on Fri 20 Nov during AI/tech capitulation, then eased to 26.62 (23 Nov) and 26.36 (24 Nov, −0.98%; opened 29.34 and drifted lower with zero kinetic spike). Remains elevated above 25 purely on AI equity volatility, not Gulf kinetic events. (Source: yfinance ^VIX)",
    "verification": "CONFIRMED"
-  },
-  {
-   "date": "2026-11-20",
-   "headline": "VIX 24.56 → 28.44 close on Thu 19 Nov (+15.8%; day high ~28.99 at ~22:35 IST, 'highest since March', CNBC); Fri 28.55 live (high 29.69 at 20:00 IST); +47.9% w/w. It crossed 25 at 21:00 IST Thu and peaked at ~22:35 IST — minute-matched to the AMD short report and the Anthropic IPO open (MAC bars). The only kinetic item near those minutes is the Houthi Riyadh alert (~20:31–20:43 IST Thu), which is Houthi fire on Saudi Arabia, not one of the watch's listed events (a Trump strike order, an Iranian ballistic launch, an Israeli enrichment strike). Logged as a non-kinetic spike; the watch is CLOSEST, NOT fired (CoS R8). (Sources: yfinance ^VIX; CNBC; MAC bars; markets.md A, B; intel MAC A-5; KIN B1; CoS R8)",
-   "verification": "CONFIRMED (levels) / REPORTED (attribution)"
   }
  ],
  "historical_summaries": [
@@ -140,7 +141,7 @@
   },
   {
    "period": "2026-11",
-   "summary": "1 signals archived. [2026-11-19] VIX 22.91 (Mon 16) / 25.46 (Tue 17; intraday high 27.7 'at the worst of Tuesday's selling', CNBC, time not given) / 24.56 (Wed 18) — from 19.30 on 13 Nov. CNBC attributes...",
+   "summary": "1 signals archived. [2026-11-20] VIX 24.56 → 28.44 close on Thu 19 Nov (+15.8%; day high ~28.99 at ~22:35 IST, 'highest since March', CNBC); Fri 28.55 live (high 29.69 at 20:00 IST); +47.9% w/w. It crossed 25...",
    "signal_count": 1,
    "auto": true
   }
@@ -170,6 +171,11 @@
    "date": "2026-12-03",
    "price": "18.38 (-4.57% Wed Dec 2)",
    "trigger": "Fell >3% (-4.57%) to multi-week low despite Hormuz tanker hits and 5.08% 10Y"
+  },
+  {
+   "date": "2026-12-05",
+   "price": "21.67 (+17.39%, intraday high 22.42)",
+   "trigger": "Daily move >3%: Non-kinetic Nvidia/SOX equity selloff"
   }
  ]
 }

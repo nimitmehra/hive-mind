@@ -3,7 +3,7 @@
  "name": "Reserve Bank of India",
  "type": "institution",
  "created": "2026-03-23",
- "last_updated": "2026-12-04",
+ "last_updated": "2026-12-05",
  "summary": "The Reserve Bank of India is in an active 'calibrated tightening' cycle, surprising markets on Dec 4, 2026 (64th MPC) with a +50 bps repo rate hike to 6.00% (SDF 5.75%, MSF 6.25%; vs +25 bps consensus) after Oct CPI hit 6.09% and Q2 FY27 GDP printed 7.9%. FY27 forecasts stand at 7.5% GDP and 5.3% CPI; 10Y G-Sec yields jumped to 7.38%–7.39%. FX reserves dipped $1.50B to $699.40B (4-month low, ~10 months import cover), while RBI tightened forex derivative rules (Circular No. 30 abolishing the $2M FERR threshold) and allowed OMCs to source 50% of daily dollar needs in the open spot market.",
  "current": {
   "forex_reserves": "$700.90bn (wk to 20 Nov; next WSS Fri Dec 4)",
@@ -14,16 +14,17 @@
   "aug_2026": "HELD repo at 5.25% (5 Aug MPC, UNANIMOUS, neutral stance) and CUT its FY inflation forecast to 5.0% (from 5.1%), GDP 6.7%. Governor Malhotra: 'neither dovish nor hawkish.' A constructive, stable outcome — markets took it as 'RBI-led stability' (Nifty/Sensex up 6 Aug). Next MPC 5-7 Oct. Pairs with the US Fed pivot to cuts as a benign rates backdrop for Indian equities.",
   "status": "Day 279: MPC Day 2 (decision Fri Dec 4 10:00 IST; +25bp to 5.75% consensus, 50bp tail); Overnight VRR allotted ₹88,150 cr at 5.51%; 10Y G-Sec ~7.31%; Governor Malhotra ruled out premature end to FCNR(B) scheme.",
   "policy": "Repo 5.25%; MPC 5–7 Oct — six houses call +25bp. ₹1trn Sept OMO sales (₹75k cr done, ₹25k cr 28 Sep) draining ₹6.05 lakh cr surplus from FCNR(B)/swap inflows (~$133–144bn). Reserves $780.8bn.",
-  "liquidity": "Two ₹50,000 cr Overnight VRR auctions on 25 Nov (5.66% cut-off); 10Y G-Sec ~7.20–7.22% ahead of 2–4 Dec MPC.",
+  "liquidity": "₹75,000 cr 1-day Overnight VRR announced for Mon Dec 7; FRB 2031 reset 7.55%",
   "gsec_10y": "7.38%–7.39% (+8–9 bps post-MPC)",
   "vrr_27nov": "₹75,006 cr (3-day, 5.60% cut-off)",
   "mpc_next": "2-4 Dec (+25bp consensus)",
   "mpc_outlook": "2-4 Dec MPC: +25bp to 5.75% consensus; ₹50k cr Overnight VRR for Mon 30 Nov.",
-  "fx_reserves": "$699.40B (week ended Nov 27; -$1.50B, 4-month low, ~10m import cover)",
+  "fx_reserves": "$699.390B (wk to Nov 27; -$1.509B on -$3.328B gold valuation, FCA +$1.859B to $585.045B)",
   "overnight_vrr": "₹34,492 cr @ 5.51%",
-  "repo_rate": "6.00% (+50bp surprise Dec 4; SDF 5.75%, MSF 6.25%)",
+  "repo_rate": "6.00% (hiked +50bp Dec 4)",
   "omc_dollar_window": "50% open spot FX / 50% SBI-routed (narrowed Dec 1–2)",
-  "stance": "Calibrated tightening"
+  "stance": "Calibrated tightening",
+  "omc_window": "Partially closed/withdrawn (confirmed on record by Gov. Malhotra Dec 4; 50% spot sourcing)"
  },
  "active_triggers": [
   {
@@ -49,8 +50,8 @@
    ],
    "added": "2026-04-27",
    "notes": "REVIEWED 2026-10-13 — MOVED THE OPPOSITE WAY: OMC support EXPANDED (dollar window 10 Oct), not wound down.\n[prior] REVIEWED 2026-09-17 — STAYS WATCHING — as above.\n[prior] REVIEWED 2026-09-14 — STAYS WATCHING — Brent >$100 again; no wind-down conceivable.",
-   "note_2026-12-03": "[reviewed, stays watching] 2026-12-03: WATCHING — Partially advanced (50% shifted to open spot FX), while FCNR(B) incentive scheme explicitly kept intact.",
-   "note_2026-12-04": "[reviewed, stays watching] 2026-12-04: WATCHING. 50% open-spot FX sourcing for OMCs active since Dec 1–2; full wind-down not yet announced despite Brent Feb at $92.46."
+   "note_2026-12-04": "[reviewed, stays watching] 2026-12-04: WATCHING. 50% open-spot FX sourcing for OMCs active since Dec 1–2; full wind-down not yet announced despite Brent Feb at $92.46.",
+   "note_2026-12-05": "[reviewed, stays watching] Gov. Malhotra confirmed partial rollback on record Dec 4 (50% spot), but kept reintroduction optionality; full wind-down remains WATCHING."
   },
   {
    "condition": "RBI MPC 2–4 Dec hikes again (+25bp to 5.75%)",
@@ -97,11 +98,11 @@
   {
    "to": "inr-usd",
    "type": "intervention_macroprudential_escalation_deep_in_toolbox_yet_inr_wont_hold_95_stress_signal",
-   "weight": 9.0,
+   "weight": 9.5,
    "directness": 1,
-   "last_activated": "2026-12-04",
-   "activation_count": 10,
-   "context": "Confirmed +50bp surprise repo hike to 6.00%, FERR Circular No. 30, and 50% OMC open-spot FX sourcing (2026-12-04)"
+   "last_activated": "2026-12-05",
+   "activation_count": 11,
+   "context": "Gov. Malhotra confirmed partial rollback of OMC special dollar window alongside 6.00% repo rate (Dec 4, CONFIRMED)"
   },
   {
    "to": "nifty-50",
@@ -122,6 +123,11 @@
   }
  ],
  "recent_signals": [
+  {
+   "date": "2026-12-05",
+   "headline": "RBI WSS (PRID 64124, wk ended Nov 27) showed FX reserves dipped $1.509B to $699.390B — first sub-$700B print since July 2026 — driven entirely by a -$3.328B gold valuation drop while Foreign Currency Assets ROSE +$1.859B to $585.045B. At his Dec 4 post-MPC presser, Gov. Malhotra said RBI is 'not at all concerned' and formally confirmed on record the partial rollback of the OMC special dollar window (keeping reintroduction optionality). RBI also announced a ₹75,000 cr 1-day Overnight VRR for Mon Dec 7 and reset FRB 2031 coupon to 7.55%. (Sources: RBI PRID 64124/64128/64129, Business Standard, Economic Times, PSU Watch)",
+   "verification": "CONFIRMED"
+  },
   {
    "date": "2026-12-04",
    "headline": "CONFIRMED (TRIGGER FIRED — EXCEEDED): At its 64th MPC meeting (Dec 2–4), the RBI surprised with a +50 bps repo rate hike to 6.00% (SDF 5.75%, MSF/Bank Rate 6.25%; consensus +25 bps to 5.75%), retaining its 'calibrated tightening' stance after Oct CPI breached 6% at 6.09% and Q2 FY27 GDP printed 7.9%. FY27 CPI revised up to 5.3% and GDP to 7.5% (from 7.1%); announced ₹75,000 cr 3-day VRR; 10Y G-Sec jumped 8–9 bps to 7.38%–7.39%. FX reserves fell $1.50B to $699.40B (4-month low; ~10 months import cover; not first sub-$700B reading of the war). Separately, Circular No. 30 (Dec 3) abolished the $2M FERR threshold (exempting MSEs; 20% FERR cash deposit on all non-exempt INR-linked forex derivatives). (Source: RBI Press Releases prid=64116/64117/64118 & Circular No. 30, CNBC, Business Standard, Livemint)",
@@ -151,20 +157,9 @@
    "date": "2026-12-02",
    "headline": "TRIGGER FIRED — RBI partially rolled back its Oct 10 emergency OMC special dollar window, instructing state-run refiners (IOC, BPCL, HPCL) to source 50% of USD requirements directly from the open spot FX market (keeping 50% via SBI/PSU banks), firing the 2013 stabilisation tell. (Source: Business Standard, ANI News, Livemint, PTI)",
    "verification": "CONFIRMED"
-  },
-  {
-   "date": "2026-12-01",
-   "headline": "Overnight VRR demand eased Dec 1 to ₹34,492 cr allotted at 5.51% (vs ₹1,00,000 cr notified; RBI PR 1611). Q2 FY27 7.9% GDP cements a Dec 4 MPC hike (56/61 Reuters poll expect +25bp to 5.75%; SBI Research/Nomura flag 50bp risk after 6.09% Oct CPI). Reserves $700.90bn; 10Y G-Sec 7.31–7.32% ahead of Friday's ₹36,000 cr GoI auction.",
-   "verification": "CONFIRMED"
   }
  ],
  "historical_summaries": [
-  {
-   "period": "2026-05",
-   "summary": "6 signals archived. [2026-05-30] **INTERVENTION COST MOUNTING — FOREX RESERVES -$7.5bn IN A WEEK TO $681.4bn (~$37bn OFF PEAK).** The week-ending-22-May drawdown is the price of defending the rupee through the... | [2026-05-28] **MACROPRUDENTIAL ESCALATION — THE RBI IS REACHING DEEP INTO THE REGULATORY TOOLBOX AND THE RUPEE STILL WON'T HOLD ₹95 = A STRESS SIGNAL.** The full intervention architecture... | [2026-05-27] **$5B USD/INR SWAP RESULT — ~1.96x COVER AT ₹9.10 CUT-OFF: HEALTHY DOLLAR APPETITE, NOT FUNDING STRESS; THE DOLLAR-STRESS TEST CAME BACK BENIGN.** The RBI conducted its $5B...",
-   "signal_count": 6,
-   "auto": true
-  },
   {
    "period": "2026-06",
    "summary": "2 signals archived. [2026-06-11] The June 5 stabilization package is being stress-tested as the rupee re-approaches Rs96 (95.79). It is WORKING on the channel it targets -- the G-sec FII tax-exemption... | [2026-06-10] **THE JUNE 5 MPC MACRO-PRUDENTIAL PACKAGE IS WORKING BEFORE IT SHOWS IN PRICES — CREDITED WITH STABILISING THE RUPEE OFF THE 96-97 LOWS AND EASING THE INDIA 10Y TO ~6.95-7.00%...",
@@ -192,6 +187,12 @@
   {
    "period": "2026-11",
    "summary": "1 signals archived. [2026-11-30] Banking liquidity tightened sharply into month-end: RBI conducted back-to-back overnight VRR auctions on Nov 30 totaling ₹1.25 lakh crore (first ₹50,000 cr drew ₹1.27L cr bids,...",
+   "signal_count": 1,
+   "auto": true
+  },
+  {
+   "period": "2026-12",
+   "summary": "1 signals archived. [2026-12-01] Overnight VRR demand eased Dec 1 to ₹34,492 cr allotted at 5.51% (vs ₹1,00,000 cr notified; RBI PR 1611). Q2 FY27 7.9% GDP cements a Dec 4 MPC hike (56/61 Reuters poll expect...",
    "signal_count": 1,
    "auto": true
   }
