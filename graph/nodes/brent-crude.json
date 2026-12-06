@@ -3,17 +3,17 @@
  "name": "Brent Crude",
  "type": "commodity",
  "created": "2026-03-23",
- "last_updated": "2026-12-05",
+ "last_updated": "2026-12-06",
  "summary": "Front-month February Brent (BZG27.NYM) eased -0.55% to $94.81/bbl on Dec 3 (Wed settle $95.33), slipping $0.19 back below the $95.00 India deployment gate as Wednesday's bearish EIA +3.3M bbl US crude build and Rystad 2027 surplus warnings offset early bids from the Dec 2 MT Glasgow Hormuz strike and Riyadh missile debris. Curve structure remains contained (Feb–WTI Jan spread $8.06/bbl, Feb–Mar backwardation $2.65/bbl). Continuous BZ=F (-3.33% to $92.16) is a contract-roll distortion. War attribution ~75-80% (Hormuz holds the ~$95 floor; supply/inventory data caps upside).",
  "current": {
-  "price": "$91.63/bbl (Feb BZG27.NYM Fri Dec 4 FINAL)",
+  "price": "$91.63/bbl (BZG27.NYM Fri Dec 4 FINAL; -$3.37 below $95 gate)",
   "delta_1d": "-1.41% (-$1.31)",
   "delta_1m": "+1.7% (script, front-month continuous)",
   "delta_vs_4jul": "n/a",
   "regime": "EXPORT RECOVERY + SURPLUS OUTWEIGH WAR HEADLINES (19–20 Nov): Friday's drop oil-specific on 'export flows' (Reuters); Houthi Saudi-port threat not priced; condition 1 MET; Jan–Dec27 spread $14.57",
   "roll_note": "BZ=F = January since 2 Nov. January expires ~30 Nov: count only the contract front on the settle date.",
   "physical_gap": "No new EFP print; Flynn 'roughly zero' (17–18 Nov); FRED spot $92.94 (17 Nov)",
-  "driver": "Tue Hormuz tanker-strike rally fading Wed on IEA surplus outlook + API +126k bbl build despite IRGC mine claims.",
+  "driver": "Aramco 3rd straight Jan Asia OSP cut (-$8.00/bbl Arab Light) + soft US NFP deflating Hormuz premium; IRGC 5-tanker claim tests Sun 23:00 UTC open",
   "note": "Deployment gate (<$95) AT THRESHOLD; Jan–Dec27 backwardation $17.11; Brent–WTI $10.76.",
   "backwardation_jan_dec27": "$19.66/bbl",
   "wti_jan": "$84.12",
@@ -27,7 +27,8 @@
   "jan_expiry": "$95.66 (Nov 30)",
   "wti": "$84.02/bbl (Jan CLF27)",
   "deployment_gate": "MET — $2.54 below $95 gate",
-  "change_1d": "-0.52% (Fri) / -2.51% (Thu)"
+  "change_1d": "-0.52% (Fri) / -2.51% (Thu)",
+  "spread_wti": "$8.48/bbl (vs CLF27 $83.15; Feb-Mar backwardation $2.84)"
  },
  "price_snapshots": [
   {
@@ -164,6 +165,11 @@
  ],
  "recent_signals": [
   {
+   "date": "2026-12-06",
+   "headline": "Saudi Aramco cut Jan 2027 Asia OSPs by $1.00/bbl (Arab Light to -$8.00/bbl vs Oman/Dubai, 3rd straight monthly cut) and Europe by $1.00/bbl, confirming competitive physical Gulf supply and deflating Hormuz risk premium ahead of Sun 23:00 UTC open (Fri FINAL $91.63, $3.37 below $95 gate); IRGC unverified 5-tanker claim is upside tail risk. (Argaam, Nation Thailand, market-data.json)",
+   "verification": "CONFIRMED"
+  },
+  {
    "date": "2026-12-05",
    "headline": "Front-month Feb Brent (BZG27.NYM) fell -1.41% (-$1.31) on Fri Dec 4 to settle at $91.63/bbl (5m low $90.00), widening its cushion to $3.37 below the $95 India deployment gate. WTI Jan settled $83.15 (-1.43%; Brent-WTI spread $8.48, vs WTI Feb $9.58 — both <$10); Heating Oil led lower (-3.62%). Weak US NFP (-6,000), prior EIA +3.3M build, and 2027 surplus forecasts overrode the US F-16 crash near Hormuz and Riyadh interceptions. (Sources: market-data.json, TradingView/FXEmpire)",
    "verification": "CONFIRMED"
@@ -191,11 +197,6 @@
   {
    "date": "2026-11-30",
    "headline": "Explicit Brent Jan (BZF27.NYM) rose +1.11% to $96.50/bbl live on Mon 30 Nov (above $95 gate; Feb BZG27 +1.34% to $92.06; WTI Jan CLF27 +1.44% to $84.28) on OPEC+ Q1 2027 rollover + overnight Hormuz USV strike and Saudi-Houthi exchanges. Brent Jan–WTI Jan spread $12.22/bbl; Jan–Feb backwardation $4.44/bbl. Note: continuous BZ=F (-3.54% to $92.06) is a Jan->Feb contract roll distortion. (Source: markets.md, 5m intraday bars, OPEC)",
-   "verification": "CONFIRMED"
-  },
-  {
-   "date": "2026-11-29",
-   "headline": "Fri 27 Nov FINAL settles left Jan Brent (BZF27.NYM) at $95.44 (+0.88%, Hi $98.00) and Brent-WTI spread at $12.36/bbl (Jan-Dec27 backwardation $18.42) — breaching the $95 deployment gate ahead of Sun Nov 29 OPEC+ ministerial and Mon Nov 30 open facing overnight Houthi Riyadh/Eastern Province interceptions and Iranian tanker-mine claim. (Note: BZ=F $90.84 is Feb roll distortion.) (Source: market-data.json, CNBC Energy)",
    "verification": "CONFIRMED"
   }
  ],
@@ -232,7 +233,7 @@
   },
   {
    "period": "2026-11",
-   "summary": "1 signals archived. [2026-11-28] Jan Brent (BZF27.NYM) spiked to $98.00/bbl intraday Fri on the Jazan refinery strike and IRGC Hormuz mine claims, before fading during the shortened US Black Friday session to...",
+   "summary": "1 signals archived. [2026-11-29] Fri 27 Nov FINAL settles left Jan Brent (BZF27.NYM) at $95.44 (+0.88%, Hi $98.00) and Brent-WTI spread at $12.36/bbl (Jan-Dec27 backwardation $18.42) — breaching the $95...",
    "signal_count": 1,
    "auto": true
   }
