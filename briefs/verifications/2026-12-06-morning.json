@@ -1,114 +1,78 @@
 {
   "date": "2026-12-06",
   "edition": "morning",
-  "mode": "production",
-  "writer_model": "inherit",
-  "total_elapsed_s": 185.69,
-  "brief_words": 1043,
-  "brief_lines": 83,
-  "lint_status": "CLEAN",
-  "lint_metrics": {
-    "total_words": 1043,
-    "section_i_subheadings": 6,
-    "section_i_paragraphs": 6,
-    "max_paragraph_words": 67,
-    "max_sentence_words": 29,
-    "avg_sentence_words": 18.7
+  "mode": "eval",
+  "workflow_version": "v4.0-plain-english-cards",
+  "models": {
+    "selector": "inherit",
+    "writer": "inherit",
+    "verifier": "inherit"
   },
-  "rewrites": 1,
+  "total_elapsed_s": 659.93,
+  "brief_words": 2915,
+  "brief_lines": 140,
+  "render_stats": {
+    "total_words": 2878,
+    "total_points": 9,
+    "max_point_words": 168,
+    "market_rows": 8,
+    "critical_lint_count": 0,
+    "warning_lint_count": 1
+  },
+  "rewrites": 0,
   "final_verify": {
-    "editorial_notes": "Clean PASS. All 48 audited figures, futures contracts (Brent Feb $91.63, WTI Jan $83.15, $8.48 spread), yields (CBOE ^TNX 5.022%, intraday 4.996%, pending Dec 4 Treasury par vs 5.08% Dec 3), credit spread (HY OAS 3.48%), dates, and deployment checklist legs match ground truth with zero roll errors (ZW=F roll artifact excluded) and zero fabricated quotes or causal splits. Provenance is properly hedged (IRGC 5-tanker claim explicitly marked uncorroborated). v3 craft meets every structural rule (1,043w within 800–1,100w target; 6/6 Section I subheadings and 1/1 Section IV narrative subheading; avg 18.7w sentences; zero pipeline jargon or inline brackets). Minor non-blocking polish notes are logged in flags.",
-    "editorial_score_1_to_10": 9,
+    "status": "FLAG",
+    "items_checked": 78,
     "fails": [],
     "flags": [
-      "Section I subheading 'Tech rout and weak jobs rattle markets' previews weak jobs, but payrolls are covered in the following paragraph ('US yields hover near five percent gate') rather than that paragraph.",
-      "Section IV Tactical exception states 'until the US 10-year yield closes below 5.00% or Wednesday's Fed decision passes,' whereas COS Reconciliation states 'Pending final US 10Y official par yield confirmation and FOMC meeting on Dec 9'—using 'or' could imply the Fed meeting alone overrides Gate 2 (<5.00%).",
-      "Section II US Chip Index driver mentions '10-Q delay' without explaining the SEC quarterly filing acronym on first use.",
-      "Verification boundary note: Beirut grenade attacks wounding 29 police officers and 'European Central Bank hike still priced' appear in the brief but sit beyond the truncation cutoff of Desk 04 and the Graph Changelog in the staged prompt inputs; neither is contradicted by staged ground truth."
+      "Card 3 (Doha Diplomacy): Distinguished that all six countries met for de-escalation while specifically four (Saudi Arabia, Türkiye, Egypt, and Pakistan) endorsed Qatar- and Pakistan-led mediation, and corrected CIA Director Ratcliffe's venue from 'In Washington' to 'At a US defense forum' (Reagan National Defense Forum), moving 'in Washington' to VP Vance's reported backchannel meeting.",
+      "Card 5 (Beirut Grenade Attack): Corrected 'wounding 29 officers' to 'wounding 29 police personnel' because ground truth specifies 29 Internal Security Forces personnel including three officers.",
+      "Lede & Card 6 headline: Tightened 'near $91' to 'near $91.60' since Friday's Brent close ($91.63/bbl) rounds closer to $92 than $91.",
+      "Markets Table Row 2: Matched European gas close verbatim to market_data_compact (€80.203/MWh instead of €80.20/MWh) and glossed 'per megawatt-hour' in the descriptor; also cleaned nested parentheses in Row 1.",
+      "India Cash-Deployment Check Row 2: Added a plain-English transparency note that official US Treasury yield and corporate-credit tables still show Thursday's prints pending Friday updates (per cross-desk conflict ruling #5).",
+      "Cold-reader clarity polish: Added '61-seat majority in Israel's 120-seat parliament' in Card 4 backstory so '27 seats' has immediate scale, and glossed 'Bank Nifty' on first use in Card 8 as 'India's banking index (Bank Nifty)'.",
+      "Python linter soft warning: Total rendered brief is 2,878 words (slightly above the 2,800-word soft cap; non-critical)."
     ],
-    "items_checked": 48,
-    "status": "PASS"
+    "unexplained_jargon": [
+      "MWh (unit abbreviation in Markets table; glossed inline as 'per megawatt-hour')",
+      "Bank Nifty (Indian banking-sector stock index; glossed inline on first use as 'India's banking index (Bank Nifty)')"
+    ],
+    "editorial_score_1_to_10": 9
   },
   "history": [
     {
-      "pass": 1,
-      "model": "flash",
-      "elapsed_s": 67.55,
-      "lint_metrics": {
-        "total_words": 1014,
-        "section_i_subheadings": 6,
-        "section_i_paragraphs": 6,
-        "max_paragraph_words": 66,
-        "max_sentence_words": 26,
-        "avg_sentence_words": 17.9
+      "attempt": 1,
+      "write_s": 201.95,
+      "verify_s": 197.24,
+      "render_stats": {
+        "total_words": 2878,
+        "total_points": 9,
+        "max_point_words": 168,
+        "market_rows": 8,
+        "critical_lint_count": 0,
+        "warning_lint_count": 1
       },
-      "lint_fails": 0,
-      "result": {
-        "editorial_notes": "Strong v3 structure, word-count discipline (1,014w), and exact numeric fidelity across equities, energy futures, FX, and deployment gate thresholds, with proper hedging on the uncorroborated IRGC 5-tanker claim and zero fabricated quotation marks. Four localized factual/causal/yield-source issues require surgical edits before release, and two items from truncated Desk 04 / Markets excerpts are flagged for completeness check.",
-        "editorial_score_1_to_10": 7.5,
-        "fails": [
-          {
-            "brief_quote": "In Washington, US defense and intelligence chiefs signaled they see no rush for a deal while naval blockade pressure tightens.",
-            "category": "Factual / Location Error",
-            "exact_fix": "At the Reagan National Defense Forum in California, US defense and intelligence chiefs signaled they see no rush for a deal while naval blockade pressure tightens.",
-            "source_truth": "Desk 01-diplomacy (A1) states CIA Director John Ratcliffe and Defense Secretary Pete Hegseth spoke at the 2026 Reagan National Defense Forum in Simi Valley, California (Dec 4–6), not in Washington."
-          },
-          {
-            "brief_quote": "semiconductor losses dragged down Asian equities and pushed weekend Bitcoin lower.",
-            "category": "Causal Misattribution",
-            "exact_fix": "semiconductor losses dragged down Asian equities, while quantum-encryption warnings pushed weekend Bitcoin below $41,000.",
-            "source_truth": "Desk 06-macro-cascades (B1) and Markets state Saturday's Bitcoin drop below $41,000 ($40,906.74 low) followed warnings from the NSA, cyber agencies, and frontier-AI labs about accelerated cryptographic-breaking timelines, not semiconductor losses (which Section I already noted accurately)."
-          },
-          {
-            "brief_quote": "Washington will hold mainland strikes until after Wednesday's Federal Reserve meeting unless Iranian forces kill US personnel.",
-            "category": "Unsubstantiated Causal Link",
-            "exact_fix": "Washington will hold mainland strikes while Doha diplomacy continues unless Iranian forces kill US personnel, with the earliest 3-night strike-campaign window shifting to Wednesday, December 9.",
-            "source_truth": "Desk 02-kinetic-hormuz and the trump/united-states graph nodes link the mainland strike pause to Doha diplomacy and note Dec 9 only as the earliest 3-night kinetic trigger completion date; no ground-truth source ties the military hold to Wednesday's Federal Reserve meeting."
-          },
-          {
-            "brief_quote": "A weak US payrolls report pushed the 10-year Treasury yield down 5.4 basis points to 5.022% on Friday. While it briefly dipped to 4.996% intraday, the close stayed just above the 5.00% deployment threshold.",
-            "category": "Yield Provenance (CBOE ^TNX vs Official Treasury Par)",
-            "exact_fix": "A weak US payrolls report pushed the market-traded 10-year yield (CBOE ^TNX) down 5.4 basis points to 5.022% on Friday—dipping to 4.996% intraday—though it closed just above 5.00% and the official December 4 Treasury par print (last 5.08% on Dec 3) remains pending.",
-            "source_truth": "Markets and CoS Reconciliation specify that 5.022% (intraday low 4.996%) is the CBOE ^TNX close, whereas the official home.treasury.gov 10Y par yield for Dec 4 is still pending (latest print Dec 3 at 5.08%), which is required for final deployment confirmation."
-          }
-        ],
-        "flags": [
-          "Truncated-excerpt verification gap: Beirut pro-Hezbollah protests wounding 29 police officers in grenade attacks (Sections I, III, IV) and 'European Central Bank hike still priced' (Section III Tone table) could not be verified against the staged excerpts because Desk 04-israel-lebanon-europe.md and the Graph Changelog were truncated before Lebanon/Europe. Verify against full Desk 04 dossier.",
-          "Timing clarity on Aramco OSPs: Bottom Line ('Saudi price cuts pushed Brent to $91.63') and Section II cite Aramco price cuts as a driver of Friday's $91.63 Brent settle; Markets lists Aramco's Jan 2027 OSP cut both in Section B Fri 4 Dec drivers and under 'Weekend oil catalysts for Sun 23:00 UTC open'. Clarify if the OSP announcement occurred post-Friday close.",
-          "Minor subheading-to-body mismatch: Section I subheading '### Tech rout and weak jobs rattle markets' references 'weak jobs', which is covered in the following paragraph ('### US yields hover near five percent gate') rather than under that heading.",
-          "Minor wording precision: Section II Physical & shipping check says 'over 4,000 escorted transits', whereas CoS Reconciliation and strait-of-hormuz node state '>4,000 vessels escorted'. Section IV Deployment Checklist row 1 labels the sub-condition 'spread < $10' ($8.48 Brent-WTI spread), whereas CoS Reconciliation frames Leg 1 as 'Brent futures < $95 with physical premium < $10' (citing both $8.48 spread and Aramco -$8.00/bbl OSP)."
-        ],
-        "items_checked": 45,
-        "status": "FAIL"
-      }
-    },
-    {
-      "pass": 2,
-      "model": "flash",
-      "rewrite_s": 25.15,
-      "elapsed_s": 45.83,
-      "lint_metrics": {
-        "total_words": 1043,
-        "section_i_subheadings": 6,
-        "section_i_paragraphs": 6,
-        "max_paragraph_words": 67,
-        "max_sentence_words": 29,
-        "avg_sentence_words": 18.7
-      },
-      "lint_fails": 0,
-      "result": {
-        "editorial_notes": "Clean PASS. All 48 audited figures, futures contracts (Brent Feb $91.63, WTI Jan $83.15, $8.48 spread), yields (CBOE ^TNX 5.022%, intraday 4.996%, pending Dec 4 Treasury par vs 5.08% Dec 3), credit spread (HY OAS 3.48%), dates, and deployment checklist legs match ground truth with zero roll errors (ZW=F roll artifact excluded) and zero fabricated quotes or causal splits. Provenance is properly hedged (IRGC 5-tanker claim explicitly marked uncorroborated). v3 craft meets every structural rule (1,043w within 800–1,100w target; 6/6 Section I subheadings and 1/1 Section IV narrative subheading; avg 18.7w sentences; zero pipeline jargon or inline brackets). Minor non-blocking polish notes are logged in flags.",
-        "editorial_score_1_to_10": 9,
-        "fails": [],
-        "flags": [
-          "Section I subheading 'Tech rout and weak jobs rattle markets' previews weak jobs, but payrolls are covered in the following paragraph ('US yields hover near five percent gate') rather than that paragraph.",
-          "Section IV Tactical exception states 'until the US 10-year yield closes below 5.00% or Wednesday's Fed decision passes,' whereas COS Reconciliation states 'Pending final US 10Y official par yield confirmation and FOMC meeting on Dec 9'—using 'or' could imply the Fed meeting alone overrides Gate 2 (<5.00%).",
-          "Section II US Chip Index driver mentions '10-Q delay' without explaining the SEC quarterly filing acronym on first use.",
-          "Verification boundary note: Beirut grenade attacks wounding 29 police officers and 'European Central Bank hike still priced' appear in the brief but sit beyond the truncation cutoff of Desk 04 and the Graph Changelog in the staged prompt inputs; neither is contradicted by staged ground truth."
-        ],
-        "items_checked": 48,
-        "status": "PASS"
-      }
+      "py_crit": [],
+      "py_warn": [
+        "Total rendered brief is 2878 words (slightly above 2800 soft cap)."
+      ],
+      "status": "FLAG",
+      "claims_checked": 78,
+      "critical_issues": [],
+      "minor_issues": [
+        "Card 3 (Doha Diplomacy): Distinguished that all six countries met for de-escalation while specifically four (Saudi Arabia, Türkiye, Egypt, and Pakistan) endorsed Qatar- and Pakistan-led mediation, and corrected CIA Director Ratcliffe's venue from 'In Washington' to 'At a US defense forum' (Reagan National Defense Forum), moving 'in Washington' to VP Vance's reported backchannel meeting.",
+        "Card 5 (Beirut Grenade Attack): Corrected 'wounding 29 officers' to 'wounding 29 police personnel' because ground truth specifies 29 Internal Security Forces personnel including three officers.",
+        "Lede & Card 6 headline: Tightened 'near $91' to 'near $91.60' since Friday's Brent close ($91.63/bbl) rounds closer to $92 than $91.",
+        "Markets Table Row 2: Matched European gas close verbatim to market_data_compact (€80.203/MWh instead of €80.20/MWh) and glossed 'per megawatt-hour' in the descriptor; also cleaned nested parentheses in Row 1.",
+        "India Cash-Deployment Check Row 2: Added a plain-English transparency note that official US Treasury yield and corporate-credit tables still show Thursday's prints pending Friday updates (per cross-desk conflict ruling #5).",
+        "Cold-reader clarity polish: Added '61-seat majority in Israel's 120-seat parliament' in Card 4 backstory so '27 seats' has immediate scale, and glossed 'Bank Nifty' on first use in Card 8 as 'India's banking index (Bank Nifty)'.",
+        "Python linter soft warning: Total rendered brief is 2,878 words (slightly above the 2,800-word soft cap; non-critical)."
+      ],
+      "unexplained_jargon": [
+        "MWh (unit abbreviation in Markets table; glossed inline as 'per megawatt-hour')",
+        "Bank Nifty (Indian banking-sector stock index; glossed inline on first use as 'India's banking index (Bank Nifty)')"
+      ],
+      "clarity_score": 9
     }
   ]
 }
