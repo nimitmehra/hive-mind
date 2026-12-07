@@ -3,16 +3,17 @@
  "name": "Aluminum",
  "type": "commodity",
  "created": "2026-03-31",
- "last_updated": "2026-12-06",
+ "last_updated": "2026-12-07",
  "summary": "Aluminium, Day 266. Down with the metals complex, not up on the Gulf: −10.2% in the week to 20 Nov (2,815 live) in the same liquidation that took silver −14% and copper −8%. There is no new ALBA or EGA supply news, and the Iranian drone waves at Bahrain (home of ALBA) on 13–18 Nov were all intercepted with no site hit; none has been found since 18 Nov. The only visible war-adjacent channel this week ran the other way: cheaper metals lifted Indian autos and durables (inverse sign on the aluminium → India link). Off the critical path unless a Gulf smelter is hit. Watches: Gulf output −25% sustained; ALBA/EGA non-restart or re-hit — not fired.",
  "current": {
-  "price": "$2,879.25 (ALI=F Fri Dec 4 FINAL)",
+  "price": "$2,806.00/t",
   "delta_1d": "-1.85%",
   "delta_1m": "-11.5%",
   "driver": "Broad metals liquidation (AI/equity sell-off); no Gulf supply news; ALBA/EGA unchanged",
   "status": "Zero Gulf smelter disruption",
   "daily_change": "+0.16%",
-  "change_1d": "+2.17%"
+  "change_1d": "-4.21%",
+  "prev_close": "$2,929.25/t"
  },
  "price_snapshots": [
   {
@@ -25,6 +26,11 @@
    "date": "2026-11-19",
    "price": "2,919 (18 Nov, −4.0%)",
    "trigger": "Global metals liquidation (copper −5.3%); no Gulf smelter event"
+  },
+  {
+   "date": "2026-12-07",
+   "price": "$2,806.00/t (-4.21%)",
+   "trigger": ">3% daily drop in LME Aluminum"
   }
  ],
  "active_triggers": [
@@ -102,6 +108,11 @@
   }
  ],
  "recent_signals": [
+  {
+   "date": "2026-12-07",
+   "headline": "LME Aluminum dropped -4.21% to $2,806.00/t (vs $2,929.25 prev close) in broad industrial-metal weakness; no new Gulf smelter outage reported. (Sources: market-data.json)",
+   "verification": "CONFIRMED"
+  },
   {
    "date": "2026-12-04",
    "headline": "CONFIRMED: Aluminum (ALI=F) rose +2.17% to $2,933.50/mt on Dec 3 with zero Gulf smelter disruption reported; Copper (HG=F) eased -1.54% to $5.5315 on Asian risk-off. (Source: market-data.json)",

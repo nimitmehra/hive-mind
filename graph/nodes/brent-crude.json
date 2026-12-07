@@ -3,10 +3,10 @@
  "name": "Brent Crude",
  "type": "commodity",
  "created": "2026-03-23",
- "last_updated": "2026-12-06",
+ "last_updated": "2026-12-07",
  "summary": "Front-month February Brent (BZG27.NYM) eased -0.55% to $94.81/bbl on Dec 3 (Wed settle $95.33), slipping $0.19 back below the $95.00 India deployment gate as Wednesday's bearish EIA +3.3M bbl US crude build and Rystad 2027 surplus warnings offset early bids from the Dec 2 MT Glasgow Hormuz strike and Riyadh missile debris. Curve structure remains contained (Feb–WTI Jan spread $8.06/bbl, Feb–Mar backwardation $2.65/bbl). Continuous BZ=F (-3.33% to $92.16) is a contract-roll distortion. War attribution ~75-80% (Hormuz holds the ~$95 floor; supply/inventory data caps upside).",
  "current": {
-  "price": "$91.63/bbl (BZG27.NYM Fri Dec 4 FINAL; -$3.37 below $95 gate)",
+  "price": "$93.02/bbl",
   "delta_1d": "-1.41% (-$1.31)",
   "delta_1m": "+1.7% (script, front-month continuous)",
   "delta_vs_4jul": "n/a",
@@ -25,10 +25,11 @@
   "brent_mar": "$89.76",
   "brent_wti_spread": "$8.44/bbl",
   "jan_expiry": "$95.66 (Nov 30)",
-  "wti": "$84.02/bbl (Jan CLF27)",
+  "wti": "$84.34/bbl (+1.43%)",
   "deployment_gate": "MET — $2.54 below $95 gate",
-  "change_1d": "-0.52% (Fri) / -2.51% (Thu)",
-  "spread_wti": "$8.48/bbl (vs CLF27 $83.15; Feb-Mar backwardation $2.84)"
+  "change_1d": "+1.52%",
+  "spread_wti": "$8.48/bbl (vs CLF27 $83.15; Feb-Mar backwardation $2.84)",
+  "prev_close": "$91.63/bbl"
  },
  "price_snapshots": [
   {
@@ -165,6 +166,11 @@
  ],
  "recent_signals": [
   {
+   "date": "2026-12-07",
+   "headline": "Brent edged up +1.52% to $93.02/bbl on Dec 7 (WTI $84.34, +1.43%) on weekend Fujairah/Gulf of Oman tanker headlines and Saudi Aramco's shallower-than-expected -$1/bbl Jan 2027 Arab Light Asia OSP cut (to -$8/bbl vs ~$5/bbl survey expectation). Remains $1.98 below the $95 affordability ceiling, reflecting ample physical Gulf supply despite Houthi strikes on Riyadh. (Sources: market-data.json, OilPrice.com, Argaam)",
+   "verification": "CONFIRMED"
+  },
+  {
    "date": "2026-12-06",
    "headline": "Saudi Aramco cut Jan 2027 Asia OSPs by $1.00/bbl (Arab Light to -$8.00/bbl vs Oman/Dubai, 3rd straight monthly cut) and Europe by $1.00/bbl, confirming competitive physical Gulf supply and deflating Hormuz risk premium ahead of Sun 23:00 UTC open (Fri FINAL $91.63, $3.37 below $95 gate); IRGC unverified 5-tanker claim is upside tail risk. (Argaam, Nation Thailand, market-data.json)",
    "verification": "CONFIRMED"
@@ -192,11 +198,6 @@
   {
    "date": "2026-12-01",
    "headline": "Jan Brent (BZF27.NYM) expired Nov 30 at $95.66/bbl (+0.23%, expiring Nov 30 $100/$85 trigger unfired). New front-month Feb Brent (BZG27.NYM) surged +2.12% to $92.36/bbl on Dec 1 (Mar BZH27 $89.76, +2.05%; WTI Jan CLF27 $84.12, +2.09%) on Hormuz tanker/tugboat attacks and Houthi Riyadh missiles, overriding Saudi Aramco Asia OSP cut signals (war share ~85–90%). Brent Feb–WTI Jan spread narrowed to $8.24/bbl (<$10 gate); BZ=F -6.17% is roll distortion (market-data.json, OilPrice).",
-   "verification": "CONFIRMED"
-  },
-  {
-   "date": "2026-11-30",
-   "headline": "Explicit Brent Jan (BZF27.NYM) rose +1.11% to $96.50/bbl live on Mon 30 Nov (above $95 gate; Feb BZG27 +1.34% to $92.06; WTI Jan CLF27 +1.44% to $84.28) on OPEC+ Q1 2027 rollover + overnight Hormuz USV strike and Saudi-Houthi exchanges. Brent Jan–WTI Jan spread $12.22/bbl; Jan–Feb backwardation $4.44/bbl. Note: continuous BZ=F (-3.54% to $92.06) is a Jan->Feb contract roll distortion. (Source: markets.md, 5m intraday bars, OPEC)",
    "verification": "CONFIRMED"
   }
  ],
@@ -233,7 +234,7 @@
   },
   {
    "period": "2026-11",
-   "summary": "1 signals archived. [2026-11-29] Fri 27 Nov FINAL settles left Jan Brent (BZF27.NYM) at $95.44 (+0.88%, Hi $98.00) and Brent-WTI spread at $12.36/bbl (Jan-Dec27 backwardation $18.42) — breaching the $95...",
+   "summary": "1 signals archived. [2026-11-30] Explicit Brent Jan (BZF27.NYM) rose +1.11% to $96.50/bbl live on Mon 30 Nov (above $95 gate; Feb BZG27 +1.34% to $92.06; WTI Jan CLF27 +1.44% to $84.28) on OPEC+ Q1 2027...",
    "signal_count": 1,
    "auto": true
   }

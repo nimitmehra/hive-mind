@@ -3,7 +3,7 @@
  "name": "Uranium Sector",
  "type": "sector",
  "created": "2026-04-23",
- "last_updated": "2026-12-05",
+ "last_updated": "2026-12-07",
  "summary": "Uranium sector, Day 241. URA $34.11 (−8.7% since 13 Oct), falling with the AI-power trade rather than on the war. No strike on Iran's enrichment complex; Russia's HEU-custodian route blocked by Iran.",
  "current": {
   "price_proxy": "URA $30.13 (Fri Dec 4 FINAL, -3.71%)",
@@ -11,7 +11,10 @@
   "delta_1m": "−16.5%",
   "delta_3m": "−14.5%",
   "note": "Trades the AI-power complex, not Iran.",
-  "driver": "Broad AI-power/equity risk-off; zero Iran nuclear-site strikes (Night 15 pause)"
+  "driver": "Broad AI-power/equity risk-off; zero Iran nuclear-site strikes (Night 15 pause)",
+  "ura": "$30.13",
+  "change_1d": "-3.71%",
+  "prev_close": "$31.29"
  },
  "active_triggers": [
   {
@@ -103,6 +106,11 @@
  ],
  "recent_signals": [
   {
+   "date": "2026-12-07",
+   "headline": "Uranium ETF (URA) fell -3.71% to $30.13 (vs $31.29 prev close) amid broader risk-off equity selling and Night 17 quiet on Iran's nuclear sites. (Sources: market-data.json)",
+   "verification": "CONFIRMED"
+  },
+  {
    "date": "2026-12-05",
    "headline": "Global X Uranium ETF (URA) fell -3.71% to $30.13 on Fri Dec 4 amid broad equity/AI-power risk-off; remains far below the $62 trigger with zero strikes on Iranian nuclear infrastructure (Night 15 pause). (Sources: market-data.json)",
    "verification": "CONFIRMED"
@@ -111,11 +119,6 @@
    "date": "2026-11-28",
    "headline": "Global X Uranium ETF (URA) surged +5.27% to $29.17 on Fri 27 Nov (-20.19% 1M) during the broad risk-on Black Friday rebound. (Sources: market-data.json)",
    "verification": "CONFIRMED"
-  },
-  {
-   "date": "2026-11-20",
-   "headline": "URA $28.67 (Thu 19 Nov) / $28.19 live Fri (−1.7%; −11.5% w/w) — falling with the AI/risk sell-off; no strike on an enrichment site; far from the $62 watch line. (yfinance; markets.md A)",
-   "verification": "CONFIRMED (prices)"
   }
  ],
  "historical_summaries": [
@@ -151,7 +154,7 @@
   },
   {
    "period": "2026-11",
-   "summary": "1 signals archived. [2026-11-19] URA $30.44 / $30.04 / $29.42 (16–18 Nov), falling with the AI-power complex; the only strike on Iran (Qeshm, 17 Nov) hit a missile site, not the enrichment complex; the IAEA...",
+   "summary": "1 signals archived. [2026-11-20] URA $28.67 (Thu 19 Nov) / $28.19 live Fri (−1.7%; −11.5% w/w) — falling with the AI/risk sell-off; no strike on an enrichment site; far from the $62 watch line. (yfinance;...",
    "signal_count": 1,
    "auto": true
   }
@@ -166,6 +169,11 @@
    "date": "2026-12-05",
    "price": "URA $30.13 (-3.71%)",
    "trigger": "Daily move >3%: Broad AI/equity risk-off"
+  },
+  {
+   "date": "2026-12-07",
+   "price": "URA $30.13 (-3.71%)",
+   "trigger": ">3% daily drop in URA"
   }
  ]
 }

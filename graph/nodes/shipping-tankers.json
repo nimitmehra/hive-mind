@@ -3,7 +3,7 @@
  "name": "Shipping / Tanker Rates",
  "type": "sector",
  "created": "2026-03-23",
- "last_updated": "2026-12-06",
+ "last_updated": "2026-12-07",
  "summary": "Tankers, Day 266. Two stories still pull against each other. Freight is correcting: the benchmark VLCC Gulf–China rate fell 17.9% in the week to 13 Nov to about $1.06m a day, its lowest since mid-September, as Gulf exports recover (Reuters: 'roughly pre-war'; Kpler: about half the early-November level — unreconciled) and Frontline drifts in the mid-$40s. Yet the attacks of 16–18 Nov off Khasab were the deadliest of this round — an Indian missing from Tara Gas, a Jordanian missing and 11 injured from the ADNOC L&S tanker NAVIG8 MESSI, a ship on Iran's non-compliance list — and trade press says repeated attacks keep shrinking the pool of owners willing to work the Gulf. No attacker has been named; no new hit was logged on 19–20 Nov. No war-risk quote has been printed since mid-October. The Red Sea is untouched by the Houthis for 70 days, but on 20 Nov they told shipping companies to pull ships out of Saudi Red Sea ports after the coalition struck Hodeidah. Watches: Houthi Red Sea attacks — not fired; AWRP below 0.8% — no data.",
  "current": {
   "status": "Day 281: FRO $48.32 (+3.03%), BOAT $49.22 (+0.90%); Day 3 clean Hormuz (JMIC SEVERE, 2nd mine-laying USV destroyed), Day 84 clean Red Sea (SUBSTANTIAL).",
@@ -15,7 +15,9 @@
   "nov_hormuz_hits": "17 tankers",
   "daily_transits": "4-5/day (~608 queued)",
   "tugboat_hire": "$120,000/day (post-PGSA 26-vessel blacklist)",
-  "imo_tally": "150–151 vessels targeted/struck, 26 deaths"
+  "imo_tally": "150–151 vessels targeted/struck, 26 deaths",
+  "fro_price": "$48.32 (+3.03%)",
+  "boat_price": "$49.22 (+0.90%)"
  },
  "active_triggers": [
   {
@@ -85,6 +87,11 @@
  ],
  "recent_signals": [
   {
+   "date": "2026-12-07",
+   "headline": "Frontline (FRO) rose +3.03% to $48.32 (BOAT +0.90% to $49.22) as US aircraft disabled blockade-runner M/T Fogas in the Gulf of Oman and UKMTO maintained active advisories (235-26) off Fujairah/Sohar, reinforcing Gulf of Oman anchorage war-risk premia. (Sources: market-data.json, CENTCOM, UKMTO)",
+   "verification": "CONFIRMED"
+  },
+  {
    "date": "2026-12-06",
    "headline": "UKMTO-verified projectile attacks off Fujairah/Dibba (incl. MT Desh Viraat Dec 5 + 2 tankers) broke 3-day clean streak; CENTCOM >4,000 vessels escorted, while Kpler/Vortexa show Iranian refined product leakage (LPG, naphtha) continuing via flag-of-convenience vessels. (UKMTO, ANI, Maritime Executive, Kpler/Vortexa)",
    "verification": "CONFIRMED"
@@ -112,11 +119,6 @@
   {
    "date": "2026-12-01",
    "headline": "JMIC/UKMTO logged 17 verified Hormuz tanker hits in November; 3 vessels reportedly tested an Omani coastal-waters bypass amid 4–5/day transits (~608 queued). Regional reporting cited projectile hits on Saudi tanker Dorra and an unidentified tugboat (REPORTED). Frontline (FRO) rose +1.57% to $48.41 Mon (market-data.json, EnergyNow, Insurance Journal).",
-   "verification": "CONFIRMED"
-  },
-  {
-   "date": "2026-11-30",
-   "headline": "Hormuz AIS-visible transits remain compressed at 4–5/day (~608 commercial vessels queued outside strait) under UKMTO/JMIC SEVERE posture; Petronas disclosed cutting Hormuz crude reliance to 11% (REPORTED). FRO $47.66 (+0.02% Fri), BOAT $47.82 (+1.79% Fri). (Source: UKMTO, Kpler/MarineTraffic, The Sun Malaysia, market-data.json)",
    "verification": "CONFIRMED"
   }
  ],
@@ -153,7 +155,7 @@
   },
   {
    "period": "2026-11",
-   "summary": "1 signals archived. [2026-11-29] CENTCOM naval blockade tally holds at 6 disabled (M/V Pacific Archer) and 158 compliant; UKMTO resolved Nov 28 Balhaf boarding (crew safe, attributed to Somali piracy by EU...",
+   "summary": "1 signals archived. [2026-11-30] Hormuz AIS-visible transits remain compressed at 4–5/day (~608 commercial vessels queued outside strait) under UKMTO/JMIC SEVERE posture; Petronas disclosed cutting Hormuz...",
    "signal_count": 1,
    "auto": true
   }
@@ -183,6 +185,11 @@
    "date": "2026-12-05",
    "price": "FRO $48.32 (+3.03%) / BOAT $49.22 (+0.90%)",
    "trigger": "Daily move >3% (FRO): Persistent Hormuz mine-laying USV risk despite lower crude"
+  },
+  {
+   "date": "2026-12-07",
+   "price": "FRO $48.32 (+3.03%) / BOAT $49.22 (+0.90%)",
+   "trigger": "FRO >3% daily move following US disabling of M/T Fogas and UKMTO Gulf of Oman advisories"
   }
  ]
 }

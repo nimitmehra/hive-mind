@@ -1,0 +1,60 @@
+{
+  "date": "2026-12-07",
+  "edition": "morning",
+  "mode": "production",
+  "workflow_version": "v4.0-plain-english-cards",
+  "models": {
+    "selector": "inherit",
+    "writer": "inherit",
+    "verifier": "inherit"
+  },
+  "total_elapsed_s": 150.63,
+  "brief_words": 2779,
+  "brief_lines": 134,
+  "render_stats": {
+    "total_words": 2767,
+    "total_points": 8,
+    "max_point_words": 183,
+    "market_rows": 9,
+    "critical_lint_count": 0,
+    "warning_lint_count": 0
+  },
+  "rewrites": 0,
+  "final_verify": {
+    "status": "FLAG",
+    "items_checked": 42,
+    "fails": [],
+    "flags": [
+      "Card 6 and Markets table: Early December 7 European gas trading range (€82.55–€87.40/MWh) was stated without 'reportedly' / 'ahead of the market close' hedging per Stage-1's REPORTED epistemic ruling; added inline hedging.",
+      "India Cash-Deployment Check Row 2: 'risky corporate bond spreads' slightly technical for a cold reader; clarified inline to 'the extra yield on risky corporate bonds'."
+    ],
+    "unexplained_jargon": [],
+    "editorial_score_1_to_10": 9
+  },
+  "history": [
+    {
+      "attempt": 1,
+      "write_s": 39.48,
+      "verify_s": 40.81,
+      "render_stats": {
+        "total_words": 2767,
+        "total_points": 8,
+        "max_point_words": 183,
+        "market_rows": 9,
+        "critical_lint_count": 0,
+        "warning_lint_count": 0
+      },
+      "py_crit": [],
+      "py_warn": [],
+      "status": "FLAG",
+      "claims_checked": 42,
+      "critical_issues": [],
+      "minor_issues": [
+        "Card 6 and Markets table: Early December 7 European gas trading range (€82.55–€87.40/MWh) was stated without 'reportedly' / 'ahead of the market close' hedging per Stage-1's REPORTED epistemic ruling; added inline hedging.",
+        "India Cash-Deployment Check Row 2: 'risky corporate bond spreads' slightly technical for a cold reader; clarified inline to 'the extra yield on risky corporate bonds'."
+      ],
+      "unexplained_jargon": [],
+      "clarity_score": 9
+    }
+  ]
+}
