@@ -3,10 +3,10 @@
  "name": "VIX (CBOE Volatility Index)",
  "type": "index",
  "created": "2026-05-13",
- "last_updated": "2026-12-07",
+ "last_updated": "2026-12-08",
  "summary": "VIX, Day 266. 28.44 at the 19-Nov close (+15.8%), ~28.5 live on 20 Nov with a high near 29.7 — the highest since March (CNBC) and well above the graph's 25 'kinetic' marker for a second straight day. But the crossing came at 21:00 IST Thursday with the AMD short report and the peak at ~22:35 IST with Anthropic's IPO open; no Trump strike order, Iranian ballistic launch or Israeli enrichment strike falls in those minutes, so it is logged as a non-kinetic spike and the watch stays closest, not fired. Equity volatility is pricing the AI unwind and the growth scare, not Hormuz.",
  "current": {
-  "price": "21.67",
+  "price": "23.26 (+7.34% Dec 7; intraday high 24.71)",
   "read": "Non-kinetic AI/Nvidia equity spike; below 25 kinetic-coincident trigger",
   "driver": "AI unwind + weak data; war a minor contributor",
   "status": "Non-war AI/equity spike; below 25 kinetic-coincident trigger",
@@ -30,8 +30,8 @@
    "added": "2026-05-13",
    "notes": "REVIEWED 2026-10-13 — STAYS WATCHING — max close 16.39 in the window.\n[prior] REVIEWED 2026-09-22 — STAYS WATCHING — max 17.71 in the window; 14.87 now.\n[prior] REVIEWED 2026-09-14 — STAYS WATCHING — max 17.84 despite tanker sinkings and the pipeline shutdown; the paper-calm anomaly persists.",
    "condition_original": "VIX >25 intraday = kinetic-event marker (Trump strike order, Iran ballistic launch, Israeli enrichment strike)",
-   "note_2026-12-05": "[reviewed, stays watching] Closed 21.67 (intraday high 22.42); non-kinetic AI/Nvidia selloff, below 25 trigger.",
-   "note_2026-12-07": "[reviewed, stays watching] NOT FIRED — Spiked +17.39% to 21.67, still 3.33 pts below 25.0 gate."
+   "note_2026-12-07": "[reviewed, stays watching] NOT FIRED — Spiked +17.39% to 21.67, still 3.33 pts below 25.0 gate.",
+   "note_2026-12-08": "[reviewed, stays watching] WATCHING — Dec 7 intraday high 24.71 (close 23.26): below 25.0 gate AND ~90% non-kinetic."
   }
  ],
  "top_edges": [
@@ -74,6 +74,11 @@
  ],
  "recent_signals": [
   {
+   "date": "2026-12-08",
+   "headline": "CBOE VIX climbed +7.34% to 23.26 on Dec 7 (intraday 5m high 24.71, 0.29 pts below the 25.0 trigger gate), driven ~90% by non-war US mega-cap tech stress (Tesla -10.4%, Nvidia -5.7%, Bitcoin 3-yr low) and pre-FOMC positioning rather than Hormuz tanker headlines. (Sources: market-data.json, CNBC)",
+   "verification": "CONFIRMED"
+  },
+  {
    "date": "2026-12-07",
    "headline": "VIX surged +17.39% to 21.67 (vs 18.46 prev close) alongside Friday's US semiconductor rout (SOX -6.40%) and weekend Gulf tanker/Riyadh headlines, though still below the 25.0 kinetic-event trigger threshold. (Sources: market-data.json)",
    "verification": "CONFIRMED"
@@ -102,20 +107,9 @@
    "date": "2026-12-02",
    "headline": "VIX plunged −12.30% to 19.26 on Tue Dec 1 close, breaking cleanly below 20 alongside S&P 500's 3rd straight gain and SOX +4.71%. (Source: market-data.json)",
    "verification": "CONFIRMED"
-  },
-  {
-   "date": "2026-12-01",
-   "headline": "VIX fell -7.77% to 21.96 on Mon Nov 30, comfortably below the 25 stress threshold as Wall Street closed November with a tech rebound (market-data.json).",
-   "verification": "CONFIRMED"
   }
  ],
  "historical_summaries": [
-  {
-   "period": "2026-06",
-   "summary": "8 signals archived. [2026-06-12] VIX -9.1% TO 17.68 — FEAR COLLAPSE ON DEAL HOPES. From a 22.22 close (10 Jun, the first >22 close of the war) to sub-18 in two sessions as Trump cancelled the strikes and the... | [2026-06-11] VIX CLOSED 22.22 (10 Jun, +11.8%) -- the FIRST close above the >22 trigger of the entire kinetic war -- but on the CPI 4.2% print PLUS strike escalation COMBINED, not kinetics... | [2026-06-10] **VIX 20.93 (+5.3% 1D, +16.3% 1M, -16.0% 3M) — STILL BELOW THE >22 TRIGGER THROUGH THE WAR'S MAXIMUM KINETIC ESCALATION; THE WAR-RISK COMPLEX DID NOT BID.** The market absorbed...",
-   "signal_count": 8,
-   "auto": true
-  },
   {
    "period": "2026-07",
    "summary": "2 signals archived. [2026-07-17] VIX 18.4 — UP 16% FROM THE 4-JUL 15.8 LOW BUT STILL PRICING THE WAR AS CONTAINED; FRIDAY'S +10% IS AS MUCH THE ASIA TECH CRASH AS IRAN (attribution split: ~50% AI-unwind... | [2026-07-02] VIX 15.81 — LOWEST OF THE WAR IN A WEEK WITH A US-IRAN MISSILE EXCHANGE; INDIA VIX 1-MONTH LOW; TAIL RISK UNPRICED = CHEAPEST CONVEXITY OF CYCLE (re-gap vectors: Lebanon...",
@@ -143,6 +137,12 @@
   {
    "period": "2026-11",
    "summary": "1 signals archived. [2026-11-28] VIX plunged -11.16% on Fri 27 Nov to 23.81 (vs 26.80 on 26 Nov / 28.29 on 25 Nov), breaking cleanly back below the 25 kinetic marker as US equities posted their best week since...",
+   "signal_count": 1,
+   "auto": true
+  },
+  {
+   "period": "2026-12",
+   "summary": "1 signals archived. [2026-12-01] VIX fell -7.77% to 21.96 on Mon Nov 30, comfortably below the 25 stress threshold as Wall Street closed November with a tech rebound (market-data.json).",
    "signal_count": 1,
    "auto": true
   }
@@ -182,6 +182,11 @@
    "date": "2026-12-07",
    "price": "21.67 (+17.39%)",
    "trigger": "VIX >3% daily spike (+17.39%) on US chip sell-off and weekend Gulf headlines"
+  },
+  {
+   "date": "2026-12-08",
+   "price": "23.26 (+7.34%, high 24.71)",
+   "trigger": "Daily move >3%: non-kinetic US tech rout (TSLA/NVDA) & pre-FOMC caution"
   }
  ]
 }

@@ -3,10 +3,10 @@
  "name": "Brent Crude",
  "type": "commodity",
  "created": "2026-03-23",
- "last_updated": "2026-12-07",
+ "last_updated": "2026-12-08",
  "summary": "Front-month February Brent (BZG27.NYM) eased -0.55% to $94.81/bbl on Dec 3 (Wed settle $95.33), slipping $0.19 back below the $95.00 India deployment gate as Wednesday's bearish EIA +3.3M bbl US crude build and Rystad 2027 surplus warnings offset early bids from the Dec 2 MT Glasgow Hormuz strike and Riyadh missile debris. Curve structure remains contained (Feb–WTI Jan spread $8.06/bbl, Feb–Mar backwardation $2.65/bbl). Continuous BZ=F (-3.33% to $92.16) is a contract-roll distortion. War attribution ~75-80% (Hormuz holds the ~$95 floor; supply/inventory data caps upside).",
  "current": {
-  "price": "$93.02/bbl",
+  "price": "$89.65/bbl (BZG27.NYM live Dec 8; Dec 7 settle $89.89; WTI $81.26; Brent-WTI $8.39)",
   "delta_1d": "-1.41% (-$1.31)",
   "delta_1m": "+1.7% (script, front-month continuous)",
   "delta_vs_4jul": "n/a",
@@ -32,11 +32,6 @@
   "prev_close": "$91.63/bbl"
  },
  "price_snapshots": [
-  {
-   "date": "2026-11-13",
-   "price": "$95.82 (12 Nov settle, Jan-27)",
-   "trigger": "Trump 'We don't need a deal with Iran' post (+$2 in six minutes); Houthi claims; condition 1 fails"
-  },
   {
    "date": "2026-11-19",
    "price": "$92.44 (16 Nov settle, Jan-27, −3.55%)",
@@ -71,6 +66,11 @@
    "date": "2026-12-03",
    "price": "$94.81/bbl (Feb BZG27.NYM, -0.55%)",
    "trigger": "Dipped $0.19 back below $95.00 deployment gate on EIA +3.3M bbl build despite MT Glasgow Hormuz strike"
+  },
+  {
+   "date": "2026-12-08",
+   "price": "$89.65/bbl",
+   "trigger": "Psychological $90/bbl breakdown on IEA/Goldman surplus & Aramco -$8 OSP despite Dec 7 Hormuz tanker attacks (intraday $93.48 -> $89.16)"
   }
  ],
  "active_triggers": [
@@ -87,8 +87,8 @@
    "added": "2026-03-24",
    "status_changed": "2026-07-19",
    "notes": "REVIEWED 2026-10-13 — STAYS WATCHING — physical leg met (Dated ~$125–135) but futures peaked $107.33 intraday (12 Oct); not 'Houthi Red Sea entry' (Houthis still spare neutral hulls).\n[prior] REVIEWED 2026-09-22 — STAYS WATCHING — futures $100–102; Houthis have not attacked a non-Saudi hull (day 11/14 of the Krieg test). Physical Oman/Dated >$130 is NOT the trigger (written on futures).\n[prior] REVIEWED 2026-09-17 — STAYS WATCHING — futures $105–109; DATED Brent did print >$130 (Bloomber",
-   "note_2026-11-19": "[reviewed, stays watching] NOT FIRED — no Houthi ship attack; Brent Jan settled $92.44 / $93.14 / $91.95 (16–18 Nov). (intel SAU A4, MAC A-1)",
-   "note_2026-11-20": "[reviewed, stays watching] NOT FIRED — no Houthi Red Sea ship attack (70 days); the 20-Nov threat to Saudi Red Sea ports is RHETORIC and Brent did not price it (91.52 → 91.38 over 19:00–19:30 IST). Settles $91.95 / $91.98 (18–19 Nov); ~$90.9 live Fri. (intel SAU A4, B1; markets.md B)"
+   "note_2026-11-20": "[reviewed, stays watching] NOT FIRED — no Houthi Red Sea ship attack (70 days); the 20-Nov threat to Saudi Red Sea ports is RHETORIC and Brent did not price it (91.52 → 91.38 over 19:00–19:30 IST). Settles $91.95 / $91.98 (18–19 Nov); ~$90.9 live Fri. (intel SAU A4, B1; markets.md B)",
+   "note_2026-12-08": "[reviewed, stays watching] WATCHING (FURTHER) — $89.65/bbl live, -$40.35 below $130 gate."
   }
  ],
  "top_edges": [
@@ -137,6 +137,15 @@
    "context": "2026-06-10: the war-premium channel COLLAPSED — Brent absorbed state-on-state missile exchanges, a downed US aircraft, US strikes on Iran, and Iranian strikes on three US-allied capitals with a sub-1% bid (peak ~$92.29 intraday, after FALLING to $91.08 on 9 June). Hormuz throughput unchanged (no operational disruption)"
   },
   {
+   "to": "indian-oil-marketing",
+   "type": "cost_pressure",
+   "weight": 7.5,
+   "directness": 1,
+   "last_activated": "2026-12-08",
+   "activation_count": 4,
+   "context": "Confirmed Dec 8 OMC relief rally (IOC/HPCL/BPCL up to +3%) as Brent broke below $90/bbl ($89.65 live), widening marketing margins; conservative +1.5 adjustment."
+  },
+  {
    "to": "us-10y-yield",
    "type": "energy_cpi_passthrough_gasoline_27pct_fueloil_52pct_10y_4_97",
    "weight": 7.0,
@@ -144,15 +153,6 @@
    "last_activated": "2026-12-02",
    "activation_count": 8,
    "context": "Brent >$95 inflation impulse layered on hot US JOLTS/ISM pushed US 10Y +13.1 bps to 5.054%, breaching 5.00% gate (+1.0)"
-  },
-  {
-   "to": "indian-oil-marketing",
-   "type": "cost_pressure",
-   "weight": 6.0,
-   "directness": 1,
-   "last_activated": "2026-11-20",
-   "activation_count": 3,
-   "context": "20 Nov: OMCs +1.6–1.9% as Brent fell to ~$90.9 — pairing is our observation; no OMC-specific story (IND). [activation at unchanged weight: reported/preparation/rhetoric or tangential]"
   },
   {
    "to": "marine-war-risk-insurance",
@@ -165,6 +165,11 @@
   }
  ],
  "recent_signals": [
+  {
+   "date": "2026-12-08",
+   "headline": "Brent crude broke cleanly below $90/bbl despite Dec 7 Hormuz tanker attacks, settling at $89.89 (-1.9%) on Dec 7 and trading live at $89.65 (-0.27% d/d; -6.27% 1m) on Dec 8, while WTI slipped to $81.26 (-0.40%) and the Brent-WTI spread narrowed to $8.39/bbl. Intraday 1h bars show BZ=F peaked at $93.48 (03:00-04:00 EST Dec 7) on tanker-fire headlines before sliding $4.32/bbl to an overnight low of $89.16 as IEA/Goldman Sachs global surplus forecasts, >80% pre-war Gulf crude loadings, and Saudi Aramco's -$8.00/bbl Asia OSP cut overwhelmed geopolitical risk (~35% war / ~65% non-war surplus attribution). (Sources: market-data.json, Reuters, OilPrice.com)",
+   "verification": "CONFIRMED"
+  },
   {
    "date": "2026-12-07",
    "headline": "Brent edged up +1.52% to $93.02/bbl on Dec 7 (WTI $84.34, +1.43%) on weekend Fujairah/Gulf of Oman tanker headlines and Saudi Aramco's shallower-than-expected -$1/bbl Jan 2027 Arab Light Asia OSP cut (to -$8/bbl vs ~$5/bbl survey expectation). Remains $1.98 below the $95 affordability ceiling, reflecting ample physical Gulf supply despite Houthi strikes on Riyadh. (Sources: market-data.json, OilPrice.com, Argaam)",
@@ -194,20 +199,9 @@
    "date": "2026-12-02",
    "headline": "Front-month February Brent (BZG27.NYM) rose +0.85% to $95.60/bbl (5m high $95.77) in Wed Dec 2 Asian trading, breaching the $95.00 India deployment gate on IRGC 3-tanker Hormuz mine claims, MT Leader drone targeting, stalled US–Iran diplomacy, and an API −1.2M bbl crude draw (capped by API gasoline +2.9M / distillate +1.6M builds). March Brent (BZH27) $93.00 (+0.89%); WTI Jan (CLF27) $87.21 (+0.93%); Feb–WTI Jan spread $8.39 (<$10); Feb–Mar backwardation $2.60. Note: continuous BZ=F ($93.00, −1.89%) is a roll artifact. (Source: market-data.json, OilPrice, ING/FXStreet)",
    "verification": "CONFIRMED"
-  },
-  {
-   "date": "2026-12-01",
-   "headline": "Jan Brent (BZF27.NYM) expired Nov 30 at $95.66/bbl (+0.23%, expiring Nov 30 $100/$85 trigger unfired). New front-month Feb Brent (BZG27.NYM) surged +2.12% to $92.36/bbl on Dec 1 (Mar BZH27 $89.76, +2.05%; WTI Jan CLF27 $84.12, +2.09%) on Hormuz tanker/tugboat attacks and Houthi Riyadh missiles, overriding Saudi Aramco Asia OSP cut signals (war share ~85–90%). Brent Feb–WTI Jan spread narrowed to $8.24/bbl (<$10 gate); BZ=F -6.17% is roll distortion (market-data.json, OilPrice).",
-   "verification": "CONFIRMED"
   }
  ],
  "historical_summaries": [
-  {
-   "period": "2026-05",
-   "summary": "17 signals archived. [2026-05-30] **PEACE-DIVIDEND DE-PRICING CONFIRMED — BRENT $92.05, -22% MoM, BIGGEST MONTHLY LOSS SINCE 2020; SUB-$100 TRIGGER RESOLVES.** Brent closed $92.05 (Fri 29 May; -1.8% 1D, -22.0%... | [2026-05-28] **THE CONVEXITY FIRED ON THE CORRECT CONDITION (AN IRANIAN KINETIC ACT) — THEN WAS ABSORBED; OPERATIVE BRENT ~$93-96, WTI ~$88-90, DECISIVELY SUB-$100, DOWN >10% SINCE MAY 18.... | [2026-05-27] **WHIPSAW AROUND A NET DE-PRICING TREND — OPERATIVE BRENT ~$99; THE CONVEXITY RESOLVED NET-DOWN BECAUSE IRAN DID NOT ANSWER THE US STRIKES. DATA-VINTAGE ARTIFACT: yfinance...",
-   "signal_count": 17,
-   "auto": true
-  },
   {
    "period": "2026-06",
    "summary": "17 signals archived. [2026-06-29] WAR-PREMIUM RE-ARM FALSIFIED: +0.9% MONDAY BLIP AFTER THE WEEKEND US-IRAN EXCHANGE (market already trading the stand-down by the open), THEN FOUR STRAIGHT DOWN DAYS | [2026-06-13] WEEKEND (markets closed) — Friday levels carry (Brent ~$87.33, -6% on the week). FORWARD: a Sunday signing extends the deflation but the DOWNSIDE IS CAPPED — Hormuz demining,... | [2026-06-12] BRENT -4.1% TO $86.71 (WTI -3.9% to $84.29; WTI fell ~4% in 15 min on the cancelled-strikes headline). THE PREMIUM FINALLY DEFLATED DOWN. The risk-premium that REFUSED to bid...",
@@ -235,6 +229,12 @@
   {
    "period": "2026-11",
    "summary": "1 signals archived. [2026-11-30] Explicit Brent Jan (BZF27.NYM) rose +1.11% to $96.50/bbl live on Mon 30 Nov (above $95 gate; Feb BZG27 +1.34% to $92.06; WTI Jan CLF27 +1.44% to $84.28) on OPEC+ Q1 2027...",
+   "signal_count": 1,
+   "auto": true
+  },
+  {
+   "period": "2026-12",
+   "summary": "1 signals archived. [2026-12-01] Jan Brent (BZF27.NYM) expired Nov 30 at $95.66/bbl (+0.23%, expiring Nov 30 $100/$85 trigger unfired). New front-month Feb Brent (BZG27.NYM) surged +2.12% to $92.36/bbl on Dec...",
    "signal_count": 1,
    "auto": true
   }

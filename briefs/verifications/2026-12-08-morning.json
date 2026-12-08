@@ -1,0 +1,62 @@
+{
+  "date": "2026-12-08",
+  "edition": "morning",
+  "mode": "production",
+  "workflow_version": "v4.0-plain-english-cards",
+  "models": {
+    "selector": "inherit",
+    "writer": "inherit",
+    "verifier": "inherit"
+  },
+  "total_elapsed_s": 124.24,
+  "brief_words": 2749,
+  "brief_lines": 134,
+  "render_stats": {
+    "total_words": 2747,
+    "total_points": 8,
+    "max_point_words": 191,
+    "market_rows": 9,
+    "critical_lint_count": 0,
+    "warning_lint_count": 1
+  },
+  "rewrites": 0,
+  "final_verify": {
+    "status": "FLAG",
+    "items_checked": 42,
+    "fails": [],
+    "flags": [
+      "Card 2 ('Saudi air defenses intercept a Houthi missile over Riyadh after Yemen airstrikes'): Added explicit 'without independent verification' qualifier to Houthi media's claim of 8–9 killed to align strictly with Stage-1 epistemic tagging.",
+      "Card 3 ('Mainland Iran stays quiet for an 18th night as US planners question war strategy'): Trimmed two words ('political' and 'straight') to bring the card under the 190-word soft target (from 191 words to 189 words)."
+    ],
+    "unexplained_jargon": [],
+    "editorial_score_1_to_10": 9.5
+  },
+  "history": [
+    {
+      "attempt": 1,
+      "write_s": 31.35,
+      "verify_s": 37.69,
+      "render_stats": {
+        "total_words": 2747,
+        "total_points": 8,
+        "max_point_words": 191,
+        "market_rows": 9,
+        "critical_lint_count": 0,
+        "warning_lint_count": 1
+      },
+      "py_crit": [],
+      "py_warn": [
+        "The War, Shipping & Diplomacy [card #3]: card is 191 words (target <= 190)."
+      ],
+      "status": "FLAG",
+      "claims_checked": 42,
+      "critical_issues": [],
+      "minor_issues": [
+        "Card 2 ('Saudi air defenses intercept a Houthi missile over Riyadh after Yemen airstrikes'): Added explicit 'without independent verification' qualifier to Houthi media's claim of 8–9 killed to align strictly with Stage-1 epistemic tagging.",
+        "Card 3 ('Mainland Iran stays quiet for an 18th night as US planners question war strategy'): Trimmed two words ('political' and 'straight') to bring the card under the 190-word soft target (from 191 words to 189 words)."
+      ],
+      "unexplained_jargon": [],
+      "clarity_score": 9.5
+    }
+  ]
+}
