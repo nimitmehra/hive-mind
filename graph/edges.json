@@ -1,5 +1,5 @@
 {
- "last_updated": "2026-12-08",
+ "last_updated": "2026-12-09",
  "edges": [
   {
    "from": "aluminum",
@@ -158,16 +158,17 @@
   {
    "from": "brent-crude",
    "to": "indian-oil-marketing",
-   "weight": 7.5,
+   "weight": 8.0,
    "directness": 1,
-   "last_activated": "2026-12-08",
+   "last_activated": "2026-12-09",
    "type": "cost_pressure",
    "added": "2026-11-16",
    "rationale": "Frozen pump prices make OMC margins a direct function of crude: BPCL −5.6% on the week to 13 Nov with Brent ~$95–97 (~90% crisis share, 13 Nov markets.md); proposed 15 Nov and 16 Nov.",
-   "activation_count": 4,
+   "activation_count": 5,
    "context_2026-11-19": "16–19 Nov: IOC/BPCL/HPCL +1.5–1.9% since Friday as Brent fell ~$3.7 (frozen pump prices; markets.md E confirming signal). [formula 6.0; CONFIRMED → max(old, formula)]",
    "context_2026-11-20": "20 Nov: OMCs +1.6–1.9% as Brent fell to ~$90.9 — pairing is our observation; no OMC-specific story (IND). [activation at unchanged weight: reported/preparation/rhetoric or tangential]",
-   "context_2026-12-08": "Confirmed Dec 8 OMC relief rally (IOC/HPCL/BPCL up to +3%) as Brent broke below $90/bbl ($89.65 live), widening marketing margins; conservative +1.5 adjustment."
+   "context_2026-12-08": "Confirmed Dec 8 OMC relief rally (IOC/HPCL/BPCL up to +3%) as Brent broke below $90/bbl ($89.65 live), widening marketing margins; conservative +1.5 adjustment.",
+   "context_2026-12-09": "Confirmed >2% rally in IOC/BPCL/HPCL on Dec 8 as Brent held near $90 and Saudi Aramco cut Jan Asia OSPs."
   },
   {
    "from": "brent-crude",
@@ -573,20 +574,21 @@
   {
    "from": "european-ttf-gas",
    "to": "ecb",
-   "weight": 9.0,
-   "last_activated": "2026-12-08",
+   "weight": 9.2,
+   "last_activated": "2026-12-09",
    "added": "2026-05-16",
    "context_2026-10-26": "REPORTED: TTF €97 intraday + 3.8% HICP feed the December-hike consensus (Nomura). Held 7.5; activation logged.",
    "context_2026-10-31": "2026-10-31: RAISED 7.5→8.0. ECB (29 Oct) debated a hike, statement cites energy prices 'above the baseline… posing upside risks', energy inflation 18.9%; TTF crossed €100 the day before. (CONFIRMED; intel ISR-A9)",
    "context_2026-11-20": "20 Nov: ECB's Santos Pereira — 'very significant pressures'; gas 'concerns us' (REPORTED words, no policy action) as TTF rose 8% in two days. [activation at unchanged weight: reported/preparation/rhetoric or tangential]",
    "directness": 1,
    "type": "ttf_4_63_percent_acceleration_creeping_pricing_in_lagarde_new_energy_shock_framework",
-   "activation_count": 7,
+   "activation_count": 8,
    "rationale": "TTF €49.86 +4.63% third consecutive daily increase, highest since April. Europe no longer in 'alarm nor relief' mode; ECB Lagarde 'new energy shock' framework operative.",
    "context_2026-11-28": "TTF dropped -4.70% to €83.20/MWh on mild weather & Norway rebound, easing acute energy-spike tail while 17 Dec +25bp remains >90% priced.",
    "context_2026-12-01": "Confirmed TTF +3.17% to €85.83/MWh with >90% swaps pricing Dec 17 25bp ECB hike",
    "context_2026-12-03": "Confirmed TTF +4.53% rally to €87.53/MWh with EU storage <65% keeps Dec 17 ECB +25bp hike on track despite 3.7% Nov HICP",
-   "context_2026-12-08": "Refreshed on Dec 7 TTF break below €80/MWh (€77.25-77.35 front-month) vs ECB Moulin hawkish +25bp Dec 17 guidance (91%-98% priced)."
+   "context_2026-12-08": "Refreshed on Dec 7 TTF break below €80/MWh (€77.25-77.35 front-month) vs ECB Moulin hawkish +25bp Dec 17 guidance (91%-98% priced).",
+   "context_2026-12-09": "Confirmed TTF rebound toward €79/MWh reinforces >90% market pricing for ECB +25bp hike to 2.75% on Dec 17."
   },
   {
    "from": "european-ttf-gas",
@@ -746,7 +748,7 @@
    "from": "fed",
    "to": "us-10y-yield",
    "weight": 10.0,
-   "last_activated": "2026-11-20",
+   "last_activated": "2026-12-09",
    "note_2026-09-14": "CONFIRMED 10Y 4.64→4.97% on hike repricing (markets C2)",
    "note_2026-09-17": "CONFIRMED: hike → 10Y 5.02%, first 5-handle (markets C3). At cap.",
    "context_2026-11-15": "13 Nov: 10Y +5bp to 5.15% (CNBC: hike certainty); fed-funds futures eased slightly; PPI rally reversed",
@@ -759,8 +761,9 @@
    "context_2026-11-20": "19–20 Nov: December 50bp odds ~10% → ~0–2% with the 10Y at 5.04% par and ~4.98% intraday — the bond rally and the vanished tail move together (timing; cause not established). [activation at unchanged weight: reported/preparation/rhetoric or tangential]",
    "directness": 1,
    "type": "rate_expectations",
-   "activation_count": 10,
-   "rationale": "Per markets.md E1: Warsh confirmed 54-45 May 13 + April PPI +1.4% m/m (biggest since Dec 2022) + 10Y +14bp to 4.595% (highest since Feb 2025). Markets uncertain about Warsh reaction function for first 90 days = term premium expanding. New cascade edge proposed in markets.md."
+   "activation_count": 11,
+   "rationale": "Per markets.md E1: Warsh confirmed 54-45 May 13 + April PPI +1.4% m/m (biggest since Dec 2022) + 10Y +14bp to 4.595% (highest since Feb 2025). Markets uncertain about Warsh reaction function for first 90 days = term premium expanding. New cascade edge proposed in markets.md.",
+   "context_2026-12-09": "Confirmed FOMC decision day (+25bp ~96% priced): US 2Y +4bp to 4.83%, 10Y par held 5.01% for 4th straight session."
   },
   {
    "from": "fertilizer-urea",
@@ -1133,17 +1136,18 @@
   {
    "from": "hezbollah",
    "to": "lebanon",
-   "weight": 9.0,
+   "weight": 9.5,
    "directness": 1,
-   "last_activated": "2026-12-07",
+   "last_activated": "2026-12-09",
    "type": "jun7_ongoing_fire_from_south_3_idf_killed_beirut_not_struck",
    "pre_decay_weight": 10.0,
    "last_decayed": "2026-11-20",
-   "activation_count": 4,
+   "activation_count": 5,
    "context_2026-12-03": "Confirmed 2nd consecutive night of Beirut unrest by Hezbollah loyalists over Judicial Council referral of Dahr al-Baydar explosives case",
    "context_2026-12-05": "Day 4 confirmed Beirut street clashes, roadblocks, Molotovs vs LAF over Judicial Council referral (Dec 4-5, CONFIRMED)",
    "context_2026-12-06": "CONFIRMED Beirut grenade attack wounding 29 ISF (>80 total security-force injuries) and Qassem indefinite protest vow",
-   "context_2026-12-07": "Night 6 Beirut protests (>111 LAF/ISF injured) followed by partial airport-road pullback"
+   "context_2026-12-07": "Night 6 Beirut protests (>111 LAF/ISF injured) followed by partial airport-road pullback",
+   "context_2026-12-09": "Confirmed Week 2 escalation of Beirut clashes between Hezbollah supporters and LAF/police over Judicial Council explosives referral (>115 injured, 1 soldier killed)."
   },
   {
    "from": "houthis",
@@ -1212,7 +1216,7 @@
    "from": "houthis",
    "to": "saudi-arabia",
    "weight": 10.0,
-   "last_activated": "2026-12-08",
+   "last_activated": "2026-12-09",
    "added": "2026-09-14",
    "note_2026-07-30": "Activation bump 9.0->9.5 on the confirmed Saudi coalition counterstrike (25 Jul) + Houthi missiles at Yanbu — the front is now openly kinetic both ways.",
    "note_2026-09-14": "CONFIRMED Houthi strikes on Jazan/Abha/Najran energy sites (73 wounded, 8 Sep); Sharurah 13 Sep (intel A9)",
@@ -1232,7 +1236,7 @@
    "context_2026-11-20": "19 Nov: PIF Tower in Riyadh — 'material damage to several floors' (Saudi Civil Defence via SPA, CONFIRMED); a direct Houthi missile hit REPORTED by three Reuters sources; Fri 20 Nov more drones/missile intercepted (coalition). SADAF/KKIA/Khamis Mushait hit claims CLAIMED (no weight); the 20-Nov port threat is RHETORIC (no weight). [formula 10.0; CONFIRMED → max(old, formula)]",
    "directness": 1,
    "type": "yanbu_route_under_houthi_guns_perim_seizure_meets_pipeline_outage",
-   "activation_count": 31,
+   "activation_count": 32,
    "rationale": "Distinct from the kinetic edge: the Houthi hold on the Bab el-Mandeb (11 Sep) lands on the same Saudi barrels whose bypass pipeline shut the same day — Yanbu-to-Asia flows (8.1 mb/d in Q2) now transit a proxy-held strait. NBC + EIA/FinanceFeeds flows data. 2nd order; 7.0 per markets.md E.",
    "merged_prior_rationale": "[2026-07-23] UPGRADED 7.0 -> 9.0 — from DECLARATION to CONFIRMED KINETIC. The Houthis struck two Saudi crude tankers (Encelia, Layla; one ablaze, crew safe) on 23 July, confirmed by Saudi SPA (host) + UKMTO (authority) + multiple wires. This crosses the 'first kinetic Houthi attack on a Saudi hull' ",
    "context_2026-11-25": "Confirmed 2nd Riyadh KAFD PIF Tower strike in 6 days (24 Nov, 11 injured)",
@@ -1246,7 +1250,8 @@
    "context_2026-12-04": "Confirmed 2nd consecutive night of Houthi missile interceptions over Riyadh; Reuters/AP report Houthi strike killed 4 Syrian naval officers at Saudi base (2026-12-04)",
    "context_2026-12-05": "3rd consecutive night of Houthi ballistic missile & drone fire intercepted over Riyadh (Dec 5, CONFIRMED)",
    "context_2026-12-07": "Confirmed Dec 6 direct Houthi drone strike on Riyadh's Al Faisaliah Tower + Dec 5-6 Farasan Island port/power strikes",
-   "context_2026-12-08": "Refreshed on Dec 7-8 Houthi ballistic missile targeting Riyadh (intercepted ~00:31 local time)."
+   "context_2026-12-08": "Refreshed on Dec 7-8 Houthi ballistic missile targeting Riyadh (intercepted ~00:31 local time).",
+   "context_2026-12-09": "Confirmed Houthi projectile strike on Riyadh Kingdom Tower (13 injured) on Dec 9 and Khamis Mushait gas station (4 injured) on Dec 8."
   },
   {
    "from": "houthis",
@@ -1649,18 +1654,19 @@
   {
    "from": "iran",
    "to": "iraq",
-   "weight": 8.2,
-   "last_activated": "2026-11-29",
+   "weight": 8.7,
+   "last_activated": "2026-12-09",
    "added": "2026-05-10",
    "note_2026-09-17": "+0.5 (was +1.0; verify-brief correction): strikes CONFIRMED (Rudaw/Asayish/IranWire) but Iranian ORIGIN is attributed by Kurdish authorities/Komala — Tehran has not commented. Attributed-action level, not confirmed-actor.",
    "note_2026-09-14": "CONFIRMED Iranian transit permits for Iraqi tankers (22 Aug); KRG office attack REPORTED (intel B6) — weight HELD",
    "directness": 1,
    "type": "kurdish_camp_strikes_during_war_diplomatic_phase",
-   "activation_count": 4,
+   "activation_count": 5,
    "rationale": "A10 from intel.md: IRGC strike on PDKI Girde Chal Kurdish camp north of Erbil (REPORTED — FDD's Long War Journal + Hengaw, single-side Kurdish/diaspora frame). Second Kurdish-camp strike in 5 days after May 5 Komala Sourdash strike. Tactically distinct from kinetic exchanges with US/Israeli forces; targets Iranian opposition exile groups. Confirms IRGC offensive air operations remain unimpeded by US enforcement. Conservative 4.0 weight on REPORTED single-side framing.",
    "pre_decay_weight": 8.0,
    "last_decayed": "2026-11-20",
-   "context_2026-11-29": "RHETORIC/THREAT: Senior Supreme Leader adviser Mohammad Mokhber publicly warned Baghdad against becoming Trump's \"instrument\" as Iraqi NSA al-Aboudi visited Tehran."
+   "context_2026-11-29": "RHETORIC/THREAT: Senior Supreme Leader adviser Mohammad Mokhber publicly warned Baghdad against becoming Trump's \"instrument\" as Iraqi NSA al-Aboudi visited Tehran.",
+   "context_2026-12-09": "Confirmed diplomatic visit: Iranian FM Araghchi in Baghdad (Dec 8-9) countering US border-closure pressure amid Iraq gas dependency."
   },
   {
    "from": "iran",
@@ -1722,14 +1728,16 @@
   {
    "from": "iran",
    "to": "qatar",
-   "weight": 5.4,
-   "last_activated": "2026-07-17",
+   "weight": 7.4,
+   "last_activated": "2026-12-09",
    "added": "2026-05-10",
    "directness": 1,
    "type": "retaliatory_strikes_with_kinetic_pressure_on_mediator_coastline",
    "rationale": "B1 from intel.md: Sunday May 10 bulk carrier strike 23nm NE of Doha — first commercial vessel attack since CMA CGM May 5 (also unclaimed) and FIRST near Qatar's coast. Operationally consistent with IRGC signal to Qatar that mediator role does not buy operational immunity for blockade-aligned shipping; pressure-tactic to set price for Qatari mediation outcome. Concurrent with Qatari PM al-Thani's Miami mediation meeting. NO CLAIM OF RESPONSIBILITY (consistent with May 5 'claim-management discrimination pattern'). Three reading frames operationally consistent: (i) IRGC signal to Qatar; (ii) Houthi-style proxy operation (LOW probability, wrong geometry); (iii) misfire/accidental engagement. Conservative 7.0 weight reflects unclaimed/CONTESTED-perpetrator status.",
    "pre_decay_weight": 10.0,
-   "last_decayed": "2026-11-20"
+   "last_decayed": "2026-11-20",
+   "activation_count": 1,
+   "context_2026-12-09": "Confirmed diplomatic rupture: Qatar MOFA formally blamed Iran at UNSC for Dec 7 projectile strike on Nakilat LNG carrier Umm Slal."
   },
   {
    "from": "iran",
@@ -2758,12 +2766,13 @@
    "to": "european-ttf-gas",
    "weight": 10.0,
    "directness": 1,
-   "last_activated": "2026-10-26",
-   "activation_count": 7,
+   "last_activated": "2026-12-09",
+   "activation_count": 8,
    "rationale": "[2026-07-23] HELD AT MAX. TTF new cycle high EUR63.75 (+EUR2.38) on the continued absence of Qatari LNG through Hormuz; the ECB explicitly cited energy risk in pausing today. The clearest single price expression of the Qatari outage. (was 10.0)",
    "note_2026-09-14": "CONFIRMED Qatar LNG exits near zero → TTF >€80, highest since Dec 2022 (markets F)",
    "context_2026-10-13": "CONFIRMED operative channel: Qatar Oct LNG tracking 0.6 Mt (Kpler) → TTF €86.65 (+18%). At cap; activation logged.",
-   "context_2026-10-26": "CONFIRMED: October Qatar LNG ~0.6 Mt → TTF €97 intraday (26 Oct). At cap; activation logged (markets C6)."
+   "context_2026-10-26": "CONFIRMED: October Qatar LNG ~0.6 Mt → TTF €97 intraday (26 Oct). At cap; activation logged (markets C6).",
+   "context_2026-12-09": "Confirmed Dec 8 TTF rebound to €76.68-€78.89/MWh (TTF=F €79.44) directly tied to Dec 7 Umm Slal Qatari LNG carrier strike."
   },
   {
    "from": "qatar",
@@ -2894,9 +2903,9 @@
    "to": "inr-usd",
    "weight": 9.5,
    "directness": 1,
-   "last_activated": "2026-12-07",
+   "last_activated": "2026-12-09",
    "type": "intervention_macroprudential_escalation_deep_in_toolbox_yet_inr_wont_hold_95_stress_signal",
-   "activation_count": 12,
+   "activation_count": 13,
    "note_2026-09-14": "CONFIRMED defence at ~95.5–95.7 (markets A)",
    "context_2026-10-13": "CONFIRMED ACTION: 10-Oct OMC dollar window + derivative curbs → rupee +93p (12 Oct). At cap; activation logged.",
    "context_2026-10-26": "CONFIRMED: window + reserves held the rupee in a 94.38–95.36 band. At cap; activation logged.",
@@ -2907,7 +2916,8 @@
    "context_2026-12-03": "Confirmed 50% OMC spot FX shift pushed USD/INR to ₹92.97 while RBI Governor Malhotra kept FCNR(B) incentive scheme intact",
    "context_2026-12-04": "Confirmed +50bp surprise repo hike to 6.00%, FERR Circular No. 30, and 50% OMC open-spot FX sourcing (2026-12-04)",
    "context_2026-12-05": "Gov. Malhotra confirmed partial rollback of OMC special dollar window alongside 6.00% repo rate (Dec 4, CONFIRMED)",
-   "context_2026-12-07": "Dec 7 RBI VRR liquidity management (₹65,169 cr + ₹50,000 cr) supporting INR appreciation to ₹92.89/$"
+   "context_2026-12-07": "Dec 7 RBI VRR liquidity management (₹65,169 cr + ₹50,000 cr) supporting INR appreciation to ₹92.89/$",
+   "context_2026-12-09": "Confirmed rupee firming to ₹92.41 live alongside reported $15B-$20B RBI offshore NDF step-back and 5.88% overnight WAR."
   },
   {
    "from": "rbi",
@@ -3671,9 +3681,9 @@
    "to": "shipping-tankers",
    "weight": 10.0,
    "directness": 1,
-   "last_activated": "2026-12-08",
+   "last_activated": "2026-12-09",
    "context": "2026-06-12: Reopening read as VOLUME-bullish for tankers (Frontline +9.8%) -- idled-fleet re-employment.",
-   "activation_count": 21,
+   "activation_count": 22,
    "rationale": "[2026-07-19] Frontline -7.4% 1M WHILE oil +11.6% 1M — the blockade destroys transit VOLUME; utilisation not spot rate drives the equity. ~530 ships stranded; 8 major container carriers suspended Hormuz or rerouted via the Cape. Iran's 5-day anti-shipping pause reads as TARGET SCARCITY, not restraint. HELD AT MAX.",
    "note_2026-09-14": "CONFIRMED TD3C ~$982k/day, 2x in a month (markets C6)",
    "note_2026-09-17": "CONFIRMED: Saudi re-routing via Hormuz under escort → Frontline +4% on an oil-down day (markets C6). At cap.",
@@ -3694,7 +3704,8 @@
    "context_2026-12-04": "Confirmed IMO 150–151 vessel attacks (26 deaths), JMIC SEVERE, Rystad Nov Gulf exports down to 13.0 mb/d (2026-12-04)",
    "context_2026-12-06": "CONFIRMED UKMTO projectile attacks off Fujairah/Dibba (incl. MT Desh Viraat) breaking 3-day clean streak",
    "context_2026-12-07": "Confirmed M/T Fogas disabling, UKMTO advisories (235-26) off Fujairah/Sohar, and Frontline (FRO) +3.03%",
-   "context_2026-12-08": "Refreshed on Dec 7 UKMTO 2 tanker projectile strikes & FRO +4.37% / BOAT +1.81% freight divergence."
+   "context_2026-12-08": "Refreshed on Dec 7 UKMTO 2 tanker projectile strikes & FRO +4.37% / BOAT +1.81% freight divergence.",
+   "context_2026-12-09": "Confirmed freight outperformance (FRO +2.28%, BOAT +0.66% vs XLE +0.27%) on Hormuz transit risk; 20 Indian seafarers killed (UNSC)."
   },
   {
    "from": "strait-of-hormuz",
@@ -4141,10 +4152,10 @@
    "to": "iran",
    "weight": 10.0,
    "directness": 1,
-   "last_activated": "2026-12-07",
+   "last_activated": "2026-12-09",
    "type": "negotiation_hardening_jun7_bessent_inverts_iran_24bn_precondition",
    "context": "2026-06-12: Trump cancelled the third strike round and announced a \"great settlement\"; de-escalation, UNSIGNED.",
-   "activation_count": 16,
+   "activation_count": 17,
    "rationale": "[2026-07-21] HELD AT MAX. Strike nights 9 and 10 executed. NOTE the textual reversion: CENTCOM's framing moved BACK from 'swiftly punish' to the shipping-protection rationale, with the punishment framing now carried politically by Trump rather than in operational releases — a de-escalatory signal inside the military language. (was 10.0)",
    "note_2026-09-14": "CONFIRMED tanker-for-tanker strikes 1/5/9 Sep; Economic Outcast; contact cut (intel A1/A2)",
    "note_2026-09-17": "CONFIRMED (US-announced, CENTCOM to Axios): drone destroyed 2 IRGC boats 14 Sep (intel A6). At cap.",
@@ -4159,7 +4170,8 @@
    "context_2026-11-20": "19–20 Nov: no US strike on Iranian territory (night seventeen quiet); CBS (one outlet, unnamed sources): US and Israel 'considering' an assault 'in the short term' (REPORTED, PREPARATION); Axios: joint-operation options incl. Pickaxe (REPORTED). [activation at unchanged weight: reported/preparation/rhetoric or tangential]",
    "context_2026-12-02": "Operation Economic Outcast 100-day mark pushed rial past 3M/USD; Senate Dems tabled blockade-defunding amendment",
    "context_2026-12-03": "Confirmed Day 100 Operation Economic Outcast (280+ designations) + FinCEN UBL UAE $775M Iran shadow-banking rule",
-   "context_2026-12-07": "Confirmed Dec 6 US aircraft disabling of blockade-runner M/T Fogas (166 redirected, 7 disabled/sunk, >$35B oil blocked)"
+   "context_2026-12-07": "Confirmed Dec 6 US aircraft disabling of blockade-runner M/T Fogas (166 redirected, 7 disabled/sunk, >$35B oil blocked)",
+   "context_2026-12-09": "Confirmed OFAC sanctions on Baranskyi Network and 2 IRGC-linked tankers marking 100 days of Operation Economic Outcast (Dec 8)."
   },
   {
    "from": "united-states",
@@ -4233,14 +4245,15 @@
   {
    "from": "united-states",
    "to": "saudi-arabia",
-   "weight": 6.5,
+   "weight": 8.5,
    "directness": 1,
-   "last_activated": "2026-11-20",
+   "last_activated": "2026-12-09",
    "type": "us_saudi_nuclear_cooperation_pact_jul23_historic_binds_riyadh_closer_to_washington_as_tankers_burn_alarms_israel_losing_seat_at_table",
    "added": "2026-07-23",
    "rationale": "intel B2. A US-Saudi nuclear cooperation pact was announced 23 July ('historic'), the same window Saudi tankers were struck by the Houthis. Strategic effect: binds Riyadh CLOSER to Washington under fire (reducing any chance Saudi restricts US operations), ALARMS Israel (flipping its anxiety to fear of being diplomatically sidelined — 'losing its seat at the table'), and hands Iran a fresh regional-nuclearization grievance. A structural realignment edge, not a war-kinetics one. Initial weight 6.5 (announced agreement, 2 sources).",
-   "activation_count": 1,
-   "context_2026-11-20": "19 Nov: CENTCOM's Adm. Cooper met MBS in Riyadh (SPA readout, CONFIRMED meeting; content unknown); no US strike on the Houthis. [activation at unchanged weight: reported/preparation/rhetoric or tangential]"
+   "activation_count": 2,
+   "context_2026-11-20": "19 Nov: CENTCOM's Adm. Cooper met MBS in Riyadh (SPA readout, CONFIRMED meeting; content unknown); no US strike on the Houthis. [activation at unchanged weight: reported/preparation/rhetoric or tangential]",
+   "context_2026-12-09": "Confirmed binding US Senate vote (50-49, Dec 8) clearing 30-year US-Saudi 123 civil nuclear agreement."
   },
   {
    "from": "united-states",
@@ -4376,11 +4389,13 @@
   {
    "from": "us-10y-yield",
    "to": "nifty-50",
-   "weight": 1.7,
+   "weight": 2.7,
    "directness": 2,
-   "last_activated": "2026-04-27",
+   "last_activated": "2026-12-09",
    "pre_decay_weight": 6.5,
-   "last_decayed": "2026-11-20"
+   "last_decayed": "2026-11-20",
+   "activation_count": 1,
+   "context_2026-12-09": "Confirmed -₹10,230 Cr FII cash outflow on Dec 8 with US 10Y at 5.01% (absorbed by +₹14,879 Cr DII buying)."
   },
   {
    "from": "us-10y-yield",

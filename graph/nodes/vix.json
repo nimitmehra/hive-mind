@@ -3,18 +3,19 @@
  "name": "VIX (CBOE Volatility Index)",
  "type": "index",
  "created": "2026-05-13",
- "last_updated": "2026-12-08",
+ "last_updated": "2026-12-09",
  "summary": "VIX, Day 266. 28.44 at the 19-Nov close (+15.8%), ~28.5 live on 20 Nov with a high near 29.7 — the highest since March (CNBC) and well above the graph's 25 'kinetic' marker for a second straight day. But the crossing came at 21:00 IST Thursday with the AMD short report and the peak at ~22:35 IST with Anthropic's IPO open; no Trump strike order, Iranian ballistic launch or Israeli enrichment strike falls in those minutes, so it is logged as a non-kinetic spike and the watch stays closest, not fired. Equity volatility is pricing the AI unwind and the growth scare, not Hormuz.",
  "current": {
-  "price": "23.26 (+7.34% Dec 7; intraday high 24.71)",
+  "price": "21.83",
   "read": "Non-kinetic AI/Nvidia equity spike; below 25 kinetic-coincident trigger",
   "driver": "AI unwind + weak data; war a minor contributor",
   "status": "Non-war AI/equity spike; below 25 kinetic-coincident trigger",
   "daily_change": "-7.77%",
   "level": "19.26 (Tue Dec 1 close, −12.30%; cleanly below 20)",
   "change_1d": "+17.39%",
-  "delta_1d": "+17.39%",
-  "prev_close": "18.46"
+  "delta_1d": "-6.15%",
+  "prev_close": "18.46",
+  "delta_1m": "+9.59%"
  },
  "active_triggers": [
   {
@@ -30,8 +31,8 @@
    "added": "2026-05-13",
    "notes": "REVIEWED 2026-10-13 — STAYS WATCHING — max close 16.39 in the window.\n[prior] REVIEWED 2026-09-22 — STAYS WATCHING — max 17.71 in the window; 14.87 now.\n[prior] REVIEWED 2026-09-14 — STAYS WATCHING — max 17.84 despite tanker sinkings and the pipeline shutdown; the paper-calm anomaly persists.",
    "condition_original": "VIX >25 intraday = kinetic-event marker (Trump strike order, Iran ballistic launch, Israeli enrichment strike)",
-   "note_2026-12-07": "[reviewed, stays watching] NOT FIRED — Spiked +17.39% to 21.67, still 3.33 pts below 25.0 gate.",
-   "note_2026-12-08": "[reviewed, stays watching] WATCHING — Dec 7 intraday high 24.71 (close 23.26): below 25.0 gate AND ~90% non-kinetic."
+   "note_2026-12-08": "[reviewed, stays watching] WATCHING — Dec 7 intraday high 24.71 (close 23.26): below 25.0 gate AND ~90% non-kinetic.",
+   "note_2026-12-09": "[reviewed, stays watching] Dec 9: VIX fell -6.15% to 21.83 on Dec 8. Stays WATCHING."
   }
  ],
  "top_edges": [
@@ -74,6 +75,11 @@
  ],
  "recent_signals": [
   {
+   "date": "2026-12-09",
+   "headline": "VIX dropped -6.15% to 21.83 on Dec 8 during Wall Street's pre-FOMC relief bounce, remaining well below the 25.0 kinetic-coincident stress trigger. (Sources: market-data.json)",
+   "verification": "CONFIRMED"
+  },
+  {
    "date": "2026-12-08",
    "headline": "CBOE VIX climbed +7.34% to 23.26 on Dec 7 (intraday 5m high 24.71, 0.29 pts below the 25.0 trigger gate), driven ~90% by non-war US mega-cap tech stress (Tesla -10.4%, Nvidia -5.7%, Bitcoin 3-yr low) and pre-FOMC positioning rather than Hormuz tanker headlines. (Sources: market-data.json, CNBC)",
    "verification": "CONFIRMED"
@@ -101,11 +107,6 @@
   {
    "date": "2026-12-03",
    "headline": "CBOE VIX fell -4.57% to 18.38 at Wed Dec 2 close — its lowest reading in weeks — despite back-to-back Hormuz tanker strikes and 5.08% US 10Y yields, underscoring equity-market composure. (Source: market-data.json)",
-   "verification": "CONFIRMED"
-  },
-  {
-   "date": "2026-12-02",
-   "headline": "VIX plunged −12.30% to 19.26 on Tue Dec 1 close, breaking cleanly below 20 alongside S&P 500's 3rd straight gain and SOX +4.71%. (Source: market-data.json)",
    "verification": "CONFIRMED"
   }
  ],
@@ -142,17 +143,12 @@
   },
   {
    "period": "2026-12",
-   "summary": "1 signals archived. [2026-12-01] VIX fell -7.77% to 21.96 on Mon Nov 30, comfortably below the 25 stress threshold as Wall Street closed November with a tech rebound (market-data.json).",
+   "summary": "1 signals archived. [2026-12-02] VIX plunged −12.30% to 19.26 on Tue Dec 1 close, breaking cleanly below 20 alongside S&P 500's 3rd straight gain and SOX +4.71%. (Source: market-data.json)",
    "signal_count": 1,
    "auto": true
   }
  ],
  "price_snapshots": [
-  {
-   "date": "2026-11-20",
-   "price": "28.44 (19 Nov close, +15.8%); high ~29.7 (20 Nov)",
-   "trigger": "Highest since March (CNBC); crossed 25 at 21:00 IST Thu on the AMD report; non-kinetic"
-  },
   {
    "date": "2026-11-28",
    "price": "23.81 (-11.16%)",
@@ -187,6 +183,11 @@
    "date": "2026-12-08",
    "price": "23.26 (+7.34%, high 24.71)",
    "trigger": "Daily move >3%: non-kinetic US tech rout (TSLA/NVDA) & pre-FOMC caution"
+  },
+  {
+   "date": "2026-12-09",
+   "price": "21.83 (-6.15%)",
+   "trigger": "Daily move >3%: pre-FOMC relief bounce on Wall Street"
   }
  ]
 }

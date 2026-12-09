@@ -3,10 +3,10 @@
  "name": "S&P 500",
  "type": "index",
  "created": "2026-03-23",
- "last_updated": "2026-12-08",
+ "last_updated": "2026-12-09",
  "summary": "S&P 500, Day 266. 7,175.83 on 19 Nov after a −2.02% day, its sixth straight loss and −5.1% on the week, with the Nasdaq in correction and the Dow below 50,000 for the first time since June. The drivers are AI and chips, not the war: the AMD short report, the 'sell the rally' trade around Anthropic's record IPO, US export curbs hitting TSMC and Samsung, and a weak Philly Fed — no outlet read names Iran, and Trump's 'no rush' on Iran came after the falls. The war's route into US equities is indirect — energy-led inflation keeping the Fed hiking — and that route is weakening as oil falls and the market drops the 50bp tail. Credit spreads are widening (HY OAS 3.52%), so the falling 10-year reads as a growth/AI scare, not an all-clear. Watch: 20% bear market — not fired.",
  "current": {
-  "price": "7,222.54 (-1.02% Dec 7; Nasdaq 23,826.04 -1.49%; Dow 50,420.61 -0.67%)",
+  "price": "7,257.08",
   "driver": "Non-war AI/Nvidia governance selloff overriding NFP rates relief",
   "regime": "AI/tech-led drawdown (−5.1% w/w; Nasdaq in correction), not war-led; HY spreads widening",
   "vix": "26.80 (-5.27%)",
@@ -15,9 +15,10 @@
   "nov_change": "-3.1% (3rd monthly loss)",
   "nasdaq": "24,186.78 (-2.37%)",
   "change_1d": "-1.47%",
-  "delta_1d": "-1.47%",
+  "delta_1d": "+0.48%",
   "delta_1m": "-5.09%",
-  "prev_close": "7,405.98"
+  "prev_close": "7,405.98",
+  "futures_es": "7,220.00 (-0.7%)"
  },
  "active_triggers": [
   {
@@ -81,6 +82,11 @@
  ],
  "recent_signals": [
   {
+   "date": "2026-12-09",
+   "headline": "US cash equities staged a pre-FOMC relief bounce on Dec 8 (S&P 500 +0.48% to 7,257.08; Nasdaq +0.84% to 24,026.11; Dow +0.63% to 50,738.80), before futures rolled over in Asian hours Dec 9 (ES=F -0.7%, NQ=F -1.2%) on FOMC caution, Samsung's $14.5B Modexus deal, Citi's KOSPI cut, and soft China CPI (~10% war / ~90% non-war). (Sources: market-data.json, CNBC)",
+   "verification": "CONFIRMED"
+  },
+  {
    "date": "2026-12-08",
    "headline": "US equities posted back-to-back losses on Dec 7 (S&P 500 -1.02% to 7,222.54; Nasdaq -1.49% to 23,826.04; Dow -0.67% to 50,420.61) on ~90% non-war idiosyncratic corporate catalysts: Tesla (-10.4%) after terminating SpaceX merger talks and Nvidia (-5.7%) extending its SEC 10-Q delay sell-off, alongside Dec 9 FOMC caution and Bitcoin hitting a nearly 3-year low. Intraday NQ=F broke at 07:00 EST on pre-market corporate news and rebounded +0.8% in Asia trade. (Sources: market-data.json, CNBC, Investing.com)",
    "verification": "CONFIRMED"
@@ -109,20 +115,9 @@
    "date": "2026-12-02",
    "headline": "S&P 500 rose +0.81% to 7,404.20 on Tue Dec 1 (3rd straight daily gain, Nasdaq +1.31% to 24,800.05) on AI/chip momentum despite 5.054% 10Y yields, but Wed Asian ES=F futures faded off 7,415.50 high to 7,389.75 as Brent topped $95.77. (Source: market-data.json 5m bars)",
    "verification": "CONFIRMED"
-  },
-  {
-   "date": "2026-12-01",
-   "headline": "S&P 500 rose +0.65% to 7,344.73 on Nov 30 (Nasdaq +1.45% to 24,479.21) but logged its third straight monthly loss (-3.1% Nov; first in graph) on AI-valuation unwind and rising financing costs. Tue Dec 1 futures (ES=F 7,353.50, off 7,384.25 high) faded as Brent topped $92 (market-data.json, CNBC).",
-   "verification": "CONFIRMED"
   }
  ],
  "historical_summaries": [
-  {
-   "period": "2026-05",
-   "summary": "12 signals archived. [2026-05-30] **FRESH RECORD ON THE SOFTER PCE + PEACE TAPE — VIX 15.3 ON AN UNSIGNED DEAL IS THE COMPLACENCY TELL.** S&P 7,580.06 (+0.2% 1D, +6.2% MoM), with NASDAQ and Dow also at records,... | [2026-05-28] **S&P 500 7,563.61 (+0.6% 1D, +6.0% MoM, +9.9% 3M; pre-crisis ~6,880) — THE US HAS ESSENTIALLY DECOUPLED FROM THE WAR; THE AI STRUCTURAL TRADE LEADS. FRESH HIGH PRINTED ON A... | [2026-05-19] **S&P 500 FLAT TO DOWN MARGINALLY DESPITE TRUMP POSTPONEMENT — RATES OVERRIDING GEOPOLITICS.** S&P 7,403.05 (-0.1% 1D), NASDAQ 26,090.73 (-0.5% 1D), Dow 49,686.12 (+0.3% 1D)....",
-   "signal_count": 12,
-   "auto": true
-  },
   {
    "period": "2026-06",
    "summary": "10 signals archived. [2026-06-12] S&P +0.5% TO 7,431 — MUTED vs the global rally (India +2-3%, Europe +1.8%, KOSPI +4.6%). The deal eases OIL, which helps oil-importers directly, but the US's binding constraint... | [2026-06-11] CPI-SHOCK SELLOFF (operative 10 Jun close): S&P -1.62% to 7,266.99, Dow -1.87% to 49,918.78 (-953pts; industrials -3%), Nasdaq -1.98% to 25,169.50; VIX closed 22.22 (+11.8%,... | [2026-06-10] **THE CHIP-ROTATION SIGNATURE, NOT A WAR RISK-OFF — S&P 7,386.65 (-0.26% 1D), NASDAQ 25,678.82 (-0.97%, chip-rotation resumed) WHILE DOW 50,872.11 (+0.17%, VALUE HELD); VIX...",
@@ -150,6 +145,12 @@
   {
    "period": "2026-11",
    "summary": "1 signals archived. [2026-11-30] US equity futures extended Friday's rebound Mon Nov 30 (ES=F 7,365.00 +0.66%, NQ=F 27,103.25) shrugging off $96.50 Brent, China's 49.4 PMI, and United Fidelity Bank's seizure,...",
+   "signal_count": 1,
+   "auto": true
+  },
+  {
+   "period": "2026-12",
+   "summary": "1 signals archived. [2026-12-01] S&P 500 rose +0.65% to 7,344.73 on Nov 30 (Nasdaq +1.45% to 24,479.21) but logged its third straight monthly loss (-3.1% Nov; first in graph) on AI-valuation unwind and rising...",
    "signal_count": 1,
    "auto": true
   }

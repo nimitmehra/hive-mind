@@ -3,7 +3,7 @@
  "name": "Federal Reserve",
  "type": "institution",
  "created": "2026-03-23",
- "last_updated": "2026-12-08",
+ "last_updated": "2026-12-09",
  "summary": "Federal Reserve, Day 266. The Fed is still the main channel through which the war reaches US and global markets — its October minutes said inflation is 'largely reflecting rises in energy prices this year due to the Middle East conflict' and that almost all participants expect further rises, with a move above 25bp 'could warrant consideration' on 9 Dec. A December 25bp hike remains fully priced, but the 50bp tail has gone: odds fell from ~10% on 19 Nov to ~0–2% on 20 Nov (our math), despite Governor Waller's half-point case, after a weak Philly Fed and higher claims and as the AI rout drove a bond rally. With Brent near $91 and breakevens falling, the war's push on the Fed is weakening while the growth scare grows. Watches: Fed signals a hike (active) — reinforced; 28-Oct hold + 9-Dec hike — on course; 50bp on 9 Dec — further.",
  "current": {
   "status": "Day 281: ZQZ26.CBT 95.9300 (>90-100% priced for 25bp hike on Wed Dec 9 to 4.00-4.25%); 50bp tail crushed by -6,000 Nov NFP.",
@@ -44,8 +44,8 @@
    "cascade": "Replaces the falsified 'pause requires a Brent fall' logic; a 28-Oct hike would be a hawkish shock for EM/India flows.",
    "added": "2026-10-13",
    "notes": "Added 2026-10-13.",
-   "note_2026-11-19": "[reviewed, stays watching] PENDING, ON COURSE — the 28-Oct hold leg is met (vote 10–2, Cook and Hammack for a rise); December 25bp fully priced for 9 Dec. (intel MAC A-7)",
-   "note_2026-11-20": "[reviewed, stays watching] PENDING, ON COURSE — the 28-Oct hold leg is met; December 25bp fully priced for 9 Dec (ZQZ26 95.940–95.945, EFFR 3.88%). (intel MAC A-4)"
+   "note_2026-11-20": "[reviewed, stays watching] PENDING, ON COURSE — the 28-Oct hold leg is met; December 25bp fully priced for 9 Dec (ZQZ26 95.940–95.945, EFFR 3.88%). (intel MAC A-4)",
+   "note_2026-12-09": "[reviewed, stays watching] Dec 9: Decision today (Wed Dec 9 ET); +25bp ~96% priced. Stays WATCHING pending announcement."
   },
   {
    "condition": "The 9 Dec FOMC hikes 50bp (Waller's 10-Nov case) — vs 25bp",
@@ -60,11 +60,20 @@
    ],
    "added": "2026-11-10",
    "notes": "Added 10 Nov. Futures (CoS/MAC ZQZ26 math, EFFR 3.88): ~18% at the 19:00 IST CPI extreme, ~7% by 19:15 IST; 25bp fully priced. Waller: 'Hiking only 25 basis points would put our credibility at risk.' Goldman's Fox: 'hedging'. Resolves 9 Dec. (intel MAC-A5)",
-   "note_2026-12-06": "[reviewed, stays watching] 50bp tail crushed by -6,000 NFP; ZQZ26 95.9300 prices >90-95%+ odds of +25bp hike Wed Dec 9; focus on Warsh SEP/dot plot.",
-   "note_2026-12-08": "[reviewed, stays watching] WATCHING (DECISION TOMORROW) — ZQZ26.CBT 95.9300 prices ~96% for +25bp, ~4% for 50bp ahead of Wed Dec 9 FOMC."
+   "note_2026-12-08": "[reviewed, stays watching] WATCHING (DECISION TOMORROW) — ZQZ26.CBT 95.9300 prices ~96% for +25bp, ~4% for 50bp ahead of Wed Dec 9 FOMC.",
+   "note_2026-12-09": "[reviewed, stays watching] Dec 9: Decision today (Wed Dec 9 ET). ZQZ26.CBT 95.9300 prices ~96% for +25bp vs ~4% for +50bp. Stays WATCHING."
   }
  ],
  "top_edges": [
+  {
+   "to": "us-10y-yield",
+   "type": "rate_expectations",
+   "weight": 10.0,
+   "directness": 1,
+   "last_activated": "2026-12-09",
+   "activation_count": 11,
+   "context": "Confirmed FOMC decision day (+25bp ~96% priced): US 2Y +4bp to 4.83%, 10Y par held 5.01% for 4th straight session."
+  },
   {
    "to": "gold",
    "type": "real_yield_channel_pce_3_8_pins_gold_below_4400",
@@ -73,15 +82,6 @@
    "last_activated": "2026-11-20",
    "activation_count": 20,
    "context": "19 Nov: Kitco names 'expectations for further Federal Reserve interest rate increases' among gold's drivers (REPORTED); but Friday's leg came with 50bp odds at ~0% and yields down — the Fed channel does not explain the latest leg (liquidation does). [activation at unchanged weight: reported/preparation/rhetoric or tang"
-  },
-  {
-   "to": "us-10y-yield",
-   "type": "rate_expectations",
-   "weight": 10.0,
-   "directness": 1,
-   "last_activated": "2026-11-20",
-   "activation_count": 10,
-   "context": "19–20 Nov: December 50bp odds ~10% → ~0–2% with the 10Y at 5.04% par and ~4.98% intraday — the bond rally and the vanished tail move together (timing; cause not established). [activation at unchanged weight: reported/preparation/rhetoric or tangential]"
   },
   {
    "to": "sp-500",
@@ -139,6 +139,11 @@
  ],
  "recent_signals": [
   {
+   "date": "2026-12-09",
+   "headline": "FOMC decision day (Wed Dec 9 ET): Fed Funds futures (ZQZ26.CBT 95.9300, ZQF27.CBT 95.8300) lock in ~96% probability of a +25bp hike to 4.00%-4.25% under Chair Kevin Warsh (~4% tail for 50bp) and ~70% odds of a Q1 2027 follow-up hike. US 2Y par yield rose +4bp to 4.83% on Dec 8 while 10Y par held at 5.01%. CNBC reported Trump aide Natalie Harp emailed Fed governors demanding rate cuts. (Sources: market-data.json, US Treasury, CNBC)",
+   "verification": "CONFIRMED"
+  },
+  {
    "date": "2026-12-08",
    "headline": "Ahead of Wednesday's Dec 9 FOMC decision, Fed Funds futures (ZQZ26.CBT 95.9300, ZQF27.CBT 95.8350) price ~96% probability of a +25 bp hike to 4.00%-4.25% and only ~4% for a 50 bp move. With the 25 bp hike fully priced, markets are focused on Chair Kevin Warsh's updated SEP and 2027 dot plot. (Sources: market-data.json, Morningstar, Kiplinger)",
    "verification": "CONFIRMED"
@@ -166,11 +171,6 @@
   {
    "date": "2026-12-01",
    "headline": "Dec Fed Funds futures (ZQZ26) ticked down to 95.933 on Dec 1, locking in ~100% probability of a 25bp hike (to 4.00–4.25%) at the Dec 9 FOMC and nudging the 50bp tail to ~5–8% (market-data.json, CFO Dive).",
-   "verification": "CONFIRMED"
-  },
-  {
-   "date": "2026-11-30",
-   "headline": "Live Dec Fed Funds futures (ZQZ26.CBT) held rock-steady at 95.945 across 5m bars Mon Nov 30, keeping a 25bp Dec 9 hike (to 4.00–4.25%) priced at ~97–98% (50bp ~0–2%) with zero repricing after Friday's $5.9B United Fidelity Bank seizure. Separately, BOJ Governor Kazuo Ueda warned Japan's monthly core CPI could exceed 3% in early 2027 (citing oil, AI demand, weak yen), reinforcing a Dec 17–18 BOJ hike alongside RBI (Dec 4), Fed (Dec 9), and ECB (Dec 17). (Source: markets.md, 5m ZQZ26 bars, CNBC, Morningstar)",
    "verification": "CONFIRMED"
   }
  ],
@@ -207,7 +207,7 @@
   },
   {
    "period": "2026-11",
-   "summary": "1 signals archived. [2026-11-29] Fed funds futures (ZQZ26 95.945) keep +25bp on Dec 9 ~97-98% priced (50bp tail ~0-2%). Fri evening FDIC seizure of $5.9B United Fidelity Bank (orderly First Citizens P&A, zero...",
+   "summary": "1 signals archived. [2026-11-30] Live Dec Fed Funds futures (ZQZ26.CBT) held rock-steady at 95.945 across 5m bars Mon Nov 30, keeping a 25bp Dec 9 hike (to 4.00–4.25%) priced at ~97–98% (50bp ~0–2%) with zero...",
    "signal_count": 1,
    "auto": true
   }

@@ -3,10 +3,10 @@
  "name": "US 10-Year Treasury Yield",
  "type": "index",
  "created": "2026-03-23",
- "last_updated": "2026-12-08",
+ "last_updated": "2026-12-09",
  "summary": "The US 10Y Treasury yield (^TNX) closed at 5.076% (+2.2 bps) on Dec 2 — its second consecutive session above the 5.00% India deployment gate — reflecting sticky energy-driven inflation and a locked-in Dec 9 Fed 25bp hike. Corporate credit remains completely decoupled from rate stress: FRED HY OAS tightened -9 bps to 3.51% (-26 bps in 4 sessions), confirming zero credit-cycle distress.",
  "current": {
-  "price": "5.01% official Treasury par Dec 7 (2Y 4.79%, 30Y 5.37%; ^TNX 5.004%)",
+  "price": "5.01% (official par; ^TNX 5.004%)",
   "driver": "Flight-to-quality bid during morning equity/tariff sell-off outweighed hot PCE/GDP; HYG/LQD orderly.",
   "regime": "YIELDS DOWN, CREDIT WIDER: the growth/AI-scare pattern the HY OAS watch is built for — neither threshold met yet",
   "delta_1d": "-5.4 bps",
@@ -16,8 +16,8 @@
   "status": "5th straight close <5.00%, only 6 bps below deployment gate",
   "yield_10y": "5.054% (^TNX Tue Dec 1 close, +13.1 bps; breached 5.00% gate)",
   "us_10y": "4.93%",
-  "us_2y": "4.74%",
-  "us_30y": "5.31%",
+  "us_2y": "4.83% (+4bp)",
+  "us_30y": "5.38% (+1bp)",
   "tbill_3m": "4.207% (^IRX, +6.0 bps)",
   "credit": "FRED HY OAS 3.51% (-9 bps Tue Dec 1, -26 bps in 4 sessions); HYG $76.33 (+0.12%)",
   "deployment_gate": "BREACHED — 3rd consecutive session >5.00%",
@@ -25,7 +25,8 @@
   "y2": "4.86%",
   "y30": "5.42%",
   "gate_status": "NOT MET (2.2 bps above 5.00% gate at close)",
-  "prev_close": "5.08%"
+  "prev_close": "5.08%",
+  "fred_hy_oas": "3.63% (+8bp, Dec 7)"
  },
  "active_triggers": [
   {
@@ -83,6 +84,15 @@
    "context": "10Y >5.054% and ZQZ26 at 95.920 lock in 100% odds of 25bp Dec 9 hike and lift 50bp tail to ~13% (+1.1)"
   },
   {
+   "to": "nifty-50",
+   "type": "related",
+   "weight": 2.7,
+   "directness": 2,
+   "last_activated": "2026-12-09",
+   "activation_count": 1,
+   "context": "Confirmed -₹10,230 Cr FII cash outflow on Dec 8 with US 10Y at 5.01% (absorbed by +₹14,879 Cr DII buying)."
+  },
+  {
    "to": "semiconductors",
    "type": "rates_duration_tech_multiple_compression_hot_jobs_10y_into_ai_rout",
    "weight": 1.9,
@@ -90,17 +100,14 @@
    "last_activated": "2026-06-06",
    "activation_count": 0,
    "context": "2026-06-06 (markets E1): ADDED. The rates -> duration-tech channel fired hard — the hot May jobs print took the 10Y to 4.54%, compressing long-duration tech multiples directly into the Broadcom-led AI rout (SOX largest 1D plunge since March 2020). STRENGTHEN per the edge proposal; first explicit activation (act 1). Ini"
-  },
-  {
-   "to": "nifty-50",
-   "type": "related",
-   "weight": 1.7,
-   "directness": 2,
-   "last_activated": "2026-04-27",
-   "activation_count": 0
   }
  ],
  "recent_signals": [
+  {
+   "date": "2026-12-09",
+   "headline": "Official US 10Y Treasury par yield held at 5.01% for a fourth consecutive session on Dec 8 (^TNX flat at 5.004%), while 2Y par jumped +4bp to 4.83% ahead of today's FOMC +25bp decision and FRED HY OAS widened +8bp to 3.63% (Dec 7, still below 3.75% stress threshold). Keeps the <5.00% India cash-deployment gate NOT MET. (Sources: US Treasury, FRED, market-data.json)",
+   "verification": "CONFIRMED"
+  },
   {
    "date": "2026-12-08",
    "headline": "Official US Treasury par yields held unchanged on Dec 7 at 2Y 4.79%, 10Y 5.01%, and 30Y 5.37% (CBOE ^TNX 5.004%, -1.8 bps), keeping the 10Y yield stubbornly above the 5.00% threshold required for the India cash-deployment gate ahead of Wed Dec 9 FOMC. Credit remained orderly with FRED HY OAS at 3.55% (Dec 4, +7 bps) and HYG -0.25% to $76.16. (Sources: US Treasury Official Par Yield Curve, FRED, market-data.json)",
@@ -130,20 +137,9 @@
    "date": "2026-12-02",
    "headline": "US 10Y Treasury yield (^TNX) jumped +13.1 bps to 5.054% on Tue Dec 1 close (corroborated 5.05%–5.06% by TradingEconomics/Morningstar; Treasury par CSV 404), breaking its 6-session streak <5.00%, breaching the 5.00% deployment gate, and invalidating the Nov 29 US Rates Desk <5.05% cap call. Driven by hot Oct JOLTS, resilient ISM manufacturing, and Brent >$95 (~30–35% war share). (Source: market-data.json, TradingEconomics, Morningstar)",
    "verification": "CONFIRMED"
-  },
-  {
-   "date": "2026-12-01",
-   "headline": "Official US Treasury par yields flattened Mon Nov 30: US 2Y jumped +5bp to 4.74% (+13bp in 3 sessions), while 10Y edged -1bp to 4.93% (6th straight close <5.00% gate) and 30Y dipped -2bp to 5.31%. FRED HY OAS tightened -9bp to 3.68% (Nov 27; HYG $76.62), confirming zero bank-seizure contagion (US Treasury, FRED).",
-   "verification": "CONFIRMED"
   }
  ],
  "historical_summaries": [
-  {
-   "period": "2026-05",
-   "summary": "5 signals archived. [2026-05-30] **10Y AT 4.45%, CAPPED BY A SOFTER MONTHLY PCE — FED CUTS PRICED OUT.** The 10Y held 4.45% (+0.8% MoM), 2Y 3.59%. April PCE (28 May) printed headline 3.8% YoY (3-yr high) but... | [2026-05-28] **US 10Y 4.45% (-0.7% 1D, +2.2% MoM, +10.0% 3M) — REGIME NEAR 2026 HIGHS, BUT TODAY'S MOVE CAPPED BY AN IN-LINE CORE PCE; FED CUTS FULLY PRICED OUT, HIKES BEING PRICED.** (1)... | [2026-05-27] **US 10Y 4.48% (~-0.2% 1D, +3.4% MoM, +13.1% 3M) — ELEVATED; THE CLEANEST NON-CRISIS DRIVER, DOING DOUBLE DUTY: CAPPING GOLD AND COMPETING WITH EM-FX.** (1) **Real-yield...",
-   "signal_count": 5,
-   "auto": true
-  },
   {
    "period": "2026-06",
    "summary": "10 signals archived. [2026-06-12] 10Y ~4.49% — BARELY MOVED even as oil fell 4%: the 'deal helps oil-importers, not the Fed' split. De-escalation eases oil but does NOT un-print May CPI 4.2% or reverse the... | [2026-06-11] 10Y ~4.53% -- BARELY MOVED on the 4.2% CPI print: the bond market had PRE-PRICED the inflation/hike path; equities had not (hence the -1.6% S&P vs a pinned 10Y). DXY 100.26... | [2026-06-10] **THE 10Y PINNED AT 4.52% BY A FED-HIKE REPRICING — THE ENGINE UNDER THE METALS COLLAPSE AND THE NON-BID OF THE WAR-RISK COMPLEX. 10Y 4.52% (-0.7% 1D, +3.6% 1M, +9.3% 3M); 2Y...",
@@ -171,6 +167,12 @@
   {
    "period": "2026-11",
    "summary": "1 signals archived. [2026-11-30] US Treasury par yields hold Fri Nov 27 final closes ahead of NY open: 2Y 4.69%, 10Y 4.94% (6 bps below 5.00% deployment gate; 5th straight close <5.00%), 30Y 5.33%; FRED HY OAS...",
+   "signal_count": 1,
+   "auto": true
+  },
+  {
+   "period": "2026-12",
+   "summary": "1 signals archived. [2026-12-01] Official US Treasury par yields flattened Mon Nov 30: US 2Y jumped +5bp to 4.74% (+13bp in 3 sessions), while 10Y edged -1bp to 4.93% (6th straight close <5.00% gate) and 30Y...",
    "signal_count": 1,
    "auto": true
   }
