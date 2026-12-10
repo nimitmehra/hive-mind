@@ -3,7 +3,7 @@
  "name": "VIX (CBOE Volatility Index)",
  "type": "index",
  "created": "2026-05-13",
- "last_updated": "2026-12-09",
+ "last_updated": "2026-12-10",
  "summary": "VIX, Day 266. 28.44 at the 19-Nov close (+15.8%), ~28.5 live on 20 Nov with a high near 29.7 — the highest since March (CNBC) and well above the graph's 25 'kinetic' marker for a second straight day. But the crossing came at 21:00 IST Thursday with the AMD short report and the peak at ~22:35 IST with Anthropic's IPO open; no Trump strike order, Iranian ballistic launch or Israeli enrichment strike falls in those minutes, so it is logged as a non-kinetic spike and the watch stays closest, not fired. Equity volatility is pricing the AI unwind and the growth scare, not Hormuz.",
  "current": {
   "price": "21.83",
@@ -15,7 +15,8 @@
   "change_1d": "+17.39%",
   "delta_1d": "-6.15%",
   "prev_close": "18.46",
-  "delta_1m": "+9.59%"
+  "delta_1m": "+9.59%",
+  "vix": "20.73 (-5.04%)"
  },
  "active_triggers": [
   {
@@ -75,6 +76,11 @@
  ],
  "recent_signals": [
   {
+   "date": "2026-12-10",
+   "headline": "VIX fell -5.04% to 20.73 on Dec 9 as US cash equities absorbed the expected FOMC +25bp hike calmly (~5% war attribution). (Source: yfinance)",
+   "verification": "CONFIRMED"
+  },
+  {
    "date": "2026-12-09",
    "headline": "VIX dropped -6.15% to 21.83 on Dec 8 during Wall Street's pre-FOMC relief bounce, remaining well below the 25.0 kinetic-coincident stress trigger. (Sources: market-data.json)",
    "verification": "CONFIRMED"
@@ -102,11 +108,6 @@
   {
    "date": "2026-12-04",
    "headline": "CONFIRMED: VIX closed at 18.46 (+0.44%) on Thu Dec 3 ahead of the overnight OpenAI futures selloff and Fri Nov NFP; remains well below the >25 kinetic trigger. (Source: market-data.json)",
-   "verification": "CONFIRMED"
-  },
-  {
-   "date": "2026-12-03",
-   "headline": "CBOE VIX fell -4.57% to 18.38 at Wed Dec 2 close — its lowest reading in weeks — despite back-to-back Hormuz tanker strikes and 5.08% US 10Y yields, underscoring equity-market composure. (Source: market-data.json)",
    "verification": "CONFIRMED"
   }
  ],
@@ -143,17 +144,12 @@
   },
   {
    "period": "2026-12",
-   "summary": "1 signals archived. [2026-12-02] VIX plunged −12.30% to 19.26 on Tue Dec 1 close, breaking cleanly below 20 alongside S&P 500's 3rd straight gain and SOX +4.71%. (Source: market-data.json)",
+   "summary": "1 signals archived. [2026-12-03] CBOE VIX fell -4.57% to 18.38 at Wed Dec 2 close — its lowest reading in weeks — despite back-to-back Hormuz tanker strikes and 5.08% US 10Y yields, underscoring equity-market...",
    "signal_count": 1,
    "auto": true
   }
  ],
  "price_snapshots": [
-  {
-   "date": "2026-11-28",
-   "price": "23.81 (-11.16%)",
-   "trigger": "Broke back below 25 kinetic marker during Black Friday AI/chip relief rally."
-  },
   {
    "date": "2026-12-01",
    "price": "21.96 (-7.77% Mon)",
@@ -188,6 +184,11 @@
    "date": "2026-12-09",
    "price": "21.83 (-6.15%)",
    "trigger": "Daily move >3%: pre-FOMC relief bounce on Wall Street"
+  },
+  {
+   "date": "2026-12-10",
+   "price": "20.73 (-5.04%)",
+   "trigger": "Post-FOMC vol crush; cash equities flat (+0.01%)"
   }
  ]
 }

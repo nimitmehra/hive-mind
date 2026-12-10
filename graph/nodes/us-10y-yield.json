@@ -3,7 +3,7 @@
  "name": "US 10-Year Treasury Yield",
  "type": "index",
  "created": "2026-03-23",
- "last_updated": "2026-12-09",
+ "last_updated": "2026-12-10",
  "summary": "The US 10Y Treasury yield (^TNX) closed at 5.076% (+2.2 bps) on Dec 2 — its second consecutive session above the 5.00% India deployment gate — reflecting sticky energy-driven inflation and a locked-in Dec 9 Fed 25bp hike. Corporate credit remains completely decoupled from rate stress: FRED HY OAS tightened -9 bps to 3.51% (-26 bps in 4 sessions), confirming zero credit-cycle distress.",
  "current": {
   "price": "5.01% (official par; ^TNX 5.004%)",
@@ -12,7 +12,7 @@
   "delta_1d": "-5.4 bps",
   "level": "5.04% par (19 Nov); 5.07 (18 Nov); 5.15 (13 Nov)",
   "note": "Condition 2 FAILS: 10Y par 5.04% and HY OAS widening (3.43 → 3.47 → 3.52%, 17–19 Nov)",
-  "hy_oas": "3.48% (FRED Dec 3 FINAL, flat; HYG $76.35; CCC >18%)",
+  "hy_oas": "3.60% (-3 bps)",
   "status": "5th straight close <5.00%, only 6 bps below deployment gate",
   "yield_10y": "5.054% (^TNX Tue Dec 1 close, +13.1 bps; breached 5.00% gate)",
   "us_10y": "4.93%",
@@ -26,7 +26,11 @@
   "y30": "5.42%",
   "gate_status": "NOT MET (2.2 bps above 5.00% gate at close)",
   "prev_close": "5.08%",
-  "fred_hy_oas": "3.63% (+8bp, Dec 7)"
+  "fred_hy_oas": "3.63% (+8bp, Dec 7)",
+  "yield_10y_par": "4.92% (-9 bps)",
+  "tnx": "4.937%",
+  "yield_2y": "4.78%",
+  "yield_30y": "5.31%"
  },
  "active_triggers": [
   {
@@ -104,6 +108,11 @@
  ],
  "recent_signals": [
   {
+   "date": "2026-12-10",
+   "headline": "Despite the hawkish Dec 9 FOMC 2027 dot plot (4.6%), official US Treasury par yields fell across the curve: 10Y par dropped -9 bps to 4.92% (first close <5.00% in 5 sessions; CBOE ^TNX 4.937%), 2Y -5 bps to 4.78%, 30Y -7 bps to 5.31%. FRED HY OAS eased -3 bps to 3.60% (Dec 8; HYG +0.17% to $76.34). Marks Day 1 of 3 for the India cash-deployment 10Y <5.00% gate (earliest 3-NYSE-session completion Fri Dec 11 per market_calendar.py). (Source: US Treasury, FRED, yfinance)",
+   "verification": "CONFIRMED"
+  },
+  {
    "date": "2026-12-09",
    "headline": "Official US 10Y Treasury par yield held at 5.01% for a fourth consecutive session on Dec 8 (^TNX flat at 5.004%), while 2Y par jumped +4bp to 4.83% ahead of today's FOMC +25bp decision and FRED HY OAS widened +8bp to 3.63% (Dec 7, still below 3.75% stress threshold). Keeps the <5.00% India cash-deployment gate NOT MET. (Sources: US Treasury, FRED, market-data.json)",
    "verification": "CONFIRMED"
@@ -131,11 +140,6 @@
   {
    "date": "2026-12-03",
    "headline": "US 10Y Treasury yield (^TNX) rose +2.2 bps to 5.076% at Wed Dec 2 close (corroborated at 5.08% by Xinhua/Nacionale; Treasury par CSV returned HTTP 404), marking a second consecutive session above the 5.00% India deployment gate. US 3M T-bill (^IRX) edged up +0.8 bps to 4.215%. Crucially, corporate credit continues to decouple cleanly from rate stress: FRED High-Yield OAS (BAMLH0A0HYM2) tightened another -9 bps to 3.51% on Tue Dec 1 (-26 bps in 4 sessions from 3.77%), and HYG rose +0.12% to $76.33 Wed. War share ~25-30%. (Source: market-data.json, FRED, Xinhua)",
-   "verification": "CONFIRMED"
-  },
-  {
-   "date": "2026-12-02",
-   "headline": "US 10Y Treasury yield (^TNX) jumped +13.1 bps to 5.054% on Tue Dec 1 close (corroborated 5.05%–5.06% by TradingEconomics/Morningstar; Treasury par CSV 404), breaking its 6-session streak <5.00%, breaching the 5.00% deployment gate, and invalidating the Nov 29 US Rates Desk <5.05% cap call. Driven by hot Oct JOLTS, resilient ISM manufacturing, and Brent >$95 (~30–35% war share). (Source: market-data.json, TradingEconomics, Morningstar)",
    "verification": "CONFIRMED"
   }
  ],
@@ -172,17 +176,12 @@
   },
   {
    "period": "2026-12",
-   "summary": "1 signals archived. [2026-12-01] Official US Treasury par yields flattened Mon Nov 30: US 2Y jumped +5bp to 4.74% (+13bp in 3 sessions), while 10Y edged -1bp to 4.93% (6th straight close <5.00% gate) and 30Y...",
+   "summary": "1 signals archived. [2026-12-02] US 10Y Treasury yield (^TNX) jumped +13.1 bps to 5.054% on Tue Dec 1 close (corroborated 5.05%–5.06% by TradingEconomics/Morningstar; Treasury par CSV 404), breaking its...",
    "signal_count": 1,
    "auto": true
   }
  ],
  "price_snapshots": [
-  {
-   "date": "2026-11-06",
-   "price": "4.84% (5 Nov)",
-   "trigger": "three-close condition FIRED"
-  },
   {
    "date": "2026-11-08",
    "price": "4.86% (6 Nov)",
@@ -217,6 +216,11 @@
    "date": "2026-12-03",
    "price": "5.076% (+2.2 bps Wed Dec 2)",
    "trigger": "Second consecutive close above 5.00% deployment gate on sticky energy-inflation floor; HY OAS tightened to 3.51%"
+  },
+  {
+   "date": "2026-12-10",
+   "price": "4.92% (-9 bps)",
+   "trigger": "FOMC +25bp hike & 4.6% 2027 dot plot; 10Y par broke below 5.00% (Day 1 of 3; earliest 3-session hold Fri Dec 11)"
   }
  ]
 }

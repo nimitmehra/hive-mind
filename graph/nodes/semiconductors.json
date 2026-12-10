@@ -3,20 +3,21 @@
  "name": "Semiconductors (SMH/SOX)",
  "type": "sector",
  "created": "2026-04-25",
- "last_updated": "2026-12-09",
+ "last_updated": "2026-12-10",
  "summary": "Semiconductors / AI complex, Day 266. The AI scare turned into a crash on 19–20 Nov, and it has nothing to do with the war. In the US on Thursday, Hunterbrook's short report on AMD (−7.7%) and the 'sell the news' trade around Anthropic's record IPO took the SOX down 2.4% and Nvidia to a 52-week low, after the FT reported TSMC and Samsung pausing some chip shipments to China under new US export rules. Asia followed on Friday: TAIEX −6.2% (−17.5% on the week), KOSPI −5.2% back below 5,000, Nikkei −5.1% (SoftBank −14.5%), Samsung −7%, SK hynix −6%, TSMC −4.8%; the SOX was −3.6% live. Earlier in the week Nvidia's beat had not stopped the slide. The strand that matters for this graph is where the money went: foreigners sold Korea and Taiwan and bought India (+₹17,720 cr on Thu–Fri), the rotation the `semiconductors → fii-flows` edge describes — so an AI rebound is now a risk to India's inflows. No helium or fab-gas story; no hyperscaler capex cut (the credit/capex watch stays open). Watches: hyperscaler capex cut or AI-basket CDS >100bp — not fired; Texas data-centre moratorium — not searched.",
  "current": {
   "price": "^SOX 8,991.85 (-3.96% Dec 7) | SMH $423.32 (-3.96%; -26.22% 3m)",
   "driver": "Nvidia SEC 10-Q delay, Jensen Huang House testimony transcript, OpenAI ARR miss (non-war)",
   "status": "Broad chip rebound on AI bargain-hunting & allied tariff-cap relief",
-  "sox": "8,933.82 (-0.65%)",
+  "sox": "9,228.14 (+3.29%)",
   "samsung": "₩178,900 (+4.44% Fri)",
   "sk_hynix": "₩1,104,000 (+4.84% Fri)",
   "tsmc": "NT$2,180 (+1.63% Fri)",
   "smh": "$422.91 (-0.10%)",
   "kospi": "5,324.72 (+0.76% live Wed)",
   "asia_chip_rout": "Samsung -5.77%, SK hynix -5.83%, TSMC -2.38% Fri on OpenAI",
-  "delta_1d": "-6.40% (^SOX) / -6.05% (SMH)"
+  "delta_1d": "-6.40% (^SOX) / -6.05% (SMH)",
+  "tsmc_nov_rev": "+63.5% y/y (NT$561.91B)"
  },
  "active_triggers": [
   {
@@ -32,8 +33,8 @@
    ],
    "added": "2026-10-31",
    "notes": "Alphabet guides 2027 capex to 'increase significantly', Amazon 'meaningfully more'; SK hynix: DRAM/HBM sold out through 2029. Barclays: AI basket at ~76bp over CDX.IG vs ~10bp six months ago (REPORTED, secondary). (intel MAC-A9/A11/C)",
-   "note_2026-11-19": "[reviewed, stays watching] NOT FIRED — no capex cut; Nvidia beat (Q3 revenue $115.8bn; Q4 guide $130bn ±3%) yet closed −2.9% Wed on doubts about AI-infrastructure returns; the 16-Nov US export-control interim rule hit Asian chips. (intel MAC A-9, A-11)",
-   "note_2026-11-20": "[reviewed, stays watching] NOT FIRED — no capex cut (next test: Q4 calls, late Jan–early Feb 2027); the AI unwind of 19–20 Nov is equity-led (AMD short report, Anthropic IPO 'sell the news', the TSMC/Samsung China-shipment pause; SOX −2.41% Thu, −3.59% live Fri); no AI-basket CDS print found (HY OAS 3.52% is a different measure). (intel MAC B-1; markets.md C1)"
+   "note_2026-11-20": "[reviewed, stays watching] NOT FIRED — no capex cut (next test: Q4 calls, late Jan–early Feb 2027); the AI unwind of 19–20 Nov is equity-led (AMD short report, Anthropic IPO 'sell the news', the TSMC/Samsung China-shipment pause; SOX −2.41% Thu, −3.59% live Fri); no AI-basket CDS print found (HY OAS 3.52% is a different measure). (intel MAC B-1; markets.md C1)",
+   "note_2026-12-10": "[reviewed, stays watching] 2026-12-10: WATCHING. TSMC Nov sales +63.5% y/y refutes AI capex slowdown."
   },
   {
    "condition": "Texas enacts or formally announces a moratorium on AI data-centre construction or grid connections by 31 Mar 2027",
@@ -128,6 +129,11 @@
  ],
  "recent_signals": [
   {
+   "date": "2026-12-10",
+   "headline": "PHLX Semiconductor (^SOX) surged +3.29% to 9,228.14 (SMH +3.04%) on Dec 9, lifting KOSPI (+1.84%; Samsung +3.02%, SK hynix +2.93%) and TAIEX (+0.64%) on Dec 10 as TSMC's November revenue jumped +63.5% y/y to NT$561.91B (~$17B), refuting AI capex slowdown fears. Overnight, NQ=F fell -1.42% after Nvidia's delayed SEC filing disclosed CEO Jensen Huang's $1 salary, $189M equity forfeiture, and a 'material' penalty warning from federal grand jury subpoenas over restricted chip shipments, alongside new US defense-bill AI chip export controls (~95% non-war). (Source: CNBC, Seeking Alpha, yfinance)",
+   "verification": "CONFIRMED"
+  },
+  {
    "date": "2026-12-09",
    "headline": "PHLX Semiconductor (^SOX) lagged Wall Street's bounce (-0.65% to 8,933.82; SMH -0.10%) on Dec 8, and Asian chipmakers sold off Dec 9 on non-war catalysts (~95% non-war): Samsung (-2.67%) announced a $14.5B buyout of US AI cooling firm Modexus Solutions, Citi cut its KOSPI target to 7,500, SK hynix fell -3.23%, and DOJ charged a Chinese CEO / Megaspeed executives over Nvidia GPU diversion. Zero helium or Gulf fab-gas attribution. (Sources: market-data.json, CNBC)",
    "verification": "CONFIRMED"
@@ -155,11 +161,6 @@
   {
    "date": "2026-12-04",
    "headline": "CONFIRMED: After PHLX Semiconductor (SOX) surged +3.90% to 10,002.29 (SMH +3.02%) on Thu Dec 3, Asian chip equities plunged Fri Dec 4 on the WSJ OpenAI Q4 revenue-shortfall report (~$50B ARR, -20% vs target): KOSPI -4.74% (sidecar triggered; Samsung -5.77%, SK hynix -5.83%), TAIEX -2.57% (TSMC -2.38%), Nikkei -2.45% (SoftBank -8–10%). War share ~0–5%; zero helium or Hormuz supply catalyst cited. (Source: market-data.json, CNBC, Business Times)",
-   "verification": "CONFIRMED"
-  },
-  {
-   "date": "2026-12-03",
-   "headline": "PHLX Semiconductor Index (^SOX) fell -2.59% to 9,626.80 (SMH -2.51%) on Wed Dec 2 after Nvidia (-3.0% to $151.72) faced escalating Capitol Hill scrutiny over alleged China chip diversion (9-hour testimony by GC Tim Teter; Dec 17 Senate Banking hearing with Commerce Sec. Lutnick; CNBC/Al Jazeera, CONFIRMED). In live Thu Dec 3 Asian trade, North Asian chipmakers rebounded strongly: SK hynix +2.79% (₩1,327k), Samsung +1.84% (₩199.1k), and TSMC +0.22% (NT$2,315) on strong Korean chip exports. Separately, Iran's SNSC secretary Rezaei reiterated threats against Gulf AI data centers (RHETORIC only).",
    "verification": "CONFIRMED"
   }
  ],
@@ -196,17 +197,12 @@
   },
   {
    "period": "2026-12",
-   "summary": "1 signals archived. [2026-12-02] PHLX Semiconductor Index (SOX) surged +4.71% to 9,883.19 (SMH +3.99%) on Tue Dec 1, leading Wall Street's AI/chip rally even as US lawmakers grilled Nvidia CEO Jensen Huang for...",
+   "summary": "1 signals archived. [2026-12-03] PHLX Semiconductor Index (^SOX) fell -2.59% to 9,626.80 (SMH -2.51%) on Wed Dec 2 after Nvidia (-3.0% to $151.72) faced escalating Capitol Hill scrutiny over alleged China chip...",
    "signal_count": 1,
    "auto": true
   }
  ],
  "price_snapshots": [
-  {
-   "date": "2026-11-28",
-   "price": "SOX 9,186.71 (+4.69%) / SMH $440.06 (+4.17%)",
-   "trigger": "Black Friday AI/memory relief rally (Anthropic +10.98%, SanDisk ~+16%, Micron >+7%) + allied 15% tariff-cap relief."
-  },
   {
    "date": "2026-11-29",
    "price": "SOX 9,186.71 (+4.69%)",
@@ -241,6 +237,11 @@
    "date": "2026-12-08",
    "price": "^SOX 8,991.85 (-3.96%)",
    "trigger": "Daily move >3%: non-war Nvidia 10-Q delay overhang & US tech rout; Asian semis decoupled Dec 8"
+  },
+  {
+   "date": "2026-12-10",
+   "price": "^SOX 9,228.14 (+3.29%)",
+   "trigger": "AI rally & TSMC +63.5% y/y Nov sales; overnight NQ=F -1.42% on Nvidia SEC export-control warning (~95% non-war)"
   }
  ]
 }

@@ -3,7 +3,7 @@
  "name": "S&P 500",
  "type": "index",
  "created": "2026-03-23",
- "last_updated": "2026-12-09",
+ "last_updated": "2026-12-10",
  "summary": "S&P 500, Day 266. 7,175.83 on 19 Nov after a −2.02% day, its sixth straight loss and −5.1% on the week, with the Nasdaq in correction and the Dow below 50,000 for the first time since June. The drivers are AI and chips, not the war: the AMD short report, the 'sell the rally' trade around Anthropic's record IPO, US export curbs hitting TSMC and Samsung, and a weak Philly Fed — no outlet read names Iran, and Trump's 'no rush' on Iran came after the falls. The war's route into US equities is indirect — energy-led inflation keeping the Fed hiking — and that route is weakening as oil falls and the market drops the 50bp tail. Credit spreads are widening (HY OAS 3.52%), so the falling 10-year reads as a growth/AI scare, not an all-clear. Watch: 20% bear market — not fired.",
  "current": {
   "price": "7,257.08",
@@ -18,7 +18,10 @@
   "delta_1d": "+0.48%",
   "delta_1m": "-5.09%",
   "prev_close": "7,405.98",
-  "futures_es": "7,220.00 (-0.7%)"
+  "futures_es": "7,220.00 (-0.7%)",
+  "sp500": "7,258.07 (+0.01%)",
+  "es_f": "7,220.75 (-0.92% overnight)",
+  "nq_f": "26,584.00 (-1.42% overnight)"
  },
  "active_triggers": [
   {
@@ -82,6 +85,11 @@
  ],
  "recent_signals": [
   {
+   "date": "2026-12-10",
+   "headline": "S&P 500 closed flat (+0.01% to 7,258.07; Nasdaq +0.16% to 24,063.38) on Dec 9 after the FOMC +25bp hike, but overnight ES=F (-0.92% to 7,220.75) and NQ=F (-1.42% to 26,584.00) sold off on the hawkish 4.6% 2027 dot plot, Nvidia's SEC export-control penalty warning, and Senate shutdown friction ahead of Fri Dec 11 (~95% non-war). (Source: yfinance, CNBC)",
+   "verification": "CONFIRMED"
+  },
+  {
    "date": "2026-12-09",
    "headline": "US cash equities staged a pre-FOMC relief bounce on Dec 8 (S&P 500 +0.48% to 7,257.08; Nasdaq +0.84% to 24,026.11; Dow +0.63% to 50,738.80), before futures rolled over in Asian hours Dec 9 (ES=F -0.7%, NQ=F -1.2%) on FOMC caution, Samsung's $14.5B Modexus deal, Citi's KOSPI cut, and soft China CPI (~10% war / ~90% non-war). (Sources: market-data.json, CNBC)",
    "verification": "CONFIRMED"
@@ -109,11 +117,6 @@
   {
    "date": "2026-12-03",
    "headline": "US cash equities split on Wed Dec 2: S&P 500 finished flat at 7,401.26 (-0.04%), Dow Jones rose +0.63% to 51,257.32 (7th consecutive daily gain), and Nasdaq slipped -0.45% to 24,689.01 on Nvidia (-3.0%) Capitol Hill China-chip scrutiny. Live Thu Dec 3 futures rebounded constructively (ES=F 7,410.00, hi 7,423.75; NQ=F 27,503.25). War share ~10%. (Source: market-data.json, 5m bars, CNBC)",
-   "verification": "CONFIRMED"
-  },
-  {
-   "date": "2026-12-02",
-   "headline": "S&P 500 rose +0.81% to 7,404.20 on Tue Dec 1 (3rd straight daily gain, Nasdaq +1.31% to 24,800.05) on AI/chip momentum despite 5.054% 10Y yields, but Wed Asian ES=F futures faded off 7,415.50 high to 7,389.75 as Brent topped $95.77. (Source: market-data.json 5m bars)",
    "verification": "CONFIRMED"
   }
  ],
@@ -150,7 +153,7 @@
   },
   {
    "period": "2026-12",
-   "summary": "1 signals archived. [2026-12-01] S&P 500 rose +0.65% to 7,344.73 on Nov 30 (Nasdaq +1.45% to 24,479.21) but logged its third straight monthly loss (-3.1% Nov; first in graph) on AI-valuation unwind and rising...",
+   "summary": "1 signals archived. [2026-12-02] S&P 500 rose +0.81% to 7,404.20 on Tue Dec 1 (3rd straight daily gain, Nasdaq +1.31% to 24,800.05) on AI/chip momentum despite 5.054% 10Y yields, but Wed Asian ES=F futures...",
    "signal_count": 1,
    "auto": true
   }
