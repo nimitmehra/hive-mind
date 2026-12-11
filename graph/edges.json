@@ -1,5 +1,5 @@
 {
- "last_updated": "2026-12-10",
+ "last_updated": "2026-12-11",
  "edges": [
   {
    "from": "aluminum",
@@ -158,17 +158,18 @@
   {
    "from": "brent-crude",
    "to": "indian-oil-marketing",
-   "weight": 8.0,
+   "weight": 8.5,
    "directness": 1,
-   "last_activated": "2026-12-09",
+   "last_activated": "2026-12-11",
    "type": "cost_pressure",
    "added": "2026-11-16",
    "rationale": "Frozen pump prices make OMC margins a direct function of crude: BPCL −5.6% on the week to 13 Nov with Brent ~$95–97 (~90% crisis share, 13 Nov markets.md); proposed 15 Nov and 16 Nov.",
-   "activation_count": 5,
+   "activation_count": 6,
    "context_2026-11-19": "16–19 Nov: IOC/BPCL/HPCL +1.5–1.9% since Friday as Brent fell ~$3.7 (frozen pump prices; markets.md E confirming signal). [formula 6.0; CONFIRMED → max(old, formula)]",
    "context_2026-11-20": "20 Nov: OMCs +1.6–1.9% as Brent fell to ~$90.9 — pairing is our observation; no OMC-specific story (IND). [activation at unchanged weight: reported/preparation/rhetoric or tangential]",
    "context_2026-12-08": "Confirmed Dec 8 OMC relief rally (IOC/HPCL/BPCL up to +3%) as Brent broke below $90/bbl ($89.65 live), widening marketing margins; conservative +1.5 adjustment.",
-   "context_2026-12-09": "Confirmed >2% rally in IOC/BPCL/HPCL on Dec 8 as Brent held near $90 and Saudi Aramco cut Jan Asia OSPs."
+   "context_2026-12-09": "Confirmed >2% rally in IOC/BPCL/HPCL on Dec 8 as Brent held near $90 and Saudi Aramco cut Jan Asia OSPs.",
+   "context_2026-12-11": "Brent -3.15% to $87.34/bbl deeply cushions OMC margins -$22.66 below $110 freeze gate (CONFIRMED)"
   },
   {
    "from": "brent-crude",
@@ -574,22 +575,23 @@
   {
    "from": "european-ttf-gas",
    "to": "ecb",
-   "weight": 8.5,
-   "last_activated": "2026-12-10",
+   "weight": 9.0,
+   "last_activated": "2026-12-11",
    "added": "2026-05-16",
    "context_2026-10-26": "REPORTED: TTF €97 intraday + 3.8% HICP feed the December-hike consensus (Nomura). Held 7.5; activation logged.",
    "context_2026-10-31": "2026-10-31: RAISED 7.5→8.0. ECB (29 Oct) debated a hike, statement cites energy prices 'above the baseline… posing upside risks', energy inflation 18.9%; TTF crossed €100 the day before. (CONFIRMED; intel ISR-A9)",
    "context_2026-11-20": "20 Nov: ECB's Santos Pereira — 'very significant pressures'; gas 'concerns us' (REPORTED words, no policy action) as TTF rose 8% in two days. [activation at unchanged weight: reported/preparation/rhetoric or tangential]",
    "directness": 1,
    "type": "ttf_4_63_percent_acceleration_creeping_pricing_in_lagarde_new_energy_shock_framework",
-   "activation_count": 9,
+   "activation_count": 10,
    "rationale": "TTF €49.86 +4.63% third consecutive daily increase, highest since April. Europe no longer in 'alarm nor relief' mode; ECB Lagarde 'new energy shock' framework operative.",
    "context_2026-11-28": "TTF dropped -4.70% to €83.20/MWh on mild weather & Norway rebound, easing acute energy-spike tail while 17 Dec +25bp remains >90% priced.",
    "context_2026-12-01": "Confirmed TTF +3.17% to €85.83/MWh with >90% swaps pricing Dec 17 25bp ECB hike",
    "context_2026-12-03": "Confirmed TTF +4.53% rally to €87.53/MWh with EU storage <65% keeps Dec 17 ECB +25bp hike on track despite 3.7% Nov HICP",
    "context_2026-12-08": "Refreshed on Dec 7 TTF break below €80/MWh (€77.25-77.35 front-month) vs ECB Moulin hawkish +25bp Dec 17 guidance (91%-98% priced).",
    "context_2026-12-09": "Confirmed TTF rebound toward €79/MWh reinforces >90% market pricing for ECB +25bp hike to 2.75% on Dec 17.",
-   "context_2026-12-10": "Confirmed ~€79/MWh front-month TTF and ~60.1%-61% EU storage locking in Dec 17 ECB +25bp hike (>90% priced)"
+   "context_2026-12-10": "Confirmed ~€79/MWh front-month TTF and ~60.1%-61% EU storage locking in Dec 17 ECB +25bp hike (>90% priced)",
+   "context_2026-12-11": "TTF +2.88% to €78.14/MWh on 59.4% EU storage locks in Dec 17 ECB +25bp hike (CONFIRMED)"
   },
   {
    "from": "european-ttf-gas",
@@ -918,14 +920,16 @@
   {
    "from": "france",
    "to": "iran",
-   "weight": 1.5,
+   "weight": 2.5,
    "directness": 1,
-   "last_activated": "2026-05-07",
+   "last_activated": "2026-12-11",
    "type": "diplomatic_engagement_with_naval_pressure",
    "added": "2026-05-07",
    "rationale": "Macron-Pezeshkian call confirmed; CMA CGM strike (CBS-attributed to Iran, IRGC has NOT claimed) is implicit France-Iran kinetic exchange even though Macron leveraged Maltese-flag technicality.",
    "pre_decay_weight": 4.0,
-   "last_decayed": "2026-11-20"
+   "last_decayed": "2026-11-20",
+   "activation_count": 1,
+   "context_2026-12-11": "France-proposed EU IRGC cyber sanctions approved by ambassadors ahead of Dec 14 FAC + joint Beijing Hormuz call with China (CONFIRMED)"
   },
   {
    "from": "france",
@@ -1418,14 +1422,15 @@
   {
    "from": "india",
    "to": "united-states",
-   "weight": 1.7,
+   "weight": 2.5,
    "directness": 1,
-   "last_activated": "2026-06-04",
+   "last_activated": "2026-12-11",
    "type": "trade_tariff_section_301_REFINED_jun4_12_5pct_is_54_country_action_china_also_125_proposal_hearings_7jul_decision_late_jun_jul_india_negotiating_into_trade_deal_contingent_contestable",
-   "activation_count": 2,
+   "activation_count": 3,
    "rationale": "2026-06-04 (intel A12): refined — the 12.5% duty is a 54-country Section 301 action (China ALSO 12.5%, India NOT singled out), a PROPOSAL with comments due 22 Jun / hearings 7 Jul / decision late-Jun-Jul, and India is disputing it (GTRI) and negotiating it into the interim trade pact. Weight bumped modestly 4.0->4.5 (refined understanding, NOT a newly-levied duty); kept conservative because it is contingent and contestable — formula would give 6.0 but this is a proposal India is actively negotiating away.",
    "pre_decay_weight": 4.5,
-   "last_decayed": "2026-11-20"
+   "last_decayed": "2026-11-20",
+   "context_2026-12-11": "India-US Energy Security Partnership (ESP) launched Dec 10 (CONFIRMED)"
   },
   {
    "from": "indian-it",
@@ -3134,13 +3139,13 @@
   {
    "from": "saudi-arabia",
    "to": "houthis",
-   "weight": 9.0,
+   "weight": 9.5,
    "directness": 1,
-   "last_activated": "2026-12-10",
+   "last_activated": "2026-12-11",
    "type": "saudi_escalates_alone_sanaa_strikes_mecca_pact_ground_offensive_oct2026",
    "added": "2026-10-13",
    "rationale": "NEW (reverse direction): Riyadh escalated alone — Sanaa strikes from 1 Oct, Mecca Pact activated 5 Oct, Saudi-directed 'Dawn of Yemen' offensive from 5 Oct (~100 aircraft). CONFIRMED by AFP/Al Jazeera/SPA/Pakistan FM.",
-   "activation_count": 14,
+   "activation_count": 15,
    "context_2026-10-26": "CONFIRMED: Saudi strikes on Houthi fuel infrastructure (13 Oct) and launchers/tunnels (17, 24, 26 Oct) — a daily counter-launcher campaign. 8.0→8.5 (intel SAU-A5).",
    "context_2026-10-31": "2026-10-31: activation, weight held — Saudi strikes in Sanaa (26 Oct) and al-Jawf/Marib/Taiz (28–30 Oct); 'terrorist militia' at Manama. (intel SAU-A6/B3)",
    "context_2026-11-05": "4 Nov: Houthi claims of a ballistic-missile hit on KKIA Riyadh and strikes in Jazan/Najran; Saudi silence; alerts in the Riyadh region, Najran, Jazan. (intel SAU-A2)",
@@ -3153,7 +3158,8 @@
    "context_2026-12-05": "Coalition airstrikes across Sanaa, Taiz, Al-Bayda, Mocha (Dec 4-5, CONFIRMED)",
    "context_2026-12-07": "Confirmed Dec 5 Saudi-led coalition 'decisive military response' striking Sanaa and Hodeidah (Ras Isa)",
    "context_2026-12-08": "Refreshed on Dec 7 Saudi-led coalition dawn airstrikes across 5 Yemeni governorates (Sanaa, Taiz, Dhaleh, Ibb, Al-Bayda).",
-   "context_2026-12-10": "Confirmed intensified Saudi-led coalition retaliatory airstrikes on Sanaa (133 claimed in 24h) following Dec 9 Kingdom Tower hit"
+   "context_2026-12-10": "Confirmed intensified Saudi-led coalition retaliatory airstrikes on Sanaa (133 claimed in 24h) following Dec 9 Kingdom Tower hit",
+   "context_2026-12-11": "Coalition downed 2 Houthi drones + $810M Yemen telecoms JV & $150M fuel grant + MBS cancelled G20 (CONFIRMED)"
   },
   {
    "from": "saudi-arabia",
@@ -3579,14 +3585,16 @@
   {
    "from": "sp-500",
    "to": "vix",
-   "weight": 2.1,
+   "weight": 4.0,
    "directness": 1,
-   "last_activated": "2026-05-30",
+   "last_activated": "2026-12-11",
    "type": "summit_pause_ceiling_mechanic",
    "added": "2026-05-13",
    "rationale": "Mirror of vix->sp-500. VIX behaviour now central to graph because it operationalises the kinetic vs paper-disruption-vs-de-escalation trinary in a tradeable way.",
    "pre_decay_weight": 6.0,
-   "last_decayed": "2026-11-20"
+   "last_decayed": "2026-11-20",
+   "activation_count": 1,
+   "context_2026-12-11": "S&P 500 -2.91% liquidation drove VIX +26.53% to 26.23 on non-kinetic AI/CPI shock (CONFIRMED)"
   },
   {
    "from": "strait-of-hormuz",
@@ -4127,17 +4135,18 @@
   {
    "from": "united-states",
    "to": "india",
-   "weight": 5.0,
+   "weight": 6.0,
    "directness": 1,
-   "last_activated": "2026-12-01",
+   "last_activated": "2026-12-11",
    "type": "trade_tariff_section_301_REFINED_jun4_54_country_china_also_125_proposal_july_decision_india_negotiating",
    "added": "2026-06-03",
    "rationale": "USTR proposed a 12.5% Section 301 tariff on India (forced-labour goods) vs 10% for EU/UK/Canada/Mexico, appearing as a named driver of 2 June rupee/Nifty weakness across The Week + Bloomberg (2 independent sources, CONFIRMED). Mechanism: US tariff threat -> Indian export/IT earnings risk + rupee pressure -> a non-oil, non-FII headwind on the India complex that does NOT reverse on a Hormuz deal. First NON-crisis structural headwind on India to enter the graph (markets E1). Initial weight 4.0 (new, 2-source, causally clean).",
-   "activation_count": 3,
+   "activation_count": 4,
    "note_2026-09-14": "Economic Outcast names India among Iran's partners; waiver lapsed (intel A7) — weight HELD",
    "pre_decay_weight": 4.5,
    "last_decayed": "2026-11-20",
-   "context_2026-12-01": "Confirmed Asst. USTR Brendan Lynch arrival in New Delhi Nov 30 for India-US interim trade deal talks (17% Section 301 cap)"
+   "context_2026-12-01": "Confirmed Asst. USTR Brendan Lynch arrival in New Delhi Nov 30 for India-US interim trade deal talks (17% Section 301 cap)",
+   "context_2026-12-11": "India-US Energy Security Partnership (ESP) formally launched Dec 10 covering oil/gas trade and SPR cooperation (CONFIRMED)"
   },
   {
    "from": "united-states",

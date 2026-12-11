@@ -3,7 +3,7 @@
  "name": "Federal Reserve",
  "type": "institution",
  "created": "2026-03-23",
- "last_updated": "2026-12-10",
+ "last_updated": "2026-12-11",
  "summary": "Federal Reserve, Day 266. The Fed is still the main channel through which the war reaches US and global markets — its October minutes said inflation is 'largely reflecting rises in energy prices this year due to the Middle East conflict' and that almost all participants expect further rises, with a move above 25bp 'could warrant consideration' on 9 Dec. A December 25bp hike remains fully priced, but the 50bp tail has gone: odds fell from ~10% on 19 Nov to ~0–2% on 20 Nov (our math), despite Governor Waller's half-point case, after a weak Philly Fed and higher claims and as the AI rout drove a bond rally. With Brent near $91 and breakevens falling, the war's push on the Fed is weakening while the growth scare grows. Watches: Fed signals a hike (active) — reinforced; 28-Oct hold + 9-Dec hike — on course; 50bp on 9 Dec — further.",
  "current": {
   "status": "Day 281: ZQZ26.CBT 95.9300 (>90-100% priced for 25bp hike on Wed Dec 9 to 4.00-4.25%); 50bp tail crushed by -6,000 Nov NFP.",
@@ -23,7 +23,8 @@
   "rate": "4.00%-4.25%",
   "dec9_action": "+25bp (12-0 unanimous)",
   "median_2027_dot": "4.6%",
-  "zqh27": "95.5950"
+  "zqh27": "95.6150 (~90-100% Q1 2027 hike)",
+  "target_range": "4.00%-4.25%"
  },
  "active_triggers": [
   {
@@ -52,24 +53,6 @@
    "status_changed": "2026-12-10",
    "status_detail": "Unanimous +25bp hike to 4.00%-4.25% delivered Dec 9; 2027 median dot raised to 4.6%.",
    "note_2026-12-10": "[watching → fired] 2026-12-10: FIRED. FOMC held on Oct 28 and delivered a unanimous 12-0 +25bp hike to 4.00%-4.25% on Dec 9, lifting the 2027 median dot to 4.6%."
-  },
-  {
-   "condition": "The 9 Dec FOMC hikes 50bp (Waller's 10-Nov case) — vs 25bp",
-   "status": "resolved",
-   "cascade": [
-    "fed",
-    "us-10y-yield",
-    "gold",
-    "sp-500",
-    "inr-usd",
-    "fii-flows"
-   ],
-   "added": "2026-11-10",
-   "notes": "Added 10 Nov. Futures (CoS/MAC ZQZ26 math, EFFR 3.88): ~18% at the 19:00 IST CPI extreme, ~7% by 19:15 IST; 25bp fully priced. Waller: 'Hiking only 25 basis points would put our credibility at risk.' Goldman's Fox: 'hedging'. Resolves 9 Dec. (intel MAC-A5)",
-   "note_2026-12-09": "[reviewed, stays watching] Dec 9: Decision today (Wed Dec 9 ET). ZQZ26.CBT 95.9300 prices ~96% for +25bp vs ~4% for +50bp. Stays WATCHING.",
-   "status_changed": "2026-12-10",
-   "status_detail": "Resolved at +25bp; 50bp hike did not occur.",
-   "note_2026-12-10": "[watching → resolved] 2026-12-10: RESOLVED (25bp delivered; 50bp did not fire). FOMC hiked +25bp unanimously (12-0) to 4.00%-4.25% on Dec 9."
   }
  ],
  "top_edges": [
@@ -147,6 +130,11 @@
  ],
  "recent_signals": [
   {
+   "date": "2026-12-11",
+   "headline": "US Nov CPI (Dec 10) printed sticky Core CPI at +0.2% m/m / 2.9% y/y (headline 3.7% y/y), reinforcing Wednesday's unanimous +25bp FOMC hike (4.00%–4.25%) and hawkish 4.6% 2027 dot. Fed funds futures (ZQH27.CBT 95.6150) price ~90–100% odds of another +25bp hike in Q1 2027. (Source: BLS/Livemint, market-data.json)",
+   "verification": "CONFIRMED"
+  },
+  {
    "date": "2026-12-10",
    "headline": "On Dec 9, FOMC voted unanimously (12-0) to hike the federal funds target range +25 bps to 4.00%-4.25% (second hike of 2026) and raised its 2027 median dot +50 bps from 4.1% to 4.6% (implying two more hikes) alongside 2026 GDP 2.9% and sticky 2027 core PCE 2.7%. Fed funds futures (ZQH27.CBT 95.5950) price >100% odds of another +25 bp hike by March 2027. (Source: CNBC, Financial Express, CME futures)",
    "verification": "CONFIRMED"
@@ -174,11 +162,6 @@
   {
    "date": "2026-12-03",
    "headline": "Wednesday's ADP private payrolls printed +76,000 for November (slightly below ~80k consensus, with downward prior revisions), trimming the 50bp tail for the Dec 9 FOMC from ~13% to ~10% while keeping a 25bp hike (to 4.00-4.25%) ~100% priced: Dec Fed Funds futures (ZQZ26.CBT) firmed +0.005 to 95.925 in live Thu Dec 3 trade ahead of Thu ISM Services and Fri NFP. (Source: market-data.json, 5m bars, ADP/Newsquawk)",
-   "verification": "CONFIRMED"
-  },
-  {
-   "date": "2026-12-02",
-   "headline": "December Fed Funds futures (ZQZ26.CBT) slipped to 95.920 in live Wed Dec 2 trading (down from 95.933 Tue), locking in 100% odds of a 25bp hike on Dec 9 (to 4.00%–4.25%) and lifting the 50bp tail to ~13% (from ~5%–8%) after US 10Y breached 5.054% and Brent topped $95. (Source: market-data.json 5m bars)",
    "verification": "CONFIRMED"
   }
  ],
@@ -215,7 +198,7 @@
   },
   {
    "period": "2026-12",
-   "summary": "1 signals archived. [2026-12-01] Dec Fed Funds futures (ZQZ26) ticked down to 95.933 on Dec 1, locking in ~100% probability of a 25bp hike (to 4.00–4.25%) at the Dec 9 FOMC and nudging the 50bp tail to ~5–8%...",
+   "summary": "1 signals archived. [2026-12-02] December Fed Funds futures (ZQZ26.CBT) slipped to 95.920 in live Wed Dec 2 trading (down from 95.933 Tue), locking in 100% odds of a 25bp hike on Dec 9 (to 4.00%–4.25%) and...",
    "signal_count": 1,
    "auto": true
   }

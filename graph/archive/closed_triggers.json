@@ -494,6 +494,24 @@
    "note_2026-10-26": "[reviewed, stays watching] Premise falsified on 13 Oct (hold priced without a Brent fall); decision 28 Oct.",
    "status_changed": "2026-10-31",
    "note_2026-10-31": "[watching → resolved] RESOLVED: the FOMC HELD on 28 Oct (10–2) WITHOUT a visible fall in Brent (Dec $115.32 on decision day) — the trigger's conditional premise ('a hold would require a visible fall in Brent') is falsified. (intel MAC-A6)"
+  },
+  {
+   "condition": "The 9 Dec FOMC hikes 50bp (Waller's 10-Nov case) — vs 25bp",
+   "status": "resolved",
+   "cascade": [
+    "fed",
+    "us-10y-yield",
+    "gold",
+    "sp-500",
+    "inr-usd",
+    "fii-flows"
+   ],
+   "added": "2026-11-10",
+   "notes": "Added 10 Nov. Futures (CoS/MAC ZQZ26 math, EFFR 3.88): ~18% at the 19:00 IST CPI extreme, ~7% by 19:15 IST; 25bp fully priced. Waller: 'Hiking only 25 basis points would put our credibility at risk.' Goldman's Fox: 'hedging'. Resolves 9 Dec. (intel MAC-A5)",
+   "note_2026-12-09": "[reviewed, stays watching] Dec 9: Decision today (Wed Dec 9 ET). ZQZ26.CBT 95.9300 prices ~96% for +25bp vs ~4% for +50bp. Stays WATCHING.",
+   "status_changed": "2026-12-10",
+   "status_detail": "Resolved at +25bp; 50bp hike did not occur.",
+   "note_2026-12-10": "[watching → resolved] 2026-12-10: RESOLVED (25bp delivered; 50bp did not fire). FOMC hiked +25bp unanimously (12-0) to 4.00%-4.25% on Dec 9."
   }
  ],
  "fertilizer-urea": [
@@ -1210,6 +1228,22 @@
    "status_changed": "2026-12-01",
    "status_detail": "Expired unfired 30 Nov",
    "note_2026-12-01": "[watching → expired] Window closed 30 Nov NOT FIRED: USD/INR rallied 65p to ₹92.35 PTI close on 30 Nov (₹2.65 buffer below ₹95.00), best month in 8 years."
+  },
+  {
+   "condition": "USD/INR strengthens below ₹93 AND Brent below $103 sustained 3 sessions (Branch 3 stabilisation confirmation)",
+   "status": "fired",
+   "cascade": [
+    "inr-usd",
+    "india",
+    "nifty-50",
+    "rbi"
+   ],
+   "added": "2026-04-22",
+   "notes": "REVIEWED 2026-10-13 — STAYS WATCHING — INR ~95.3; Brent $104.5 (> $103).\n[prior] REVIEWED 2026-09-22 — STAYS WATCHING — Brent leg now met on the settle ($100.34 <$103) but INR 95.8 is far from 93.\n[prior] REVIEWED 2026-09-17 — STAYS WATCHING — opposite direction.",
+   "note_2026-11-25": "[reviewed, stays watching] 2026-11-25: WATCHING — SESSION 2 OF 3 (Fri 92.67 prov., Mon 92.85; Wed live 92.5175). Fires at today's PTI close if <93.00.",
+   "status_changed": "2026-11-26",
+   "status_detail": "Fired 25 Nov on 3rd consecutive regular session <₹93 with Brent <$103.",
+   "note_2026-11-26": "[watching → fired] FIRED 2026-11-26: PTI confirmed Wed 25 Nov close at ₹92.20 (+65p), completing 3 consecutive sessions <₹93 (20 Nov 92.67 prov., 23 Nov 92.85, 25 Nov 92.20) while front-month Jan Brent stayed <$103 ($94.61 Wed settle / $94.99 Thu live)."
   }
  ],
  "iran": [
@@ -2473,6 +2507,17 @@
    "status_changed": "2026-12-01",
    "status_detail": "Expired unfired 30 Nov",
    "note_2026-12-01": "[watching → expired] Window closed 30 Nov NOT FIRED: no Egyptian parliamentary authorization or air-defense deployment to KSA (Pakistan deployed under Mecca Pact)."
+  },
+  {
+   "condition": "A Houthi strike on a Saudi Red Sea port (Jeddah, Yanbu, Jizan, Rabigh or King Abdullah Port) or on the Shuqaiq power station, confirmed by Saudi authorities/the coalition or by a wire with its own sources, by 15 Dec — the Hodeidah-for-ports threat (Saree, 20 Nov) carried out",
+   "status": "fired",
+   "cascade": "Yanbu is the East–West pipeline's export outlet and Saudi Arabia's Hormuz bypass, so a confirmed hit reprices Brent's war premium that the market declined to price on 20 Nov (Brent 91.52 → 91.38 over the Hodeidah strike minutes); Jeddah/King Abdullah Port carry Red Sea container and food imports → red-sea, shipping-tankers (Saree told shipping companies to evacuate), energy-sector; Shuqaiq (power/desalination) → Saudi domestic infrastructure; also the first Houthi follow-through on a conditional threat in this phase → saudi-arabia truce watch further, houthis → saudi-arabia edge.",
+   "added": "2026-11-20",
+   "notes": "ADDED 20 Nov (CoS R4 — the one approved new watch). Basis: on Fri 20 Nov Houthi military spokesman Saree said Jeddah and 'all Saudi ports along the Red Sea coast' would be targets 'if the Saudis carry out their own threat to strike a Yemeni port', told shipping companies to 'immediately evacuate their ships from these ports', and named the Shuqaiq power station (Reuters; Xinhua — RHETORIC/THREAT); about two hours later the coalition announced strikes on 'operational capabilities at Hodeidah port' (CONFIRMED, coalition's own statements; damage not independently reported) — the threat's stated condition is met on the coalition's own account. As of ~20:25 IST no Houthi strike on a Saudi port found. Prior record: Houthi claims on Rabigh and Yanbu (September), missiles at Yanbu intercepted 19/24 Sep, Yanbu claims 12–13 Nov unconfirmed, Jeddah/Yanbu alerts 28 Oct. Fires on a STRIKE that lands (damage or an impact at the port/station), confirmed by Saudi authorities/the coalition on the record or by a wire (Reuters/AFP/AP) with its own sources — NOT on Houthi claims alone, interceptions, debris without a stated impact, or alerts. 'Saudi Red Sea port' = Jeddah Islamic Port, King Abdullah Port, Yanbu (commercial or King Fahd industrial), Rabigh, Jizan (incl. Jazan Economic City). Deadline 15 Dec. (intel SAU B1; CoS R4)",
+   "note_2026-11-25": "[reviewed, stays watching] 2026-11-25: NOT FIRED. Houthi threats repeated; Shuqaiq/Jazan missiles intercepted (debris only); no confirmed port impact.",
+   "status_changed": "2026-11-26",
+   "status_detail": "Fired 25 Nov via confirmed Houthi projectile hit on Jazan Port (minor damage, zero casualties).",
+   "note_2026-11-26": "[watching → fired] FIRED 2026-11-26: Coalition spokesperson Maj. Gen. Turki Al-Maliki confirmed on the record (25 Nov) that a Houthi-launched projectile struck Jazan Port, causing minor material damage and no civilian casualties (Gulf News, Anadolu Agency, Arab News, Xinhua)."
   }
  ],
  "semiconductors": [

@@ -3,7 +3,7 @@
  "name": "South Korea",
  "type": "country",
  "created": "2026-03-28",
- "last_updated": "2026-12-10",
+ "last_updated": "2026-12-11",
  "summary": "South Korea, Day 266. Korea is at the centre of the AI/chip sell-off, not the war. KOSPI closed below 5,000 on 17 Nov and again on 20 Nov (4,869.96, −5.2%, the lowest since mid-January) as the US AI rout and new US export curbs — Samsung and TSMC pausing some China shipments — hit Samsung and SK hynix; foreigners sold ₩1.14trn on Friday while retail bought. The won is steady (~1,338). The war's channels — oil into inflation and the Fed, and the helium buffer — are not visible in the data, and no fab has cut output for helium. Watch: Samsung or SK hynix helium-driven production halt — not fired.",
  "current": {
   "price": "KOSPI 5,241.55 (-5.01% Fri Dec 4 FINAL); Samsung -6.07%, SK hynix -6.28%; USD/KRW 1,322.7",
@@ -12,9 +12,10 @@
   "delta_3m": "KOSPI +39.9%; USD/KRW +3.5%",
   "buffer_clock": "Korean fab buffer ~3 weeks remaining to mid-June exhaustion (Day 73 since Ras Laffan halt March 2; TrendForce 'two-week clock' from March 24 fully elapsed). Kornbluth 'tsunami a thousand miles offshore' held one more session. Most time-sensitive trigger in graph — helium-clock-expiry window May 16-23.",
   "status": "Day 272: BoK hiked 25bp to 3.25% & upgraded GDP (3.9%/4.1%); Cheonghae expanded to Arabian Sea but Lee excludes Hormuz; joint Saudi oil stockpiling expanded; KOSPI 4,734 (+0.77%).",
-  "kospi": "5,357.61 (+1.84%)",
+  "kospi": "5,075.76 (-5.15% 1D)",
   "usd_krw": "₩1,318.98 (+0.55%)",
-  "krw": "1,320.85 (+0.27%)"
+  "krw": "1,320.85 (+0.27%)",
+  "usdkrw": "₩1,327.28 (+0.77%)"
  },
  "active_triggers": [
   {
@@ -74,6 +75,11 @@
  ],
  "recent_signals": [
   {
+   "date": "2026-12-11",
+   "headline": "KOSPI plunged -5.15% to 5,075.76 on Fri Dec 11 (program-trading sidecar triggered; -26.54% 3M) as Wall Street's AI-financing rout slammed memory leaders (Samsung -5.56%, SK hynix -7.97%); USD/KRW weakened +0.77% to ₩1,327.28. (Source: market-data.json, Straits Times, NDTV Profit)",
+   "verification": "CONFIRMED"
+  },
+  {
    "date": "2026-12-10",
    "headline": "KOSPI rose +1.84% to 5,357.61 on Dec 10 (Samsung +3.02%, SK hynix +2.93%) following ^SOX +3.29% and TSMC's +63.5% y/y November revenue print (~95% non-war; zero helium disruption attribution). (Source: yfinance, CNBC)",
    "verification": "CONFIRMED"
@@ -101,11 +107,6 @@
   {
    "date": "2026-11-28",
    "headline": "KOSPI surged +4.34% to 4,915.68 and USD/KRW strengthened -0.72% to 1,333.9 on Fri 27 Nov on US allied 15% tariff-cap relief and memory-chip rally. (Sources: market-data.json)",
-   "verification": "CONFIRMED"
-  },
-  {
-   "date": "2026-11-27",
-   "headline": "Iran formally warned South Korea (FM Araghchi call with FM Cho Hyun) over expanding its Cheonghae anti-piracy naval unit toward waters south of Oman; President Lee and FM Cho stressed strict non-intervention and confirmed the unit will not enter Hormuz proper. Equities staged a sharp AI/tariff-relief rebound on 27 Nov: KOSPI +4.09% (4,904.11), Samsung +4.44%, SK hynix +4.84%. (Sources: Reuters, The National, Korea JoongAng Daily, market-data.json)",
    "verification": "CONFIRMED"
   }
  ],
@@ -142,7 +143,7 @@
   },
   {
    "period": "2026-11",
-   "summary": "1 signals archived. [2026-11-26] CONFIRMED: Three major developments on 25–26 Nov: (1) National Assembly defense committee expanded the Cheonghae naval unit toward the Arabian Sea south of Oman, but President...",
+   "summary": "1 signals archived. [2026-11-27] Iran formally warned South Korea (FM Araghchi call with FM Cho Hyun) over expanding its Cheonghae anti-piracy naval unit toward waters south of Oman; President Lee and FM Cho...",
    "signal_count": 1,
    "auto": true
   }
@@ -157,6 +158,11 @@
    "date": "2026-12-05",
    "price": "KOSPI 5,241.55 (-5.01%)",
    "trigger": "Daily move >3%: Global AI/OpenAI semiconductor selloff (Samsung -6.07%, SK hynix -6.28%)"
+  },
+  {
+   "date": "2026-12-11",
+   "price": "KOSPI 5,075.76 (-5.15%)",
+   "trigger": "Program-trading sidecar triggered on global AI-financing rout (Samsung -5.56%, SK hynix -7.97%)"
   }
  ]
 }

@@ -3,7 +3,7 @@
  "name": "Uranium Sector",
  "type": "sector",
  "created": "2026-04-23",
- "last_updated": "2026-12-07",
+ "last_updated": "2026-12-11",
  "summary": "Uranium sector, Day 241. URA $34.11 (−8.7% since 13 Oct), falling with the AI-power trade rather than on the war. No strike on Iran's enrichment complex; Russia's HEU-custodian route blocked by Iran.",
  "current": {
   "price_proxy": "URA $30.13 (Fri Dec 4 FINAL, -3.71%)",
@@ -14,7 +14,8 @@
   "driver": "Broad AI-power/equity risk-off; zero Iran nuclear-site strikes (Night 15 pause)",
   "ura": "$30.13",
   "change_1d": "-3.71%",
-  "prev_close": "$31.29"
+  "prev_close": "$31.29",
+  "price": "$28.47 (-5.32% 1D, -14.12% 1M)"
  },
  "active_triggers": [
   {
@@ -106,6 +107,11 @@
  ],
  "recent_signals": [
   {
+   "date": "2026-12-11",
+   "headline": "Uranium ETF (URA) tumbled -5.32% to $28.47 (-14.12% 1M, -34.60% 3M) on Dec 10, caught in the broader AI-data-center financing and risk-asset liquidation following the Nscale/Anthropic halt. (Source: market-data.json)",
+   "verification": "CONFIRMED"
+  },
+  {
    "date": "2026-12-07",
    "headline": "Uranium ETF (URA) fell -3.71% to $30.13 (vs $31.29 prev close) amid broader risk-off equity selling and Night 17 quiet on Iran's nuclear sites. (Sources: market-data.json)",
    "verification": "CONFIRMED"
@@ -174,6 +180,11 @@
    "date": "2026-12-07",
    "price": "URA $30.13 (-3.71%)",
    "trigger": ">3% daily drop in URA"
+  },
+  {
+   "date": "2026-12-11",
+   "price": "URA $28.47 (-5.32%)",
+   "trigger": "Caught in AI-data-center financing rout following Nscale/Anthropic halt"
   }
  ]
 }

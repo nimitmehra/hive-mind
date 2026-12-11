@@ -3,17 +3,17 @@
  "name": "S&P 500",
  "type": "index",
  "created": "2026-03-23",
- "last_updated": "2026-12-10",
+ "last_updated": "2026-12-11",
  "summary": "S&P 500, Day 266. 7,175.83 on 19 Nov after a −2.02% day, its sixth straight loss and −5.1% on the week, with the Nasdaq in correction and the Dow below 50,000 for the first time since June. The drivers are AI and chips, not the war: the AMD short report, the 'sell the rally' trade around Anthropic's record IPO, US export curbs hitting TSMC and Samsung, and a weak Philly Fed — no outlet read names Iran, and Trump's 'no rush' on Iran came after the falls. The war's route into US equities is indirect — energy-led inflation keeping the Fed hiking — and that route is weakening as oil falls and the market drops the 50bp tail. Credit spreads are widening (HY OAS 3.52%), so the falling 10-year reads as a growth/AI scare, not an all-clear. Watch: 20% bear market — not fired.",
  "current": {
-  "price": "7,257.08",
+  "price": "7,046.57 (-2.91% 1D)",
   "driver": "Non-war AI/Nvidia governance selloff overriding NFP rates relief",
   "regime": "AI/tech-led drawdown (−5.1% w/w; Nasdaq in correction), not war-led; HY spreads widening",
   "vix": "26.80 (-5.27%)",
   "status": "Best week since Apr 2025; Mon Nov 30 open faces regional-bank & OPEC+ test",
   "es_futures": "7,353.50",
   "nov_change": "-3.1% (3rd monthly loss)",
-  "nasdaq": "24,186.78 (-2.37%)",
+  "nasdaq": "23,334.34 (-3.03%)",
   "change_1d": "-1.47%",
   "delta_1d": "+0.48%",
   "delta_1m": "-5.09%",
@@ -21,7 +21,8 @@
   "futures_es": "7,220.00 (-0.7%)",
   "sp500": "7,258.07 (+0.01%)",
   "es_f": "7,220.75 (-0.92% overnight)",
-  "nq_f": "26,584.00 (-1.42% overnight)"
+  "nq_f": "26,584.00 (-1.42% overnight)",
+  "dow": "49,148.59 (-3.13%)"
  },
  "active_triggers": [
   {
@@ -39,6 +40,15 @@
   }
  ],
  "top_edges": [
+  {
+   "to": "vix",
+   "type": "summit_pause_ceiling_mechanic",
+   "weight": 4.0,
+   "directness": 1,
+   "last_activated": "2026-12-11",
+   "activation_count": 1,
+   "context": "S&P 500 -2.91% liquidation drove VIX +26.53% to 26.23 on non-kinetic AI/CPI shock (CONFIRMED)"
+  },
   {
    "to": "united-states",
    "type": "related",
@@ -66,15 +76,6 @@
    "activation_count": 0
   },
   {
-   "to": "vix",
-   "type": "summit_pause_ceiling_mechanic",
-   "weight": 2.1,
-   "directness": 1,
-   "last_activated": "2026-05-30",
-   "activation_count": 0,
-   "context": "Mirror of vix->sp-500. VIX behaviour now central to graph because it operationalises the kinetic vs paper-disruption-vs-de-escalation trinary in a tradeable way."
-  },
-  {
    "to": "helium",
    "type": "related",
    "weight": 1.4,
@@ -84,6 +85,11 @@
   }
  ],
  "recent_signals": [
+  {
+   "date": "2026-12-11",
+   "headline": "Wall Street suffered a broad liquidation on Dec 10 (~95% non-war): S&P 500 -2.91% (7,046.57), Nasdaq -3.03% (23,334.34), Dow -3.13% (-1,586.58 pts to 49,148.59, breaking 50,000). Driven by three non-war shocks: (1) Nvidia-backed Nscale halting construction on an Anthropic West Virginia data-center campus over financing hurdles; (2) sticky Nov Core CPI (2.9% y/y) reinforcing hawkish Fed; and (3) Nvidia export-control scrutiny (-5.5%). (Source: market-data.json, CNBC, CNN)",
+   "verification": "CONFIRMED"
+  },
   {
    "date": "2026-12-10",
    "headline": "S&P 500 closed flat (+0.01% to 7,258.07; Nasdaq +0.16% to 24,063.38) on Dec 9 after the FOMC +25bp hike, but overnight ES=F (-0.92% to 7,220.75) and NQ=F (-1.42% to 26,584.00) sold off on the hawkish 4.6% 2027 dot plot, Nvidia's SEC export-control penalty warning, and Senate shutdown friction ahead of Fri Dec 11 (~95% non-war). (Source: yfinance, CNBC)",
@@ -112,11 +118,6 @@
   {
    "date": "2026-12-04",
    "headline": "CONFIRMED: After a flat Thu 3 Dec cash close (S&P 500 7,405.98 +0.06%, Nasdaq 24,773.02 +0.34%, SOX +3.90% to 10,002.29, VIX 18.46), US equity futures reversed sharply in Fri 4 Dec Asian hours (ES=F -1.0% to 7,330.75; NQ=F -2.2% to 27,026.00, peak-to-trough -2.9% from 01:05–05:55 UTC) after a WSJ report (syndicated by CNBC/WHTC) stated OpenAI's annualized revenue run rate stood at ~$50B at end-Nov (~20% below internal Q4 target, flat for 2 months on sluggish GPT-6.2 uptake). Recurring AI-monetization shock (~0–5% war share). (Source: market-data.json, 5m yfinance bars, CNBC, Business Times)",
-   "verification": "CONFIRMED"
-  },
-  {
-   "date": "2026-12-03",
-   "headline": "US cash equities split on Wed Dec 2: S&P 500 finished flat at 7,401.26 (-0.04%), Dow Jones rose +0.63% to 51,257.32 (7th consecutive daily gain), and Nasdaq slipped -0.45% to 24,689.01 on Nvidia (-3.0%) Capitol Hill China-chip scrutiny. Live Thu Dec 3 futures rebounded constructively (ES=F 7,410.00, hi 7,423.75; NQ=F 27,503.25). War share ~10%. (Source: market-data.json, 5m bars, CNBC)",
    "verification": "CONFIRMED"
   }
  ],
@@ -153,7 +154,7 @@
   },
   {
    "period": "2026-12",
-   "summary": "1 signals archived. [2026-12-02] S&P 500 rose +0.81% to 7,404.20 on Tue Dec 1 (3rd straight daily gain, Nasdaq +1.31% to 24,800.05) on AI/chip momentum despite 5.054% 10Y yields, but Wed Asian ES=F futures...",
+   "summary": "1 signals archived. [2026-12-03] US cash equities split on Wed Dec 2: S&P 500 finished flat at 7,401.26 (-0.04%), Dow Jones rose +0.63% to 51,257.32 (7th consecutive daily gain), and Nasdaq slipped -0.45% to...",
    "signal_count": 1,
    "auto": true
   }
