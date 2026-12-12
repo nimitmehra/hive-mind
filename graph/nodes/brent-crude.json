@@ -3,29 +3,29 @@
  "name": "Brent Crude",
  "type": "commodity",
  "created": "2026-03-23",
- "last_updated": "2026-12-11",
+ "last_updated": "2026-12-12",
  "summary": "Front-month February Brent (BZG27.NYM) eased -0.55% to $94.81/bbl on Dec 3 (Wed settle $95.33), slipping $0.19 back below the $95.00 India deployment gate as Wednesday's bearish EIA +3.3M bbl US crude build and Rystad 2027 surplus warnings offset early bids from the Dec 2 MT Glasgow Hormuz strike and Riyadh missile debris. Curve structure remains contained (Feb–WTI Jan spread $8.06/bbl, Feb–Mar backwardation $2.65/bbl). Continuous BZ=F (-3.33% to $92.16) is a contract-roll distortion. War attribution ~75-80% (Hormuz holds the ~$95 floor; supply/inventory data caps upside).",
  "current": {
-  "price": "$87.34/bbl (Feb 2027 BZG27.NYM, -3.15% 1D)",
+  "price": "$84.77/bbl (Feb 2027 BZG27.NYM, -6.00% 1D, -6.55% 1M)",
   "delta_1d": "-0.22%",
   "delta_1m": "+1.7% (script, front-month continuous)",
   "delta_vs_4jul": "n/a",
   "regime": "EXPORT RECOVERY + SURPLUS OUTWEIGH WAR HEADLINES (19–20 Nov): Friday's drop oil-specific on 'export flows' (Reuters); Houthi Saudi-port threat not priced; condition 1 MET; Jan–Dec27 spread $14.57",
   "roll_note": "BZ=F = January since 2 Nov. January expires ~30 Nov: count only the contract front on the settle date.",
   "physical_gap": "No new EFP print; Flynn 'roughly zero' (17–18 Nov); FRED spot $92.94 (17 Nov)",
-  "driver": "Aramco 3rd straight Jan Asia OSP cut (-$8.00/bbl Arab Light) + soft US NFP deflating Hormuz premium; IRGC 5-tanker claim tests Sun 23:00 UTC open",
+  "driver": "~55% war/political de-escalation (House vote, Eisenkot) / ~45% macro-supply (US inventories, IEA surplus, Aramco -$8 OSP); ignored UKMTO 240-26 tanker hit",
   "note": "Deployment gate (<$95) AT THRESHOLD; Jan–Dec27 backwardation $17.11; Brent–WTI $10.76.",
   "backwardation_jan_dec27": "$19.66/bbl",
   "wti_jan": "$84.12",
   "backwardation": "$2.60/bbl (Feb–Mar)",
   "gate_status": "MET DECISIVELY ($3.37 below $95 gate)",
-  "spread": "$7.78/bbl",
+  "spread": "$7.57/bbl (<$10 stress gate)",
   "status": "Above $95 deployment gate (+$0.44); awaiting Sun 29 Nov OPEC+ communique & Mon 30 Nov open",
   "daily_change": "+2.12%",
   "brent_mar": "$89.76",
   "brent_wti_spread": "$8.18/bbl",
   "jan_expiry": "$95.66 (Nov 30)",
-  "wti": "$79.16/bbl (Jan 2027 CLF27.NYM, -3.36% 1D)",
+  "wti": "$77.20/bbl (Jan 2027 CLF27.NYM, -5.75% 1D)",
   "deployment_gate": "MET — $2.54 below $95 gate",
   "change_1d": "+1.52%",
   "spread_wti": "$8.48/bbl (vs CLF27 $83.15; Feb-Mar backwardation $2.84)",
@@ -33,11 +33,6 @@
   "bz_roll_note": "BZ=F $87.93 is Mar 2027 roll artifact"
  },
  "price_snapshots": [
-  {
-   "date": "2026-11-26",
-   "price": "Jan $94.61 settle (25 Nov, +3.51%) / $94.99 live (26 Nov, high $95.32)",
-   "trigger": "Ras Tanura attack reports + Iranian Hormuz mine claims drove +3.51% Wed surge overriding EIA +1.1m bbl build; tested $95 deployment gate intraday Thu."
-  },
   {
    "date": "2026-11-27",
    "price": "$97.24/bbl (Jan BZF27.NYM)",
@@ -72,6 +67,11 @@
    "date": "2026-12-11",
    "price": "$87.34/bbl (-3.15%)",
    "trigger": "Broke below $88 on US House 213-208 war-powers vote, Eisenkot swearing-in, and Aramco -$8/bbl Asian OSP discount (~55% war de-escalation / ~45% macro-supply)"
+  },
+  {
+   "date": "2026-12-12",
+   "price": "$84.77/bbl (BZG27.NYM, -6.00% 1D)",
+   "trigger": "Daily move >3% (-6.00%): broke below $85 (intraday low $83.74) on political de-escalation + IEA surplus/Aramco -$8 OSP; ignored UKMTO 240-26 tanker hit"
   }
  ],
  "active_triggers": [
@@ -140,20 +140,20 @@
   {
    "to": "indian-oil-marketing",
    "type": "cost_pressure",
-   "weight": 8.5,
+   "weight": 9.0,
    "directness": 1,
-   "last_activated": "2026-12-11",
-   "activation_count": 6,
-   "context": "Brent -3.15% to $87.34/bbl deeply cushions OMC margins -$22.66 below $110 freeze gate (CONFIRMED)"
+   "last_activated": "2026-12-12",
+   "activation_count": 7,
+   "context": "CONFIRMED: sub-$85 Brent + ₹92.45 INR delivers OMC marketing-margin relief with unchanged retail fuel prices"
   },
   {
    "to": "us-10y-yield",
    "type": "energy_cpi_passthrough_gasoline_27pct_fueloil_52pct_10y_4_97",
-   "weight": 7.0,
+   "weight": 7.5,
    "directness": 1,
-   "last_activated": "2026-12-02",
-   "activation_count": 8,
-   "context": "Brent >$95 inflation impulse layered on hot US JOLTS/ISM pushed US 10Y +13.1 bps to 5.054%, breaching 5.00% gate (+1.0)"
+   "last_activated": "2026-12-12",
+   "activation_count": 9,
+   "context": "CONFIRMED: -6.00% Brent drop to $84.77 drove US 10Y par -5 bps to 4.88% (completing Day 3 <5.00%)"
   },
   {
    "to": "marine-war-risk-insurance",
@@ -166,6 +166,11 @@
   }
  ],
  "recent_signals": [
+  {
+   "date": "2026-12-12",
+   "headline": "Explicit front-month Feb 2027 Brent (BZG27.NYM) plunged -6.00% (-$5.41) to $84.77/bbl on Fri Dec 11 (intraday low $83.74; Mar 2027 BZH27 $83.04, -5.82%), while Jan WTI (CLF27.NYM) fell -5.75% to $77.20/bbl (Brent-WTI spread $7.57/bbl, <$10 gate; Brent $10.23 below $95 India gate). Crude ignored UKMTO 240-26 tanker-hit headlines, pricing political de-escalation (US House vote, Eisenkot, diplomacy) plus rising US inventories, IEA surplus, and Aramco's -$8/bbl Asia OSP cut (~55% war de-escalation / ~45% macro-supply) (NYMEX, Guardian, Quartz).",
+   "verification": "CONFIRMED"
+  },
   {
    "date": "2026-12-11",
    "headline": "Explicit front-month Feb 2027 Brent (BZG27.NYM) slid -3.15% to $87.34/bbl (Mar 2027 $85.29, -3.27%) and Jan 2027 WTI (CLF27.NYM) broke below $80 to $79.16/bbl (-3.36%), with Brent–WTI spread at $8.18 (<$10 gate). Attribution: ~55% war/political de-escalation (US House 213–208 war-powers vote + Gadi Eisenkot swearing-in drove Stage 2 -$2.20 drop after 18:00 EST Dec 10) / ~45% macro-supply (US equity rout + Saudi Aramco's deepest Arab Light discount to Asia since 2003 at -$8/bbl). Markets completely ignored IRGC mine claims and PGSA 24-month ban. (Source: NYMEX/market-data.json, CNBC, OilPrice.com)",
@@ -194,11 +199,6 @@
   {
    "date": "2026-12-06",
    "headline": "Saudi Aramco cut Jan 2027 Asia OSPs by $1.00/bbl (Arab Light to -$8.00/bbl vs Oman/Dubai, 3rd straight monthly cut) and Europe by $1.00/bbl, confirming competitive physical Gulf supply and deflating Hormuz risk premium ahead of Sun 23:00 UTC open (Fri FINAL $91.63, $3.37 below $95 gate); IRGC unverified 5-tanker claim is upside tail risk. (Argaam, Nation Thailand, market-data.json)",
-   "verification": "CONFIRMED"
-  },
-  {
-   "date": "2026-12-05",
-   "headline": "Front-month Feb Brent (BZG27.NYM) fell -1.41% (-$1.31) on Fri Dec 4 to settle at $91.63/bbl (5m low $90.00), widening its cushion to $3.37 below the $95 India deployment gate. WTI Jan settled $83.15 (-1.43%; Brent-WTI spread $8.48, vs WTI Feb $9.58 — both <$10); Heating Oil led lower (-3.62%). Weak US NFP (-6,000), prior EIA +3.3M build, and 2027 surplus forecasts overrode the US F-16 crash near Hormuz and Riyadh interceptions. (Sources: market-data.json, TradingView/FXEmpire)",
    "verification": "CONFIRMED"
   }
  ],
@@ -235,7 +235,7 @@
   },
   {
    "period": "2026-12",
-   "summary": "1 signals archived. [2026-12-04] CONFIRMED: Front-month Brent Feb (BZG27.NYM) fell -2.51% Thu to $92.94/bbl and extended -0.52% Fri to $92.46/bbl ($2.54 below the $95 deployment gate); Brent Mar (BZH27) $89.75...",
+   "summary": "1 signals archived. [2026-12-05] Front-month Feb Brent (BZG27.NYM) fell -1.41% (-$1.31) on Fri Dec 4 to settle at $91.63/bbl (5m low $90.00), widening its cushion to $3.37 below the $95 India deployment gate....",
    "signal_count": 1,
    "auto": true
   }

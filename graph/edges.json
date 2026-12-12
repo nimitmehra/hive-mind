@@ -1,5 +1,5 @@
 {
- "last_updated": "2026-12-11",
+ "last_updated": "2026-12-12",
  "edges": [
   {
    "from": "aluminum",
@@ -158,18 +158,19 @@
   {
    "from": "brent-crude",
    "to": "indian-oil-marketing",
-   "weight": 8.5,
+   "weight": 9.0,
    "directness": 1,
-   "last_activated": "2026-12-11",
+   "last_activated": "2026-12-12",
    "type": "cost_pressure",
    "added": "2026-11-16",
    "rationale": "Frozen pump prices make OMC margins a direct function of crude: BPCL −5.6% on the week to 13 Nov with Brent ~$95–97 (~90% crisis share, 13 Nov markets.md); proposed 15 Nov and 16 Nov.",
-   "activation_count": 6,
+   "activation_count": 7,
    "context_2026-11-19": "16–19 Nov: IOC/BPCL/HPCL +1.5–1.9% since Friday as Brent fell ~$3.7 (frozen pump prices; markets.md E confirming signal). [formula 6.0; CONFIRMED → max(old, formula)]",
    "context_2026-11-20": "20 Nov: OMCs +1.6–1.9% as Brent fell to ~$90.9 — pairing is our observation; no OMC-specific story (IND). [activation at unchanged weight: reported/preparation/rhetoric or tangential]",
    "context_2026-12-08": "Confirmed Dec 8 OMC relief rally (IOC/HPCL/BPCL up to +3%) as Brent broke below $90/bbl ($89.65 live), widening marketing margins; conservative +1.5 adjustment.",
    "context_2026-12-09": "Confirmed >2% rally in IOC/BPCL/HPCL on Dec 8 as Brent held near $90 and Saudi Aramco cut Jan Asia OSPs.",
-   "context_2026-12-11": "Brent -3.15% to $87.34/bbl deeply cushions OMC margins -$22.66 below $110 freeze gate (CONFIRMED)"
+   "context_2026-12-11": "Brent -3.15% to $87.34/bbl deeply cushions OMC margins -$22.66 below $110 freeze gate (CONFIRMED)",
+   "context_2026-12-12": "CONFIRMED: sub-$85 Brent + ₹92.45 INR delivers OMC marketing-margin relief with unchanged retail fuel prices"
   },
   {
    "from": "brent-crude",
@@ -270,11 +271,11 @@
   {
    "from": "brent-crude",
    "to": "us-10y-yield",
-   "weight": 7.0,
+   "weight": 7.5,
    "directness": 1,
-   "last_activated": "2026-12-02",
+   "last_activated": "2026-12-12",
    "added": "2026-09-14",
-   "activation_count": 8,
+   "activation_count": 9,
    "type": "energy_cpi_passthrough_gasoline_27pct_fueloil_52pct_10y_4_97",
    "rationale": "Aug CPI energy +16.3% y/y drove the 0.4% m/m print that repriced the curve (+33bp 1M) — a direct oil→yields channel the graph lacked (BLS; CME/centralbank.watch). 1st order; 6.0.",
    "note_2026-09-17": "+1.0 CONFIRMED: CBO attributes >40% of Q2 PCE inflation to Hormuz/Red Sea energy; 10Y >5% (markets C3, intel B1).",
@@ -283,7 +284,8 @@
    "context_2026-10-26": "WEAKENED on data: Brent +10.4% while the US 10Y fell 21bp and 10Y breakevens stayed flat (2.33→2.34) — the oil→inflation-expectations→yields channel did not transmit this window; yields moved on AI credit and the Fed path. 8.0→7.0 (markets C3/C8).",
    "context_2026-10-31": "2026-10-31: CUT 7.0→6.0. Second consecutive cut. 30 Oct: Dec Brent +2.4%, 10Y −4bp to 4.94%, breakeven flat 2.34%; week: oil +1.6%, 10Y −6bp. Fed Chair Warsh (28 Oct): the oil–rates correlation was 'quite strong, until very recently… Interest rates have rolled over to the downside.' The channel persists via the front end (December hike pricing), so not lower. (CONFIRMED Treasury/FRED/Fed transcript; markets C3/C8)",
    "context_2026-11-03": "2026-11-03: activation, weight HELD at 6.0. On 2 Nov oil moved the long end DOWN via breakevens (T10YIE 2.34→2.29%; real +2bp; 10Y 4.94→4.91%) — the first oil-led long-end move of this run after two AI-led episodes. One session is not a regime; no re-raise after the 31-Oct cut. (markets C3)",
-   "context_2026-12-02": "Brent >$95 inflation impulse layered on hot US JOLTS/ISM pushed US 10Y +13.1 bps to 5.054%, breaching 5.00% gate (+1.0)"
+   "context_2026-12-02": "Brent >$95 inflation impulse layered on hot US JOLTS/ISM pushed US 10Y +13.1 bps to 5.054%, breaching 5.00% gate (+1.0)",
+   "context_2026-12-12": "CONFIRMED: -6.00% Brent drop to $84.77 drove US 10Y par -5 bps to 4.88% (completing Day 3 <5.00%)"
   },
   {
    "from": "cf-industries",
@@ -576,14 +578,14 @@
    "from": "european-ttf-gas",
    "to": "ecb",
    "weight": 9.0,
-   "last_activated": "2026-12-11",
+   "last_activated": "2026-12-12",
    "added": "2026-05-16",
    "context_2026-10-26": "REPORTED: TTF €97 intraday + 3.8% HICP feed the December-hike consensus (Nomura). Held 7.5; activation logged.",
    "context_2026-10-31": "2026-10-31: RAISED 7.5→8.0. ECB (29 Oct) debated a hike, statement cites energy prices 'above the baseline… posing upside risks', energy inflation 18.9%; TTF crossed €100 the day before. (CONFIRMED; intel ISR-A9)",
    "context_2026-11-20": "20 Nov: ECB's Santos Pereira — 'very significant pressures'; gas 'concerns us' (REPORTED words, no policy action) as TTF rose 8% in two days. [activation at unchanged weight: reported/preparation/rhetoric or tangential]",
    "directness": 1,
    "type": "ttf_4_63_percent_acceleration_creeping_pricing_in_lagarde_new_energy_shock_framework",
-   "activation_count": 10,
+   "activation_count": 11,
    "rationale": "TTF €49.86 +4.63% third consecutive daily increase, highest since April. Europe no longer in 'alarm nor relief' mode; ECB Lagarde 'new energy shock' framework operative.",
    "context_2026-11-28": "TTF dropped -4.70% to €83.20/MWh on mild weather & Norway rebound, easing acute energy-spike tail while 17 Dec +25bp remains >90% priced.",
    "context_2026-12-01": "Confirmed TTF +3.17% to €85.83/MWh with >90% swaps pricing Dec 17 25bp ECB hike",
@@ -591,7 +593,8 @@
    "context_2026-12-08": "Refreshed on Dec 7 TTF break below €80/MWh (€77.25-77.35 front-month) vs ECB Moulin hawkish +25bp Dec 17 guidance (91%-98% priced).",
    "context_2026-12-09": "Confirmed TTF rebound toward €79/MWh reinforces >90% market pricing for ECB +25bp hike to 2.75% on Dec 17.",
    "context_2026-12-10": "Confirmed ~€79/MWh front-month TTF and ~60.1%-61% EU storage locking in Dec 17 ECB +25bp hike (>90% priced)",
-   "context_2026-12-11": "TTF +2.88% to €78.14/MWh on 59.4% EU storage locks in Dec 17 ECB +25bp hike (CONFIRMED)"
+   "context_2026-12-11": "TTF +2.88% to €78.14/MWh on 59.4% EU storage locks in Dec 17 ECB +25bp hike (CONFIRMED)",
+   "context_2026-12-12": "CONFIRMED: TTF €74.67 (>€70 active cascade) + 58.4% EU storage keeps Dec 17 ECB +25bp hike priced"
   },
   {
    "from": "european-ttf-gas",
@@ -920,16 +923,17 @@
   {
    "from": "france",
    "to": "iran",
-   "weight": 2.5,
+   "weight": 3.5,
    "directness": 1,
-   "last_activated": "2026-12-11",
+   "last_activated": "2026-12-12",
    "type": "diplomatic_engagement_with_naval_pressure",
    "added": "2026-05-07",
    "rationale": "Macron-Pezeshkian call confirmed; CMA CGM strike (CBS-attributed to Iran, IRGC has NOT claimed) is implicit France-Iran kinetic exchange even though Macron leveraged Maltese-flag technicality.",
    "pre_decay_weight": 4.0,
    "last_decayed": "2026-11-20",
-   "activation_count": 1,
-   "context_2026-12-11": "France-proposed EU IRGC cyber sanctions approved by ambassadors ahead of Dec 14 FAC + joint Beijing Hormuz call with China (CONFIRMED)"
+   "activation_count": 2,
+   "context_2026-12-11": "France-proposed EU IRGC cyber sanctions approved by ambassadors ahead of Dec 14 FAC + joint Beijing Hormuz call with China (CONFIRMED)",
+   "context_2026-12-12": "CONFIRMED: France spearheaded EU ambassador approval of IRGC cyber sanctions for Dec 14 FAC + UN Amb Bonnafont rejected Iran Hormuz control"
   },
   {
    "from": "france",
@@ -958,14 +962,16 @@
   {
    "from": "france",
    "to": "strait-of-hormuz",
-   "weight": 1.5,
+   "weight": 2.0,
    "directness": 1,
-   "last_activated": "2026-05-07",
+   "last_activated": "2026-12-12",
    "type": "naval_deployment",
    "added": "2026-05-07",
    "rationale": "France's Charles de Gaulle CSG transited Suez to Red Sea/Gulf of Aden following CMA CGM San Antonio strike — first European naval-presence shift of cycle. Macron called for Hormuz reopening.",
    "pre_decay_weight": 5.0,
-   "last_decayed": "2026-11-20"
+   "last_decayed": "2026-11-20",
+   "activation_count": 1,
+   "context_2026-12-12": "CONFIRMED diplomatic signal: French UN Amb Bonnafont signaled post-ceasefire multinational Hormuz coalition role"
   },
   {
    "from": "france",
@@ -1222,7 +1228,7 @@
    "from": "houthis",
    "to": "saudi-arabia",
    "weight": 10.0,
-   "last_activated": "2026-12-09",
+   "last_activated": "2026-12-12",
    "added": "2026-09-14",
    "note_2026-07-30": "Activation bump 9.0->9.5 on the confirmed Saudi coalition counterstrike (25 Jul) + Houthi missiles at Yanbu — the front is now openly kinetic both ways.",
    "note_2026-09-14": "CONFIRMED Houthi strikes on Jazan/Abha/Najran energy sites (73 wounded, 8 Sep); Sharurah 13 Sep (intel A9)",
@@ -1242,7 +1248,7 @@
    "context_2026-11-20": "19 Nov: PIF Tower in Riyadh — 'material damage to several floors' (Saudi Civil Defence via SPA, CONFIRMED); a direct Houthi missile hit REPORTED by three Reuters sources; Fri 20 Nov more drones/missile intercepted (coalition). SADAF/KKIA/Khamis Mushait hit claims CLAIMED (no weight); the 20-Nov port threat is RHETORIC (no weight). [formula 10.0; CONFIRMED → max(old, formula)]",
    "directness": 1,
    "type": "yanbu_route_under_houthi_guns_perim_seizure_meets_pipeline_outage",
-   "activation_count": 32,
+   "activation_count": 33,
    "rationale": "Distinct from the kinetic edge: the Houthi hold on the Bab el-Mandeb (11 Sep) lands on the same Saudi barrels whose bypass pipeline shut the same day — Yanbu-to-Asia flows (8.1 mb/d in Q2) now transit a proxy-held strait. NBC + EIA/FinanceFeeds flows data. 2nd order; 7.0 per markets.md E.",
    "merged_prior_rationale": "[2026-07-23] UPGRADED 7.0 -> 9.0 — from DECLARATION to CONFIRMED KINETIC. The Houthis struck two Saudi crude tankers (Encelia, Layla; one ablaze, crew safe) on 23 July, confirmed by Saudi SPA (host) + UKMTO (authority) + multiple wires. This crosses the 'first kinetic Houthi attack on a Saudi hull' ",
    "context_2026-11-25": "Confirmed 2nd Riyadh KAFD PIF Tower strike in 6 days (24 Nov, 11 injured)",
@@ -1257,7 +1263,8 @@
    "context_2026-12-05": "3rd consecutive night of Houthi ballistic missile & drone fire intercepted over Riyadh (Dec 5, CONFIRMED)",
    "context_2026-12-07": "Confirmed Dec 6 direct Houthi drone strike on Riyadh's Al Faisaliah Tower + Dec 5-6 Farasan Island port/power strikes",
    "context_2026-12-08": "Refreshed on Dec 7-8 Houthi ballistic missile targeting Riyadh (intercepted ~00:31 local time).",
-   "context_2026-12-09": "Confirmed Houthi projectile strike on Riyadh Kingdom Tower (13 injured) on Dec 9 and Khamis Mushait gas station (4 injured) on Dec 8."
+   "context_2026-12-09": "Confirmed Houthi projectile strike on Riyadh Kingdom Tower (13 injured) on Dec 9 and Khamis Mushait gas station (4 injured) on Dec 8.",
+   "context_2026-12-12": "CONFIRMED: overnight Dec 11-12 Houthi ballistic missile/drone salvo intercepted over Riyadh and western KSA"
   },
   {
    "from": "houthis",
@@ -1986,9 +1993,9 @@
    "to": "strait-of-hormuz",
    "weight": 10.0,
    "directness": 1,
-   "last_activated": "2026-12-05",
+   "last_activated": "2026-12-12",
    "type": "management_not_free_passage_pre_positioning_iran_oman_toll_mechanism_day4_of_14",
-   "activation_count": 11,
+   "activation_count": 12,
    "context_2026-10-13": "CONFIRMED: IRGC claims + published targeting rule (12 Oct) + Vahidi 'strategic red line' (8 Oct). At cap; activation logged.",
    "context_2026-10-26": "CONFIRMED tactics shift (engine-room hits, small-boat RPG, spotter dhows) + PGSA list 124. At cap; activation logged (intel KIN-B2).",
    "context_2026-11-09": "9 Nov: IRGC Navy claims nav aids destroyed in the southern strait and no unauthorised transits (CLAIMED); UKMTO 199-26/200-26 logged (causes unknown). Activation, no weight change.",
@@ -1999,7 +2006,8 @@
    "context_2026-11-25": "Confirmed ~10 tanker strikes in 1 week incl. 3-VLCC Sinokor convoy + 26 tugboats blacklisted",
    "context_2026-11-30": "CONFIRMED: IRGC launched mine-laying USV in Hormuz (destroyed by CENTCOM Nov 29); unverified 3-tanker mine claims",
    "context_2026-12-02": "MT Leader drone targeting confirmed; IRGC 3-tanker mine claim (unverified); 8 shipping bodies oppose PGSA tolls",
-   "context_2026-12-05": "2nd IRGC mine-laying USV launched from Iran central coast into Hormuz (Dec 4, CONFIRMED)"
+   "context_2026-12-05": "2nd IRGC mine-laying USV launched from Iran central coast into Hormuz (Dec 4, CONFIRMED)",
+   "context_2026-12-12": "CONFIRMED: UKMTO Warning 240-26 tanker projectile hit 15 nm NE of Khasab broke 4-day clean streak"
   },
   {
    "from": "irgc",
@@ -3883,12 +3891,14 @@
   {
    "from": "trump",
    "to": "saudi-arabia",
-   "weight": 3.1,
+   "weight": 3.6,
    "directness": 1,
-   "last_activated": "2026-05-27",
+   "last_activated": "2026-12-12",
    "type": "mandatory_abraham_accords_six_nations_scope_expansion_silence_on_the_line_saudi_go_first_irreversible_pathway_to_palestinian_statehood_precondition",
    "pre_decay_weight": 9.0,
-   "last_decayed": "2026-11-20"
+   "last_decayed": "2026-11-20",
+   "activation_count": 1,
+   "context_2026-12-12": "REPORTED (WSJ/ToI/Anadolu): Trump holding final diplomatic-note exchange on US-Saudi Section 123 nuclear pact pending Abraham Accords (+0.5 modest bump)"
   },
   {
    "from": "trump",
@@ -4387,9 +4397,9 @@
    "to": "gold",
    "weight": 9.0,
    "directness": 2,
-   "last_activated": "2026-12-05",
+   "last_activated": "2026-12-12",
    "type": "real_yield_suppression_caps_zero_yield_gold",
-   "activation_count": 8,
+   "activation_count": 9,
    "note_2026-09-17": "+1.0 CONFIRMED data: 10Y >5% ↔ gold −1.1% on Fed day (markets C5).",
    "context_2026-10-26": "WEAKENED/ANNOTATED: real yields −16bp in 3 sessions and gold −4% — sign failed; regime-dependent (inverted since July). 2.5→2.0 (markets C4/E).",
    "context_2026-10-31": "2026-10-31: activation, weight held; relationship INVERTED again — 30 Oct real yield −3bp, gold −3.3% (as on 22–23 Oct). Gold trades Fed-hike pricing and liquidity, not the real-yield level. (markets C4)",
@@ -4397,7 +4407,8 @@
    "context_2026-12-02": "5.054% US 10Y real-yield gravity capped gold flat at $3,624.90 (−0.08%) despite Hormuz mine/drone headlines (+1.0)",
    "context_2026-12-03": "Confirmed 2nd consecutive US 10Y close >5.00% (5.076%) caps gold below $3,700 ($3,686.20) despite Hormuz/Riyadh kinetic events",
    "context_2026-12-04": "Confirmed US 10Y Par at 5.08% (3rd session >5.00%) capping gold during -2.70% margin liquidation (2026-12-04)",
-   "context_2026-12-05": "13:30 UTC -6,000 NFP shock drove ^TNX to 4.996% and triggered instantaneous +$66.40 5-min gold rip / +$129.70 V-reversal (Dec 4, CONFIRMED)"
+   "context_2026-12-05": "13:30 UTC -6,000 NFP shock drove ^TNX to 4.996% and triggered instantaneous +$66.40 5-min gold rip / +$129.70 V-reversal (Dec 4, CONFIRMED)",
+   "context_2026-12-12": "CONFIRMED: 10Y easing to 4.88% lifted gold +$76 off $3,667 low to $3,743.70"
   },
   {
    "from": "us-10y-yield",
@@ -4425,15 +4436,16 @@
   {
    "from": "us-10y-yield",
    "to": "sp-500",
-   "weight": 6.0,
+   "weight": 6.5,
    "directness": 1,
-   "last_activated": "2026-12-05",
+   "last_activated": "2026-12-12",
    "type": "discount_rate",
    "pre_decay_weight": 10.0,
    "last_decayed": "2026-11-20",
-   "activation_count": 2,
+   "activation_count": 3,
    "context_2026-11-29": "CONFIRMED ACTION: US 10Y par jumped +9 bps to 4.94% (6 bps below 5.00% gate) and OCC/FDIC seized $5.9B United Fidelity Bank Fri evening (largest US bank failure since 2024, absorbed by First Citizens), underscoring regional-bank rate-regime stress.",
-   "context_2026-12-05": ">5% 10Y yields driving CCC junk yields >18% (~1,350 bps OAS) and late-cycle credit bifurcation (Dec 4, CONFIRMED)"
+   "context_2026-12-05": ">5% 10Y yields driving CCC junk yields >18% (~1,350 bps OAS) and late-cycle credit bifurcation (Dec 4, CONFIRMED)",
+   "context_2026-12-12": "CONFIRMED: 10Y easing to 4.88% fueled SOX +4.24% and Nasdaq +1.09% rebound"
   },
   {
    "from": "vahidi",

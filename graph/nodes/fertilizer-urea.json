@@ -3,11 +3,11 @@
  "name": "Fertilizer / Urea",
  "type": "commodity",
  "created": "2026-03-23",
- "last_updated": "2026-12-09",
+ "last_updated": "2026-12-12",
  "summary": "Urea / fertiliser, Day 241. A glut, not a shortage: India's 7-Oct tender drew 5.35 Mt of offers at $352–465/t for 1.7 Mt, and rabi opened with urea stocks of 8.33 Mt (+54% y/y). The cascade the graph built in April ($935/t peak) has fully unwound; the risk now is fiscal (subsidy) rather than physical.",
  "current": {
-  "price": "India tender offers $352–465/t CFR (7 Oct)",
-  "driver": "Supply glut; rabi stocks 8.33 Mt (+54% y/y)",
+  "price": "CF $107.03 (-7.39% 1D) | NTR $64.36 (-2.76% 1D)",
+  "driver": "Energy-risk premium unwind (-6% Brent, -4.45% TTF)",
   "delta_1m": "+1.6% (urea); DAP flat at multi-year highs",
   "regime": "GLUT (26 Oct) — the urea cascade has faded.",
   "cf": "$116.58 (-1.00%)",
@@ -99,6 +99,11 @@
  ],
  "recent_signals": [
   {
+   "date": "2026-12-12",
+   "headline": "Fertilizer equities tumbled on Fri Dec 11 (CF -7.39% to $107.03; NTR -2.76% to $64.36) alongside -6% crude and -4.45% TTF gas as energy-risk premia unwound (Yahoo Finance).",
+   "verification": "CONFIRMED"
+  },
+  {
    "date": "2026-12-09",
    "headline": "Wheat (+4.97% to 580.75 ¢/bu, roll_warning: true) and Corn (+3.60% to 452.75 ¢/bu) spiked on Dec 9, but fertilizer equities declined (CF -1.00% to $116.58; NTR -2.07% to $66.30), confirming non-war agricultural/roll action rather than a Gulf urea/energy-cost shock. (Sources: market-data.json)",
    "verification": "CONFIRMED"
@@ -106,11 +111,6 @@
   {
    "date": "2026-11-20",
    "headline": "Urea, 19–20 Nov: no Middle East granular FOB print after ~$420/t (12 Nov, CommodityScope); a single secondary post has ME November paper at $425/t (6 Nov); Egypt ~$535/t FOB (fertilizerdaily, 9 Nov) after gas cuts. Far below the $800 watch line. (markets.md F)",
-   "verification": "REPORTED"
-  },
-  {
-   "date": "2026-11-19",
-   "headline": "Urea, 16–19 Nov: no new Middle East granular FOB print (last ~$420/t, 12 Nov, single source); DTN (18 Nov): '5 of 8 Major Fertilizer Prices Edge Higher' (US retail); StoneX: US ammonia/UAN plants 'sold out for months'; CF −4.7% Wed with the commodity rout. Far from the $800 watch.",
    "verification": "REPORTED"
   }
  ],
@@ -147,9 +147,16 @@
   },
   {
    "period": "2026-11",
-   "summary": "1 signals archived. [2026-11-15] Granular urea FOB Middle East ~$420/t (12 Nov) from $440 (6 Nov) — CommodityScope, single aggregator; Egypt $500–535.",
+   "summary": "1 signals archived. [2026-11-19] Urea, 16–19 Nov: no new Middle East granular FOB print (last ~$420/t, 12 Nov, single source); DTN (18 Nov): '5 of 8 Major Fertilizer Prices Edge Higher' (US retail); StoneX: US...",
    "signal_count": 1,
    "auto": true
+  }
+ ],
+ "price_snapshots": [
+  {
+   "date": "2026-12-12",
+   "price": "CF $107.03 (-7.39% 1D)",
+   "trigger": "Daily move >3% (-7.39%): broad energy/fertilizer war-premium unwind"
   }
  ]
 }

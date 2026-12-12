@@ -3,10 +3,10 @@
  "name": "South Korea",
  "type": "country",
  "created": "2026-03-28",
- "last_updated": "2026-12-11",
+ "last_updated": "2026-12-12",
  "summary": "South Korea, Day 266. Korea is at the centre of the AI/chip sell-off, not the war. KOSPI closed below 5,000 on 17 Nov and again on 20 Nov (4,869.96, −5.2%, the lowest since mid-January) as the US AI rout and new US export curbs — Samsung and TSMC pausing some China shipments — hit Samsung and SK hynix; foreigners sold ₩1.14trn on Friday while retail bought. The won is steady (~1,338). The war's channels — oil into inflation and the Fed, and the helium buffer — are not visible in the data, and no fab has cut output for helium. Watch: Samsung or SK hynix helium-driven production halt — not fired.",
  "current": {
-  "price": "KOSPI 5,241.55 (-5.01% Fri Dec 4 FINAL); Samsung -6.07%, SK hynix -6.28%; USD/KRW 1,322.7",
+  "price": "KOSPI 5,064.32 (-5.36% 1D, -5.21% 1M, -26.71% 3M) | SK hynix -8.12% | Samsung -5.89%",
   "delta_1d": "KOSPI +4.88%",
   "delta_1m": "−22.0%",
   "delta_3m": "KOSPI +39.9%; USD/KRW +3.5%",
@@ -15,7 +15,8 @@
   "kospi": "5,075.76 (-5.15% 1D)",
   "usd_krw": "₩1,318.98 (+0.55%)",
   "krw": "1,320.85 (+0.27%)",
-  "usdkrw": "₩1,327.28 (+0.77%)"
+  "usdkrw": "₩1,327.28 (+0.77%)",
+  "driver": "North Asia catch-up sell-off to US AI-financing rout (~95% non-war)"
  },
  "active_triggers": [
   {
@@ -75,6 +76,11 @@
  ],
  "recent_signals": [
   {
+   "date": "2026-12-12",
+   "headline": "KOSPI plunged -5.36% to 5,064.32 on Fri Dec 11 (SK hynix -8.12%, Samsung -5.89%) in a brutal North Asian catch-up sell-off to Thursday's US AI-financing rout before Wall Street's Friday chip rebound (~95% non-war) (Yahoo Finance).",
+   "verification": "CONFIRMED"
+  },
+  {
    "date": "2026-12-11",
    "headline": "KOSPI plunged -5.15% to 5,075.76 on Fri Dec 11 (program-trading sidecar triggered; -26.54% 3M) as Wall Street's AI-financing rout slammed memory leaders (Samsung -5.56%, SK hynix -7.97%); USD/KRW weakened +0.77% to ₩1,327.28. (Source: market-data.json, Straits Times, NDTV Profit)",
    "verification": "CONFIRMED"
@@ -102,11 +108,6 @@
   {
    "date": "2026-11-30",
    "headline": "KOSPI surged +4.88% to 5,155.53 live Mon Nov 30 (SK hynix +8.29%, Samsung +4.97%) while USD/KRW strengthened -1.45% to ₩1,324.08 on foreign equity inflows into Korean chips despite $96.50 Brent. (Source: market-data.json, markets.md)",
-   "verification": "CONFIRMED"
-  },
-  {
-   "date": "2026-11-28",
-   "headline": "KOSPI surged +4.34% to 4,915.68 and USD/KRW strengthened -0.72% to 1,333.9 on Fri 27 Nov on US allied 15% tariff-cap relief and memory-chip rally. (Sources: market-data.json)",
    "verification": "CONFIRMED"
   }
  ],
@@ -143,7 +144,7 @@
   },
   {
    "period": "2026-11",
-   "summary": "1 signals archived. [2026-11-27] Iran formally warned South Korea (FM Araghchi call with FM Cho Hyun) over expanding its Cheonghae anti-piracy naval unit toward waters south of Oman; President Lee and FM Cho...",
+   "summary": "1 signals archived. [2026-11-28] KOSPI surged +4.34% to 4,915.68 and USD/KRW strengthened -0.72% to 1,333.9 on Fri 27 Nov on US allied 15% tariff-cap relief and memory-chip rally. (Sources: market-data.json)",
    "signal_count": 1,
    "auto": true
   }
@@ -163,6 +164,11 @@
    "date": "2026-12-11",
    "price": "KOSPI 5,075.76 (-5.15%)",
    "trigger": "Program-trading sidecar triggered on global AI-financing rout (Samsung -5.56%, SK hynix -7.97%)"
+  },
+  {
+   "date": "2026-12-12",
+   "price": "KOSPI 5,064.32 (-5.36% 1D)",
+   "trigger": "Daily move >3% (-5.36%): North Asia tech catch-up rout (SK hynix -8.12%, Samsung -5.89%)"
   }
  ]
 }

@@ -1,0 +1,60 @@
+{
+  "date": "2026-12-12",
+  "edition": "morning",
+  "mode": "production",
+  "workflow_version": "v4.0-plain-english-cards",
+  "models": {
+    "selector": "inherit",
+    "writer": "inherit",
+    "verifier": "inherit"
+  },
+  "total_elapsed_s": 121.9,
+  "brief_words": 2790,
+  "brief_lines": 133,
+  "render_stats": {
+    "total_words": 2781,
+    "total_points": 8,
+    "max_point_words": 176,
+    "market_rows": 8,
+    "critical_lint_count": 0,
+    "warning_lint_count": 0
+  },
+  "rewrites": 0,
+  "final_verify": {
+    "status": "PASS",
+    "items_checked": 42,
+    "fails": [],
+    "flags": [
+      "Glossed '\"dark\" transits' inline as '(ships with tracking transponders turned off)' for cold-reader clarity.",
+      "Glossed 'domestic cyclicals' inline as 'domestic-economy stocks (cyclicals)' for cold-reader clarity."
+    ],
+    "unexplained_jargon": [],
+    "editorial_score_1_to_10": 9
+  },
+  "history": [
+    {
+      "attempt": 1,
+      "write_s": 38.53,
+      "verify_s": 35.82,
+      "render_stats": {
+        "total_words": 2781,
+        "total_points": 8,
+        "max_point_words": 176,
+        "market_rows": 8,
+        "critical_lint_count": 0,
+        "warning_lint_count": 0
+      },
+      "py_crit": [],
+      "py_warn": [],
+      "status": "PASS",
+      "claims_checked": 42,
+      "critical_issues": [],
+      "minor_issues": [
+        "Glossed '\"dark\" transits' inline as '(ships with tracking transponders turned off)' for cold-reader clarity.",
+        "Glossed 'domestic cyclicals' inline as 'domestic-economy stocks (cyclicals)' for cold-reader clarity."
+      ],
+      "unexplained_jargon": [],
+      "clarity_score": 9
+    }
+  ]
+}

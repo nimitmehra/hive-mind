@@ -3,14 +3,14 @@
  "name": "Taiwan (TSMC)",
  "type": "country",
  "created": "2026-03-28",
- "last_updated": "2026-12-11",
+ "last_updated": "2026-12-12",
  "summary": "Taiwan, Day 266. TAIEX fell 6.23% to 36,033.29 on 20 Nov after −4.4% the day before — −17.5% on the week, Bloomberg's worst week since 1991 — as the US AI/chip rout (the AMD short report, Anthropic's IPO 'sell the news') met a direct hit to Taiwan's champions: new US rules closing a manufacturing loophole, with TSMC tightening China AI-chip curbs and pausing some shipments. TSMC is −15% on the week. Friday's fall was driven more by local dealer hedging than by foreign selling, which eased after Thursday's NT$76.6bn. It is not a record day (−6.03% on 16 Nov). There is no helium- or gas-driven production change and no war link (~0%). The war reaches Taiwan through the AI financing cycle, US rates and export policy, not supply. Watch: TSMC helium/gas allocation change — not fired.",
  "current": {
-  "price": "TAIEX 40,963.46 (-2.57% Fri Dec 4 FINAL); TSMC NT$2,260 (-2.38%)",
+  "price": "TAIEX 36,814.39 (-5.31% 1D, -14.57% 1M, -20.29% 3M) | TSMC -4.74%",
   "delta_1d": "+4.61%",
   "delta_1m": "−17.5% w/w (vs 43,675.12 on 13 Nov)",
   "delta_3m": "+27.5%",
-  "driver": "Wall Street AI/SOX −7.88% spillover; ~0% war share.",
+  "driver": "North Asia semiconductor catch-up rout (~95% non-war)",
   "status": "No helium-driven allocation change; war ~0%",
   "taiex": "36,814.39 (-5.31% 1D)",
   "tsmc": "2,140.00 TWD (-5.31%)",
@@ -66,6 +66,11 @@
  ],
  "recent_signals": [
   {
+   "date": "2026-12-12",
+   "headline": "TAIEX plunged -5.31% to 36,814.39 on Fri Dec 11 (TSMC -4.74%) in a North Asian semiconductor catch-up sell-off to Thursday's US AI-financing shock (~95% non-war) (Yahoo Finance).",
+   "verification": "CONFIRMED"
+  },
+  {
    "date": "2026-12-11",
    "headline": "Taiwan TAIEX tumbled -5.31% to 36,814.39 on Fri Dec 11 (-14.57% 1M, -20.29% 3M; TSMC -4.74%) on global AI-capex financing contagion from the Nscale/Anthropic halt and SOX -4.69% drop. (Source: market-data.json, Free Press Journal)",
    "verification": "CONFIRMED"
@@ -93,11 +98,6 @@
   {
    "date": "2026-12-01",
    "headline": "Taiwan TAIEX gained +1.02% to 41,540.04 on Dec 1 with TSMC flat at NT$2,280 (0.00%); zero helium supply-chain disruption priced (market-data.json).",
-   "verification": "CONFIRMED"
-  },
-  {
-   "date": "2026-11-30",
-   "headline": "TAIEX jumped +4.61% to 41,119.55 live Mon Nov 30 led by TSMC +4.59% (NT$2,280) on global AI/chip bargain-hunting. (Source: market-data.json, markets.md)",
    "verification": "CONFIRMED"
   }
  ],
@@ -134,7 +134,7 @@
   },
   {
    "period": "2026-11",
-   "summary": "1 signals archived. [2026-11-28] TAIEX rose +0.40% to 39,308.08 and TSMC gained +1.63% to NT$2,180 on Fri 27 Nov on tariff-cap relief and chip rebound. (Sources: market-data.json)",
+   "summary": "1 signals archived. [2026-11-30] TAIEX jumped +4.61% to 41,119.55 live Mon Nov 30 led by TSMC +4.59% (NT$2,280) on global AI/chip bargain-hunting. (Source: market-data.json, markets.md)",
    "signal_count": 1,
    "auto": true
   }
@@ -169,6 +169,11 @@
    "date": "2026-12-11",
    "price": "TAIEX 36,814.39 (-5.31%)",
    "trigger": "AI-financing contagion from Nscale/Anthropic halt and SOX -4.69% (TSMC -4.74%)"
+  },
+  {
+   "date": "2026-12-12",
+   "price": "TAIEX 36,814.39 (-5.31% 1D)",
+   "trigger": "Daily move >3% (-5.31%): North Asia chip sell-off (TSMC -4.74%)"
   }
  ]
 }
