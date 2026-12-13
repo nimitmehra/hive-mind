@@ -1,0 +1,11 @@
+# Verification Report — 2026-12-13 (Morning Edition)
+
+**Verdict:** `FLAG` | **Claims Checked:** 42 | **Clarity:** 9.5/10 | **Corrections Applied:** 1
+
+## Check Summary
+- **V1 — Python Linter Gate:** `PASS` (0 `critical_lint_errors`; 1 soft warning: 2,925 words vs. 2,800 soft cap).
+- **V2 — Factual, Numeric & Calendar Provenance:** `PASS`. All 10 Markets table rows match `market_data_compact` and Stage-1 (`BZG27.NYM` $84.77 / -6.00%, `CLF27.NYM` $77.20 / -5.75%, US 10Y par yield 4.88% / -0.05 pp, `^GSPC` 7,066.17 / +0.28%, `^SOX` 9,167.84 / +4.24%, `^VIX` 23.25 / -11.36%, `^NSEI` 25,921.80 / +0.79%, `^NSEBANK` 64,552.90 / +1.07%, USD/INR ₹92.45 Fri / ₹92.42 Sun / -0.35%, `GC=F` $3,743.70 / -0.06%). Continuous-contract roll anomalies (`BZ=F`, `CL=F`, `TTF=F`, `RB=F`) and `^IRX` 3M T-bill mix-up were properly avoided. Upcoming dates (Mon Dec 14 – Thu Dec 17) align with `exchange_calendar`.
+- **V3 — Causal & Economic Logic:** `PASS`. Supply/discount-driven oil drop, bond-buying -> lower-yield disinflation mechanics, jet-fuel refining-margin (`~$60/bbl`) squeeze despite cheaper crude, and India's tanker waiver logic are all economically sound.
+- **V4 — Epistemic Tag Discipline & Deployment Accuracy:** `FLAG` (1 minor polish). Houthi claims are properly attributed and hedged; unverified IRGC mine and Fujairah liveblog headlines were excluded. Corrected Card 3 from "Saudi Aramco reported no damage or lost oil flow" to "neither Saudi Aramco nor Saudi state media confirmed any damage or lost oil flow" to match Stage-1 precisely. All 3 India Cash-Deployment Check rows (`Met`, `Met`, `Narrowing`) match Stage-1 verbatim.
+- **V5 — Plain-English Readability & Cold-Reader Comprehension:** `PASS` (0 unexplained jargon items). Specialist concepts (`Marja al-Taqlid`, `VIX`, `Brent`/`WTI`, Treasury yield threshold, refining margins) are explained cleanly inline, all 9 cards orient a cold reader with clear backstories and concrete dated triggers, and zero wire buzzwords appear.
+- **V6 — Edition Scope, Balance & Completeness:** `PASS`. Balanced 5/4 split between geopolitical/war and energy/markets/India, includes `What didn't happen`, explains why the 3 deployment rules exist, and contains zero pipeline plumbing.

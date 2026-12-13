@@ -1,0 +1,60 @@
+{
+  "date": "2026-12-13",
+  "edition": "morning",
+  "mode": "production",
+  "workflow_version": "v4.0-plain-english-cards",
+  "models": {
+    "selector": "inherit",
+    "writer": "inherit",
+    "verifier": "inherit"
+  },
+  "total_elapsed_s": 160.87,
+  "brief_words": 2932,
+  "brief_lines": 141,
+  "render_stats": {
+    "total_words": 2925,
+    "total_points": 9,
+    "max_point_words": 170,
+    "market_rows": 10,
+    "critical_lint_count": 0,
+    "warning_lint_count": 1
+  },
+  "rewrites": 0,
+  "final_verify": {
+    "status": "FLAG",
+    "items_checked": 42,
+    "fails": [],
+    "flags": [
+      "Card 3 (Houthi strikes): Changed 'while Saudi Aramco reported no damage or lost oil flow' to 'while neither Saudi Aramco nor Saudi state media confirmed any damage or lost oil flow' to match Stage-1 ground truth verbatim (absence of confirmation rather than an affirmative Aramco statement)."
+    ],
+    "unexplained_jargon": [],
+    "editorial_score_1_to_10": 9.5
+  },
+  "history": [
+    {
+      "attempt": 1,
+      "write_s": 37.61,
+      "verify_s": 53.2,
+      "render_stats": {
+        "total_words": 2925,
+        "total_points": 9,
+        "max_point_words": 170,
+        "market_rows": 10,
+        "critical_lint_count": 0,
+        "warning_lint_count": 1
+      },
+      "py_crit": [],
+      "py_warn": [
+        "Total rendered brief is 2925 words (slightly above 2800 soft cap)."
+      ],
+      "status": "FLAG",
+      "claims_checked": 42,
+      "critical_issues": [],
+      "minor_issues": [
+        "Card 3 (Houthi strikes): Changed 'while Saudi Aramco reported no damage or lost oil flow' to 'while neither Saudi Aramco nor Saudi state media confirmed any damage or lost oil flow' to match Stage-1 ground truth verbatim (absence of confirmation rather than an affirmative Aramco statement)."
+      ],
+      "unexplained_jargon": [],
+      "clarity_score": 9.5
+    }
+  ]
+}

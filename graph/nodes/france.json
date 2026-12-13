@@ -3,10 +3,10 @@
  "name": "France",
  "type": "country",
  "created": "2026-05-07",
- "last_updated": "2026-12-12",
+ "last_updated": "2026-12-13",
  "summary": "France, Day 241. Diplomacy abroad, crisis at home. Foreign Minister Barrot joined the R4+E3+Italy meeting in Istanbul (23 Oct) that opposed a new strike on Iran. At home, riots (17 and 24 Oct), a 10Y OAT above 5% and a ~150–170bp spread to Bunds make France the euro area's main market risk before the 3-Nov budget vote. No direct France–Iran channel; the French carrier has not entered Hormuz.",
  "current": {
-  "status": "Day 282: EU ambassadors cleared France-led IRGC cyber sanctions for Dec 14 FAC; UN Amb Bonnafont rejects Iran Hormuz control & signals post-ceasefire coalition role"
+  "status": "Day 283: France-led EU FAC IRGC cyber sanctions set for formal adoption Mon Dec 14; CSG stays outside Hormuz proper."
  },
  "active_triggers": [
   {
@@ -20,11 +20,20 @@
    ],
    "added": "2026-05-07",
    "notes": "REVIEWED 2026-10-13 — STAYS WATCHING — no October position found.",
-   "note_2026-12-06": "[reviewed, stays watching] No Hormuz entry; Paris focused on Dec 14 EU sanctions.",
-   "note_2026-12-09": "[reviewed, stays watching] Dec 9: No French naval/CSG entry into Hormuz proper; Paris focused on Dec 14 FAC and IRGC cyber sanctions. Stays WATCHING."
+   "note_2026-12-09": "[reviewed, stays watching] Dec 9: No French naval/CSG entry into Hormuz proper; Paris focused on Dec 14 FAC and IRGC cyber sanctions. Stays WATCHING.",
+   "note_2026-12-13": "[reviewed, stays watching] No French CSG movement into Hormuz proper; Paris focused on Mon Dec 14 EU FAC cyber sanctions. Stays watching."
   }
  ],
  "top_edges": [
+  {
+   "to": "irgc",
+   "type": "eu_cyber_sanctions_shahid_kaveh_dec2026",
+   "weight": 3.5,
+   "directness": 1,
+   "last_activated": "2026-12-13",
+   "activation_count": 1,
+   "context": "France-led EU Foreign Affairs Council cyber sanctions package (asset freezes/travel bans on 3 individuals + 1 entity tied to IRGC Shahid Kaveh / CyberAveng3rs) cleared by EU ambassadors for formal Mon Dec 14 adoption. (Source: European Council/EEAS, Clash Report)"
+  },
   {
    "to": "iran",
    "type": "diplomatic_engagement_with_naval_pressure",
@@ -73,6 +82,11 @@
  ],
  "recent_signals": [
   {
+   "date": "2026-12-13",
+   "headline": "Ahead of Monday Dec 14's EU Foreign Affairs Council (FAC) in Brussels, EU ambassadors cleared a France-led sanctions package (asset freezes/travel bans) targeting 3 individuals and 1 entity tied to IRGC's Shahid Kaveh cyber unit (CyberAveng3rs) over October's attack on ~700 French supermarkets; formal ministerial adoption set for Dec 14. French CSG remains outside Hormuz proper. (Source: European Council/EEAS, Clash Report)",
+   "verification": "CONFIRMED"
+  },
+  {
    "date": "2026-12-12",
    "headline": "EU ambassadors formally cleared a France-spearheaded cyber-sanctions package (3 IRGC individuals + 1 entity) ahead of the Dec 14 EU FAC over Oct 2026 cyberattacks on ~700 French supermarkets (Global Banking & Finance, SBS — CONFIRMED). Separately, French UN Amb Jérôme Bonnafont told VOA (Dec 11-12) Iran has 'no legal right' to control Hormuz or impose tolls and signaled France is ready to join a defensive multinational Hormuz coalition once a ceasefire is established (VOA/Eurasia Review — CONFIRMED).",
    "verification": "CONFIRMED"
@@ -100,11 +114,6 @@
   {
    "date": "2026-12-06",
    "headline": "E3 (France, Germany, UK) aligned on preparing fresh Iran cyber-sanctions ahead of Dec 14 EU Foreign Affairs Council; no French CSG Hormuz entry reported. (Europa.eu, EU Insider)",
-   "verification": "REPORTED"
-  },
-  {
-   "date": "2026-12-05",
-   "headline": "Paris is pushing a mid-December EU Foreign Affairs Council sanctions package targeting IRGC-attributed cyber-sabotage (including French supermarket refrigeration attacks) alongside maritime designations, and drafted a UNSC resolution merging the Lebanon-Israel security framework with UNSCR 1701 for UNIFIL's transition. No French CSG Hormuz entry. (Sources: EU Reporter, Arab News, The New Arab, Security Council Report)",
    "verification": "REPORTED"
   }
  ],
@@ -135,7 +144,7 @@
   },
   {
    "period": "2026-12",
-   "summary": "1 signals archived. [2026-12-04] CONFIRMED (Bassam al-Hassan charged) / REPORTED (EU Iran cyber-sanctions push): France is leading a push for targeted EU sanctions against Iran over cyberattacks on European...",
+   "summary": "1 signals archived. [2026-12-05] Paris is pushing a mid-December EU Foreign Affairs Council sanctions package targeting IRGC-attributed cyber-sabotage (including French supermarket refrigeration attacks)...",
    "signal_count": 1,
    "auto": true
   }

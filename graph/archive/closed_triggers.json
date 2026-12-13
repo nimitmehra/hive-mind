@@ -3390,6 +3390,22 @@
    "note_2026-11-05": "[reviewed, stays watching] NEAR-FIRE, PENDING ONE PRINT — fresh run 2–4 Nov: closes 4.91 / 4.95 / 4.90% (Treasury par) ✔; HY OAS base 3.44 (30 Oct) → 3.43 (2 Nov) → 3.40 (3 Nov) → 4 Nov unpublished at 11:24 IST (ETF proxy ~10–15bp tighter). Fires when FRED prints 4-Nov HY OAS ≤3.44%. Note the driver this time: breakevens −4bp on the oil fall, spreads tighter — not a growth scare. (intel MAC-A4; CoS R3)",
    "status_changed": "2026-11-06",
    "note_2026-11-06": "[watching → fired] FIRED. The trigger's own 5-Nov note set the test: a fresh three-close run (2–4 Nov: 4.91 / 4.95 / 4.90%, Treasury par ✔) with HY OAS at or below its level the day before the run (30 Oct 3.44%). FRED printed 4-Nov HY OAS 3.32% (IG 0.91%), tighter on every day of the run ✔. A sixth close followed on 5 Nov (4.84%; 2Y −12bp to 4.46%). CAVEAT for the record: the condition was met in a benign way (oil-driven breakevens, tighter credit on 2–4 Nov) and is now being extended in a stressed way (5 Nov flight to safety after the AI crash; HYG −0.3%, so the unpublished 5-Nov OAS is probably wider). Successor watch added (HY OAS >3.75% while 10Y <5%). (intel MAC-A4; CoS fred-check)"
+  },
+  {
+   "condition": "HY OAS (FRED) prints above 3.75% on any day by 30 Nov while the US 10Y stays below 5% — the yield rally turns from benign (oil, tighter credit) to stressed (flight to safety, wider credit)",
+   "status": "fired",
+   "cascade": [
+    "sp-500",
+    "fii-flows",
+    "india",
+    "fed"
+   ],
+   "added": "2026-11-06",
+   "notes": "Successor to the fired 'three closes below 5% with HY OAS not widening' (fired 6 Nov on 2–4 Nov data, OAS 3.32%). Thursday's 4.84% came with the AI crash and HYG −0.3%. Base: 3.32% (4 Nov). (intel MAC-A4)",
+   "note_2026-11-26": "[reviewed, stays watching] NOT FIRED (2026-11-26): 10Y par 4.85% (4th close <5.00%); FRED timed out, secondary YCharts HY OAS 3.72% (24 Nov, REPORTED), HYG/LQD orderly.",
+   "status_changed": "2026-11-28",
+   "status_detail": "FRED BAMLH0A0HYM2 confirmed 3.77% (>3.75%) with 10Y par <5.00% (4.94%)",
+   "note_2026-11-28": "[watching → fired] FIRED (2026-11-28): Official FRED BAMLH0A0HYM2 printed 3.77% (25-26 Nov, >3.75% threshold) while US 10Y Treasury par stayed <5.00% (4.85% on 25 Nov, 4.94% on 27 Nov). HYG ($76.61, +0.12%) remains orderly, so stress is modest/early rather than disorderly."
   }
  ],
  "vahidi": [
