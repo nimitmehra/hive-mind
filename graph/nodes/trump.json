@@ -3,10 +3,10 @@
  "name": "Donald Trump",
  "type": "person",
  "created": "2026-03-30",
- "last_updated": "2026-12-13",
+ "last_updated": "2026-12-14",
  "summary": "Trump, Day 266. The decision on a new round of strikes is his, and on Thu 19 Nov he put it past New Year in his own words to three outlets — 'Well, I'll talk to you about it after the beginning of the year' and 'We've got time' (Reuters), 'I am not rushing into any decision' (Axios/Channel 12), 'We'll see what happens after January 1' (Fox). That is rhetoric, not a ruling-out: Axios says he is still weighing a joint operation with Israel that 'could include' Pickaxe Mountain and could change his mind, and CBS (one outlet, 20 Nov) reports an assault option 'in the short term'. It replaces his 18-Nov 'finish it off — soon' as his latest timeline. He has not owned the 17-Nov Qeshm strike on the record, posted nothing on Iran in the window, and says Iran is 'looking at gases, looking at bio' (Tehran: 'fraudulent'). In Shenzhen he named Hormuz and Iran's nuclear programme as shared US–China interests; China's readouts did not. Watches: ceasefire deal — not fired; Kharg ground operation — not fired.",
  "current": {
-  "status": "Day 283: Signed clean CR Dec 12 through Mar 19, 2027; 'no rush' on Iran deal; hosting Miami G20 Dec 14-15 (Modi bilateral, Xi meeting, Vietnam trade deal); reported hold on Saudi 123 nuclear notes.",
+  "status": "Day 284: Hosting Miami G20 (Dec 14-15, Xi & Modi attending); threatened NDAA veto over Iran restrictions ('finish it all off'); met KSA DefMin Khalid bin Salman; said India-US trade deal 'very close'",
   "posture": "Uses ambiguity as leverage; blames Iran for oil before the midterms; endorses Netanyahu; declines to strike the Houthis."
  },
  "active_triggers": [
@@ -20,8 +20,8 @@
     "sp-500"
    ],
    "added": "2026-03-30",
-   "note_2026-11-20": "[reviewed, stays watching] NOT FIRED — no order; Trump defers any Iran decision to 'after the beginning of the year' (19 Nov; RHETORIC). (intel DIP A-1)",
-   "note_2026-12-08": "[reviewed, stays watching] WATCHING — No ground op ordered; Night 18 mainland pause continues."
+   "note_2026-12-08": "[reviewed, stays watching] WATCHING — No ground op ordered; Night 18 mainland pause continues.",
+   "note_2026-12-14": "[reviewed, stays watching] Dec 14: NDAA veto threat and 'finish it all off' are rhetoric; no ground op ordered. Stays watching."
   },
   {
    "condition": "Trump announces ceasefire deal",
@@ -35,8 +35,8 @@
    ],
    "added": "2026-03-30",
    "notes": "REVIEWED 2026-10-13 — STAYS WATCHING — no Iran deal; the 'energy ceasefire' (11 Oct) is Russia–Ukraine and unconfirmed by Moscow.\n[prior] REVIEWED 2026-09-22 — STAYS WATCHING — 'open to meeting' is not a deal; Iran has not acknowledged the offer.\n[prior] REVIEWED 2026-09-17 — STAYS WATCHING — 'they want to make a deal' ≠ a deal; Rezaei: 'Period!'",
-   "note_2026-12-05": "[reviewed, stays watching] Reagan Forum speech maintains 'lasting deal' ultimatum; no strike order after Dec 4 F-16 crash (Night 15 pause).",
-   "note_2026-12-08": "[reviewed, stays watching] WATCHING — No ceasefire announced; Trump Kennedy Center remarks are rhetoric, not a negotiated deal."
+   "note_2026-12-08": "[reviewed, stays watching] WATCHING — No ceasefire announced; Trump Kennedy Center remarks are rhetoric, not a negotiated deal.",
+   "note_2026-12-14": "[reviewed, stays watching] Dec 14: No ceasefire deal announced at Miami G20 opening. Stays watching."
   }
  ],
  "top_edges": [
@@ -86,6 +86,15 @@
    "context": "Defense equities −12% 1M (ITA/LMT) on Trump's 'war ends immediately after our election' (9 Sep) + Rubio's 25-Aug 'strikes → sanctions' — the market pricing the political calendar over the battlefield. 2 sources (yfinance prices; Axios/Al Jazeera statements). 2nd order; initial 4.0 per markets.md E."
   },
   {
+   "to": "saudi-arabia",
+   "type": "mandatory_abraham_accords_six_nations_scope_expansion_silence_on_the_line_saudi_go_first_irreversible_pathway_to_palesti",
+   "weight": 4.5,
+   "directness": 1,
+   "last_activated": "2026-12-14",
+   "activation_count": 2,
+   "context": "Confirmed Dec 13 Doral bilateral with Saudi DefMin Khalid bin Salman (MBS skipped G20); Trump warned Houthis and pushed Abraham Accords while Khalid urged Iran de-escalation"
+  },
+  {
    "to": "united-states",
    "type": "commander_in_chief_wicker_perception_of_weakness_bipartisan_bad_deal_skepticism_domestic_political_constraint_on_how_sof",
    "weight": 3.9,
@@ -93,15 +102,6 @@
    "last_activated": "2026-06-10",
    "activation_count": 0,
    "context": "2026-06-10: Trump as commander-in-chief ordered the 9-June CENTCOM 'warning shot' on ~20 Iranian air-defense sites and used US leverage to cap Israel's second strike — calibrated, zero-US-casualty stand-down management of the war's sharpest escalation."
-  },
-  {
-   "to": "saudi-arabia",
-   "type": "mandatory_abraham_accords_six_nations_scope_expansion_silence_on_the_line_saudi_go_first_irreversible_pathway_to_palesti",
-   "weight": 3.6,
-   "directness": 1,
-   "last_activated": "2026-12-12",
-   "activation_count": 1,
-   "context": "REPORTED (WSJ/ToI/Anadolu): Trump holding final diplomatic-note exchange on US-Saudi Section 123 nuclear pact pending Abraham Accords (+0.5 modest bump)"
   },
   {
    "to": "pakistan",
@@ -113,6 +113,11 @@
   }
  ],
  "recent_signals": [
+  {
+   "date": "2026-12-14",
+   "headline": "At Trump National Doral in Miami (Dec 13-14) ahead of the G20 Summit, Trump threatened to veto the $1.15T NDAA if Democrats attach Iran war-authorization curbs ('we may go offensive and just finish it all off'), met Saudi Defense Minister Prince Khalid bin Salman (warning Washington 'cannot accept' Houthi strikes on KSA and 'may have to do something' without ordering CENTCOM strikes, while pressing Abraham Accords), deferred renewed Israel-Iran strikes as 'up to them,' and said an India-US trade deal is 'very close.' (Source: Anadolu, Reuters, Arab News, JPost, CNBC)",
+   "verification": "CONFIRMED"
+  },
   {
    "date": "2026-12-13",
    "headline": "President Trump signed the clean stopgap funding bill on Dec 12 through Mar 19, 2027, preserving unrestricted Iran naval blockade funding. Ahead of the Dec 14-15 Miami G20 summit, Trump confirmed a bilateral meeting with PM Modi ('US-India trade deal going fine') and is expected to meet China's Xi Jinping and sign a Vietnam trade deal, while maintaining a 'no rush' posture on an Iran diplomatic deal or regime change. (Source: Al Jazeera, CNBC, The Indian Express, Iran International, SCMP)",
@@ -141,11 +146,6 @@
   {
    "date": "2026-12-08",
    "headline": "At the 49th Kennedy Center Honors on Dec 7, President Trump asserted the US no longer needs to 'deal with Iran,' claiming Tehran's economy and military are broken by US pressure and the naval blockade, while stopping short of declaring an end to the campaign (RHETORIC). Israel's Channel 12 reported Trump declined a call from caretaker PM Netanyahu pushing for fresh strikes; a White House official denied the snub but confirmed Trump has no immediate plans to resume major strikes and prefers waiting for Israel's coalition transition. On Truth Social, Trump warned a Dec 11 shutdown would impact Ukraine and global troop deployments more than Iran ops. (Sources: Jerusalem Post, Anadolu Agency, ABP Live)",
-   "verification": "CONFIRMED"
-  },
-  {
-   "date": "2026-12-07",
-   "headline": "White House messaging from the Reagan National Defense Forum (Trump, CIA Director Ratcliffe) and NATO sidelines (Rubio) hardened into a 'no immediate need for strikes or a deal' doctrine, relying on the US naval blockade ('Operation Economic Outcast') to compress Iranian oil revenue while mainland bombing stays paused at 17 nights. CENTCOM's F-16 friendly-fire ruling removed political pressure for retaliatory strikes. (Sources: The Guardian, CBS News, Times of Israel)",
    "verification": "CONFIRMED"
   }
  ],
@@ -182,7 +182,7 @@
   },
   {
    "period": "2026-12",
-   "summary": "1 signals archived. [2026-12-06] Reagan Forum messaging: Ratcliffe framed Trump as exercising \"strategic patience\" while Trump warned strikes could come \"very quickly, very soon\" yet reportedly urged Netanyahu...",
+   "summary": "1 signals archived. [2026-12-07] White House messaging from the Reagan National Defense Forum (Trump, CIA Director Ratcliffe) and NATO sidelines (Rubio) hardened into a 'no immediate need for strikes or a...",
    "signal_count": 1,
    "auto": true
   }

@@ -1,0 +1,91 @@
+{
+  "date": "2026-12-14",
+  "edition": "morning",
+  "mode": "production",
+  "workflow_version": "v4.0-plain-english-cards",
+  "models": {
+    "selector": "inherit",
+    "writer": "inherit",
+    "verifier": "inherit"
+  },
+  "total_elapsed_s": 194.21,
+  "brief_words": 2879,
+  "brief_lines": 141,
+  "render_stats": {
+    "total_words": 2877,
+    "total_points": 9,
+    "max_point_words": 180,
+    "market_rows": 8,
+    "critical_lint_count": 0,
+    "warning_lint_count": 1
+  },
+  "rewrites": 1,
+  "final_verify": {
+    "status": "PASS",
+    "items_checked": 48,
+    "fails": [],
+    "flags": [
+      "Total word count is 2,877 words, slightly above the 2,800-word soft cap (non-critical Python linter warning)."
+    ],
+    "unexplained_jargon": [],
+    "editorial_score_1_to_10": 9.5
+  },
+  "history": [
+    {
+      "attempt": 1,
+      "write_s": 32.15,
+      "verify_s": 20.84,
+      "render_stats": {
+        "total_words": 2817,
+        "total_points": 9,
+        "max_point_words": 193,
+        "market_rows": 9,
+        "critical_lint_count": 1,
+        "warning_lint_count": 2
+      },
+      "py_crit": [
+        "The War, Shipping & Diplomacy [card #1]: uses glue word 'Separately' inside what_happened — split unrelated events into separate cards."
+      ],
+      "py_warn": [
+        "The War, Shipping & Diplomacy [card #3]: card is 193 words (target <= 190).",
+        "Total rendered brief is 2817 words (slightly above 2800 soft cap)."
+      ],
+      "status": "FAIL",
+      "claims_checked": 45,
+      "critical_issues": [
+        "[V1 Python Linter Gate] The War, Shipping & Diplomacy [card #1] ('Tanker struck off Oman, resetting the Strait of Hormuz safety clock to zero'): uses banned glue word 'Separately' inside what_happened. Fix in Card Writer JSON: remove 'Separately,' and rephrase to directly contrast the disputed IRGC sea-mine claim with the confirmed projectile hit (e.g., 'In a disputed claim, Iran's Revolutionary Guards said three to five tankers hit sea mines, which the US military's Middle East command flatly denied while maritime monitors logged zero mine blasts.')."
+      ],
+      "minor_issues": [
+        "The War, Shipping & Diplomacy [card #3] ('Trump threatens to veto $1.15 trillion US defense bill over Iran limits') is 193 words (target <= 190 words); trim 5-10 words in Card Writer JSON.",
+        "Total rendered brief is 2,817 words (slightly above the 2,800-word soft cap); trim ~20-30 words across cards so the rendered brief stays <= 2,800 words."
+      ],
+      "unexplained_jargon": [],
+      "clarity_score": 9
+    },
+    {
+      "attempt": 2,
+      "write_s": 47.12,
+      "verify_s": 38.37,
+      "render_stats": {
+        "total_words": 2877,
+        "total_points": 9,
+        "max_point_words": 180,
+        "market_rows": 8,
+        "critical_lint_count": 0,
+        "warning_lint_count": 1
+      },
+      "py_crit": [],
+      "py_warn": [
+        "Total rendered brief is 2877 words (slightly above 2800 soft cap)."
+      ],
+      "status": "PASS",
+      "claims_checked": 48,
+      "critical_issues": [],
+      "minor_issues": [
+        "Total word count is 2,877 words, slightly above the 2,800-word soft cap (non-critical Python linter warning)."
+      ],
+      "unexplained_jargon": [],
+      "clarity_score": 9.5
+    }
+  ]
+}

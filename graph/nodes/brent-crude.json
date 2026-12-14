@@ -3,10 +3,10 @@
  "name": "Brent Crude",
  "type": "commodity",
  "created": "2026-03-23",
- "last_updated": "2026-12-13",
+ "last_updated": "2026-12-14",
  "summary": "Front-month February Brent (BZG27.NYM) eased -0.55% to $94.81/bbl on Dec 3 (Wed settle $95.33), slipping $0.19 back below the $95.00 India deployment gate as Wednesday's bearish EIA +3.3M bbl US crude build and Rystad 2027 surplus warnings offset early bids from the Dec 2 MT Glasgow Hormuz strike and Riyadh missile debris. Curve structure remains contained (Feb–WTI Jan spread $8.06/bbl, Feb–Mar backwardation $2.65/bbl). Continuous BZ=F (-3.33% to $92.16) is a contract-roll distortion. War attribution ~75-80% (Hormuz holds the ~$95 floor; supply/inventory data caps upside).",
  "current": {
-  "price": "$84.77/bbl (Feb 2027 BZG27.NYM, -6.00% 1D, -6.55% 1M) | Mar BZH27 $83.04 | WTI $77.20 | Spread $7.57/bbl (<$10 gate); Monday open faces weekend kinetic stress test; IATA warns 2027 airline fuel bill +18% to $438B on ~$60/bbl jet cracks.",
+  "price": "$85.61/bbl (Feb 2027 BZG27.NYM, +0.99% 1D, -8.47% 1M) | Mar BZH27 $83.79 | WTI CLF27 $77.87 (+0.87%) | Spread $7.74 (<$10 gate); passed Mon <$88 reopen test",
   "delta_1d": "-0.22%",
   "delta_1m": "+1.7% (script, front-month continuous)",
   "delta_vs_4jul": "n/a",
@@ -88,8 +88,8 @@
    "added": "2026-03-24",
    "status_changed": "2026-07-19",
    "notes": "REVIEWED 2026-10-13 — STAYS WATCHING — physical leg met (Dated ~$125–135) but futures peaked $107.33 intraday (12 Oct); not 'Houthi Red Sea entry' (Houthis still spare neutral hulls).\n[prior] REVIEWED 2026-09-22 — STAYS WATCHING — futures $100–102; Houthis have not attacked a non-Saudi hull (day 11/14 of the Krieg test). Physical Oman/Dated >$130 is NOT the trigger (written on futures).\n[prior] REVIEWED 2026-09-17 — STAYS WATCHING — futures $105–109; DATED Brent did print >$130 (Bloomber",
-   "note_2026-12-10": "[reviewed, stays watching] 2026-12-10: WATCHING. BZG27.NYM at $89.93/bbl (-$40.07 below gate) after hefty EIA US inventory builds.",
-   "note_2026-12-11": "[reviewed, stays watching] WATCHING (FURTHER): BZG27.NYM at $87.34/bbl (-$42.66 below gate)."
+   "note_2026-12-11": "[reviewed, stays watching] WATCHING (FURTHER): BZG27.NYM at $87.34/bbl (-$42.66 below gate).",
+   "note_2026-12-14": "[reviewed, stays watching] Dec 14: BZG27.NYM $85.61/bbl (-$44.39 below $130 gate); passed Monday <$88 reopen test. Stays watching."
   }
  ],
  "top_edges": [
@@ -168,6 +168,11 @@
  ],
  "recent_signals": [
   {
+   "date": "2026-12-14",
+   "headline": "Explicit front-month Feb 2027 Brent (BZG27.NYM) rebounded +0.99% to $85.61/bbl (Mar BZH27 $83.79, +0.90%; Jan WTI CLF27 $77.87, +0.87%; Brent-WTI spread $7.74/bbl, <$10 gate), passing the Monday <$88 reopen stress test. Intraday 15m bars peaked at $85.88 (05:30 UTC) on Kuwait/Hormuz headlines before fading, confirming 2027 IEA surplus forecasts and Saudi Jan OSP cuts cap war-premium upside (~55% War / ~45% Macro-Supply). (Source: NYMEX/yfinance, OilPrice.com, Reuters)",
+   "verification": "CONFIRMED"
+  },
+  {
    "date": "2026-12-13",
    "headline": "Explicit Feb 2027 Brent (BZG27.NYM) enters Monday's open at $84.77/bbl (-6.00% Dec 11; Mar BZH27.NYM $83.04; WTI CLF27.NYM $77.20; Brent-WTI spread $7.57/bbl, <$10 gate) facing a weekend kinetic stress test (MT Captain Leon hit, unverified IRGC mine claim, Houthi 5-target KSA salvo). In a major second-order war cascade, IATA's Dec 2026 outlook warned global airline fuel spending will jump +18% to a record $438B in 2027 (34.3% of opex, compressing industry net profits to $13.9B) as cheap hedges expire and jet-fuel crack spreads hold near ~$60/bbl (~3x pre-pandemic). (Source: NYMEX/market-data.json, OilPrice.com/OPIS IATA outlook, gCaptain)",
    "verification": "CONFIRMED"
@@ -195,11 +200,6 @@
   {
    "date": "2026-12-08",
    "headline": "Brent crude broke cleanly below $90/bbl despite Dec 7 Hormuz tanker attacks, settling at $89.89 (-1.9%) on Dec 7 and trading live at $89.65 (-0.27% d/d; -6.27% 1m) on Dec 8, while WTI slipped to $81.26 (-0.40%) and the Brent-WTI spread narrowed to $8.39/bbl. Intraday 1h bars show BZ=F peaked at $93.48 (03:00-04:00 EST Dec 7) on tanker-fire headlines before sliding $4.32/bbl to an overnight low of $89.16 as IEA/Goldman Sachs global surplus forecasts, >80% pre-war Gulf crude loadings, and Saudi Aramco's -$8.00/bbl Asia OSP cut overwhelmed geopolitical risk (~35% war / ~65% non-war surplus attribution). (Sources: market-data.json, Reuters, OilPrice.com)",
-   "verification": "CONFIRMED"
-  },
-  {
-   "date": "2026-12-07",
-   "headline": "Brent edged up +1.52% to $93.02/bbl on Dec 7 (WTI $84.34, +1.43%) on weekend Fujairah/Gulf of Oman tanker headlines and Saudi Aramco's shallower-than-expected -$1/bbl Jan 2027 Arab Light Asia OSP cut (to -$8/bbl vs ~$5/bbl survey expectation). Remains $1.98 below the $95 affordability ceiling, reflecting ample physical Gulf supply despite Houthi strikes on Riyadh. (Sources: market-data.json, OilPrice.com, Argaam)",
    "verification": "CONFIRMED"
   }
  ],
@@ -236,7 +236,7 @@
   },
   {
    "period": "2026-12",
-   "summary": "1 signals archived. [2026-12-06] Saudi Aramco cut Jan 2027 Asia OSPs by $1.00/bbl (Arab Light to -$8.00/bbl vs Oman/Dubai, 3rd straight monthly cut) and Europe by $1.00/bbl, confirming competitive physical...",
+   "summary": "1 signals archived. [2026-12-07] Brent edged up +1.52% to $93.02/bbl on Dec 7 (WTI $84.34, +1.43%) on weekend Fujairah/Gulf of Oman tanker headlines and Saudi Aramco's shallower-than-expected -$1/bbl Jan 2027...",
    "signal_count": 1,
    "auto": true
   }
