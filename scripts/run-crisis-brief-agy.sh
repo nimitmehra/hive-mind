@@ -9,8 +9,8 @@
 #   Step 1  (Neon Low):         6 parallel live-search research desks (4-of-6 tol)
 #   Step 2  (Python + Neon Low):Single-mutator /update-graph via graph_ops.py +
 #                               validate + check_node_budgets + rebuild-viewer
-#   Step 3-4 (Workflow v4.0):   Story Selector [inherit] -> Plain-English 4-Part
-#                               Story Cards [inherit] -> Python render_brief.py ->
+#   Step 3-4 (Workflow v4.1):   Story Selector [inherit] -> Plain-English 2-Part
+#                               + Earned Context/Watch Cards [inherit] -> Python render_brief.py ->
 #                               Reasoning + Plain-English Verifier [inherit]
 #                               + up to 2 surgical JSON retry loops
 #   Step 5  (Gated Publish):    Verifier-gated git commit/push + Telegram/iMessage
@@ -278,12 +278,12 @@ if [ "$SKIP_GRAPH" != "1" ]; then
 fi
 
 # ============================================================================
-# Steps 3-4: Story Selector + Plain-English 4-Part Card Writer + Verifier (v4.0)
+# Steps 3-4: Story Selector + Plain-English 2-Part/Earned-Context Cards + Verifier (v4.1)
 # ============================================================================
-log "--- Steps 3-4: Plain-English 4-Part Story Cards (v4.0) + Verifier Workflow (host=${WRITER_CLI_MODEL:-$WRITER_EFFORT}, tier=$WRITER_WORKFLOW_MODEL) ---"
+log "--- Steps 3-4: Plain-English Cards (v4.1) + Verifier Workflow (host=${WRITER_CLI_MODEL:-$WRITER_EFFORT}, tier=$WRITER_WORKFLOW_MODEL) ---"
 LOG_3="$DIR/logs/agy-crisis-$DATE-$EDITION-3-brief-workflow.log"
 
-PROMPT_3="Run the \`run_workflow\` tool with ScriptPath=\"$DIR/scripts/agy-crisis-brief-workflow.py\", Description=\"Hive Mind v4.0 Plain-English 4-Part Brief + Verifier ($DATE $EDITION)\", and Args={\"date\": \"$DATE\", \"edition\": \"$EDITION\", \"mode\": \"production\", \"cos_model\": \"$WRITER_WORKFLOW_MODEL\", \"writer_model\": \"$WRITER_WORKFLOW_MODEL\", \"verifier_model\": \"$WRITER_WORKFLOW_MODEL\", \"max_rewrites\": $MAX_REWRITES}. Wait for the workflow to finish, then report final STATUS, word count, and file paths. Do not run shell commands or publish."
+PROMPT_3="Run the \`run_workflow\` tool with ScriptPath=\"$DIR/scripts/agy-crisis-brief-workflow.py\", Description=\"Hive Mind v4.1 Plain-English Brief + Verifier ($DATE $EDITION)\", and Args={\"date\": \"$DATE\", \"edition\": \"$EDITION\", \"mode\": \"production\", \"cos_model\": \"$WRITER_WORKFLOW_MODEL\", \"writer_model\": \"$WRITER_WORKFLOW_MODEL\", \"verifier_model\": \"$WRITER_WORKFLOW_MODEL\", \"max_rewrites\": $MAX_REWRITES}. Wait for the workflow to finish, then report final STATUS, word count, and file paths. Do not run shell commands or publish."
 
 run_agy_stage "$WRITER_CLI_MODEL" "$WRITER_EFFORT" "$BRIEF_TIMEOUT" "$LOG_3" "$PROMPT_3"
 EXIT_3=$?
@@ -320,7 +320,7 @@ if [ "$DO_PUBLISH" = "1" ]; then
     log "--- Step 5A: Publish to GitHub ---"
     "$PYTHON" "$DIR/scripts/rebuild-viewer.py" >> "$LOG" 2>&1 || true
     git add graph/ briefs/ viewer.html README.md PLAN.md >> "$LOG" 2>&1
-    git commit -m "Brief $DATE ($EDITION, AGY v4.0, $VERIFY_STATUS)" >> "$LOG" 2>&1 || log "  (nothing to commit)"
+    git commit -m "Brief $DATE ($EDITION, AGY v4.1, $VERIFY_STATUS)" >> "$LOG" 2>&1 || log "  (nothing to commit)"
     git pull --rebase --autostash origin main >> "$LOG" 2>&1 || log "  WARN: git pull --rebase failed (continuing to push)"
     git push origin main >> "$LOG" 2>&1 && log "  ✓ pushed to origin/main" || {
       sleep 5

@@ -111,7 +111,7 @@ def parse_brief(text: str) -> dict[str, Any]:
     if m_card:
         out["lead_headline"] = m_card.group(1).strip()
         card_body = m_card.group(2)
-        wh = re.search(r"^- \*\*What happened today:\*\*\s*(.+)$", card_body, re.MULTILINE)
+        wh = re.search(r"^- \*\*What happened(?:\s+today)?:\*\*\s*(.+)$", card_body, re.MULTILINE)
         wm = re.search(r"^- \*\*Why it matters:\*\*\s*(.+)$", card_body, re.MULTILINE)
         lead_parts = [p.group(1).strip() for p in (wh, wm) if p]
         out["lead_paragraph"] = " ".join(lead_parts) if lead_parts else re.sub(r"\s+", " ", card_body).strip()

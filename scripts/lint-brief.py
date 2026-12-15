@@ -1,17 +1,17 @@
 #!/usr/bin/env python3
 """
-lint-brief.py — Deterministic mechanical linter for rendered Hive Mind Crisis Briefs (v4.0).
+lint-brief.py — Deterministic mechanical linter for rendered Hive Mind Crisis Briefs (v4.1).
 
-Checks rendered Markdown briefs (both new v4.0 4-Part Story Cards and legacy v3 briefs):
+Checks rendered Markdown briefs (v4.1 2-Part Default + Earned Context/Watch, plus backwards-compatible v4.0):
   1. Zero inline bracket provenance tags ([CONFIRMED]/[REPORTED]/[CLAIMED])
   2. Zero internal pipeline / raw ticker jargon (CBOE ^TNX, leg (b), Cascade Watch, etc.)
   3. Zero parenthetical audit clutter ((reported, two sources))
-  4. For v4.0 4-Part Story Cards:
-     - Every `####` story card contains all 4 required bullets:
-       `The backstory:`, `What happened today:`, `Why it matters:`, `What happens next:`
-     - Zero glue-word cramming (`Simultaneously,`, `Meanwhile,`, `Separately,`) inside What happened today
-     - Comfortable total length (target 1,400–2,400w; WARN >2,800w; FAIL >3,100w)
-     - Reasonable per-card length (WARN >195w; FAIL >245w)
+  4. Story card checks:
+     - Every `####` story card contains required `What happened:` (or legacy `What happened today:`)
+       and `Why it matters:` bullets; `Context:` and `Watch:` are strictly optional.
+     - Zero glue-word cramming (`Simultaneously,`, `Meanwhile,`, `Separately,`) inside What happened
+     - Crisp total length (target 1,200–2,100w; WARN >2,250w; FAIL >2,550w)
+     - Reasonable per-card length (WARN >165w; FAIL >205w)
 
 Usage:
     python3 scripts/lint-brief.py briefs/2026-12-07-morning.md
@@ -31,10 +31,10 @@ import re
 import sys
 from typing import Any
 
-TOTAL_WORDS_WARN = 2800
-TOTAL_WORDS_FAIL = 3100
-CARD_WORDS_WARN = 195
-CARD_WORDS_FAIL = 245
+TOTAL_WORDS_WARN = 2250
+TOTAL_WORDS_FAIL = 2550
+CARD_WORDS_WARN = 165
+CARD_WORDS_FAIL = 205
 
 BRACKET_TAG_RE = re.compile(r"\[(?:CONFIRMED|REPORTED|CLAIMED|UPDATED|NEW|UNCHANGED)\b[^\]]*\]", re.I)
 PIPELINE_JARGON_RE = re.compile(
@@ -69,7 +69,7 @@ def lint_brief_text(text: str) -> dict[str, Any]:
             "check": "total_word_count",
             "line": 1,
             "section": "Document",
-            "detail": f"Brief is {total_words} words (hard cap {TOTAL_WORDS_FAIL}; target 1,400–2,400).",
+            "detail": f"Brief is {total_words} words (hard cap {TOTAL_WORDS_FAIL}; target 1,200–2,100).",
         })
     elif total_words > TOTAL_WORDS_WARN:
         warns.append({
@@ -116,10 +116,13 @@ def lint_brief_text(text: str) -> dict[str, Any]:
         if current_card is not None and stripped.startswith("- **"):
             current_card["words"] += wc(stripped)
             for key, prefix in (
-                ("backstory", "- **The backstory:**"),
+                ("context", "- **Context:**"),
+                ("context", "- **The backstory:**"),
+                ("what_happened", "- **What happened:**"),
                 ("what_happened", "- **What happened today:**"),
                 ("why_it_matters", "- **Why it matters:**"),
-                ("what_happens_next", "- **What happens next:**"),
+                ("watch", "- **Watch:**"),
+                ("watch", "- **What happens next:**"),
             ):
                 if stripped.startswith(prefix):
                     body = stripped[len(prefix):].strip()
@@ -131,13 +134,20 @@ def lint_brief_text(text: str) -> dict[str, Any]:
                                 "check": "glue_word_cramming",
                                 "line": lineno,
                                 "section": current_card["headline"],
-                                "detail": f"Glue word `{gm.group(1)}` inside What happened today — split unrelated events into separate cards.",
+                                "detail": f"Glue word `{gm.group(1)}` inside What happened — split unrelated events into separate cards.",
                             })
+                    break
 
     max_card_words = 0
+    cards_with_context = 0
+    cards_with_watch = 0
     for c in cards:
         max_card_words = max(max_card_words, c["words"])
-        for req in ("backstory", "what_happened", "why_it_matters", "what_happens_next"):
+        if c["parts"].get("context"):
+            cards_with_context += 1
+        if c["parts"].get("watch"):
+            cards_with_watch += 1
+        for req in ("what_happened", "why_it_matters"):
             if not c["parts"].get(req):
                 fails.append({
                     "check": f"missing_{req}",
@@ -160,11 +170,28 @@ def lint_brief_text(text: str) -> dict[str, Any]:
                 "detail": f"Story card is {c['words']}w (target <= {CARD_WORDS_WARN}w).",
             })
 
+    if len(cards) >= 5 and cards_with_context > max(4, (len(cards) + 1) // 2):
+        warns.append({
+            "check": "context_overuse",
+            "line": 1,
+            "section": "Section I",
+            "detail": f"{cards_with_context}/{len(cards)} cards include optional Context (target 2–4).",
+        })
+    if len(cards) >= 5 and cards_with_watch > 3:
+        warns.append({
+            "check": "watch_overuse",
+            "line": 1,
+            "section": "Section I",
+            "detail": f"{cards_with_watch}/{len(cards)} cards include optional Watch (target 0–2; dated items belong in Section IV).",
+        })
+
     return {
         "status": "FAIL" if fails else "CLEAN",
         "metrics": {
             "total_words": total_words,
             "story_cards": len(cards),
+            "cards_with_context": cards_with_context,
+            "cards_with_watch": cards_with_watch,
             "max_card_words": max_card_words,
         },
         "fails": fails,
@@ -173,7 +200,7 @@ def lint_brief_text(text: str) -> dict[str, Any]:
 
 
 def main() -> int:
-    ap = argparse.ArgumentParser(description="Lint rendered Hive Mind v4.0 brief Markdown")
+    ap = argparse.ArgumentParser(description="Lint rendered Hive Mind v4.1 brief Markdown")
     ap.add_argument("brief", help="Path to brief markdown file")
     ap.add_argument("--json", action="store_true", help="Output JSON")
     args = ap.parse_args()
@@ -188,8 +215,11 @@ def main() -> int:
         print(json.dumps(res, indent=2))
     else:
         m = res["metrics"]
-        print(f"lint-brief (Hive Mind v4.0) — {p}")
-        print(f"Metrics: {m['total_words']}w total | {m['story_cards']} story cards | max card {m['max_card_words']}w")
+        print(f"lint-brief (Hive Mind v4.1) — {p}")
+        print(
+            f"Metrics: {m['total_words']}w total | {m['story_cards']} story cards "
+            f"({m['cards_with_context']} context, {m['cards_with_watch']} watch) | max card {m['max_card_words']}w"
+        )
         if res["fails"]:
             print(f"\nFAIL ({len(res['fails'])}):")
             for f in res["fails"]:

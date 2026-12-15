@@ -1,25 +1,28 @@
 """
-agy-crisis-brief-workflow.py — Hive Mind Antigravity Brief & Verifier Workflow (v4.0).
+agy-crisis-brief-workflow.py — Hive Mind Antigravity Brief & Verifier Workflow (v4.1).
 
-Ported from China-Tracker v5.0 ("Plain-English 4-Part Story Cards") and tailored for Hive Mind:
+"2-Part Default + Earned Context/Watch" Plain-English Crisis Brief Pipeline:
   - Phase 0 (Python, 0x):         Load full research desks (no 2,600-char backstory truncation!),
                                   markets.md, graph-changelog.md, market-data.json, exchange_calendar,
                                   and canonical skills (`skills/reconcile-cos.md`, `skills/write-brief.md`,
                                   `skills/verify-brief.md`).
   - Phase 1 (Selector / CoS):     Select 5–9 distinct single-event stories, resolve conflicts,
                                   exclude roll/script anomalies & single-source noise, verify
-                                  Cause -> Effect direction, and slice cold-reader `backstory`,
-                                  `verified_facts_and_names`, `why_it_matters`, and `what_happens_next`
-                                  into a lean ~20–30 KB `curated-shortlist.json`.
+                                  Cause -> Effect direction, slice `verified_facts_and_names` and
+                                  `why_it_matters`, plus opt-in `context` (only when earned) and
+                                  `watch_if_critical` (only for unscheduled high-stakes forks;
+                                  all dated checkpoints go once into `watching_next`).
   - Phase 2 (Card Writer):        Reads ONLY the curated shortlist + compact market data + calendar ->
-                                  strict JSON 4-Part Story Cards + internal `desk_ledger_md`.
+                                  strict JSON 2-Part + Earned Context/Watch cards + internal `desk_ledger_md`.
   - Phase 2B (Python, 0x):        Deterministic `scripts/render_brief.py` renders clean plain-English
-                                  Markdown & runs mechanical linter (all 4 parts present, zero glue
-                                  words, zero pipeline/ticker jargon, comfortable 1,400–2,400w pacing).
+                                  Markdown & runs mechanical linter (mandatory What happened + Why it matters,
+                                  optional Context/Watch, zero glue words, zero pipeline/ticker jargon,
+                                  crisp 1,200–2,100w pacing).
   - Phase 3 (Verifier):           Strong reasoning audit of factual/numeric provenance, roll/yield traps,
                                   epistemic tags, causal economics, deployment rules, AND plain-English
-                                  cold-reader comprehension (hard FAIL gate if >=3 unexplained jargon
-                                  terms or any critical Python lint error; up to `max_rewrites` JSON retries).
+                                  readability + opt-in Context/Watch discipline (hard FAIL gate if >=3
+                                  unexplained jargon terms or any critical Python lint error; up to
+                                  `max_rewrites` JSON retries).
 
 Usage via Antigravity `run_workflow`:
     Args: {
@@ -211,10 +214,10 @@ SELECTOR_SCHEMA = {
                     "provenance": {"type": "string", "enum": ["CONFIRMED", "REPORTED", "CLAIMED"]},
                     "action_or_rhetoric": {"type": "string", "enum": ["ACTION", "RHETORIC", "PREPARATION", "ABSENCE", "MARKET_DATA"]},
                     "cause_to_effect": {"type": "string"},
-                    "backstory": {"type": "string"},
+                    "context": {"type": "string"},
                     "verified_facts_and_names": {"type": "string"},
                     "why_it_matters": {"type": "string"},
-                    "what_happens_next": {"type": "string"},
+                    "watch_if_critical": {"type": "string"},
                 },
                 "required": [
                     "section_group",
@@ -222,10 +225,10 @@ SELECTOR_SCHEMA = {
                     "provenance",
                     "action_or_rhetoric",
                     "cause_to_effect",
-                    "backstory",
+                    "context",
                     "verified_facts_and_names",
                     "why_it_matters",
-                    "what_happens_next",
+                    "watch_if_critical",
                 ],
             },
         },
@@ -285,7 +288,7 @@ Follow this canonical skill strictly:
 
 DATE: {run_date} | EDITION: {edition} | DAY OF CONFLICT: {day_num}
 
-=== PREVIOUS BRIEF (FOR CONTINUITY ONLY — STILL GIVE COLD-READER BACKSTORY!) ===
+=== PREVIOUS BRIEF (FOR CONTINUITY — READER FOLLOWS THIS CRISIS DAILY) ===
 {prev_brief_text}
 
 === SUBSTANCE PACKET (MARKET DATA + CALENDAR + GRAPH META) ===
@@ -302,7 +305,10 @@ DATE: {run_date} | EDITION: {edition} | DAY OF CONFLICT: {day_num}
 
 Select 5–9 distinct, single-event stories (strict max 10) balanced ~50/50 between war/diplomacy/shipping and energy/markets/India.
 Split unrelated events into separate entries in `selected_stories` (never glue 2–3 events into one!).
-For every story, verify `cause_to_effect`, write plain-English cold-reader `backstory`, preserve exact names/dates/numbers/both sides in `verified_facts_and_names`, explain `why_it_matters`, and name concrete upcoming dates/triggers in `what_happens_next` (zero internal graph jargon!).""",
+For every story, verify `cause_to_effect`, preserve exact names/dates/numbers/both sides in `verified_facts_and_names`, and explain `why_it_matters`.
+For optional fields, follow the strict "Earn Its Place" rule:
+- `context`: Leave as empty string `""` by default. Populate ONLY (target 2–4 stories total) when a regular daily reader would miss a critical nuance: (1) new actor or stance shift, (2) counter-intuitive/technical mechanism explaining a surprising move, or (3) a dormant thread (>7 days quiet) returning. NEVER re-explain Day-1 crisis basics (Hormuz, Houthis, OPEC, US blockade, RBI 2–6% target).
+- `watch_if_critical`: Leave as empty string `""` by default. Populate ONLY (target 0–2 stories total) for a high-stakes, unscheduled fork specific to that story. Put all dated checkpoints ONCE in top-level `watching_next` (zero internal graph jargon!).""",
     schema=SELECTOR_SCHEMA,
     role=f"Story Selector & CoS [{cos_model}]",
     model=cos_model,
@@ -324,12 +330,12 @@ CARD_SCHEMA = {
     "type": "object",
     "properties": {
         "headline": {"type": "string"},
-        "backstory": {"type": "string"},
+        "context": {"type": "string"},
         "what_happened": {"type": "string"},
         "why_it_matters": {"type": "string"},
-        "what_happens_next": {"type": "string"},
+        "watch": {"type": "string"},
     },
-    "required": ["headline", "backstory", "what_happened", "why_it_matters", "what_happens_next"],
+    "required": ["headline", "context", "what_happened", "why_it_matters", "watch"],
 }
 
 BRIEF_DATA_SCHEMA = {
@@ -353,9 +359,8 @@ BRIEF_DATA_SCHEMA = {
                 "properties": {
                     "heading": {"type": "string"},
                     "points": {"type": "array", "items": CARD_SCHEMA},
-                    "taken_together": {"type": "string"},
                 },
-                "required": ["heading", "points", "taken_together"],
+                "required": ["heading", "points"],
             },
         },
         "what_didnt_happen": {"type": "string"},
@@ -463,7 +468,7 @@ rewrite_count = 0
 for attempt in range(1, max_rewrites + 2):
     if attempt > 1:
         rewrite_count = attempt - 1
-    phase(f"2.{attempt} Plain-English 4-Part Story Card Writer [{writer_model}]")
+    phase(f"2.{attempt} Plain-English Story Card Writer v4.1 [{writer_model}]")
     fb_block = f"\n\n=== SURGICAL FIXES REQUIRED (ATTEMPT {attempt}) ===\n{rewrite_feedback}" if rewrite_feedback else ""
 
     t_w = time.monotonic()
@@ -488,14 +493,17 @@ DATE: {run_date} | EDITION: {edition} | DAY OF CONFLICT: {day_num}
 {corrections_pending or "(None)"}
 {fb_block}
 
-Fill the structured JSON 4-Part Story Card schema in crystal-clear, jargon-free English:
+Fill the structured JSON Story Card schema (v4.1: 2-Part Default + Earned Context/Watch) in crystal-clear, jargon-free English:
 - 3–4 numbered plain-English items in `takeaways` (war, markets/energy, India cash-deployment stance).
-- 5–9 distinct single-event story cards (hard max 10) grouped into 2–3 clear `story_sections`, paced at 95–175w/card (hard cap 235w/card; headline <=22w, backstory 20–45w, what_happened 30–65w, why_it_matters 20–45w, what_happens_next 15–35w).
-- ZERO unexplained acronyms, tickers, or insider jargon (`OSP`, `CBOE ^TNX`, `par print`, `HY OAS`, `10-Q`, `SOX`, `FOMC`, `bps`, `3-night strike-campaign window`, `deployment gates`, `leg (b)`). Use everyday English or explain any technical term in plain English the very first time it appears!
+- 5–9 distinct single-event story cards (hard max 10) grouped into 2–3 clear `story_sections`, paced at 65–135w/card (hard cap 205w/card; total brief target 1,200–2,100w):
+  - Mandatory: `headline` (<=22w), `what_happened` (30–65w), `why_it_matters` (20–45w). Fold short definitions inline in 3–5 words instead of writing a separate Context line.
+  - Optional `context` (set to `""` on most cards! Target 2–4 cards/brief): Include ONLY for (1) a new actor/stance shift, (2) a counter-intuitive or technical nuance explaining a surprising move, or (3) a dormant thread (>7 days quiet) returning. NEVER re-explain Day-1 crisis basics (Hormuz, Houthis, OPEC, US blockade, RBI 2–6% target).
+  - Optional `watch` (set to `""` on most cards! Target 0–2 cards/brief): Include ONLY for a high-stakes, unscheduled fork specific to that story. NEVER duplicate dated items already in `watching_next`, and NEVER write generic "watch whether tensions rise" filler or contrived rolling-clock math.
+- ZERO unexplained acronyms, tickers, or insider jargon (`OSP`, `CBOE ^TNX`, `par print`, `HY OAS`, `10-Q`, `SOX`, `FOMC`, `bps`, `3-night strike-campaign window`, `deployment gates`, `leg (b)`). Use everyday English or explain any technical term inline on first use!
 - NEVER glue two unrelated events into one card or use `Simultaneously`, `Meanwhile`, or `Separately` inside `what_happened`.
 - `market_rows` (6–10 rows): use plain-English asset names + a real 15–35 word plain-English `meaning` explaining both what moved AND why it matters.
 - `deployment_check`: MUST explain `why_these_rules` in plain English and provide exact 3 condition rows matching `deployment_ground_truth`.
-- Do NOT include `The backstory:`, `What happened today:`, `Why it matters:`, or `What happens next:` prefixes or bold markup inside JSON field values (Python renders all labels and formatting cleanly).
+- Do NOT include `Context:`, `What happened:`, `Why it matters:`, or `Watch:` prefixes or bold markup inside JSON field values (Python renders all labels and formatting cleanly).
 - Put operational audit notes (edge weights, roll exclusions, holiday checks) into `desk_ledger_md`, NOT the reader brief.""",
         schema=BRIEF_DATA_SCHEMA,
         role=f"Card Writer v{attempt} [{writer_model}]",
@@ -514,7 +522,8 @@ Fill the structured JSON 4-Part Story Card schema in crystal-clear, jargon-free 
     (out_dir / "brief-draft.md").write_text(rendered_md, encoding="utf-8")
     final_stats = stats
     log(
-        f"Rendered v{attempt} ({write_s}s): {stats['total_words']}w | {stats['total_points']} cards | "
+        f"Rendered v{attempt} ({write_s}s): {stats['total_words']}w | {stats['total_points']} cards "
+        f"({stats.get('cards_with_context', 0)} ctx, {stats.get('cards_with_watch', 0)} watch) | "
         f"max_card={stats['max_point_words']}w | py_crit={len(crit_lint)} | py_warn={len(warn_lint)}"
     )
 
@@ -549,7 +558,7 @@ Execute all 6 checks (V1–V6). Be ruthless on:
 1. Factual/numeric provenance (no contract-roll errors, no Treasury yield mix-ups, exact calendar dates, no paraphrases in quotes).
 2. Causal economics (never confuse bond prices vs yields or invert supply/demand).
 3. Epistemic tag discipline & exact 3-condition India Cash-Deployment scoring.
-4. Plain-English cold-reader comprehension (FAIL if >=3 unexplained acronyms/jargon terms appear anywhere, or >=2 cards use wire buzzwords or fail the cold-reader backstory/next-steps test). Do NOT strip true evergreen plain-English explanations!
+4. Plain-English clarity & opt-in Context/Watch discipline (FAIL if >=3 unexplained acronyms/jargon terms appear anywhere, >=2 cards use opaque wire buzzwords, >=2 cards omit truly needed context on a new actor/counter-intuitive nuance, OR >=4 cards bloat the brief with Day-1 crisis-basics boilerplate or duplicate Section IV dates into card Watch lines). Do NOT demand Context/Watch on routine daily crisis cards where What happened + Why it matters is already crystal clear!
 
 If PASS or FLAG (allowed ONLY when Python `critical_lint_errors` is EMPTY and `unexplained_jargon` has <3 items), apply minor inline polish into `corrected_brief_markdown` and append the canonical verification footer line:
 `*Verified ({{STATUS}}): {{N}} claims checked, {{M}} correction(s) applied, clarity {{T}}/10 — report: briefs/{run_date}-{edition}-verification.md*`
@@ -618,7 +627,7 @@ verify_receipt = {
     "date": run_date,
     "edition": edition,
     "mode": mode,
-    "workflow_version": "v4.0-plain-english-cards",
+    "workflow_version": "v4.1-earned-context-cards",
     "models": {"selector": cos_model, "writer": writer_model, "verifier": verifier_model},
     "total_elapsed_s": round(time.monotonic() - t_total, 2),
     "brief_words": render_brief.wc(final_brief),

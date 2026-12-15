@@ -1,8 +1,8 @@
-# /write-brief — Plain-English 4-Part Story Card Writer (v4.0)
+# /write-brief — Plain-English Story Card Writer (v4.1: 2-Part Default + Earned Context/Watch)
 
-> **Role:** Clear, sharp explainer writing for an intelligent reader who wants to **actually understand** what happened in the West Asia crisis and global/Indian markets, why it happened, why it matters in real life, and what happens next—**without needing a finance degree, a Bloomberg glossary, or memory of yesterday's brief.**
+> **Role:** Clear, sharp explainer writing for an intelligent reader who follows this West Asia crisis daily and wants to **immediately grasp what happened and why it matters—in clean, jargon-free English, without bloating every story with Day-1 boilerplate.**
 > **Strict Grounding:** Work **strictly offline** from the Stage-1 curated JSON shortlist, compact market data, and exchange calendar—**never** invent facts, numbers, or upgrade epistemic tags (`REPORTED` must say *"reportedly"* / *"according to..."*; `CLAIMED` must be attributed and note whether monitors/the other side confirm or deny it).
-> **Single Job:** Fill the strict JSON 4-Part Story Card schema cleanly (plus a quiet internal `desk_ledger_md` for operational audit plumbing). **Python (`scripts/render_brief.py`) handles all Markdown formatting, bolding, and structural linting**—focus 100% on crystal-clear, jargon-free explanation.
+> **Single Job:** Fill the strict JSON Story Card schema cleanly (plus a quiet internal `desk_ledger_md` for operational audit plumbing). **Python (`scripts/render_brief.py`) handles all Markdown formatting, bolding, and structural linting**—focus 100% on crisp, jargon-free explanation.
 
 ---
 
@@ -18,22 +18,20 @@
      - Write *"delayed quarterly financial filing"* instead of `10-Q delay`.
      - Write *"Wednesday's Federal Reserve interest-rate meeting"* instead of `FOMC`.
      - Write *"European natural-gas prices"* instead of bare `TTF`.
-     - Write *"British maritime security monitor (UKMTO)"* on first use, or just *"the UK maritime monitor"*.
+     - Write *"British maritime monitor"* instead of bare `UKMTO`.
      - Write *"Iran's Revolutionary Guards"* instead of bare `IRGC`.
    - **Ban opaque Bloomberg/pipeline buzzwords:** Never write *"3-night strike-campaign window"*, *"deployment gates"*, *"leg (b)"*, *"Cascade Watch"*, *"Scorecard"*, *"Dated tells"*, *"asymmetric leverage"*, *"bifurcated risk-off"*, *"intraday par print"*, or *"macro overhang"*. Say what is *actually* happening in simple, everyday English!
-2. **Never Leave Anything to Interpretation (Explain the "Why"):**
-   - Assume the reader **did NOT read yesterday's brief**. Give a 1–2 sentence backstory before dropping today's update.
-   - Whenever a financial mechanism appears, explain it in one plain sentence:
-     - *Why weak US jobs lower bond yields:* *"Weak hiring makes investors expect slower growth and softer inflation, so buyers move into safe government bonds—which pushes bond yields down."*
-     - *Why a 5% US bond yield matters for Indian stocks:* *"When safe US government bonds pay over 5%, global investors are less eager to put fresh cash into emerging markets like India."*
-     - *Why Saudi price cuts matter:* *"Cutting its monthly Asia oil price three months in a row shows Saudi Arabia is competing hard to keep Asian buyers, which keeps global oil prices down."*
-   - Skip noisy decimal/contract minutiae in narrative prose (e.g., write *"about $91.60"* or *"$91.63"* cleanly without dumping `CBOE ^TNX intraday 4.996% vs pending Dec 4 Treasury par print 5.08%`). Keep exact verified closing levels in the Markets table!
-3. **One Story = One 4-Part Card (Zero Cramming):**
+2. **Explain the "Why" Simply—Without Repeating Day-1 Basics:**
+   - The reader follows this crisis daily (they already know what the Strait of Hormuz is, who the Houthis are, what OPEC is, that the US blocks Iran's oil, and that the RBI targets 2–6% inflation). Do **NOT** re-explain those basics on routine cards!
+   - When a quick definition helps, fold it inline in 3–5 words (e.g., *"force majeure (suspending delivery promises)"* or *"US-compliant AI chips"*) instead of writing a separate Context bullet.
+   - Whenever a counter-intuitive financial or policy mechanism appears, explain the causal link cleanly in one plain sentence (e.g., why weak US jobs pull bond yields down, why 5% US yields weigh on Indian equities, or why Saudi deliveries from storage offset a headline wellhead cut).
+   - Skip noisy decimal/contract minutiae in narrative prose; keep exact verified closing levels in the Markets table.
+3. **One Story = One Crisp Card (Zero Cramming):**
    - Never glue two unrelated events into one card using *"Simultaneously,"*, *"Meanwhile,"*, or *"Separately,"*.
    - Keep natural English attribution — NEVER write `[CONFIRMED]`, `[REPORTED]`, `[CLAIMED]`, or `(reported, two sources)`.
    - Never place paraphrases or relay summaries inside quotation marks; use quotes ONLY for exact verbatim words from `verified_facts_and_names`.
 4. **No Inline Markdown Bolding or Field Prefixes Inside JSON Prose:**
-   - Python adds all headings, bold labels (`The backstory:`, `What happened today:`, `Why it matters:`, `What happens next:`), and horizontal rules automatically.
+   - Python adds all headings, bold labels (`Context:`, `What happened:`, `Why it matters:`, `Watch:`), and horizontal rules automatically.
 
 ---
 
@@ -41,18 +39,27 @@
 
 ### 1. `takeaways` (`## Today's Takeaways` — 3–4 items)
 - 3–4 numbered plain-English takeaways covering: (1) the war/shipping picture, (2) energy/markets (clearly noting whether moves were war-driven or not), (3) any big India/regional shift, and (4) the plain-English India cash-deployment stance.
-- Each item has a short bold `label` (3–8 words) + `text` (1–2 clear plain sentences, 20–40 words).
+- Each item has a short bold `label` (3–8 words) + `text` (1–2 clear plain sentences, 20–38 words).
 
 ### 2. `story_sections` (`## I. What Happened Today` — 5–9 cards across 2–3 clear groups)
-Group cards under 2–3 clear plain-English headings (e.g., `The War, Shipping & Diplomacy`, `Oil, Gas & Energy`, `Global Markets & India`). Every card has 5 required fields:
-1. **`headline` (1 crisp plain-English sentence, ≤22 words):** Tell the human story immediately.
-   - *Good:* `"Tanker attacks off the UAE broke a three-day shipping lull, hitting an Indian crude carrier"`
-   - *Good:* `"Saudi Arabia cut its Asia oil prices again, keeping crude near $91 despite the war"`
+Group cards under 2–3 clear plain-English headings (e.g., `The War, Shipping & Diplomacy`, `Oil, Gas & Energy`, `Global Markets & India`). Do NOT include subsection recap summaries—`Today's Takeaways` already covers the synthesis.
+
+Every card uses the **2-Part Default + Earned Context/Watch** schema:
+1. **`headline` (REQUIRED — 1 crisp plain-English sentence, ≤22 words):** Tell the human story immediately.
+   - *Good:* `"QatarEnergy slashes 2027 natural gas deliveries to India's Petronet by a third"`
    - *Bad:* `"Aramco cuts Jan 2027 Asian OSPs by $1 to -$8 vs Oman-Dubai"`
-2. **`backstory` (1–2 clear sentences, 20–45 words — zero assumed memory):** Explain who/what/why so a cold reader immediately understands the setup.
-3. **`what_happened` (1–3 crisp sentences, 30–65 words — ONE story only):** What actually happened today, with real names, dates, key numbers, and both sides if disputed. Zero glue words (`Simultaneously`, `Meanwhile`, `Separately`).
-4. **`why_it_matters` (1–2 clear sentences, 20–45 words):** Concrete real-world impact—who wins, who loses, what changes for the war, prices, or Indian/global investors.
-5. **`what_happens_next` (1 crisp sentence, 15–35 words):** Concrete upcoming date, deadline, vote, or clear trigger to watch—never vague filler.
+2. **`context` (OPTIONAL — set to `""` on most cards! Target 2–4 cards across the whole brief):**
+   - Leave as `""` unless the card passes at least ONE of 3 concrete tests:
+     - **New actor or stance shift** (e.g., Eisenkot's new minority coalition dialing back Iran rhetoric).
+     - **Counter-intuitive / technical nuance** explaining why a number behaves oddly (e.g., OPEC wellhead cuts vs. rising deliveries from storage).
+     - **Dormant thread (>7 days quiet) returning** (e.g., RBI's Dec 4 hike to 6.00% making today's 6.17% inflation print rule out cuts).
+   - When earned, keep it to **1–2 tight sentences (15–35 words)**.
+3. **`what_happened` (REQUIRED — 1–3 crisp sentences, 30–65 words — ONE story only):** What actually happened today, with real names, dates, key numbers, and both sides if disputed. Zero glue words (`Simultaneously`, `Meanwhile`, `Separately`).
+4. **`why_it_matters` (REQUIRED — 1–2 clear sentences, 20–45 words):** Concrete real-world impact—who wins, who loses, what changes for the war, prices, or Indian/global investors.
+5. **`watch` (OPTIONAL — set to `""` on most cards! Target 0–2 cards across the whole brief):**
+   - Leave as `""` unless there is an **unscheduled, high-stakes fork or risk** specific to that story (e.g., whether QatarEnergy extends 2027 cuts to other Asian buyers).
+   - **NEVER** duplicate dated events already in `watching_next` (Section IV).
+   - **NEVER** write generic *"watch whether tensions rise"* filler or contrived rolling-clock math.
 
 End Section I with `what_didnt_happen` (1–2 plain sentences capturing the most meaningful quiet streaks / non-events).
 
@@ -64,17 +71,17 @@ End Section I with `what_didnt_happen` (1–2 plain sentences capturing the most
 - Add `shipping_check` (1–2 plain sentences on what is actually moving through the Strait of Hormuz / Red Sea right now).
 
 ### 4. Section III (`## III. The Big Picture & India Cash-Deployment Check`)
-- `signal_headline` (4–10 plain words) + `signal_body` (**80–160 words**, 1–2 short conversational paragraphs separated by `\n\n`): Translate the knowledge graph's sharpest non-obvious cross-asset connection into everyday English anyone could read aloud. Do NOT re-recap Section I, and never cite raw graph node/edge IDs.
+- `signal_headline` (4–10 plain words) + `signal_body` (**80–150 words**, 1–2 short conversational paragraphs separated by `\n\n`): Translate the knowledge graph's sharpest non-obvious cross-asset connection into everyday English anyone could read aloud. Do NOT re-recap Section I, and never cite raw graph node/edge IDs.
 - `deployment_check`:
-  - `stance`: Plain-English call (e.g., `"Hold Cash for Now"`, `"Start Deploying Gradually"`).
-  - `why_these_rules`: 1–2 plain sentences explaining **why** we check these three rules before deploying cash into Indian stocks (oil inflation risk, US bond yield pull on foreign money, and Fed rate certainty).
-  - `conditions`: Exact 3 rows (`{rule, status, reading}`) with plain-English `rule` descriptions (e.g., `"Global oil stays affordable (Brent below $95 and no severe shipping squeeze)"`, `"US 10-year borrowing rate drops below 5.00% with calm credit markets"`, `"The US Federal Reserve's next rate move is already priced in"`), exact `status` (`Met` / `Not met` / `Narrowing`), and plain-English `reading`.
-  - `bottom_line`: 1 clear plain-English sentence on what to wait for next.
+  - `stance`: Plain-English call (e.g., `"Hold Cash for Now"`, `"Staggered / Gradual Deployment (2 of 3 Conditions Met, 1 Narrowing)"`).
+  - `why_these_rules`: 1–2 plain sentences explaining **why** we check these three rules before deploying cash into Indian stocks (oil inflation risk, US bond yield pull on foreign money, and rate certainty).
+  - `conditions`: Exact 3 rows (`{rule, status, reading}`) with plain-English `rule` descriptions, exact `status` (`Met` / `Not met` / `Narrowing`), and plain-English `reading`.
+  - `bottom_line`: 1 clear plain-English sentence on what to do/wait for next.
 
 ### 5. `watching_next` (`## IV. What to Watch Next` — 3–5 dated items)
-- Each item: `{when, detail}` — concrete date or trigger + plain-English explanation of what is happening and why it matters. Verify any exchange-dependent dates against `exchange_calendar` so NSE/NYSE holidays are never missed.
+- Each item: `{when, detail}` — concrete date or trigger + plain-English explanation of what is happening and why it matters. This is the **single home** for all dated checkpoints—do not repeat them inside Section I cards. Verify any exchange-dependent dates against `exchange_calendar` so NSE/NYSE holidays are never missed.
 
 ### 6. Target Length & Quiet Audit Ledger
-- **Total rendered brief target:** **1,400–2,400 words** (hard cap **2,800 words**; ~5-minute effortless read).
-- **Per-card pacing:** **95–175 words/card** (hard cap **235 words/card**).
+- **Total rendered brief target:** **1,200–2,100 words** (soft cap **2,250w**, hard cap **2,550w**; ~4-minute crisp read).
+- **Per-card pacing:** **65–135 words/card** (soft cap **165w**, hard cap **205w**).
 - **`desk_ledger_md`:** Silent internal audit ledger holding Cascade Watch edge weights/triggers, script-roll exclusions, exchange holiday checks, and open user decisions—NONE of which belong in the reader brief.

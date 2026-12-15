@@ -1,15 +1,14 @@
 #!/usr/bin/env python3
 """
-render_brief.py — Deterministic JSON-to-Markdown Plain-English Brief Renderer & Linter (v4.0).
+render_brief.py — Deterministic JSON-to-Markdown Plain-English Brief Renderer & Linter (v4.1).
 
-Ported from China-Tracker v5.0 and tailored for Hive Mind (West Asia Crisis + Markets + India):
-  - Renders structured 4-Part Story Cards ({headline, backstory, what_happened, why_it_matters,
-    what_happens_next}) into crisp, jargon-free Markdown with zero bold-name soup.
-  - Enforces all 4 card parts on every story so the writer can NEVER drop backstory or impact.
-  - Enforces comfortable plain-English pacing budgets (1,400–2,400w; 95–175w/card) instead of
-    forcing cryptic telegraph compression.
-  - Flags glue-word cramming ("Simultaneously,", "Meanwhile,", "Separately,"), internal pipeline
-    jargon, bracket provenance tags, and high specialist-acronym density (0 tokens).
+Tailored for Hive Mind (West Asia Crisis + Markets + India) — "2-Part Default + Earned Context/Watch":
+  - Every story card renders mandatory `What happened` and `Why it matters` in plain English.
+  - `Context` and `Watch` are strictly opt-in: rendered ONLY when earned (new actor/stance shift,
+    counter-intuitive nuance, returning thread >7 days; or high-stakes non-calendar fork).
+  - Drops redundant per-subsection `*Taken together:*` recaps; dated triggers live once in Section IV.
+  - Enforces crisp pacing budgets (1,200–2,100w; 65–135w/card), zero glue-word cramming,
+    zero bracket provenance tags, and zero internal pipeline/ticker jargon (0 tokens).
 
 Can be imported by `scripts/agy-crisis-brief-workflow.py` OR run from CLI:
     python3 scripts/render_brief.py --in staging/.../brief-data.json --out briefs/...md
@@ -103,17 +102,20 @@ def format_human_date(date_str: str) -> str:
         return date_str
 
 
-def clean_taken_together(text: str) -> str:
-    s = clean_inline(strip_excess_bold(text))
-    s = re.sub(r"^(?:Taken\s+together\s*[:,]\s*|Bottom\s+line\s*[:,]\s*)+", "", s, flags=re.I)
-    return ensure_period(s)
+NONE_SENTINEL_RE = re.compile(r"^(?:none|n/?a|omit|omitted|null|—|-)\.?$", re.I)
+
+
+def clean_optional_field(text: str, prefixes: tuple[str, ...]) -> str:
+    raw = strip_field_prefix(text, prefixes)
+    if not raw or NONE_SENTINEL_RE.match(raw):
+        return ""
+    return ensure_period(raw)
 
 
 def render_story_card(point: dict[str, Any]) -> list[str]:
     headline = clean_inline(strip_excess_bold(point.get("headline", ""))).rstrip(".")
-    backstory = ensure_period(
-        strip_field_prefix(point.get("backstory", ""), ("The backstory", "Backstory", "Context"))
-    )
+    context_raw = point.get("context") if point.get("context") is not None else point.get("backstory", "")
+    context = clean_optional_field(context_raw, ("Context", "The backstory", "Backstory"))
     what_happened = ensure_period(
         strip_field_prefix(
             point.get("what_happened", ""),
@@ -126,19 +128,18 @@ def render_story_card(point: dict[str, Any]) -> list[str]:
             ("Why it matters(?: \\(the impact\\))?", "Impact", "So what"),
         )
     )
-    what_happens_next = ensure_period(
-        strip_field_prefix(point.get("what_happens_next", ""), ("What happens next", "Next"))
-    )
+    watch_raw = point.get("watch") if point.get("watch") is not None else point.get("what_happens_next", "")
+    watch = clean_optional_field(watch_raw, ("Watch", "What happens next", "Next"))
 
     out = [f"#### {headline}"]
-    if backstory:
-        out.append(f"- **The backstory:** {backstory}")
+    if context:
+        out.append(f"- **Context:** {context}")
     if what_happened:
-        out.append(f"- **What happened today:** {what_happened}")
+        out.append(f"- **What happened:** {what_happened}")
     if why_it_matters:
         out.append(f"- **Why it matters:** {why_it_matters}")
-    if what_happens_next:
-        out.append(f"- **What happens next:** {what_happens_next}")
+    if watch:
+        out.append(f"- **Watch:** {watch}")
     out.append("")
     return out
 
@@ -161,18 +162,19 @@ def render_watching_next(items: Any) -> list[str]:
 
 def lint_brief_data(data: dict[str, Any], edition: str = "morning") -> tuple[list[str], list[str], dict[str, Any]]:
     """
-    Deterministic mechanical linter for Hive Mind v4.0 Plain-English 4-Part Story Cards.
+    Deterministic mechanical linter for Hive Mind v4.1 (2-Part Default + Earned Context/Watch).
     Returns (critical_errors, warnings, stats).
     """
     critical: list[str] = []
     warnings: list[str] = []
 
     headline_hard_cap = 26
-    card_soft_cap = 190
-    card_hard_cap = 235
-    happened_hard_cap = 95
-    max_total_words = 2800
-    min_total_words = 900
+    card_soft_cap = 165
+    card_hard_cap = 205
+    happened_hard_cap = 85
+    max_total_words = 2250
+    hard_total_words = 2550
+    min_total_words = 800
     max_points = 10
     max_market_rows = 11
 
@@ -183,6 +185,8 @@ def lint_brief_data(data: dict[str, Any], edition: str = "morning") -> tuple[lis
     sections = data.get("story_sections") or []
     total_points = 0
     max_card_words = 0
+    cards_with_context = 0
+    cards_with_watch = 0
 
     for s_idx, sec in enumerate(sections, 1):
         sec_heading = clean_inline(sec.get("heading", "")) or f"Section #{s_idx}"
@@ -193,17 +197,24 @@ def lint_brief_data(data: dict[str, Any], edition: str = "morning") -> tuple[lis
         for idx, pt in enumerate(pts, 1):
             total_points += 1
             headline = clean_inline(pt.get("headline", ""))
-            backstory = clean_inline(pt.get("backstory", ""))
+            context_raw = pt.get("context") if pt.get("context") is not None else pt.get("backstory", "")
+            context = clean_optional_field(context_raw, ("Context", "The backstory", "Backstory"))
             what_happened = clean_inline(pt.get("what_happened", ""))
             why_it_matters = clean_inline(pt.get("why_it_matters", ""))
-            what_happens_next = clean_inline(pt.get("what_happens_next", ""))
+            watch_raw = pt.get("watch") if pt.get("watch") is not None else pt.get("what_happens_next", "")
+            watch = clean_optional_field(watch_raw, ("Watch", "What happens next", "Next"))
+
+            if context:
+                cards_with_context += 1
+            if watch:
+                cards_with_watch += 1
 
             hw = wc(headline)
-            bw = wc(backstory)
+            cw_ctx = wc(context)
             whw = wc(what_happened)
             wmw = wc(why_it_matters)
-            wnw = wc(what_happens_next)
-            cw = hw + bw + whw + wmw + wnw
+            ww = wc(watch)
+            cw = hw + cw_ctx + whw + wmw + ww
             max_card_words = max(max_card_words, cw)
             label = f"{sec_heading} [card #{idx}]"
 
@@ -212,20 +223,13 @@ def lint_brief_data(data: dict[str, Any], edition: str = "morning") -> tuple[lis
             elif hw > headline_hard_cap:
                 critical.append(f"{label}: headline is {hw} words (max {headline_hard_cap}) — keep it to 1 crisp sentence.")
 
-            if not backstory:
-                critical.append(f"{label}: missing backstory — orient a cold reader with zero assumed context.")
-            elif bw < 12:
-                warnings.append(f"{label}: backstory is very short ({bw}w) — make sure a cold reader understands who/what/why.")
-
             if not what_happened:
                 critical.append(f"{label}: missing what_happened.")
             elif whw > happened_hard_cap:
-                warnings.append(f"{label}: what_happened is {whw}w (target <= {happened_hard_cap - 15}) — trim filler.")
+                warnings.append(f"{label}: what_happened is {whw}w (target <= {happened_hard_cap - 10}) — trim filler.")
 
             if not why_it_matters:
                 critical.append(f"{label}: missing why_it_matters.")
-            if not what_happens_next:
-                critical.append(f"{label}: missing what_happens_next — name a concrete upcoming date, decision, or trigger.")
 
             if cw > card_hard_cap:
                 critical.append(f"{label}: total card is {cw} words (hard cap {card_hard_cap}) — tighten or split into 2 cards.")
@@ -239,7 +243,7 @@ def lint_brief_data(data: dict[str, Any], edition: str = "morning") -> tuple[lis
                         f"{label}: uses glue word '{m.group(1)}' inside what_happened — split unrelated events into separate cards."
                     )
 
-            card_text = f"{headline} {backstory} {what_happened} {why_it_matters} {what_happens_next}"
+            card_text = f"{headline} {context} {what_happened} {why_it_matters} {watch}"
             specialist_acronyms = sorted(
                 {tok for tok in ACRONYM_RE.findall(card_text) if tok not in COMMON_ACRONYMS}
             )
@@ -254,6 +258,15 @@ def lint_brief_data(data: dict[str, Any], edition: str = "morning") -> tuple[lis
         warnings.append(f"Brief has only {total_points} story cards (target 5–9).")
     elif total_points > max_points:
         critical.append(f"Brief contains {total_points} story cards (hard cap {max_points}) — keep only highest-impact stories.")
+
+    if total_points >= 5 and cards_with_context > max(4, (total_points + 1) // 2):
+        warnings.append(
+            f"{cards_with_context}/{total_points} cards include optional 'Context' (target 2–4) — omit Day-1 crisis basics."
+        )
+    if total_points >= 5 and cards_with_watch > 3:
+        warnings.append(
+            f"{cards_with_watch}/{total_points} cards include optional 'Watch' (target 0–2) — keep dated triggers in Section IV only."
+        )
 
     if not clean_inline(data.get("what_didnt_happen", "")):
         warnings.append("Missing 'what_didnt_happen' summary line at end of Section I.")
@@ -297,18 +310,20 @@ def lint_brief_data(data: dict[str, Any], edition: str = "morning") -> tuple[lis
     for m in AUDIT_PAREN_RE.finditer(rendered):
         critical.append(f"Parenthetical audit tag `{m.group(0)}` found — write in natural English.")
 
-    if total_words > int(max_total_words * 1.10):
+    if total_words > hard_total_words:
         critical.append(
-            f"Total rendered brief is {total_words} words (hard cap {max_total_words}, +10% ceiling {int(max_total_words * 1.10)})."
+            f"Total rendered brief is {total_words} words (hard cap {hard_total_words}; target 1,200–2,100)."
         )
     elif total_words > max_total_words:
         warnings.append(f"Total rendered brief is {total_words} words (slightly above {max_total_words} soft cap).")
     elif total_words < min_total_words:
-        warnings.append(f"Total rendered brief is short ({total_words}w; target 1,400–2,400w) — ensure stories aren't over-compressed.")
+        warnings.append(f"Total rendered brief is short ({total_words}w; target 1,200–2,100w) — ensure stories aren't over-compressed.")
 
     stats = {
         "total_words": total_words,
         "total_points": total_points,
+        "cards_with_context": cards_with_context,
+        "cards_with_watch": cards_with_watch,
         "max_point_words": max_card_words,
         "market_rows": len(mkt_rows),
         "critical_lint_count": len(critical),
@@ -324,7 +339,7 @@ def render_markdown(data: dict[str, Any], edition: str = "morning", footer_line:
     ed_label = edition.capitalize()
     subtitle = clean_inline(strip_excess_bold(data.get("subtitle", "")))
     if not subtitle:
-        subtitle = "What happened, why it matters, and what happens next — in plain English."
+        subtitle = "What happened and why it matters — in plain English."
 
     lines: list[str] = [
         f"# West Asia Crisis Brief — {human_date} ({ed_label})",
@@ -355,10 +370,6 @@ def render_markdown(data: dict[str, Any], edition: str = "morning", footer_line:
         pts = sec.get("points") or []
         for pt in pts:
             lines.extend(render_story_card(pt))
-        tt = clean_taken_together(sec.get("taken_together", ""))
-        if tt and len(pts) > 1:
-            lines.append(f"*Taken together:* {tt}")
-            lines.append("")
         if s_idx < len(sections):
             lines.extend(["---", ""])
 
@@ -442,7 +453,7 @@ def render_markdown(data: dict[str, Any], edition: str = "morning", footer_line:
 
 
 def main() -> int:
-    ap = argparse.ArgumentParser(description="Render & lint structured v4.0 plain-English Hive Mind brief JSON")
+    ap = argparse.ArgumentParser(description="Render & lint structured v4.1 plain-English Hive Mind brief JSON")
     ap.add_argument("--in", dest="inp", required=True, help="Input brief JSON path")
     ap.add_argument("--edition", default="morning", choices=["morning", "evening"])
     ap.add_argument("--out", default="", help="Optional output markdown path")
