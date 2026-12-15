@@ -17,7 +17,7 @@
 
 set -u
 
-DIR="/Users/nimitmehra/Manus/hive-mind"
+DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 CLAUDE="/Users/nimitmehra/.local/bin/claude"
 DATE=$(date +%Y-%m-%d)
 

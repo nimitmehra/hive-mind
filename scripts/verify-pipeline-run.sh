@@ -14,7 +14,7 @@
 #
 # Exit codes: 0 = clean (PASS or PASS+WARN); 1 = at least one FAIL.
 
-DIR="/Users/nimitmehra/Manus/hive-mind"
+DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 DATE="${1:-$(date +%Y-%m-%d)}"
 
 # Edition: explicit arg wins; otherwise infer from clock (matches run-brief.sh logic)
@@ -156,7 +156,7 @@ if [ -f "$LOG" ]; then
     check "Step 7 marker present" pass
     if grep -q "✓ Telegram message sent" "$LOG"; then
       check "Telegram delivery succeeded" pass
-    elif grep -q "Telegram delivery (failed|timed out)" "$LOG"; then
+    elif grep -qE "Telegram delivery (failed|timed out)" "$LOG"; then
       check "Telegram delivery failed" fail
     else
       check "Telegram delivery outcome unclear" warn

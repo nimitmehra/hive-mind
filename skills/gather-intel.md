@@ -42,13 +42,27 @@ Read `ARCHITECTURE.md` for system design, schemas, verification rules, and casca
 
 Before searching for anything, you must understand what the graph already knows. This is what makes Day 30 smarter than Day 1. A researcher who starts searching without reading the graph is like a detective who doesn't read the case file before interviewing witnesses — you'll ask the wrong questions, miss connections, and duplicate work.
 
-### 1a. Read the graph state
+### 1a. Pre-sweep official feeds & read the graph state
+- **FIRST, run the pre-sweep structured collector** before doing ad-hoc web searches:
+  ```bash
+  python3 scripts/fetch-sources.py --hours 36 --out staging/YYYY-MM-DD-{EDITION}/pre-sweep-feeds.md
+  python3 scripts/graph_ops.py open-triggers --out staging/YYYY-MM-DD-{EDITION}/research/_open_triggers.md
+  ```
+  This pulls official US Treasury par yields, FRED macro series, and UTC/IST-timestamped RSS/Atom feeds (with full summaries/excerpts) from US DoD, IAEA, UN, Combined Maritime Forces (CMF/JMIC), Maritime Executive, gCaptain, RBI, PIB India, Times of Israel, Al Jazeera, Arab News, Tasnim, and CNBC — eliminating SEO noise and year-stale hits before web searches even begin.
 - Read `graph/meta.json` for current stats (nodes, edges, last updated)
 - Read the most recent brief in `briefs/` (sort by filename, read the latest)
-- Read the **trigger points** from key node files. At minimum read: `iran.json`, `strait-of-hormuz.json`, `brent-crude.json`, `india.json`, `united-states.json`, `qatar.json`
-- **Also read every node currently encoded with a claim-bearing role** (mediator, host, neutral, underwriter, ally) that is active in the current crisis arc. As of May 2026 that adds `pakistan.json`, `saudi-arabia.json`, `uae.json` to the minimum. These are the nodes whose role-claims must be defended or falsified each cycle — see Step 1b.F.
-- Read any additional nodes that yesterday's brief flagged — if yesterday mentioned Houthi activity, read `houthis.json`; shipping disruptions, read `shipping.json`
+- Read the **trigger points** from `_open_triggers.md` and key node files (`iran.json`, `strait-of-hormuz.json`, `brent-crude.json`, `india.json`, `united-states.json`, `qatar.json`, plus active claim-bearing-role nodes `pakistan.json`, `saudi-arabia.json`, `uae.json`)
 - Note every trigger point with status "watching" or "active" — these are your FOLLOW-UP PRIORITIES today
+
+### 1a-bis. Collection Discipline (Body-First, Desk Caps, Weekly Cadence & Memory Check)
+- **Body-First / Open-Syndication Rule (NEVER rely on bare headlines):** Headlines routinely overstate or distort article bodies. When a primary outlet returns 403 or a paywall (`FT`, `WSJ`, `NYT`, `Bloomberg`, `Axios`, `Reuters.com`, `Business Standard`, `Mint`, `ET`, `Haaretz`), **do NOT stop at the search-snippet headline**. Trace the story to an **open full-text syndication** (e.g., Reuters via Business Recorder / CNBC / Yahoo Finance; PTI via ThePrint / Deccan Herald; ANI via The Tribune; AP via APNews / CBS; JMIC/UKMTO via Maritime Executive / gCaptain / CMF) or inspect its full RSS excerpt in `pre-sweep-feeds.md`. If ONLY a headline can be found with zero readable body anywhere, explicitly tag it `[HEADLINE ONLY — DO NOT PROMOTE]` and exclude it from Section I leads.
+- **Strict Desk Boundaries & Word Caps (6-desk runs):** Assign ONE owner per topic (only `01-diplomacy` researches Washington/Trump/Tehran diplomacy; only `02-kinetic-hormuz` researches strikes/Hormuz ships; only `05-india` researches India; only `06-macro-cascades` owns market bar timing). Other desks pass a 1-line pointer instead of re-searching the same event. Keep each desk dossier to **1,500–2,200 words** (~10K–14K words total across 6 desks, not 36K–43K).
+- **Daily vs. Weekly Cadence:** Do NOT burn daily searches on commercial-paywalled / slow-moving items (`helium spot`, `urea FOB`, `war-risk hull insurance %`, `Saudi East-West pumping stations`, `CFTC`, `RBI monthly FX intervention bulletin`) unless a breaking headline mentions them. Sweep those once a week (weekend edition).
+- **Mandatory History Lookup:** Before calling ANY claim, target list, or statement `"first"`, `"new"`, `"record"`, or `"missed by our record"`, run:
+  ```bash
+  python3 scripts/graph_ops.py search "<key phrase>"
+  ```
+  which searches `graph/nodes/`, `graph/archive/`, and `briefs/` in under a second.
 
 ### 1b. Build today's dynamic search plan
 

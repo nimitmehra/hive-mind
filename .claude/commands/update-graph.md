@@ -36,6 +36,35 @@ The graph IS the system's intelligence. The briefs are daily snapshots, but the 
 ## Before You Do Anything
 
 Read `ARCHITECTURE.md` for schemas, edge weight formula, node creation rules, and layer determination.
+Read `ARCHITECTURE_NODE_TIERING.md` for the bounded hot-tier schema and budget enforcement rules.
+
+---
+
+## SHARED GRAPH TOOLING & HOT-TIER SCHEMA (NON-NEGOTIABLE)
+
+Use **`scripts/graph_ops.py`** (`GraphSession` API or CLI) instead of writing throwaway `gu_helpers.py` scripts. Before mutating the graph, take a lean backup:
+```bash
+python3 scripts/graph_ops.py backup --tag pre-update
+```
+
+Every node JSON uses the hot-tier schema:
+- `summary`: full institutional memory (NEVER truncate; rewrite when stale against latest signal)
+- `current`: live state snapshot
+- `active_triggers`: ALL open (`watching` / `active`) triggers + recently/actively monitored `fired` rules. **Canonical statuses ONLY:** `watching | active | fired | expired | resolved` (put nuance in `status_detail`). Each trigger keeps its full `condition` and latest 2 dated `note_YYYY-MM-DD` entries; older notes archive to `graph/archive/trigger_notes_archive.json`, and closed historical triggers archive to `graph/archive/closed_triggers.json`.
+- `top_edges`: top 8 outgoing edges by weight, derived automatically from `graph/edges.json` (single source of truth).
+- `recent_signals`: last 14 days (min 3, max 7 entries); older signals roll into `historical_summaries` (rolling 6 months) and archive verbatim to `graph/archive/signals_archive.json`.
+- `price_snapshots`: latest 8 snapshots; older archive to `graph/archive/price_snapshots_archive.json`.
+
+**Calendar arithmetic:** For ANY trigger "earliest fire" date counting trading sessions (NSE or NYSE), run `python3 scripts/market_calendar.py add YYYY-MM-DD N --exchange NSE|NYSE` instead of mental math (prevents missed market holidays like Guru Nanak Jayanti / Thanksgiving).
+
+**Post-update verification (mandatory before writing changelog):**
+```bash
+python3 scripts/graph_ops.py validate
+python3 scripts/check_node_budgets.py
+python3 scripts/rebuild-viewer.py
+```
+
+**Audit trail:** Full verbatim history lives in `graph/archive/*.json` AND git history (`git log -p graph/nodes/<id>.json`). Always grep both `graph/nodes/` and `graph/archive/` before calling any claim or statement a "first".
 
 ---
 

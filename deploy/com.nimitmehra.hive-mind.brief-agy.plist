@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>Label</key>
+    <string>com.nimitmehra.hive-mind.brief-agy</string>
+
+    <key>ProgramArguments</key>
+    <array>
+        <string>/bin/bash</string>
+        <string>/Users/nimitmehra/manus/hive-mind/scripts/run-crisis-brief-agy.sh</string>
+        <string>--publish</string>
+        <string>--notify</string>
+    </array>
+
+    <key>WorkingDirectory</key>
+    <string>/Users/nimitmehra/manus/hive-mind</string>
+
+    <!-- ============================================================
+         HIVE MIND DAILY CRISIS BRIEF — ANTIGRAVITY AUTOMATED RUNNER
+         ============================================================
+         Scheduled daily (Mon-Sun) at 12:00 IST (local Mac time = Asia/Kolkata).
+         Runs end-to-end:
+           Step 0: Python preflight (graph backup, official RSS/FRED/Treasury,
+                   market-data --contracts, open triggers, NSE/NYSE calendar)
+           Step 1: 6 parallel live-search desks (gemini-4-neon-low)
+           Step 2: Single-mutator /update-graph (gemini-4-neon-low + graph_ops.py)
+           Step 3-4: Reconcile [flash_lite] -> Readable Brief v2
+                     [gemini-4-hydrogen-medium] -> Red Team Verifier [flash]
+                     (+ up to 2 surgical rewrites)
+           Step 5A: Verifier-gated GitHub commit + push (PASS or 0-FAIL FLAG)
+           Step 5B: Telegram + iMessage delivery (runs AFTER GitHub push)
+
+         TO RELOAD:
+           cp deploy/com.nimitmehra.hive-mind.brief-agy.plist ~/Library/LaunchAgents/
+           launchctl bootout gui/$(id -u) ~/Library/LaunchAgents/com.nimitmehra.hive-mind.brief-agy.plist 2>/dev/null || true
+           launchctl bootstrap gui/$(id -u) ~/Library/LaunchAgents/com.nimitmehra.hive-mind.brief-agy.plist
+
+         TO RUN MANUALLY RIGHT NOW:
+           bash scripts/run-crisis-brief-agy.sh --publish --notify
+         ============================================================ -->
+    <key>StartCalendarInterval</key>
+    <dict>
+        <key>Hour</key>
+        <integer>12</integer>
+        <key>Minute</key>
+        <integer>0</integer>
+    </dict>
+
+    <key>StandardOutPath</key>
+    <string>/Users/nimitmehra/manus/hive-mind/logs/launchd_agy_stdout.log</string>
+
+    <key>StandardErrorPath</key>
+    <string>/Users/nimitmehra/manus/hive-mind/logs/launchd_agy_stderr.log</string>
+
+    <key>EnvironmentVariables</key>
+    <dict>
+        <key>PATH</key>
+        <string>/Users/nimitmehra/.local/bin:/opt/homebrew/bin:/usr/local/bin:/usr/bin:/bin:/usr/sbin:/sbin</string>
+        <key>HOME</key>
+        <string>/Users/nimitmehra</string>
+        <key>TZ</key>
+        <string>Asia/Kolkata</string>
+    </dict>
+
+    <key>SoftResourceLimits</key>
+    <dict>
+        <key>NumberOfFiles</key>
+        <integer>65536</integer>
+    </dict>
+
+    <key>LowPriorityIO</key>
+    <true/>
+
+    <key>Nice</key>
+    <integer>5</integer>
+
+    <key>RunAtLoad</key>
+    <false/>
+
+    <key>WakeSystem</key>
+    <true/>
+
+    <key>ProcessType</key>
+    <string>Background</string>
+
+    <key>ExitTimeOut</key>
+    <integer>7200</integer>
+</dict>
+</plist>

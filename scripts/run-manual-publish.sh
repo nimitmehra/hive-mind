@@ -14,7 +14,7 @@
 
 set -u
 
-DIR="/Users/nimitmehra/Manus/hive-mind"
+DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 DATE=$(date +%Y-%m-%d)
 
 # Edition: env var override, else auto-detect by current hour
@@ -42,9 +42,16 @@ SIZE=$(wc -c < "$BRIEF_PATH")
 echo "  ✓ $BRIEF_PATH ($SIZE bytes)" | tee -a "$LOG"
 echo
 
-# ----- 2. Git push (hive-mind uses single repo for code + public viewer) ---
+# ----- 1b. Validate graph, check budgets, rebuild viewer -------------------
+echo "--- graph validate + budget + viewer rebuild ---" | tee -a "$LOG"
+python3 "$DIR/scripts/graph_ops.py" validate 2>&1 | tee -a "$LOG" || echo "  WARN: graph validation reported issues" | tee -a "$LOG"
+python3 "$DIR/scripts/check_node_budgets.py" 2>&1 | tee -a "$LOG" || echo "  WARN: node budget check reported warnings" | tee -a "$LOG"
+python3 "$DIR/scripts/rebuild-viewer.py" 2>&1 | tee -a "$LOG" || echo "  WARN: rebuild-viewer.py failed (viewer may be stale)" | tee -a "$LOG"
+echo
+
+# ----- 2. Git push (explicit staging — never git add -A) -------------------
 echo "--- git push ---" | tee -a "$LOG"
-git add -A 2>&1 | tee -a "$LOG" >/dev/null
+git add graph/ briefs/ viewer.html README.md PLAN.md 2>&1 | tee -a "$LOG" >/dev/null
 git commit -m "Brief $DATE $EDITION (manual)" 2>&1 | tee -a "$LOG" >/dev/null || echo "  (nothing to commit)" | tee -a "$LOG"
 git push origin main 2>&1 | tee -a "$LOG" >/dev/null || echo "  (push failed — non-fatal; Telegram will still fire)" | tee -a "$LOG"
 echo

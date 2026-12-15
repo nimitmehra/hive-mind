@@ -42,9 +42,15 @@ Read `ARCHITECTURE.md` for edge weight formula, cascade paths, what the system t
 
 ### 1a. Run the market data script — NON-NEGOTIABLE
 
+Run the comprehensive automated pull (batched yfinance + official US Treasury par yields + FRED HY OAS + explicit non-rolling front contracts):
 ```bash
-python3 scripts/market-data.py
+python3 scripts/market-data.py --contracts
 ```
+For intraday timing / cross-asset attribution ("oil-only" or minute-level moves) and stale-quote verification:
+```bash
+python3 scripts/market-data.py --bars 5m --period 5d BZ=F GC=F ^GSPC ^VIX ^TNX DX-Y.NYB
+```
+**Note:** `^IRX` is the US 3M T-Bill yield (NOT 2Y) — use the official US Treasury Par Yields printed by `market-data.py` (or `--macro`) for US 2Y / 10Y / 30Y closes and FRED HY OAS. Always check `[ROLL?]` flags on continuous `=F` contracts against explicit contracts (`--contracts`).
 
 Also run JSON mode for structured data:
 ```bash

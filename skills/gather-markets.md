@@ -42,9 +42,15 @@ Read `ARCHITECTURE.md` for edge weight formula, cascade paths, what the system t
 
 ### 1a. Run the market data script — NON-NEGOTIABLE
 
+Run the comprehensive automated pull (batched yfinance + official US Treasury par yields + FRED HY OAS + explicit non-rolling front contracts):
 ```bash
-python3 scripts/market-data.py
+python3 scripts/market-data.py --contracts
 ```
+For intraday timing / cross-asset attribution ("oil-only" or minute-level moves) and stale-quote verification:
+```bash
+python3 scripts/market-data.py --bars 5m --period 5d BZ=F GC=F ^GSPC ^VIX ^TNX DX-Y.NYB
+```
+**Note:** `^IRX` is the US 3M T-Bill yield (NOT 2Y) — use the official US Treasury Par Yields printed by `market-data.py` (or `--macro`) for US 2Y / 10Y / 30Y closes and FRED HY OAS. Always check `[ROLL?]` flags on continuous `=F` contracts against explicit contracts (`--contracts`).
 
 Also run JSON mode for structured data:
 ```bash
@@ -140,13 +146,13 @@ If gold DIDN'T spike on a day when oil surged 3% and Hormuz deployment was confi
 ## STEP 3: SCAN FOR NON-WAR MARKET DRIVERS
 
 The war isn't the only thing happening in the world. Search for:
-- **US:** Jobs report, GDP, earnings season, PMI, consumer confidence
-- **India:** RBI policy announcements, government measures, quarterly results, FII flow data (NSDL)
-- **China:** Trade data, property market, stimulus measures, PMI
-- **Europe:** ECB decisions, industrial production, energy policy measures
-- **Global:** Any central bank decision worldwide, major earnings announcements
+- **US:** Jobs report, GDP, earnings season, PMI, consumer confidence, Fed statements and forward guidance
+- **India:** RBI policy announcements, government measures, quarterly results, FII flow data (NSDL). **Also search for RBI macro-prudential and regulatory actions** — position limits, capital controls, special deposit schemes, emergency swap lines, derivative margin changes, forex exposure rules. These are the tools central banks deploy when market intervention alone isn't working, and each escalation step signals increasing stress. **Check for after-hours and Friday evening directives** — these are deliberately timed to avoid market panic and won't appear in price data until the next trading session.
+- **China:** Trade data, property market, stimulus measures, PMI, PBOC currency policy and yuan interventions
+- **Europe:** ECB decisions, industrial production, energy policy measures, ECB/national central bank statements
+- **Global:** Any central bank decision worldwide, major earnings announcements. **Include regulatory and macro-prudential actions** (not just rate decisions) — position limits, capital controls, emergency lending facilities, currency swap line activations. The ECB, Fed, BOJ, PBOC, and BOE all have regulatory toolboxes beyond rates. When they reach for them during a crisis, that's a signal about the severity of stress they're seeing internally.
 
-**Why this matters:** If half of a market move is driven by a bad earnings season, that's important for deployment timing — the crisis resolving won't fix an earnings problem. The investor needs ALL drivers, not just war-related ones.
+**Why this matters:** If half of a market move is driven by a bad earnings season, that's important for deployment timing — the crisis resolving won't fix an earnings problem. The investor needs ALL drivers, not just war-related ones. Central bank regulatory actions are especially important because they signal stress BEFORE it appears in market prices — the RBI capping NDF positions on a Friday evening tells you more about rupee vulnerability than Monday's opening rate does.
 
 ---
 

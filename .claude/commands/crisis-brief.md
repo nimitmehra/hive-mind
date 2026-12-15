@@ -166,16 +166,17 @@ This reads all staging files + updated graph and composes the final brief.
 
 **Gate check after completion:**
 
-Verify `briefs/YYYY-MM-DD-{EDITION}.md` exists and contains:
-- `## I. What Happened` — Are items ordered by verified importance, not drama? Does the lead item have the strongest verification?
-- `## II. What Analysts Say` — Are analyst predictions specific and falsifiable?
-- `## III. What the Graph Tells Me` — Does it reference SPECIFIC nodes, edges, weights, trigger points? If Section III could have been written without the graph, it's a news summary, not intelligence.
-- `## Page 2: Market Data` — Full tables with WHY column for significant moves.
+Verify `briefs/YYYY-MM-DD-{EDITION}.md` exists, passes `python3 scripts/lint-brief.py`, and follows the v3 Crisp Scannable Economist Format (target **800–1,100 words**, hard cap 1,250; linter FAIL >1,300):
+- **`**Bottom Line:**`** — 3 single-line bullets at the top (The war / Markets / Portfolio stance), ≤22 words each.
+- `## I. What Happened` — 5–7 single-story items, EACH with a crisp 4–8 word `### Subheading` directly above one short plain-English paragraph (50–80 words, 12–20 word sentences, no stacked sub-bullets, no parenthetical audit tags, no internal graph jargon) + tight `*What didn't happen:*` callout.
+- `## II. Market Moves at a Glance` — 1 clean table (`Asset | Level | Move | Main Driver | War-Driven?`) + 1 short line physical/shipping check. No 7-table spreadsheet dump or script-debugging footnotes.
+- `## III. What Analysts Say & Source Tone` — 3–4 new falsifiable calls (20–32 words each, call + falsifier only — no news recap) + compact 6-region Media Tone table (no Scorecard table in the brief).
+- `## IV. The Signal You Might Miss & Risk Posture` — `### The Signal You Might Miss: <short takeaway>` + 1 short plain-English paragraph (50–80 words) + `### Risk Landscape` + `### Deployment Checklist (India)` 3-row table (no Cascade Watch edge-weight dump, no "For your decision, not applied", no "Dated tells" in the brief).
 
 **Quality checks:**
-- Read Section I. Can you understand each paragraph without having read yesterday's brief? If not, it's not self-contained.
-- Check verification language. Does the brief use "confirmed" for items the Researcher tagged CONFIRMED, "reports suggest" for REPORTED, and attribution for CLAIMED? If a REPORTED item reads like CONFIRMED, there's tag drift.
-- Time yourself reading Sections I-III. If it takes more than 5 minutes, it's too long.
+- Does EVERY narrative paragraph have a crisp `###` subheading right above it telling the reader what they are about to read?
+- Are sentences short and simple (12–20 words) without becoming jargon-filled?
+- Time yourself reading the entire brief. Target **3 minutes** (~800–1,100 words). If over 1,250 words or `lint-brief.py` fails, cut ruthlessly.
 
 **Evening edition quality checks:**
 - The brief header should say "Evening Update" and reference the morning brief
@@ -226,11 +227,13 @@ Before the brief goes to the reader, apply these five tests:
 After the brief is verified, commit and push all changes to GitHub so the live viewer and brief archive stay current.
 
 ```bash
-# Rebuild viewer with latest graph data
+# Validate graph integrity, check node budgets, and rebuild viewer
+python3 scripts/graph_ops.py validate
+python3 scripts/check_node_budgets.py
 python3 scripts/rebuild-viewer.py
 
 # Stage all updated files
-git add graph/ briefs/YYYY-MM-DD-{EDITION}.md viewer.html
+git add graph/ briefs/YYYY-MM-DD-{EDITION}.md viewer.html README.md PLAN.md
 
 # Commit with today's date and edition
 git commit -m "Brief YYYY-MM-DD ({EDITION}): [1-line summary of lead finding]
@@ -240,6 +243,14 @@ Co-Authored-By: Claude Opus 4.6 (1M context) <noreply@anthropic.com>"
 # Push to GitHub (updates repo + GitHub Pages viewer)
 git push origin main
 ```
+
+**Shared deterministic helpers (use these instead of ad-hoc staging scripts):**
+- `python3 scripts/fetch-sources.py --hours 36 --out staging/YYYY-MM-DD-{EDITION}/pre-sweep-feeds.md` — pre-sweep official RSS/Atom feeds + US Treasury par yields + FRED macro data
+- `python3 scripts/graph_ops.py open-triggers --out staging/YYYY-MM-DD-{EDITION}/research/_open_triggers.md` — exports all open triggers before research desks launch
+- `python3 scripts/graph_ops.py search "<phrase>"` — searches live graph, archives, and briefs before any `"first"` / `"new"` / `"missed"` claim
+- `python3 scripts/graph_ops.py backup --tag pre-update` — lean graph backup (never copies nested backup dirs)
+- `python3 scripts/market_calendar.py add YYYY-MM-DD N --exchange NSE|NYSE` — deterministic trading-day arithmetic skipping exchange holidays
+- `python3 scripts/market-data.py --contracts` / `--bars 5m ...` / `--macro` — batched yfinance + explicit contracts + US Treasury par yields + FRED HY OAS + intraday bars with IST/UTC lag checks
 
 **Gate check:** Verify the push succeeded. The live viewer at `nimitmehra.github.io/hive-mind/viewer.html` will update within 1-2 minutes via GitHub Pages.
 
