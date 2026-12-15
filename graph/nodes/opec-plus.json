@@ -3,7 +3,7 @@
  "name": "OPEC+",
  "type": "institution",
  "created": "2026-03-23",
- "last_updated": "2026-12-14",
+ "last_updated": "2026-12-15",
  "summary": "OPEC+, Day 241. No decision in the window; the seven meet on 1 Nov on December output. The IEA sees a deficit through year-end with diesel tight into 2027; OPEC cut its 2026 growth estimate. Saudi Arabia's export capacity is under Houthi fire and tracker estimates of its exports conflict by up to 2.6 mb/d; the UAE, outside OPEC since May, pumped a record in September. The cartel's spare capacity is irrelevant while the constraint is safe passage.",
  "current": {
   "uae_status": "EXITING — effective May 1, 2026 (CONFIRMED Apr 28)",
@@ -14,24 +14,7 @@
   "status": "Day 282: Q1 2027 rollover holds; Iraq disputing 4.9 vs 5.9 mb/d baseline (REPORTED); Brent $84.77/bbl",
   "next_meeting": "2027-06-06 (2027 baselines decision)"
  },
- "active_triggers": [
-  {
-   "condition": "29 Nov full OPEC+ meeting POSTPONES 2027 baselines or adopts them without the capacity-review numbers — OR adopts capacity-based 2027 baselines (Saudi pressing for share as the war premium deflates)",
-   "status": "fired",
-   "cascade": [
-    "opec-plus",
-    "saudi-arabia",
-    "uae",
-    "brent-crude"
-   ],
-   "added": "2026-11-03",
-   "notes": "Capacity review due mid-November (Reuters source); Rystad's Leon expects an 'extremely difficult call for 2027'. Gulf exports near pre-war (Bloomberg) make 2027 share the live question. (intel SAU-A1, MAC-A3)",
-   "note_2026-11-29": "[reviewed, stays watching] Meeting convenes today Sun 29 Nov; communique pending as of 12:02 IST, consensus leans Q1 2027 rollover. Stays watching.",
-   "status_changed": "2026-11-30",
-   "status_detail": "Postponed 2027 baselines to June 6, 2027; Q1 2027 quotas rolled over.",
-   "note_2026-11-30": "[watching → fired] FIRED 2026-11-30 (morning): Official 29 Nov OPEC+ communiqué confirmed Q1 2027 rollover and deferral of 2027 baselines to June 6, 2027 (end-March 2027 consultant deadline) amid Iraq/Kazakhstan MSC disputes."
-  }
- ],
+ "active_triggers": [],
  "top_edges": [
   {
    "to": "brent-crude",
@@ -69,6 +52,11 @@
  ],
  "recent_signals": [
   {
+   "date": "2026-12-15",
+   "headline": "OPEC's December 2026 MOMR revealed a sharp Saudi data divergence: Riyadh directly reported a 1.26 mb/d (>10%) Nov output cut to 9.30 mb/d, but Saudi market supply rose to 9.53 mb/d via storage draws and OPEC secondary sources estimated Saudi output rose +308 kb/d to 9.50 mb/d alongside broader Gulf rebounds, reinforcing 2027 supply-surplus caps on Brent ($85.00). (Source: OPEC MOMR via Reuters / Investing.com)",
+   "verification": "CONFIRMED"
+  },
+  {
    "date": "2026-12-14",
    "headline": "Iraqi Oil Minister Khudair formally dismissed OPEC-exit rumors on Dec 13 while negotiating for higher quotas; Nigeria reported output reaching 1.7 mb/d within quota compliance. Core OPEC+ Q1 2027 rollover (agreed Nov 29) and June 2027 baseline deferral remain intact. (Source: Economic Times, Egypt Oil & Gas, Peoples Gazette Nigeria)",
    "verification": "CONFIRMED"
@@ -96,11 +84,6 @@
   {
    "date": "2026-12-08",
    "headline": "Following the Nov 29 Q1 2027 quota rollover and deferral of 2027 capacity baselines to June 6, 2027, Russian Deputy PM Alexander Novak indicated OPEC+ crude quotas are expected to remain steady into 2027. Middle Eastern crude loadings recovered above 80% of pre-war levels in November, reinforcing IEA/Goldman global surplus forecasts that pushed Brent below $90/bbl. (Sources: Investing.com, Business Times Singapore)",
-   "verification": "CONFIRMED"
-  },
-  {
-   "date": "2026-12-07",
-   "headline": "Seven voluntary-cut members hold Dec 2026 targets steady at ~31.01 mb/d (2027 baselines deferred to June 6, 2027), flagging maritime war-risk/shipping costs exceeding one-third of commodity value. Saudi Aramco cut Jan 2027 Arab Light Asia OSP -$1/bbl to -$8/bbl (3rd straight cut). (Sources: OPEC.org, Oil & Gas Middle East, Argaam)",
    "verification": "CONFIRMED"
   }
  ],
@@ -137,7 +120,7 @@
   },
   {
    "period": "2026-12",
-   "summary": "1 signals archived. [2026-12-04] CONFIRMED: Rystad Energy data (via Baird Maritime, Dec 4) showed Persian Gulf crude exports fell to 13.0 mb/d in November (~80% of pre-war baseline) due to Hormuz tanker...",
+   "summary": "1 signals archived. [2026-12-07] Seven voluntary-cut members hold Dec 2026 targets steady at ~31.01 mb/d (2027 baselines deferred to June 6, 2027), flagging maritime war-risk/shipping costs exceeding one-third...",
    "signal_count": 1,
    "auto": true
   }

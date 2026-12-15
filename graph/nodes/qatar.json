@@ -3,8 +3,8 @@
  "name": "Qatar",
  "type": "country",
  "created": "2026-03-23",
- "last_updated": "2026-12-11",
- "summary": "Qatar, Day 246. Doha is now the centre of the diplomacy and a casualty of the war at once. It carried Vance's letter to Iran's security chief, drafted a seven-day sequence of reciprocal steps that Tehran first rejected, then spent 12 hours in Tehran and hosted Iranian negotiators in Doha in the final days before the US midterms, while staying in contact with US negotiators; it is pressing Iran to readmit IAEA inspectors as a first step. On energy, QatarEnergy extended force majeure on LNG to the end of December, Ras Laffan is shipping perhaps a fifth of pre-war volume with two trains damaged, and Qatar has now signed two long-term deals to buy US LNG (Cheniere, Woodside) — the Gulf's largest exporter hedging its own plant. European gas crossed €100 the same week. Watch: whether a US official joins the Doha talks before 3 Nov, and whether a Qatari-linked LNG carrier hit in the central Gulf is confirmed.",
+ "last_updated": "2026-12-15",
+ "summary": "Qatar, Day 290 (2026-12-15). Physical LNG damage at Ras Laffan (repairs to mid/late-2029) is now cascading into 2027 contract allocations: Petronet LNG disclosed on Dec 15 that QatarEnergy slashed its 2027 ACQ by one-third (7.5 -> 5 MTPA) with force majeure to GAIL/IOCL/BPCL still active, while Nakilat-operated LNG carrier Al Kharsaah was reportedly struck in Hormuz on Dec 14 (structural damage, crew safe). Diplomatically, Doha remains a non-combatant Gulf host (condemning the Dec 14 Kuwait strike) while keeping mediation channels open.",
  "current": {
   "ttf_gas": "European TTF gas eased to ~€57/MWh off its highs (3 Aug) as Qatar sent its FIRST LNG tanker through Hormuz in >3 weeks — a genuine physical-easing signal on the strike pause. Still elevated; QatarEnergy force majeure floor persists. The first sign the LNG cascade may be starting to unwind, though sustained resumption is unconfirmed.",
   "helium_lng_context": "Carry-forward, unchanged: ~17% LNG liquefaction + ~30% helium offline at Ras Laffan; near-term helium cliff eased (SK hynix 'secured inventory', CLAIMED); mediation edges unchanged.",
@@ -36,8 +36,8 @@
    ],
    "added": "2026-11-12",
    "notes": "Added 12 Nov. Poland's Orlen terminated a 1 Mtpa 2009 oil-linked QatarEnergy contract (to 2034) citing the 'ongoing force majeure' — the first buyer to cancel (The National, 11 Nov; 60-day notice). QatarEnergy silent; its notice covers shipments 'until the end of the year'. A second cancellation or an extension past 31 Dec would show Ras Laffan's outage turning into lost long-term market share. A single consultant's claim of an extension (Eurasia Business News) does not count. (intel SAU-B3)",
-   "note_2026-11-28": "[reviewed, stays watching] NOT FIRED (2026-11-28): No new QatarEnergy buyer termination or FM extension past 31 Dec.",
-   "note_2026-12-02": "[reviewed, stays watching] NOT FIRED — No second termination after Orlen; FM stays through Dec 31; new 10-yr GEL SPA signed."
+   "note_2026-12-02": "[reviewed, stays watching] NOT FIRED — No second termination after Orlen; FM stays through Dec 31; new 10-yr GEL SPA signed.",
+   "note_2026-12-15": "[reviewed, stays watching] 2026-12-15: WATCHING — QatarEnergy cut Petronet LNG 2027 ACQ by 1/3rd under force majeure, but Petronet did not terminate its contract."
   }
  ],
  "top_edges": [
@@ -95,24 +95,29 @@
    "activation_count": 0
   },
   {
+   "to": "indian-oil-marketing",
+   "type": "supply_shock",
+   "weight": 4.5,
+   "directness": 1,
+   "last_activated": "2026-12-15",
+   "activation_count": 1,
+   "context": "QatarEnergy formally slashed Petronet LNG's 2027 ACQ by one-third (7.5 -> 5 MTPA) citing Ras Laffan facility damage, keeping force majeure active to GAIL/IOCL/BPCL (GAIL -6–7%, Petronet -4–5% Dec 15)."
+  },
+  {
    "to": "strait-of-hormuz",
    "type": "doha_hosting_hormuz_heu_frozen_asset_negotiation_venue",
    "weight": 3.4,
    "directness": 1,
    "last_activated": "2026-05-27",
    "activation_count": 0
-  },
-  {
-   "to": "south-korea",
-   "type": "helium_dependency_65pct_buffer_clock_active",
-   "weight": 2.2,
-   "directness": 1,
-   "last_activated": "2026-05-09",
-   "activation_count": 0,
-   "context": "E6 from markets.md: Korean fabs source 65% helium from Qatar with 6-12 week buffer per Smith/Discovery Alert; Samsung first to bite if disruption persists past mid-June. The most TIME-SENSITIVE chokepoint in graph."
   }
  ],
  "recent_signals": [
+  {
+   "date": "2026-12-15",
+   "headline": "QatarEnergy formally slashed Petronet LNG's 2027 Annual Contract Quantity (ACQ) by one-third (~7.5 MTPA to ~5 MTPA) citing structural facility damage, keeping force majeure active to GAIL/IOCL/BPCL (Petronet exchange filing, Dec 15). Separately, Anadolu Agency reported Qatar-linked LNG carrier Al Kharsaah (Nakilat) sustained structural damage from an unidentified object in Hormuz on Dec 14 (zero crew injuries; REPORTED pending UKMTO cross-match). (Source: Petronet LNG exchange filing via Economic Times, Anadolu Agency)",
+   "verification": "CONFIRMED"
+  },
   {
    "date": "2026-12-11",
    "headline": "Zero new Iranian kinetic strikes on Qatar Dec 10–11; no new Qatari retaliatory action following Dec 8–9 UNSC attribution of the Dec 7 Umm Slal LNG tanker strike. (Source: Gulf News, ANI)",
@@ -141,11 +146,6 @@
   {
    "date": "2026-12-06",
    "headline": "Hosted 24th Doha Forum six-nation diplomatic push and R4 backing for Qatar/Pakistan mediation; VP Vance convened Qatari/Emirati officials at White House on backchannel alignment (REPORTED). Energy Min. Saad Al-Kaabi confirmed QatarEnergy acquired 7 MTPA US LNG, plans +7-10 MTPA more, and extended Ras Laffan trains 4 & 6 repair timeline to mid-to-late 2029 (~3 years). (Al Jazeera, Investify, TBS News)",
-   "verification": "CONFIRMED"
-  },
-  {
-   "date": "2026-12-04",
-   "headline": "CONFIRMED: Zero new Iranian strikes on Qatar Dec 3–4; European TTF gas pulled back -6.95% to €81.45/MWh after the Dec 2 MT Glasgow LNG-carrier strike spike as Norway flows and US LNG offset stranded Gulf LNG. (Source: market-data.json, Al Jazeera)",
    "verification": "CONFIRMED"
   }
  ],
@@ -182,7 +182,7 @@
   },
   {
    "period": "2026-12",
-   "summary": "1 signals archived. [2026-12-02] QatarEnergy Trading signed a 10-year LNG SPA with India's Gujarat Energy Limited (GEL) for 0.4 MTPA starting 2028 (Henry Hub-indexed from global portfolio) and cut Dec Qatar...",
+   "summary": "1 signals archived. [2026-12-04] CONFIRMED: Zero new Iranian strikes on Qatar Dec 3–4; European TTF gas pulled back -6.95% to €81.45/MWh after the Dec 2 MT Glasgow LNG-carrier strike spike as Norway flows and...",
    "signal_count": 1,
    "auto": true
   }

@@ -1,0 +1,60 @@
+{
+  "date": "2026-12-15",
+  "edition": "morning",
+  "mode": "production",
+  "workflow_version": "v4.0-plain-english-cards",
+  "models": {
+    "selector": "inherit",
+    "writer": "inherit",
+    "verifier": "inherit"
+  },
+  "total_elapsed_s": 187.84,
+  "brief_words": 2975,
+  "brief_lines": 140,
+  "render_stats": {
+    "total_words": 2973,
+    "total_points": 9,
+    "max_point_words": 178,
+    "market_rows": 9,
+    "critical_lint_count": 0,
+    "warning_lint_count": 1
+  },
+  "rewrites": 0,
+  "final_verify": {
+    "status": "PASS",
+    "items_checked": 42,
+    "fails": [],
+    "flags": [
+      "Total rendered brief is 2973 words (slightly above Python's 2800-word soft cap; warning only, 0 critical lint errors)."
+    ],
+    "unexplained_jargon": [],
+    "editorial_score_1_to_10": 9.5
+  },
+  "history": [
+    {
+      "attempt": 1,
+      "write_s": 51.95,
+      "verify_s": 43.29,
+      "render_stats": {
+        "total_words": 2973,
+        "total_points": 9,
+        "max_point_words": 178,
+        "market_rows": 9,
+        "critical_lint_count": 0,
+        "warning_lint_count": 1
+      },
+      "py_crit": [],
+      "py_warn": [
+        "Total rendered brief is 2973 words (slightly above 2800 soft cap)."
+      ],
+      "status": "PASS",
+      "claims_checked": 42,
+      "critical_issues": [],
+      "minor_issues": [
+        "Total rendered brief is 2973 words (slightly above Python's 2800-word soft cap; warning only, 0 critical lint errors)."
+      ],
+      "unexplained_jargon": [],
+      "clarity_score": 9.5
+    }
+  ]
+}
