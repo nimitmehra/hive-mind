@@ -14,6 +14,7 @@
 #                               Reasoning + Plain-English Verifier [inherit]
 #                               + up to 2 surgical JSON retry loops
 #   Step 5  (Gated Publish):    Verifier-gated git commit/push + Telegram/iMessage
+#                               + V2 2-host audio podcast (Telegram sendAudio)
 #
 # Zero Neon Medium, zero Neon High, and zero Pro needed in daily runs.
 #
@@ -36,6 +37,10 @@
 #   --publish               Git add/commit/push on PASS (or FLAG with --allow-flag-publish)
 #   --allow-flag-publish    Allow publish when verifier returns STATUS=FLAG (0 FAILs)
 #   --notify                Deliver brief via scripts/deliver-brief.py (Telegram + iMessage)
+#                           and generate/deliver the V2 audio podcast (unless --skip-podcast)
+#   --podcast               Force V2 audio podcast generation (sends to Telegram if --notify)
+#   --skip-podcast          Skip Step 5C audio podcast generation
+#   --podcast-accent ACC    Podcast accent: in (Rohan/Priya, default) or intl (Alex/Maya)
 #   --dry-run               Print resolved config without executing
 #   -h, --help              Show this help
 # ============================================================================
@@ -83,10 +88,12 @@ SKIP_GRAPH="${AGY_SKIP_GRAPH:-0}"
 DO_PUBLISH="${AGY_PUBLISH:-0}"
 ALLOW_FLAG_PUBLISH="${AGY_ALLOW_FLAG_PUBLISH:-1}"
 DO_NOTIFY="${AGY_NOTIFY:-0}"
+DO_PODCAST="${AGY_PODCAST:-auto}"
+PODCAST_ACCENT="${AGY_PODCAST_ACCENT:-in}"
 DRY_RUN=0
 
 usage() {
-  sed -n '20,38p' "$0" | sed 's/^# \{0,1\}//'
+  sed -n '20,43p' "$0" | sed 's/^# \{0,1\}//'
 }
 
 while [ $# -gt 0 ]; do
@@ -106,6 +113,9 @@ while [ $# -gt 0 ]; do
     --publish)            DO_PUBLISH=1 ;;
     --allow-flag-publish) ALLOW_FLAG_PUBLISH=1 ;;
     --notify)             DO_NOTIFY=1 ;;
+    --podcast)            DO_PODCAST=1 ;;
+    --skip-podcast)       DO_PODCAST=0 ;;
+    --podcast-accent)     PODCAST_ACCENT="$2"; shift ;;
     --dry-run)            DRY_RUN=1 ;;
     -h|--help)            usage; exit 0 ;;
     *) echo "Unknown option: $1" >&2; usage >&2; exit 2 ;;
@@ -133,6 +143,10 @@ log() {
   printf '[%s] %s\n' "$(TZ=Asia/Kolkata date '+%Y-%m-%d %H:%M:%S IST')" "$*" | tee -a "$LOG"
 }
 
+if [ "$DO_PODCAST" = "auto" ]; then
+  DO_PODCAST="$DO_NOTIFY"
+fi
+
 if [ "$DRY_RUN" = "1" ]; then
   cat <<EOF
 DRY RUN — Hive Mind Antigravity Pipeline (v2)
@@ -145,7 +159,7 @@ DRY RUN — Hive Mind Antigravity Pipeline (v2)
   MODELS         : desk=${DESK_MODEL:-effort:$DESK_EFFORT} | graph=${GRAPH_MODEL:-effort:$GRAPH_EFFORT} | writer=${WRITER_CLI_MODEL:-effort:$WRITER_EFFORT}
   WORKFLOW STACK : selector=$WRITER_WORKFLOW_MODEL | writer=$WRITER_WORKFLOW_MODEL | verifier=$WRITER_WORKFLOW_MODEL (max_rewrites=$MAX_REWRITES)
   FLAGS          : skip_preflight=$SKIP_PREFLIGHT skip_intel=$SKIP_INTEL skip_graph=$SKIP_GRAPH
-  PUBLISH/NOTIFY : publish=$DO_PUBLISH allow_flag_publish=$ALLOW_FLAG_PUBLISH notify=$DO_NOTIFY
+  PUBLISH/NOTIFY : publish=$DO_PUBLISH allow_flag_publish=$ALLOW_FLAG_PUBLISH notify=$DO_NOTIFY podcast=$DO_PODCAST (accent=$PODCAST_ACCENT)
 EOF
   exit 0
 fi
@@ -336,6 +350,27 @@ if [ "$DO_NOTIFY" = "1" ]; then
   "$PYTHON" "$DIR/scripts/deliver-brief.py" --date "$DATE" --edition "$EDITION" >> "$LOG" 2>&1 \
     && log "  ✓ delivery completed" \
     || log "  WARN: deliver-brief.py failed (exit $?)"
+fi
+
+if [ "$DO_PODCAST" = "1" ] && [ -f "$DIR/scripts/generate-podcast-crisis.py" ]; then
+  log "--- Step 5C: Generate V2 audio podcast (accent=$PODCAST_ACCENT, telegram=$DO_NOTIFY) ---"
+  PODCAST_OUT="$DIR/briefs/audio/$DATE-$EDITION.mp3"
+  PODCAST_LOG="$DIR/logs/agy-crisis-$DATE-$EDITION-5c-podcast.log"
+  PODCAST_CMD=(
+    "$PYTHON" "$DIR/scripts/generate-podcast-crisis.py"
+    --date "$DATE"
+    --edition "$EDITION"
+    --accent "$PODCAST_ACCENT"
+    --brief "$BRIEF_FILE"
+    --output "$PODCAST_OUT"
+    --acts-dir "$STAGING/podcast-acts"
+  )
+  if [ "$DO_NOTIFY" = "1" ]; then
+    PODCAST_CMD+=(--send-telegram)
+  fi
+  "${PODCAST_CMD[@]}" > "$PODCAST_LOG" 2>&1 \
+    && { cat "$PODCAST_LOG" >> "$LOG"; log "  ✓ podcast ready: $PODCAST_OUT"; } \
+    || { cat "$PODCAST_LOG" >> "$LOG"; log "  WARN: generate-podcast-crisis.py failed (exit $?, non-fatal — see $PODCAST_LOG)"; }
 fi
 
 log "======================================================================"

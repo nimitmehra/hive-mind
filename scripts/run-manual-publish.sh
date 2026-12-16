@@ -65,6 +65,21 @@ else
 fi
 echo
 
+# ----- 4. V2 Audio podcast generation + Telegram delivery ------------------
+echo "--- V2 audio podcast ---" | tee -a "$LOG"
+if [ -f "$DIR/scripts/generate-podcast-crisis.py" ]; then
+  python3 "$DIR/scripts/generate-podcast-crisis.py" \
+    --date "$DATE" \
+    --edition "$EDITION" \
+    --brief "$BRIEF_PATH" \
+    --output "$DIR/briefs/audio/$DATE-$EDITION.mp3" \
+    --acts-dir "$DIR/staging/$DATE-$EDITION/podcast-acts" \
+    --send-telegram 2>&1 | tee -a "$LOG" || echo "  (Podcast generation failed — non-fatal)" | tee -a "$LOG"
+else
+  echo "  (generate-podcast-crisis.py not found — skipping podcast)" | tee -a "$LOG"
+fi
+echo
+
 echo "===================================================================" | tee -a "$LOG"
 echo "=== Manual publish complete at $(date) ===" | tee -a "$LOG"
 echo "===================================================================" | tee -a "$LOG"

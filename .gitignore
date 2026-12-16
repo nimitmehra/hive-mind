@@ -27,7 +27,12 @@ __pycache__/
 .env
 .claude/settings.local.json
 
-# Secrets — Telegram bot credentials (never commit)
+# Audio podcast files (local MP3s & scripts, delivered via Telegram)
+briefs/audio/
+
+# Secrets — API keys & Telegram bot credentials (never commit)
+google_api_key.txt
+gemini_api_key.txt
 telegram_bot_token.txt
 telegram_chat_id.txt
 imessage_recipient.txt
