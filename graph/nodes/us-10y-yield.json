@@ -3,7 +3,7 @@
  "name": "US 10-Year Treasury Yield",
  "type": "index",
  "created": "2026-03-23",
- "last_updated": "2026-12-17",
+ "last_updated": "2026-12-18",
  "summary": "The US 10Y Treasury yield (^TNX) closed at 5.076% (+2.2 bps) on Dec 2 — its second consecutive session above the 5.00% India deployment gate — reflecting sticky energy-driven inflation and a locked-in Dec 9 Fed 25bp hike. Corporate credit remains completely decoupled from rate stress: FRED HY OAS tightened -9 bps to 3.51% (-26 bps in 4 sessions), confirming zero credit-cycle distress.",
  "current": {
   "price": "4.90% (US Treasury Official 10Y Par, +6 bps Dec 16; 2Y 4.71%, 30Y 5.30%)",
@@ -33,7 +33,11 @@
   "yield_30y": "5.31%",
   "yield_2y_par": "4.78%",
   "yield_30y_par": "5.30%",
-  "curve": "2Y 4.74% (-4bp) | 10Y 4.88% (-5bp) | 30Y 5.26% (-4bp)"
+  "curve": "2Y 4.74% (-4bp) | 10Y 4.88% (-5bp) | 30Y 5.26% (-4bp)",
+  "us_10y_par": "4.99% (+9 bps, Day 7 <5.00%)",
+  "us_2y_par": "4.81% (+10 bps)",
+  "us_30y_par": "5.38% (+8 bps)",
+  "hyg": "$76.26 (+0.24%)"
  },
  "active_triggers": [],
  "top_edges": [
@@ -42,9 +46,9 @@
    "type": "real_yield_suppression_caps_zero_yield_gold",
    "weight": 9.0,
    "directness": 2,
-   "last_activated": "2026-12-12",
-   "activation_count": 9,
-   "context": "CONFIRMED: 10Y easing to 4.88% lifted gold +$76 off $3,667 low to $3,743.70"
+   "last_activated": "2026-12-18",
+   "activation_count": 10,
+   "context": "Confirmed Gold -1.06% to $3,694.90/oz as US 10Y par jumped +9 bps to 4.99%"
   },
   {
    "to": "sp-500",
@@ -94,6 +98,11 @@
  ],
  "recent_signals": [
   {
+   "date": "2026-12-18",
+   "headline": "Official US Treasury par yields jumped across the curve on Thu Dec 17 on risk-on equity euphoria, stronger jobless claims, and higher oil: 2Y +10 bps to 4.81%, 10Y +9 bps to 4.99% (Day 7 below 5.00% gate, but buffer narrowed to 1 bp), and 30Y +8 bps to 5.38%. CBOE ^TNX settled at 4.971%. HYG rose +0.24% to $76.26 (FRED HY OAS timed out), confirming growth/inflation repricing rather than credit stress. (Source: US Treasury Official Par Curve, market-data.json)",
+   "verification": "CONFIRMED"
+  },
+  {
    "date": "2026-12-17",
    "headline": "Official US Treasury 10Y par yield rose +6 bps to 4.90% on Wed Dec 16 (2Y +4 bps to 4.71%, 30Y +6 bps to 5.30%) on chip-led equity risk-on and higher oil, yet logged its 6th consecutive session below the 5.00% danger threshold, keeping India's 10Y/credit deployment gate MET. (Sources: US Treasury Official Par Yield Curve, market-data.json)",
    "verification": "CONFIRMED"
@@ -121,11 +130,6 @@
   {
    "date": "2026-12-09",
    "headline": "Official US 10Y Treasury par yield held at 5.01% for a fourth consecutive session on Dec 8 (^TNX flat at 5.004%), while 2Y par jumped +4bp to 4.83% ahead of today's FOMC +25bp decision and FRED HY OAS widened +8bp to 3.63% (Dec 7, still below 3.75% stress threshold). Keeps the <5.00% India cash-deployment gate NOT MET. (Sources: US Treasury, FRED, market-data.json)",
-   "verification": "CONFIRMED"
-  },
-  {
-   "date": "2026-12-08",
-   "headline": "Official US Treasury par yields held unchanged on Dec 7 at 2Y 4.79%, 10Y 5.01%, and 30Y 5.37% (CBOE ^TNX 5.004%, -1.8 bps), keeping the 10Y yield stubbornly above the 5.00% threshold required for the India cash-deployment gate ahead of Wed Dec 9 FOMC. Credit remained orderly with FRED HY OAS at 3.55% (Dec 4, +7 bps) and HYG -0.25% to $76.16. (Sources: US Treasury Official Par Yield Curve, FRED, market-data.json)",
    "verification": "CONFIRMED"
   }
  ],
@@ -162,7 +166,7 @@
   },
   {
    "period": "2026-12",
-   "summary": "1 signals archived. [2026-12-06] CBOE 10Y (^TNX) closed Fri Dec 4 at 5.022% (-5.4 bps; intraday low 4.996% on -6,000 NFP shock), 2.2 bps above the 5.00% India deployment gate (12/04 Par pending vs 5.08% on...",
+   "summary": "1 signals archived. [2026-12-08] Official US Treasury par yields held unchanged on Dec 7 at 2Y 4.79%, 10Y 5.01%, and 30Y 5.37% (CBOE ^TNX 5.004%, -1.8 bps), keeping the 10Y yield stubbornly above the 5.00%...",
    "signal_count": 1,
    "auto": true
   }

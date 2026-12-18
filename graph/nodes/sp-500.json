@@ -3,7 +3,7 @@
  "name": "S&P 500",
  "type": "index",
  "created": "2026-03-23",
- "last_updated": "2026-12-17",
+ "last_updated": "2026-12-18",
  "summary": "S&P 500, Day 266. 7,175.83 on 19 Nov after a −2.02% day, its sixth straight loss and −5.1% on the week, with the Nasdaq in correction and the Dow below 50,000 for the first time since June. The drivers are AI and chips, not the war: the AMD short report, the 'sell the rally' trade around Anthropic's record IPO, US export curbs hitting TSMC and Samsung, and a weak Philly Fed — no outlet read names Iran, and Trump's 'no rush' on Iran came after the falls. The war's route into US equities is indirect — energy-led inflation keeping the Fed hiking — and that route is weakening as oil falls and the market drops the 50bp tail. Credit spreads are widening (HY OAS 3.52%), so the falling 10-year reads as a growth/AI scare, not an all-clear. Watch: 20% bear market — not fired.",
  "current": {
   "price": "6,974.08 (+1.17% Dec 16; NASDAQ 23,448.50 +1.48%; Dow 47,916.42 +0.43%)",
@@ -13,16 +13,16 @@
   "status": "Best week since Apr 2025; Mon Nov 30 open faces regional-bank & OPEC+ test",
   "es_futures": "7,353.50",
   "nov_change": "-3.1% (3rd monthly loss)",
-  "nasdaq": "23,106.00 (-0.87%; erased 2026 YTD gains)",
+  "nasdaq": "24,420.18 (+4.14%)",
   "change_1d": "-1.47%",
   "delta_1d": "+0.48%",
   "delta_1m": "-5.09%",
   "prev_close": "7,405.98",
   "futures_es": "7,220.00 (-0.7%)",
-  "sp500": "7,258.07 (+0.01%)",
+  "sp500": "7,196.60 (+3.19%)",
   "es_f": "7,220.75 (-0.92% overnight)",
   "nq_f": "26,584.00 (-1.42% overnight)",
-  "dow": "47,713.51 (-1.62%, -786.04 pts; erased 2026 YTD gains)",
+  "dow": "48,973.79 (+2.21%)",
   "daily_change": "-1.15%",
   "monthly_change": "-8.01%",
   "date": "2026-12-14"
@@ -46,11 +46,11 @@
   {
    "to": "vix",
    "type": "summit_pause_ceiling_mechanic",
-   "weight": 5.5,
+   "weight": 6.5,
    "directness": 1,
-   "last_activated": "2026-12-15",
-   "activation_count": 2,
-   "context": "Late-session Dec 14 S&P 500 (-1.15%) / SOX (-3.07%) sell-off on Nvidia China chip halt drove VIX +5.85% to 24.61 (25.30 intraday)."
+   "last_activated": "2026-12-18",
+   "activation_count": 3,
+   "context": "Confirmed S&P 500 +3.19% to 7,196.60 driving VIX -14.26% to 20.38 (~95% non-war)"
   },
   {
    "to": "united-states",
@@ -89,6 +89,11 @@
  ],
  "recent_signals": [
   {
+   "date": "2026-12-18",
+   "headline": "Ignoring the 8-tanker Gulf attack wave, US equities surged on Thu Dec 17 (~95% non-war: AI/chip rally, jobless claims, options-expiry short covering): S&P 500 +3.19% to 7,196.60, NASDAQ +4.14% to 24,420.18, Dow +2.21% to 48,973.79 (+1,057 pts). After-hours, Micron fell >6% despite a beat-and-raise Q1, cooling Fri morning Nasdaq-100 futures. (Source: market-data.json, CNBC)",
+   "verification": "CONFIRMED"
+  },
+  {
    "date": "2026-12-17",
    "headline": "Wall Street snapped its losing streak Dec 16 (S&P 500 +1.17% to 6,974.08; NASDAQ +1.48% to 23,448.50; Dow +0.43% to 47,916.42) on a massive non-war semiconductor rebound (~95% non-war: Micron-Apple $8.5B Virginia memory deal + Trump-Xi chip-export thaw). (Sources: market-data.json, Nasdaq.com, Investing.com)",
    "verification": "CONFIRMED"
@@ -116,11 +121,6 @@
   {
    "date": "2026-12-12",
    "headline": "S&P 500 rebounded +0.28% to 7,066.17 (Nasdaq +1.09% to 23,587.96; Dow -0.31% to 48,993.88 on XOM -5.26% drag) on Fri Dec 11 after overnight lows during the North Asia chip rout, lifted by -6% crude, 10Y easing to 4.88%, and Senate 82-14 shutdown avoidance (~85% non-war dip-buying + rates relief / ~15% war de-escalation via oil) (Yahoo Finance, Investing.com, Schwab).",
-   "verification": "CONFIRMED"
-  },
-  {
-   "date": "2026-12-11",
-   "headline": "Wall Street suffered a broad liquidation on Dec 10 (~95% non-war): S&P 500 -2.91% (7,046.57), Nasdaq -3.03% (23,334.34), Dow -3.13% (-1,586.58 pts to 49,148.59, breaking 50,000). Driven by three non-war shocks: (1) Nvidia-backed Nscale halting construction on an Anthropic West Virginia data-center campus over financing hurdles; (2) sticky Nov Core CPI (2.9% y/y) reinforcing hawkish Fed; and (3) Nvidia export-control scrutiny (-5.5%). (Source: market-data.json, CNBC, CNN)",
    "verification": "CONFIRMED"
   }
  ],
@@ -157,7 +157,7 @@
   },
   {
    "period": "2026-12",
-   "summary": "1 signals archived. [2026-12-10] S&P 500 closed flat (+0.01% to 7,258.07; Nasdaq +0.16% to 24,063.38) on Dec 9 after the FOMC +25bp hike, but overnight ES=F (-0.92% to 7,220.75) and NQ=F (-1.42% to 26,584.00)...",
+   "summary": "1 signals archived. [2026-12-11] Wall Street suffered a broad liquidation on Dec 10 (~95% non-war): S&P 500 -2.91% (7,046.57), Nasdaq -3.03% (23,334.34), Dow -3.13% (-1,586.58 pts to 49,148.59, breaking...",
    "signal_count": 1,
    "auto": true
   }
@@ -187,6 +187,11 @@
    "date": "2026-11-11",
    "price": "7,520.93 (10 Nov close)",
    "trigger": "Nvidia −5.47%; rate-hike fears"
+  },
+  {
+   "date": "2026-12-18",
+   "price": "7,196.60 (+3.19%)",
+   "trigger": "AI/chip-led surge (^SOX +8.65%, VIX -14.26%) completely decoupled from 8-tanker Gulf wave (~95% non-war)"
   }
  ]
 }

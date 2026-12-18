@@ -3,7 +3,7 @@
  "name": "FII (Foreign Institutional Investor) Flows — India",
  "type": "institution",
  "created": "2026-05-12",
- "last_updated": "2026-12-17",
+ "last_updated": "2026-12-18",
  "summary": "FII flows, Day 266. Foreign investors have bought Indian cash equities for fifteen straight regular sessions (30 Oct–20 Nov; exchange provisional), including +₹7,411 cr on 19 Nov and +₹10,308 cr on 20 Nov — the largest since 11 Nov — for +₹32,647 cr in the week; NSDL calls 1–15 Nov a record half-month (₹84,291 cr), with half of it in financial services. Every outlet read attributes it to a rotation out of AI-heavy markets: on the days Korea and Taiwan saw heavy foreign selling in the AI/chip crash, India took the money, mostly into the large banks (Bank Nifty records). That is the mechanism of the graph's `semiconductors → fii-flows` edge, now seen on four sessions. It is not a war signal: an AI rebound can pull the money back, and domestic funds are selling into it (−₹12,698 cr this week). It meets the buying half of deployment condition 3 (inflation half still fails). Watch: three consecutive selling sessions by 30 Nov — further (0 of 3).",
  "current": {
   "status": "Day 282: Dec 11 FII -₹444.45 Cr vs DII +₹1,272.32 Cr; NSDL Dec MTD FPI net +₹16,743 Cr",
@@ -25,7 +25,10 @@
   "dec4_provisional": "FII -₹456 cr / DII +₹743.19 cr",
   "fii_dec8": "-₹10,230.39 Cr",
   "dii_dec8": "+₹14,879.40 Cr",
-  "net_dec8": "+₹4,649.01 Cr"
+  "net_dec8": "+₹4,649.01 Cr",
+  "dec_17_nsdl": "+₹3,028.78 cr",
+  "dec_17_provisional_fii": "+₹1,472.66 cr",
+  "dec_17_dii": "+₹1,350.49 cr"
  },
  "active_triggers": [],
  "top_edges": [
@@ -34,9 +37,9 @@
    "type": "dominant_marginal_buyer_seller_jun6_DII_buffer_absorbing_90pct_is_proximate_support_keeping_nifty_rangebound_fii_still_n",
    "weight": 10.0,
    "directness": 1,
-   "last_activated": "2026-11-30",
-   "activation_count": 16,
-   "context": "CONFIRMED: 19th straight FII buy session & all-time record ₹1,53,705 cr Nov NSDL inflows supporting Nifty rebound (+0.97%)"
+   "last_activated": "2026-12-18",
+   "activation_count": 17,
+   "context": "Confirmed NSDL FPI +₹3,028.78 cr Dec 17 inflows supporting Nifty 50 resilience at 25,724.75 (+0.25%)"
   },
   {
    "to": "inr-usd",
@@ -67,6 +70,11 @@
   }
  ],
  "recent_signals": [
+  {
+   "date": "2026-12-18",
+   "headline": "Institutional flows remained firmly supportive on Dec 17: provisional exchange cash showed FIIs net buyers +₹1,472.66 cr and DIIs +₹1,350.49 cr, while official NSDL depository data logged FPI net equity inflows of +₹3,028.78 cr, extending December's net FPI buying streak beyond +₹22,001 cr MTD. (Source: NSDL, Trendlyne/Quantsapp)",
+   "verification": "CONFIRMED"
+  },
   {
    "date": "2026-12-17",
    "headline": "Provisional NSE cash data (Dec 16) shows FIIs/FPIs net buyers of +₹1,984.41 cr (DIIs -₹426.36 cr), extending the post-trade-deal buying streak. Official NSDL data confirms Dec MTD (through Dec 15) net FPI equity inflows at +₹22,001 cr, building on Nov's +₹1.56L cr influx. (Sources: NSE provisional via Groww, NSDL FPI Monitor)",

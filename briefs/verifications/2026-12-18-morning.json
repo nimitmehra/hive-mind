@@ -1,0 +1,70 @@
+{
+  "date": "2026-12-18",
+  "edition": "morning",
+  "mode": "production",
+  "workflow_version": "v4.1-earned-context-cards",
+  "models": {
+    "selector": "inherit",
+    "writer": "inherit",
+    "verifier": "inherit"
+  },
+  "total_elapsed_s": 135.59,
+  "brief_words": 2288,
+  "brief_lines": 121,
+  "render_stats": {
+    "total_words": 2282,
+    "total_points": 9,
+    "cards_with_context": 4,
+    "cards_with_watch": 2,
+    "max_point_words": 135,
+    "market_rows": 8,
+    "critical_lint_count": 0,
+    "warning_lint_count": 1
+  },
+  "rewrites": 0,
+  "final_verify": {
+    "status": "PASS",
+    "items_checked": 38,
+    "fails": [],
+    "flags": [
+      "In Section III ('India Cash-Deployment Check'), 'Brent-WTI gap' appeared without an inline plain-English gloss for WTI (US crude); polished to 'Brent–US crude (WTI) gap' in corrected_brief_markdown.",
+      "Total rendered brief is 2,282 words, slightly above the 2,250-word soft cap (non-critical Python linter warning)."
+    ],
+    "unexplained_jargon": [
+      "WTI (glossed inline in corrected_brief_markdown)"
+    ],
+    "editorial_score_1_to_10": 9.5
+  },
+  "history": [
+    {
+      "attempt": 1,
+      "write_s": 44.19,
+      "verify_s": 36.09,
+      "render_stats": {
+        "total_words": 2282,
+        "total_points": 9,
+        "cards_with_context": 4,
+        "cards_with_watch": 2,
+        "max_point_words": 135,
+        "market_rows": 8,
+        "critical_lint_count": 0,
+        "warning_lint_count": 1
+      },
+      "py_crit": [],
+      "py_warn": [
+        "Total rendered brief is 2282 words (slightly above 2250 soft cap)."
+      ],
+      "status": "PASS",
+      "claims_checked": 38,
+      "critical_issues": [],
+      "minor_issues": [
+        "In Section III ('India Cash-Deployment Check'), 'Brent-WTI gap' appeared without an inline plain-English gloss for WTI (US crude); polished to 'Brent–US crude (WTI) gap' in corrected_brief_markdown.",
+        "Total rendered brief is 2,282 words, slightly above the 2,250-word soft cap (non-critical Python linter warning)."
+      ],
+      "unexplained_jargon": [
+        "WTI (glossed inline in corrected_brief_markdown)"
+      ],
+      "clarity_score": 9.5
+    }
+  ]
+}

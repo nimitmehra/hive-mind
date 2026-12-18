@@ -3,7 +3,7 @@
  "name": "VIX (CBOE Volatility Index)",
  "type": "index",
  "created": "2026-05-13",
- "last_updated": "2026-12-17",
+ "last_updated": "2026-12-18",
  "summary": "VIX, Day 266. 28.44 at the 19-Nov close (+15.8%), ~28.5 live on 20 Nov with a high near 29.7 — the highest since March (CNBC) and well above the graph's 25 'kinetic' marker for a second straight day. But the crossing came at 21:00 IST Thursday with the AMD short report and the peak at ~22:35 IST with Anthropic's IPO open; no Trump strike order, Iranian ballistic launch or Israeli enrichment strike falls in those minutes, so it is logged as a non-kinetic spike and the watch stays closest, not fired. Equity volatility is pricing the AI unwind and the growth scare, not Hormuz.",
  "current": {
   "price": "23.77 (-6.42% Dec 16, back below 25)",
@@ -11,7 +11,7 @@
   "driver": "AI unwind + weak data; war a minor contributor",
   "status": "Non-war AI/equity spike; below 25 kinetic-coincident trigger",
   "daily_change": "+5.85%",
-  "level": "19.26 (Tue Dec 1 close, −12.30%; cleanly below 20)",
+  "level": "20.38 (-14.26% 1D, -17.02% 1M)",
   "change_1d": "+17.39%",
   "delta_1d": "-6.15%",
   "prev_close": "18.46",
@@ -78,6 +78,11 @@
  ],
  "recent_signals": [
   {
+   "date": "2026-12-18",
+   "headline": "CBOE VIX plunged -14.26% to 20.38 on Thu Dec 17 (intraday 5m low 20.05 at 21:00 UTC) as US equities rallied uninterrupted through the 8-tanker Gulf wave, dropping well below the 25 kinetic-stress gate (~95% non-war). (Source: market-data.json, yfinance 5m bars)",
+   "verification": "CONFIRMED"
+  },
+  {
    "date": "2026-12-17",
    "headline": "VIX dropped -6.42% to 23.77 on Dec 16 (down from 25.40, falling back below the 25 stress threshold) as US chip equities surged (~95% non-war), confirming Dec 15's >25 close was non-kinetic. (Sources: market-data.json, Yahoo Finance 5m bars)",
    "verification": "CONFIRMED"
@@ -105,11 +110,6 @@
   {
    "date": "2026-12-11",
    "headline": "VIX surged +26.53% to 26.23 on Dec 10 during the broad Wall Street AI-financing and Core CPI liquidation. Per trigger rules (requires coincident kinetic event), this ~95% non-war spike is LOGGED, NOT FIRED. (Source: market-data.json, CNBC)",
-   "verification": "CONFIRMED"
-  },
-  {
-   "date": "2026-12-10",
-   "headline": "VIX fell -5.04% to 20.73 on Dec 9 as US cash equities absorbed the expected FOMC +25bp hike calmly (~5% war attribution). (Source: yfinance)",
    "verification": "CONFIRMED"
   }
  ],
@@ -146,17 +146,12 @@
   },
   {
    "period": "2026-12",
-   "summary": "1 signals archived. [2026-12-09] VIX dropped -6.15% to 21.83 on Dec 8 during Wall Street's pre-FOMC relief bounce, remaining well below the 25.0 kinetic-coincident stress trigger. (Sources: market-data.json)",
+   "summary": "1 signals archived. [2026-12-10] VIX fell -5.04% to 20.73 on Dec 9 as US cash equities absorbed the expected FOMC +25bp hike calmly (~5% war attribution). (Source: yfinance)",
    "signal_count": 1,
    "auto": true
   }
  ],
  "price_snapshots": [
-  {
-   "date": "2026-12-08",
-   "price": "23.26 (+7.34%, high 24.71)",
-   "trigger": "Daily move >3%: non-kinetic US tech rout (TSLA/NVDA) & pre-FOMC caution"
-  },
   {
    "date": "2026-12-09",
    "price": "21.83 (-6.15%)",
@@ -191,6 +186,11 @@
    "date": "2026-12-17",
    "price": "23.77 (-6.42%)",
    "trigger": "Dropped back below 25 stress threshold on Micron-Apple $8.5B deal and Trump-Xi chip-export thaw"
+  },
+  {
+   "date": "2026-12-18",
+   "price": "20.38 (-14.26%)",
+   "trigger": "Equity/chip euphoria + options-expiry crush decoupled from Gulf tanker strikes"
   }
  ]
 }

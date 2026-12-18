@@ -3,10 +3,10 @@
  "name": "Brent Crude",
  "type": "commodity",
  "created": "2026-03-23",
- "last_updated": "2026-12-17",
+ "last_updated": "2026-12-18",
  "summary": "Front-month February Brent (BZG27.NYM) eased -0.55% to $94.81/bbl on Dec 3 (Wed settle $95.33), slipping $0.19 back below the $95.00 India deployment gate as Wednesday's bearish EIA +3.3M bbl US crude build and Rystad 2027 surplus warnings offset early bids from the Dec 2 MT Glasgow Hormuz strike and Riyadh missile debris. Curve structure remains contained (Feb–WTI Jan spread $8.06/bbl, Feb–Mar backwardation $2.65/bbl). Continuous BZ=F (-3.33% to $92.16) is a contract-roll distortion. War attribution ~75-80% (Hormuz holds the ~$95 floor; supply/inventory data caps upside).",
  "current": {
-  "price": "$88.11/bbl (Feb 2027 BZG27.NYM) | $86.44/bbl (Mar 2027 BZ=F) | WTI $80.03 | Spread $8.08",
+  "price": "$89.32/bbl (Feb 2027 BZG27.NYM; prev $89.66, -0.38%)",
   "delta_1d": "-0.22%",
   "delta_1m": "+1.7% (script, front-month continuous)",
   "delta_vs_4jul": "n/a",
@@ -23,9 +23,9 @@
   "status": "Above $95 deployment gate (+$0.44); awaiting Sun 29 Nov OPEC+ communique & Mon 30 Nov open",
   "daily_change": "+0.26%",
   "brent_mar": "$89.76",
-  "brent_wti_spread": "$7.27/bbl (<$10 gate)",
+  "brent_wti_spread": "$8.09/bbl",
   "jan_expiry": "$95.66 (Nov 30)",
-  "wti": "$76.33/bbl (Jan 2027 CLF27.NYM, +0.33% 1D)",
+  "wti": "$81.23/bbl (Jan 2027 CLF27.NYM)",
   "deployment_gate": "MET — $2.54 below $95 gate",
   "change_1d": "+1.52%",
   "spread_wti": "$8.48/bbl (vs CLF27 $83.15; Feb-Mar backwardation $2.84)",
@@ -35,11 +35,6 @@
   "date": "2026-12-15"
  },
  "price_snapshots": [
-  {
-   "date": "2026-11-30",
-   "price": "$96.50/bbl (BZF27.NYM)",
-   "trigger": "OPEC+ Q1 2027 rollover & June 6, 2027 baseline deferral + Hormuz USV strike"
-  },
   {
    "date": "2026-12-01",
    "price": "$92.36 (Feb BZG27.NYM, +2.12%)",
@@ -74,6 +69,11 @@
    "date": "2026-12-17",
    "price": "$88.11/bbl (Feb27) / $86.44 (BZ=F)",
    "trigger": "Two-day +$4.51 surge on Gulf tanker-attack wave (Mulberry/Lilac/Fujairah) + surprise -2.1M bbl EIA draw (~65% war / ~35% macro-supply)"
+  },
+  {
+   "date": "2026-12-18",
+   "price": "$89.32/bbl (Thu settle $89.66, 5m high $89.72)",
+   "trigger": "Thu ~4% surge on record 8-tanker Gulf attack wave (Hormuz/Basra/Fujairah) before Fri breather below $90 resistance"
   }
  ],
  "active_triggers": [
@@ -170,6 +170,11 @@
  ],
  "recent_signals": [
   {
+   "date": "2026-12-18",
+   "headline": "Front-month Feb 2027 Brent (BZG27.NYM) surged ~4% on Thu Dec 17 to settle at $89.66/bbl (5m high $89.72 at 16:40 UTC) on the record 8-tanker Gulf attack wave before easing -0.38% to $89.32/bbl Fri morning (~70% war / ~30% macro; Mar 2027 BZH27 at $87.36; continuous BZ=F rolled producing spurious -2.57% print). Jan 2027 WTI (CLF27) sits at $81.23/bbl, keeping the Brent-WTI spread at $8.09/bbl (<$10 India gate) and Brent below the $95 oil gate as 2027 glut forecasts (Fitch/IEA ~$80 avg) cap upside below $90. (Source: market-data.json, yfinance 5m bars, OilPrice.com)",
+   "verification": "CONFIRMED"
+  },
+  {
    "date": "2026-12-17",
    "headline": "Feb 2027 Brent (BZG27.NYM) surged +2.24% to $88.11/bbl (after +3.62% Dec 16; Mar 2027 BZ=F $86.44, +2.17%; Jan 2027 WTI broke $80 to $80.03, +2.16%; Brent-WTI spread widened to $8.08/bbl, <$10 gate) on a wave of Gulf/Hormuz/Fujairah/Djibouti tanker attacks (Mulberry, Lilac, UKMTO 249-26) plus a surprise -2.1M bbl US EIA crude draw (vs. +860K build expected). Attribution: ~65% war / ~35% macro-supply. Remains below $95 India deployment gate. (Sources: market-data.json, EIA, OilPrice.com)",
    "verification": "CONFIRMED"
@@ -197,11 +202,6 @@
   {
    "date": "2026-12-12",
    "headline": "Explicit front-month Feb 2027 Brent (BZG27.NYM) plunged -6.00% (-$5.41) to $84.77/bbl on Fri Dec 11 (intraday low $83.74; Mar 2027 BZH27 $83.04, -5.82%), while Jan WTI (CLF27.NYM) fell -5.75% to $77.20/bbl (Brent-WTI spread $7.57/bbl, <$10 gate; Brent $10.23 below $95 India gate). Crude ignored UKMTO 240-26 tanker-hit headlines, pricing political de-escalation (US House vote, Eisenkot, diplomacy) plus rising US inventories, IEA surplus, and Aramco's -$8/bbl Asia OSP cut (~55% war de-escalation / ~45% macro-supply) (NYMEX, Guardian, Quartz).",
-   "verification": "CONFIRMED"
-  },
-  {
-   "date": "2026-12-11",
-   "headline": "Explicit front-month Feb 2027 Brent (BZG27.NYM) slid -3.15% to $87.34/bbl (Mar 2027 $85.29, -3.27%) and Jan 2027 WTI (CLF27.NYM) broke below $80 to $79.16/bbl (-3.36%), with Brent–WTI spread at $8.18 (<$10 gate). Attribution: ~55% war/political de-escalation (US House 213–208 war-powers vote + Gadi Eisenkot swearing-in drove Stage 2 -$2.20 drop after 18:00 EST Dec 10) / ~45% macro-supply (US equity rout + Saudi Aramco's deepest Arab Light discount to Asia since 2003 at -$8/bbl). Markets completely ignored IRGC mine claims and PGSA 24-month ban. (Source: NYMEX/market-data.json, CNBC, OilPrice.com)",
    "verification": "CONFIRMED"
   }
  ],
@@ -238,7 +238,7 @@
   },
   {
    "period": "2026-12",
-   "summary": "1 signals archived. [2026-12-10] Explicit front-month Brent (BZG27.NYM, Feb 2027) settled $89.70/bbl Dec 9 and trades live at $89.93/bbl (+0.26% d/d), while WTI (CLF27.NYM) is $82.15/bbl (+0.17%), narrowing...",
+   "summary": "1 signals archived. [2026-12-11] Explicit front-month Feb 2027 Brent (BZG27.NYM) slid -3.15% to $87.34/bbl (Mar 2027 $85.29, -3.27%) and Jan 2027 WTI (CLF27.NYM) broke below $80 to $79.16/bbl (-3.36%), with...",
    "signal_count": 1,
    "auto": true
   }

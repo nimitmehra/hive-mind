@@ -3,7 +3,7 @@
  "name": "Shipping / Tanker Rates",
  "type": "sector",
  "created": "2026-03-23",
- "last_updated": "2026-12-17",
+ "last_updated": "2026-12-18",
  "summary": "Tankers, Day 266. Two stories still pull against each other. Freight is correcting: the benchmark VLCC Gulf–China rate fell 17.9% in the week to 13 Nov to about $1.06m a day, its lowest since mid-September, as Gulf exports recover (Reuters: 'roughly pre-war'; Kpler: about half the early-November level — unreconciled) and Frontline drifts in the mid-$40s. Yet the attacks of 16–18 Nov off Khasab were the deadliest of this round — an Indian missing from Tara Gas, a Jordanian missing and 11 injured from the ADNOC L&S tanker NAVIG8 MESSI, a ship on Iran's non-compliance list — and trade press says repeated attacks keep shrinking the pool of owners willing to work the Gulf. No attacker has been named; no new hit was logged on 19–20 Nov. No war-risk quote has been printed since mid-October. The Red Sea is untouched by the Houthis for 70 days, but on 20 Nov they told shipping companies to pull ships out of Saudi Red Sea ports after the coalition struck Hodeidah. Watches: Houthi Red Sea attacks — not fired; AWRP below 0.8% — no data.",
  "current": {
   "status": "Day 284: UKMTO Warning 241-26 tanker hit off Limah, Oman (fire, no casualties); JMIC SEVERE (~80% below baseline); FRO $44.74 (-6.48% Fri), BOAT $47.98 (-2.70% Fri); Red Sea Day 93 clean",
@@ -23,7 +23,10 @@
   "lng": "$323.40 (-0.73%)",
   "daily_change": "-3.02% / -7.11%",
   "monthly_change": "-3.10% / -11.12%",
-  "date": "2026-12-14"
+  "date": "2026-12-14",
+  "frontline_fro": "$45.09 (+4.33%)",
+  "boat_etf": "$47.59 (+3.12%)",
+  "hormuz_transits": "12/day (3/3 outbound tankers AIS-dark)"
  },
  "active_triggers": [
   {
@@ -93,6 +96,11 @@
  ],
  "recent_signals": [
   {
+   "date": "2026-12-18",
+   "headline": "Tanker equities rallied sharply on Thu Dec 17 following the record 8-tanker Gulf attack wave (Hormuz, Basra, Fujairah): Frontline (FRO) surged +4.33% to $45.09 and Shipping ETF (BOAT) climbed +3.12% to $47.59 (~75% war-driven). Windward confirmed 100% of outbound Hormuz oil tankers (3/3 on Dec 17) ran AIS-dark as attacks expanded into Fujairah offshore STS zones. (Source: market-data.json, Windward AI, Seatrade Maritime)",
+   "verification": "CONFIRMED"
+  },
+  {
    "date": "2026-12-17",
    "headline": "Maritime risk escalated across both chokepoints Dec 16: HK-flagged crude tanker Mulberry hit by projectile off Ras Al Khafji (engine-room fire; 3 missing REPORTED), Saudi-linked tanker Lilac sunk 33 nm NE of Djibouti (4 missing incl. 2 Indians), and Fujairah anchored vessels hit by falling debris (UKMTO 249-26). Tanker proxy Frontline (FRO) jumped +4.50% to $43.22 (~70% war). Windward Dec 16: 9/14 Hormuz transits (6/7 commercial tankers) ran dark. (Sources: UKMTO, Windward, Seatrade Maritime, market-data.json)",
    "verification": "CONFIRMED"
@@ -120,11 +128,6 @@
   {
    "date": "2026-12-12",
    "headline": "Tanker equities sold off sharply on Fri Dec 11 (FRO -6.48% to $44.74; BOAT -2.70% to $47.98) alongside -6% crude as markets priced political de-escalation despite UKMTO Warning 240-26 logging a projectile strike on an outbound tanker off Khasab, Oman (NYMEX/Yahoo, UKMTO). Separately, India granted OMCs a 6-month Rule 144(xi) waiver to charter China/HK tankers for Gulf cargoes (Maritime Gateway — REPORTED).",
-   "verification": "CONFIRMED"
-  },
-  {
-   "date": "2026-12-11",
-   "headline": "Frontline (FRO) fell -1.83% ($47.84) and BOAT -2.89% ($49.31) on Dec 10. At CENTCOM's London forum, shipowners pushed back against resuming direct Hormuz transits despite 4,500 protected transits cited; Iran's PGSA countered with a 24-month Hormuz ban on vessels calling at Israeli ports from Jan 1, 2027. Hormuz Day 4 clean; Red Sea Day 90 clean. (Source: market-data.json, Business Standard, Tasnim)",
    "verification": "CONFIRMED"
   }
  ],
@@ -161,17 +164,12 @@
   },
   {
    "period": "2026-12",
-   "summary": "1 signals archived. [2026-12-10] Frontline (FRO) fell -5.53% ($51.58 -> $48.73) on Dec 9 due to its NYSE ex-dividend date for a $2.38/sh Q3 cash dividend (-4.61% mechanical, ~90% non-war), NOT Hormuz...",
+   "summary": "1 signals archived. [2026-12-11] Frontline (FRO) fell -1.83% ($47.84) and BOAT -2.89% ($49.31) on Dec 10. At CENTCOM's London forum, shipowners pushed back against resuming direct Hormuz transits despite 4,500...",
    "signal_count": 1,
    "auto": true
   }
  ],
  "price_snapshots": [
-  {
-   "date": "2026-12-04",
-   "price": "FRO $46.90 (-3.97%)",
-   "trigger": "Tanker stocks pulled back with softer crude despite IMO 150-vessel milestone and Rystad 13 mb/d Nov Gulf export drop"
-  },
   {
    "date": "2026-12-05",
    "price": "FRO $48.32 (+3.03%) / BOAT $49.22 (+0.90%)",
@@ -206,6 +204,11 @@
    "date": "2026-12-17",
    "price": "FRO $43.22 (+4.50%)",
    "trigger": "Tanker-attack wave across Hormuz (Mulberry), Fujairah (UKMTO 249-26), and Djibouti (Lilac sunk)"
+  },
+  {
+   "date": "2026-12-18",
+   "price": "FRO $45.09 (+4.33%), BOAT $47.59 (+3.12%)",
+   "trigger": "Record 8-tanker Gulf attack wave across Hormuz, Basra, and Fujairah STS anchorages"
   }
  ]
 }
