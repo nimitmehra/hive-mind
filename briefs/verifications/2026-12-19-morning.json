@@ -1,0 +1,67 @@
+{
+  "date": "2026-12-19",
+  "edition": "morning",
+  "mode": "production",
+  "workflow_version": "v4.1-earned-context-cards",
+  "models": {
+    "selector": "inherit",
+    "writer": "inherit",
+    "verifier": "inherit"
+  },
+  "total_elapsed_s": 132.74,
+  "brief_words": 2521,
+  "brief_lines": 122,
+  "render_stats": {
+    "total_words": 2519,
+    "total_points": 9,
+    "cards_with_context": 4,
+    "cards_with_watch": 2,
+    "max_point_words": 155,
+    "market_rows": 9,
+    "critical_lint_count": 0,
+    "warning_lint_count": 2
+  },
+  "rewrites": 0,
+  "final_verify": {
+    "status": "FLAG",
+    "items_checked": 118,
+    "fails": [],
+    "flags": [
+      "Card 5 ('Brent crude settles above $90'): changed 'from Monday's lows' to 'from Tuesday's lows' because Stage-1 cites Dec 15's ~$82.61 low, and Dec 15, 2026 was Tuesday.",
+      "Section II Markets Table (Brent & WTI 1M%): aligned 1-month moves to the labeled active contracts (+0.95% for February 2027 Brent BZG27.NYM and -1.29% for January 2027 WTI CLF27.NYM) rather than the continuous BZ=F (-2.10%) and CL=F (-2.41%) series."
+    ],
+    "unexplained_jargon": [],
+    "editorial_score_1_to_10": 9.5
+  },
+  "history": [
+    {
+      "attempt": 1,
+      "write_s": 35.31,
+      "verify_s": 40.62,
+      "render_stats": {
+        "total_words": 2519,
+        "total_points": 9,
+        "cards_with_context": 4,
+        "cards_with_watch": 2,
+        "max_point_words": 155,
+        "market_rows": 9,
+        "critical_lint_count": 0,
+        "warning_lint_count": 2
+      },
+      "py_crit": [],
+      "py_warn": [
+        "The War, Shipping & Diplomacy [card #1]: what_happened is 86w (target <= 75) — trim filler.",
+        "Total rendered brief is 2519 words (slightly above 2250 soft cap)."
+      ],
+      "status": "FLAG",
+      "claims_checked": 118,
+      "critical_issues": [],
+      "minor_issues": [
+        "Card 5 ('Brent crude settles above $90'): changed 'from Monday's lows' to 'from Tuesday's lows' because Stage-1 cites Dec 15's ~$82.61 low, and Dec 15, 2026 was Tuesday.",
+        "Section II Markets Table (Brent & WTI 1M%): aligned 1-month moves to the labeled active contracts (+0.95% for February 2027 Brent BZG27.NYM and -1.29% for January 2027 WTI CLF27.NYM) rather than the continuous BZ=F (-2.10%) and CL=F (-2.41%) series."
+      ],
+      "unexplained_jargon": [],
+      "clarity_score": 9.5
+    }
+  ]
+}

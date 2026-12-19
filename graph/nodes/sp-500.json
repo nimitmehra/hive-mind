@@ -3,10 +3,10 @@
  "name": "S&P 500",
  "type": "index",
  "created": "2026-03-23",
- "last_updated": "2026-12-18",
+ "last_updated": "2026-12-19",
  "summary": "S&P 500, Day 266. 7,175.83 on 19 Nov after a −2.02% day, its sixth straight loss and −5.1% on the week, with the Nasdaq in correction and the Dow below 50,000 for the first time since June. The drivers are AI and chips, not the war: the AMD short report, the 'sell the rally' trade around Anthropic's record IPO, US export curbs hitting TSMC and Samsung, and a weak Philly Fed — no outlet read names Iran, and Trump's 'no rush' on Iran came after the falls. The war's route into US equities is indirect — energy-led inflation keeping the Fed hiking — and that route is weakening as oil falls and the market drops the 50bp tail. Credit spreads are widening (HY OAS 3.52%), so the falling 10-year reads as a growth/AI scare, not an all-clear. Watch: 20% bear market — not fired.",
  "current": {
-  "price": "6,974.08 (+1.17% Dec 16; NASDAQ 23,448.50 +1.48%; Dow 47,916.42 +0.43%)",
+  "price": "7,301.33 (Dec 18 close; +1.46% 1D, -0.30% 1M)",
   "driver": "~85% non-war (dip-buying post-Nscale shock + rates relief at 4.88% 10Y + Senate CR) / ~15% war de-escalation via -6% oil",
   "regime": "AI/tech-led drawdown (−5.1% w/w; Nasdaq in correction), not war-led; HY spreads widening",
   "vix": "26.80 (-5.27%)",
@@ -46,11 +46,11 @@
   {
    "to": "vix",
    "type": "summit_pause_ceiling_mechanic",
-   "weight": 6.5,
+   "weight": 7.0,
    "directness": 1,
-   "last_activated": "2026-12-18",
-   "activation_count": 3,
-   "context": "Confirmed S&P 500 +3.19% to 7,196.60 driving VIX -14.26% to 20.38 (~95% non-war)"
+   "last_activated": "2026-12-19",
+   "activation_count": 4,
+   "context": "S&P 500 +1.46% (7,301.33) on Anthropic >$2T drove VIX -14.67% to 17.39"
   },
   {
    "to": "united-states",
@@ -89,6 +89,11 @@
  ],
  "recent_signals": [
   {
+   "date": "2026-12-19",
+   "headline": "Wall Street completed its best 3-day rally on Fri Dec 18 triple-witching: S&P 500 +1.46% to 7,301.33, Nasdaq +1.92% to 24,888.18, Dow +1.23% to 49,574.63 (~95% non-war), led by Anthropic surging +12.78% ($155.07) to close above $2T market cap on Nasdaq-100 pre-inclusion positioning, completely decoupling from Gulf tanker strikes. (Sources: market-data.json, CNBC, Nasdaq)",
+   "verification": "CONFIRMED"
+  },
+  {
    "date": "2026-12-18",
    "headline": "Ignoring the 8-tanker Gulf attack wave, US equities surged on Thu Dec 17 (~95% non-war: AI/chip rally, jobless claims, options-expiry short covering): S&P 500 +3.19% to 7,196.60, NASDAQ +4.14% to 24,420.18, Dow +2.21% to 48,973.79 (+1,057 pts). After-hours, Micron fell >6% despite a beat-and-raise Q1, cooling Fri morning Nasdaq-100 futures. (Source: market-data.json, CNBC)",
    "verification": "CONFIRMED"
@@ -116,11 +121,6 @@
   {
    "date": "2026-12-13",
    "headline": "S&P 500 enters Monday at 7,066.17 (+0.28% Fri; Nasdaq +1.09%, SOX +4.24%, VIX -11.36% to 23.25) with US shutdown risk formally cleared by Trump's Dec 12 CR signature and 10Y par completing Day 3 <5.00% (4.88%). Monday catalysts center on Miami G20 (Trump-Xi meeting, Vietnam trade deal) vs late-cycle Fed tightening warnings and IATA's $438B 2027 airline fuel-cost squeeze. (Source: market-data.json, CNBC, OilPrice.com)",
-   "verification": "CONFIRMED"
-  },
-  {
-   "date": "2026-12-12",
-   "headline": "S&P 500 rebounded +0.28% to 7,066.17 (Nasdaq +1.09% to 23,587.96; Dow -0.31% to 48,993.88 on XOM -5.26% drag) on Fri Dec 11 after overnight lows during the North Asia chip rout, lifted by -6% crude, 10Y easing to 4.88%, and Senate 82-14 shutdown avoidance (~85% non-war dip-buying + rates relief / ~15% war de-escalation via oil) (Yahoo Finance, Investing.com, Schwab).",
    "verification": "CONFIRMED"
   }
  ],
@@ -157,7 +157,7 @@
   },
   {
    "period": "2026-12",
-   "summary": "1 signals archived. [2026-12-11] Wall Street suffered a broad liquidation on Dec 10 (~95% non-war): S&P 500 -2.91% (7,046.57), Nasdaq -3.03% (23,334.34), Dow -3.13% (-1,586.58 pts to 49,148.59, breaking...",
+   "summary": "1 signals archived. [2026-12-12] S&P 500 rebounded +0.28% to 7,066.17 (Nasdaq +1.09% to 23,587.96; Dow -0.31% to 48,993.88 on XOM -5.26% drag) on Fri Dec 11 after overnight lows during the North Asia chip...",
    "signal_count": 1,
    "auto": true
   }
