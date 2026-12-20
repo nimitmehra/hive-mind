@@ -3,7 +3,7 @@
  "name": "Federal Reserve",
  "type": "institution",
  "created": "2026-03-23",
- "last_updated": "2026-12-19",
+ "last_updated": "2026-12-20",
  "summary": "Federal Reserve, Day 266. The Fed is still the main channel through which the war reaches US and global markets — its October minutes said inflation is 'largely reflecting rises in energy prices this year due to the Middle East conflict' and that almost all participants expect further rises, with a move above 25bp 'could warrant consideration' on 9 Dec. A December 25bp hike remains fully priced, but the 50bp tail has gone: odds fell from ~10% on 19 Nov to ~0–2% on 20 Nov (our math), despite Governor Waller's half-point case, after a weak Philly Fed and higher claims and as the AI rout drove a bond rally. With Brent near $91 and breakevens falling, the war's push on the Fed is weakening while the growth scare grows. Watches: Fed signals a hike (active) — reinforced; 28-Oct hold + 9-Dec hike — on course; 50bp on 9 Dec — further.",
  "current": {
   "status": "Day 284: Post-Dec 9 +25bp hike (4.00%-4.25%); US 10Y par 4.88% (Day 3 <5.00%); ZQF27 95.835 / ZQH27 95.575 (>95% Q1 2027 hike); FRED HY OAS timed out (last 3.76% Dec 10)",
@@ -29,11 +29,13 @@
   "us_2y": "4.72%",
   "jan_fomc_hike_odds": "~75%",
   "date": "2026-12-14",
-  "us_10y_par": "4.84% (-2bps Dec 15, Day 5 <5.00%)",
+  "us_10y_par": "4.98% (Day 8 <5.00%)",
   "us_2y_par": "4.67% (-5bps Dec 15)",
   "jan_2027_hike_odds": "~82% (+25bp, CME FedWatch)",
   "policy_rate": "4.00%-4.25%",
-  "jan_27_hike_odds": "~81%-85% (+25 bp)"
+  "jan_27_hike_odds": "85%–88.2% (+25bp)",
+  "hy_oas": "3.71%–3.91% (sec.)",
+  "as_of": "2026-12-19"
  },
  "active_triggers": [
   {
@@ -49,8 +51,8 @@
    "added": "2026-03-23",
    "status_changed": "2026-09-14",
    "notes": "REVIEWED 2026-10-13 — REMAINS ACTIVE: Logan, Waller, minutes all signal more.\n[prior] REVIEWED 2026-09-22 — REMAINS ACTIVE (executed 16 Sep; dots one more).\n[prior] REVIEWED 2026-09-17 — REMAINS ACTIVE, now EXECUTED (hike delivered 16 Sep). Guidance for a further hike (dot median) keeps the signal live.\n[prior] REVIEWED 2026-09-14 — ACTIVE — CONFIRMED signal: Chair Warsh's on-record ",
-   "note_2026-12-10": "[reviewed, stays active] 2026-12-10: Remains ACTIVE. FOMC hiked +25bp to 4.00%-4.25% on Dec 9 and signaled two more 2027 hikes (4.6% median dot).",
-   "note_2026-12-19": "[reviewed, stays active] ACTIVE reinforced: Jan 27, 2027 +25bp hike odds at 82%-85% on Dec 18."
+   "note_2026-12-19": "[reviewed, stays active] ACTIVE reinforced: Jan 27, 2027 +25bp hike odds at 82%-85% on Dec 18.",
+   "note_2026-12-20": "[reviewed, stays active] Stays active; Jan 27, 2027 +25 bp hike odds firmed to 85%–88.2%."
   },
   {
    "condition": "FOMC 28 Oct holds despite Brent >$100 (Fed looks through energy) — AND the 9 Dec meeting hikes (reaction function confirmed)",
@@ -139,6 +141,11 @@
  ],
  "recent_signals": [
   {
+   "date": "2026-12-20",
+   "headline": "CME FedWatch (85%–88.2%) and Kalshi (~85%) nudged up odds of a consecutive +25 bp FOMC hike on Jan 27, 2027 (to 4.25%–4.50%) while official Dec 18 US Treasury 10Y par yield held at 4.98% (Day 8 <5.00%, 2 bp cushion; 2Y 4.81%, 30Y 5.37%) and secondary HY OAS tracked 3.71%–3.91% (HYG $76.04) (US Treasury, CME FedWatch/Kalshi, TradingEconomics).",
+   "verification": "REPORTED"
+  },
+  {
    "date": "2026-12-19",
    "headline": "CME FedWatch and Kalshi continue pricing 82%-85% probability of a +25bp FOMC rate hike to 4.25%-4.50% on Jan 27, 2027 (15%-17% hold) following the Dec 9 hawkish pivot. (Sources: CME FedWatch, Kalshi)",
    "verification": "CONFIRMED"
@@ -166,11 +173,6 @@
   {
    "date": "2026-12-14",
    "headline": "Official US Treasury par yields (Fri Dec 11 settle) closed at 10Y 4.88% (-5 bps, locking in Day 3 consecutive <5.00%), 2Y 4.74% (-4 bps), and 30Y 5.26% (-4 bps). FRED BAMLH0A0HYM2 (HY OAS) timed out on fetch (last print 3.76% Thu Dec 10; HYG closed Fri +0.22% at $76.12). Fed funds futures (ZQF27 95.835, ZQH27 95.575, -0.5 bp Mon) maintain >95% odds of a Q1 2027 +25bp hike following Dec 9's unanimous hike to 4.00%-4.25%. (Source: US Treasury, CBOT, yfinance)",
-   "verification": "CONFIRMED"
-  },
-  {
-   "date": "2026-12-13",
-   "headline": "Trump's Dec 12 clean CR signing clears near-term US fiscal disruption, while Fed funds futures (ZQF27 95.8400, ZQH27 95.5800) still price >95% odds of a Q1 2027 +25 bp hike after Dec 9's hike to 4.00%-4.25%. Weekend Wall Street commentary turned cautious on a late-cycle 'Fed policy trap' (Janus Henderson's Michael Contopoulos) if 2027 tightening collides with peaking earnings. (Source: market-data.json, CNBC)",
    "verification": "CONFIRMED"
   }
  ],
@@ -207,7 +209,7 @@
   },
   {
    "period": "2026-12",
-   "summary": "1 signals archived. [2026-12-12] Fed officials Waller, Barkin, and Goolsbee doubled down on hawkish post-FOMC messaging Dec 11, defending the Dec 9 +25bp hike (to 4.00%-4.25%) and warning of persistent cost...",
+   "summary": "1 signals archived. [2026-12-13] Trump's Dec 12 clean CR signing clears near-term US fiscal disruption, while Fed funds futures (ZQF27 95.8400, ZQH27 95.5800) still price >95% odds of a Q1 2027 +25 bp hike...",
    "signal_count": 1,
    "auto": true
   }
