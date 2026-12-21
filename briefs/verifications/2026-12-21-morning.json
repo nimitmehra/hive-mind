@@ -1,0 +1,85 @@
+{
+  "date": "2026-12-21",
+  "edition": "morning",
+  "mode": "production",
+  "workflow_version": "v4.1-earned-context-cards",
+  "models": {
+    "selector": "inherit",
+    "writer": "inherit",
+    "verifier": "inherit"
+  },
+  "total_elapsed_s": 188.76,
+  "brief_words": 2070,
+  "brief_lines": 122,
+  "render_stats": {
+    "total_words": 2068,
+    "total_points": 9,
+    "cards_with_context": 4,
+    "cards_with_watch": 1,
+    "max_point_words": 117,
+    "market_rows": 8,
+    "critical_lint_count": 0,
+    "warning_lint_count": 0
+  },
+  "rewrites": 1,
+  "final_verify": {
+    "status": "PASS",
+    "items_checked": 48,
+    "fails": [],
+    "flags": [],
+    "unexplained_jargon": [],
+    "editorial_score_1_to_10": 9.5
+  },
+  "history": [
+    {
+      "attempt": 1,
+      "write_s": 33.38,
+      "verify_s": 18.89,
+      "render_stats": {
+        "total_words": 2105,
+        "total_points": 9,
+        "cards_with_context": 4,
+        "cards_with_watch": 1,
+        "max_point_words": 123,
+        "market_rows": 8,
+        "critical_lint_count": 1,
+        "warning_lint_count": 0
+      },
+      "py_crit": [
+        "Global Markets & India [card #2]: uses glue word 'Meanwhile' inside what_happened — split unrelated events into separate cards."
+      ],
+      "py_warn": [],
+      "status": "FAIL",
+      "claims_checked": 42,
+      "critical_issues": [
+        "Python V1 Critical Lint Error: Global Markets & India [card #2] ('Indian stocks slip against Asian rally as central bank liquidity clears calmly') uses banned glue word 'Meanwhile' inside what_happened. Fix in JSON: either split the RBI 28-day liquidity auction / rupee opening into a separate card or rewrite what_happened without 'Meanwhile' (e.g., connect Indian equity profit-taking with orderly domestic funding/rupee support without bundling unrelated events via a glue word)."
+      ],
+      "minor_issues": [],
+      "unexplained_jargon": [],
+      "clarity_score": 9
+    },
+    {
+      "attempt": 2,
+      "write_s": 38.79,
+      "verify_s": 35.5,
+      "render_stats": {
+        "total_words": 2068,
+        "total_points": 9,
+        "cards_with_context": 4,
+        "cards_with_watch": 1,
+        "max_point_words": 117,
+        "market_rows": 8,
+        "critical_lint_count": 0,
+        "warning_lint_count": 0
+      },
+      "py_crit": [],
+      "py_warn": [],
+      "status": "PASS",
+      "claims_checked": 48,
+      "critical_issues": [],
+      "minor_issues": [],
+      "unexplained_jargon": [],
+      "clarity_score": 9.5
+    }
+  ]
+}
