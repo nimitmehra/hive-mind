@@ -3,10 +3,10 @@
  "name": "INR/USD Exchange Rate",
  "type": "index",
  "created": "2026-03-23",
- "last_updated": "2026-12-21",
+ "last_updated": "2026-12-22",
  "summary": "Rupee, Day 266. The rupee broke through 93: PTI closes of 93.32 on 19 Nov and 92.67 on 20 Nov (provisional), the first close stronger than 93 since 10 April and, per BS, on course for its best month in eight years. The driver is money, not the war: record foreign equity inflows (about $13bn in November, much of it a rotation out of the AI trade in Korea and Taiwan), plus lower crude and exporter sales; no report says the RBI bought dollars into the move, though dealers think it could. The same week's reserves print fell $14.2bn (mostly gold valuation and FX-swap maturities, per Reuters), which is not a run on the rupee. The oil link now runs mostly through flows. Watches: stronger than 93 with Brent below $103 for three sessions — session 1 of 3 (earliest Wed 25 Nov; Tue 24 Nov is an NSE/currency holiday, Guru Nanak Jayanti); weaker than 95 by 30 Nov — further; RBI OMC facility wind-down — not fired.",
  "current": {
-  "price": "Rs 92.24 onshore open / Rs 92.33 offshore INR=X (Dec 21; +0.04% 1D, -1.03% 1M)",
+  "price": "₹92.565 (offshore) / ₹92.54 (onshore)",
   "note": "Stabilized near ₹93 post-50bp RBI hike & partial OMC dollar window rollback; Brent $91.63.",
   "driver": "Supported by sub-$85 Brent, softer DXY (105.51), and Dec FPI inflows",
   "delta_1d": "-0.34%",
@@ -16,15 +16,16 @@
   "daily_change": "-0.22%",
   "pti_close_nov30": "₹92.35",
   "rate": "₹92.39 (live INR=X Dec 18; PTI Dec 17 close ₹92.28)",
-  "change_1d": "+14 paise onshore",
+  "change_1d": "+0.28%",
   "gsec_10y": "~7.38%",
   "fx_reserves": "$699.4B (Nov 27)",
-  "dxy": "105.82 (-0.22%)",
+  "dxy": "106.29",
   "monthly_change": "-2.19%",
-  "date": "2026-12-15",
+  "date": "2026-12-22",
   "offshore": "₹92.31",
   "onshore": "₹92.35–₹92.38 (Dec 18 close)",
-  "as_of": "2026-12-20"
+  "as_of": "2026-12-20",
+  "onshore_prev_close": "₹92.42"
  },
  "active_triggers": [
   {
@@ -38,8 +39,8 @@
    ],
    "added": "2026-04-27",
    "notes": "REVIEWED 2026-10-13 — opposite: support expanded via the OMC dollar window (10 Oct).\n[prior] REVIEWED 2026-09-22 — STAYS WATCHING — no news.\n[prior] REVIEWED 2026-09-17 — STAYS WATCHING — Brent >$100; not conceivable.",
-   "note_2026-12-05": "[reviewed, stays watching] Partial rollback confirmed on record by Gov. Malhotra Dec 4 (50% spot), reintroduction optionality retained; full wind-down remains WATCHING.",
-   "note_2026-12-09": "[reviewed, stays watching] Dec 9: 50% partial rollback (Dec 4) stands; RBI reportedly cut offshore NDF book by $15B-$20B. Stays WATCHING."
+   "note_2026-12-09": "[reviewed, stays watching] Dec 9: 50% partial rollback (Dec 4) stands; RBI reportedly cut offshore NDF book by $15B-$20B. Stays WATCHING.",
+   "note_2026-12-22": "[reviewed, stays watching] No new RBI circular winding down the remaining 50% of the OMC special dollar facility; Dec 4 partial rollback stands. Stays WATCHING."
   }
  ],
  "top_edges": [
@@ -81,6 +82,11 @@
  ],
  "recent_signals": [
   {
+   "date": "2026-12-22",
+   "headline": "USD/INR closed 4p weaker at ₹92.42 on Mon Dec 21 and slipped past ₹92.50 on Tue morning (₹92.54 onshore; ₹92.565 offshore INR=X, +0.28%) under pressure from Mon's -₹9,430 cr FII outflow, US 10Y breaching 5.02%, and firm DXY (106.29). (Sources: PTI, market-data.json)",
+   "verification": "CONFIRMED"
+  },
+  {
    "date": "2026-12-21",
    "headline": "Onshore USD/INR opened Mon Dec 21 14 paise stronger at Rs 92.24/USD (PTI) vs Fri close Rs 92.38, supported by sustained FII inflows (+Rs 4,126 cr Fri), before offshore/spot INR=X traded at Rs 92.33 (+0.04% vs Fri) amid firm DXY (106.33) and $90 Brent. (Sources: PTI via DT Next, market-data.json)",
    "verification": "CONFIRMED"
@@ -108,11 +114,6 @@
   {
    "date": "2026-12-16",
    "headline": "Rupee strengthened 17p to close at ₹92.00/USD Dec 15 (PTI) on India-US trade pact, FII inflows (+₹1,068 cr), and sub-$85 Brent, before slipping 11p to ₹92.10 early Dec 16 on firm DXY (106.02); INR=X at ₹91.99 at 12:02 IST. (Sources: PTI via The Hindu/Shillong Times, market-data.json)",
-   "verification": "CONFIRMED"
-  },
-  {
-   "date": "2026-12-15",
-   "headline": "USD/INR strengthened to ₹92.175 (-0.22% 1D, -2.19% 1M; two-week rupee high after Dec 14's 32–34 paise rally to ₹92.17–92.19) on FII inflows (+₹1,742 cr), sub-$86 Brent, and the signed India–US interim trade pact, though Business Standard/ET noted RBI's 20% FERR rule is compressing forward hedging and shifting importer dollar demand into spot. (Source: market-data.json, PTI, Business Standard)",
    "verification": "CONFIRMED"
   }
  ],
@@ -149,7 +150,7 @@
   },
   {
    "period": "2026-12",
-   "summary": "1 signals archived. [2026-12-14] Indian rupee extended its recovery for a second session on Mon Dec 14: live FX (INR=X) strengthened -0.70% to ₹92.10/USD (PTI interbank +30 paise to ₹92.21) on sub-$86 Brent...",
+   "summary": "1 signals archived. [2026-12-15] USD/INR strengthened to ₹92.175 (-0.22% 1D, -2.19% 1M; two-week rupee high after Dec 14's 32–34 paise rally to ₹92.17–92.19) on FII inflows (+₹1,742 cr), sub-$86 Brent, and the...",
    "signal_count": 1,
    "auto": true
   }

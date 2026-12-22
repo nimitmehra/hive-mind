@@ -3,7 +3,7 @@
  "name": "Semiconductors (SMH/SOX)",
  "type": "sector",
  "created": "2026-04-25",
- "last_updated": "2026-12-21",
+ "last_updated": "2026-12-22",
  "summary": "Semiconductors / AI complex, Day 266. The AI scare turned into a crash on 19–20 Nov, and it has nothing to do with the war. In the US on Thursday, Hunterbrook's short report on AMD (−7.7%) and the 'sell the news' trade around Anthropic's record IPO took the SOX down 2.4% and Nvidia to a 52-week low, after the FT reported TSMC and Samsung pausing some chip shipments to China under new US export rules. Asia followed on Friday: TAIEX −6.2% (−17.5% on the week), KOSPI −5.2% back below 5,000, Nikkei −5.1% (SoftBank −14.5%), Samsung −7%, SK hynix −6%, TSMC −4.8%; the SOX was −3.6% live. Earlier in the week Nvidia's beat had not stopped the slide. The strand that matters for this graph is where the money went: foreigners sold Korea and Taiwan and bought India (+₹17,720 cr on Thu–Fri), the rotation the `semiconductors → fii-flows` edge describes — so an AI rebound is now a risk to India's inflows. No helium or fab-gas story; no hyperscaler capex cut (the credit/capex watch stays open). Watches: hyperscaler capex cut or AI-basket CDS >100bp — not fired; Texas data-centre moratorium — not searched.",
  "current": {
   "price": "^SOX 10,194.41 (+0.14% Fri); TSMC +3.29%, Samsung +4.44%, SK hynix +1.80% (Mon Dec 21)",
@@ -20,8 +20,12 @@
   "tsmc_nov_rev": "+63.5% y/y (NT$561.91B)",
   "daily_change": "-3.07%",
   "monthly_change": "-15.42%",
-  "date": "2026-12-14",
-  "nvda": "$119.13 (-3.63% Tue Dec 15)"
+  "date": "2026-12-21",
+  "nvda": "$119.13 (-3.63% Tue Dec 15)",
+  "soh_price": "10,125.62",
+  "soh_1d": "-0.67%",
+  "smh_price": "$465.93",
+  "smh_1d": "-0.99%"
  },
  "active_triggers": [
   {
@@ -88,11 +92,11 @@
   {
    "to": "kospi",
    "type": "index_heavyweights_memory_cycle",
-   "weight": 9.0,
+   "weight": 9.5,
    "directness": 1,
-   "last_activated": "2026-12-04",
-   "activation_count": 12,
-   "context": "Confirmed KOSPI -4.74% sell-side sidecar on WSJ OpenAI Q4 revenue shortfall; Samsung -5.77%, SK hynix -5.83% (2026-12-04)"
+   "last_activated": "2026-12-22",
+   "activation_count": 13,
+   "context": "US House 331-0 S. 6088 chip-export bill drove sharp Tue Dec 22 selloff: KOSPI -2.49%, Samsung -4.09%, SK hynix -5.77%."
   },
   {
    "to": "nifty-50",
@@ -133,6 +137,11 @@
  ],
  "recent_signals": [
   {
+   "date": "2026-12-22",
+   "headline": "US House unanimous (331-0) passage of the Export Controls Modernization Act (S. 6088) on Dec 21—mandating AI-chip location tracking and giving Netherlands, Japan, and South Korea 150 days to align equipment curbs—triggered a sharp Asian chip selloff Tue Dec 22 (KOSPI -2.49%, TAIEX -2.16%, Samsung -4.09%, SK hynix -5.77%, TSMC -2.28%; ^SOX lagged Mon -0.67% to 10,125.62). Attribution: ~95%-100% US-China export controls, zero helium or fab-gas disruption. (Sources: Washington Post, Jerusalem Post, market-data.json)",
+   "verification": "CONFIRMED"
+  },
+  {
    "date": "2026-12-21",
    "headline": "Asia-Pacific semiconductor equities surged Mon Dec 21—TAIEX +2.82% (TSMC +3.29% to NT$2,195), KOSPI +2.74% (Samsung +4.44% to KRW 186,000, SK hynix +1.80% to KRW 1,247,000)—tracking Wall Street's 3-day tech rally (SOX 10,194.41 +0.14% Fri) and looking completely past the US Senate passing bipartisan advanced chip export-control/tracking legislation (~5% war / ~95% non-war AI momentum; zero helium-cascade pricing). (Sources: market-data.json, Al Jazeera, CNBC)",
    "verification": "CONFIRMED"
@@ -160,11 +169,6 @@
   {
    "date": "2026-12-15",
    "headline": "PHLX Semiconductor Index (^SOX) tumbled -3.07% to 8,886.08 (-15.42% 1M; SMH -2.85%) on Dec 14 after Reuters/CNBC reported Nvidia (NVDA -3.1% to $123.62, lowest close since May 2025) halted China shipments of 4 US-compliant AI chips (L20, RTX Pro 5000, RTX Pro 6000D, RTX Pro 5500; >3M-card / >$35B ByteDance/Alibaba/Tencent orders affected). Rout spilled into Dec 15 Asia (SK hynix -3.53%, Samsung -2.62%, TSMC -2.44%) with zero helium/fab-gas disruption cited (~5% war / ~95% non-war). (Source: CNBC, Reuters, market-data.json)",
-   "verification": "CONFIRMED"
-  },
-  {
-   "date": "2026-12-14",
-   "headline": "North Asian chipmakers rebounded sharply Mon Dec 14 following Fri's US ^SOX +4.24% rally (to 9,167.84): KOSPI +1.47% (SK hynix +2.58% to ₩1,195k, Samsung +0.06% to ₩176k), TAIEX +0.58% (TSMC +1.99% to NT$2,050), Nikkei +1.96%. Zero helium or fab-gas supply disruptions reported; Klay Group's CNBC call for Nvidia to cut 2027 guidance is analyst commentary only, not a hyperscaler capex cut (~10% War / ~90% Non-War). (Source: yfinance, CNBC, Investing.com)",
    "verification": "CONFIRMED"
   }
  ],
@@ -201,7 +205,7 @@
   },
   {
    "period": "2026-12",
-   "summary": "1 signals archived. [2026-12-13] PHLX Semiconductor Index (^SOX) surged +4.24% to 9,167.84 on Fri Dec 11 (-13.22% 1M), setting up a Monday Dec 14 catch-up test for battered North Asian chipmakers (KOSPI...",
+   "summary": "1 signals archived. [2026-12-14] North Asian chipmakers rebounded sharply Mon Dec 14 following Fri's US ^SOX +4.24% rally (to 9,167.84): KOSPI +1.47% (SK hynix +2.58% to ₩1,195k, Samsung +0.06% to ₩176k),...",
    "signal_count": 1,
    "auto": true
   }
