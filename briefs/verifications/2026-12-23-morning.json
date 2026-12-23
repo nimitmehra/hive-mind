@@ -1,0 +1,93 @@
+{
+  "date": "2026-12-23",
+  "edition": "morning",
+  "mode": "production",
+  "workflow_version": "v4.1-earned-context-cards",
+  "models": {
+    "selector": "inherit",
+    "writer": "inherit",
+    "verifier": "inherit"
+  },
+  "total_elapsed_s": 172.4,
+  "brief_words": 2138,
+  "brief_lines": 118,
+  "render_stats": {
+    "total_words": 2134,
+    "total_points": 8,
+    "cards_with_context": 4,
+    "cards_with_watch": 2,
+    "max_point_words": 161,
+    "market_rows": 9,
+    "critical_lint_count": 0,
+    "warning_lint_count": 0
+  },
+  "rewrites": 1,
+  "final_verify": {
+    "status": "PASS",
+    "items_checked": 42,
+    "fails": [],
+    "flags": [
+      "Fixed grammar typo in Section III ('a overwhelming US House vote' -> 'an overwhelming US House vote').",
+      "Expanded 'LNG tanker' to 'liquefied natural gas tanker' in the Section II European Natural Gas table row for consistency with Sections I and III."
+    ],
+    "unexplained_jargon": [],
+    "editorial_score_1_to_10": 9.5
+  },
+  "history": [
+    {
+      "attempt": 1,
+      "write_s": 30.57,
+      "verify_s": 22.11,
+      "render_stats": {
+        "total_words": 2040,
+        "total_points": 8,
+        "cards_with_context": 4,
+        "cards_with_watch": 2,
+        "max_point_words": 152,
+        "market_rows": 9,
+        "critical_lint_count": 1,
+        "warning_lint_count": 0
+      },
+      "py_crit": [
+        "Oil, Gas & Energy [card #2]: uses glue word 'Meanwhile' inside what_happened — split unrelated events into separate cards."
+      ],
+      "py_warn": [],
+      "status": "FAIL",
+      "claims_checked": 42,
+      "critical_issues": [
+        "V1 Python Linter Gate FAIL: Oil, Gas & Energy [card #2] ('European natural gas re-crosses €70 on UAE tanker strike amid decade-low storage') uses the banned glue word 'Meanwhile' inside `what_happened` to bundle an unrelated ECB rate hike. Surgical JSON fix: Remove the sentence 'Meanwhile, the European Central Bank's scheduled 0.25 percentage point rate hike formally took effect today, lifting its deposit rate to 2.75%.' from `what_happened` in Oil, Gas & Energy card #2 so the card remains strictly single-event on European gas and UAE LNG shipping."
+      ],
+      "minor_issues": [
+        "In Global Markets & India card #1, consider writing 'Taiwanese chipmaker TSMC' instead of 'TSMC' in Section II for maximum clarity for non-market readers."
+      ],
+      "unexplained_jargon": [],
+      "clarity_score": 9
+    },
+    {
+      "attempt": 2,
+      "write_s": 30.57,
+      "verify_s": 41.37,
+      "render_stats": {
+        "total_words": 2134,
+        "total_points": 8,
+        "cards_with_context": 4,
+        "cards_with_watch": 2,
+        "max_point_words": 161,
+        "market_rows": 9,
+        "critical_lint_count": 0,
+        "warning_lint_count": 0
+      },
+      "py_crit": [],
+      "py_warn": [],
+      "status": "PASS",
+      "claims_checked": 42,
+      "critical_issues": [],
+      "minor_issues": [
+        "Fixed grammar typo in Section III ('a overwhelming US House vote' -> 'an overwhelming US House vote').",
+        "Expanded 'LNG tanker' to 'liquefied natural gas tanker' in the Section II European Natural Gas table row for consistency with Sections I and III."
+      ],
+      "unexplained_jargon": [],
+      "clarity_score": 9.5
+    }
+  ]
+}

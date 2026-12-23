@@ -3,7 +3,7 @@
  "name": "US 10-Year Treasury Yield",
  "type": "index",
  "created": "2026-03-23",
- "last_updated": "2026-12-22",
+ "last_updated": "2026-12-23",
  "summary": "The US 10Y Treasury yield (^TNX) closed at 5.076% (+2.2 bps) on Dec 2 — its second consecutive session above the 5.00% India deployment gate — reflecting sticky energy-driven inflation and a locked-in Dec 9 Fed 25bp hike. Corporate credit remains completely decoupled from rate stress: FRED HY OAS tightened -9 bps to 3.51% (-26 bps in 4 sessions), confirming zero credit-cycle distress.",
  "current": {
   "price": "5.02%",
@@ -12,9 +12,9 @@
   "delta_1d": "-5.4 bps",
   "level": "5.04% par (19 Nov); 5.07 (18 Nov); 5.15 (13 Nov)",
   "note": "Condition 2 FAILS: 10Y par 5.04% and HY OAS widening (3.43 → 3.47 → 3.52%, 17–19 Nov)",
-  "hy_oas": "3.65%",
+  "hy_oas": "~3.57% (Dec 21)",
   "status": "5th straight close <5.00%, only 6 bps below deployment gate",
-  "yield_10y": "5.054% (^TNX Tue Dec 1 close, +13.1 bps; breached 5.00% gate)",
+  "yield_10y": "5.02% (Dec 22 par, 2nd session >5.00%)",
   "us_10y": "4.93%",
   "us_2y": "4.86%",
   "us_30y": "5.41%",
@@ -29,8 +29,8 @@
   "fred_hy_oas": "3.63% (+8bp, Dec 7)",
   "yield_10y_par": "4.93% (Dec 10; Day 2 of 3 <5.00%)",
   "tnx": "4.937%",
-  "yield_2y": "4.78%",
-  "yield_30y": "5.31%",
+  "yield_2y": "4.85%",
+  "yield_30y": "5.41%",
   "yield_2y_par": "4.78%",
   "yield_30y_par": "5.30%",
   "curve": "2Y 4.74% (-4bp) | 10Y 4.88% (-5bp) | 30Y 5.26% (-4bp)",
@@ -62,6 +62,15 @@
    "context": "Official 10Y par 4.88% completes Day 3 <5.00% alongside Trump's Dec 12 CR signing, lifting SOX +4.24% and compressing VIX -11.36% to 23.25."
   },
   {
+   "to": "inr-usd",
+   "type": "macro",
+   "weight": 6.5,
+   "directness": 1,
+   "last_activated": "2026-12-23",
+   "activation_count": 2,
+   "context": "US 10Y par yield at 5.02% and DXY 106.32 pushed USD/INR to 6th straight loss (₹92.95 early Wed)"
+  },
+  {
    "to": "fii-flows",
    "type": "term_premium_duration_competition_india_us_spread_22yr_low_oct2026",
    "weight": 6.5,
@@ -71,13 +80,13 @@
    "context": "4–5 Nov: 10Y below 5% for six closes (4.84%) with HY OAS 3.32% (4 Nov) — the US-rates headwind to EM flows eased as FII buying posted its largest single day in nearly six years (Reuters). Held at 6.5."
   },
   {
-   "to": "inr-usd",
-   "type": "macro",
-   "weight": 5.5,
-   "directness": 1,
-   "last_activated": "2026-12-22",
-   "activation_count": 1,
-   "context": "Official US 10Y par yield breaching 5.02% drove -₹9,430 cr FII outflow and pushed USD/INR past ₹92.50 (₹92.565 offshore)."
+   "to": "nifty-50",
+   "type": "related",
+   "weight": 6.0,
+   "directness": 2,
+   "last_activated": "2026-12-23",
+   "activation_count": 3,
+   "context": "US 10Y par yield held 5.02% (2nd session >5.00%) weighing on Nifty 50 (-0.74% to 25,372.45)"
   },
   {
    "to": "fed",
@@ -87,15 +96,6 @@
    "last_activated": "2026-12-02",
    "activation_count": 1,
    "context": "10Y >5.054% and ZQZ26 at 95.920 lock in 100% odds of 25bp Dec 9 hike and lift 50bp tail to ~13% (+1.1)"
-  },
-  {
-   "to": "nifty-50",
-   "type": "related",
-   "weight": 4.7,
-   "directness": 2,
-   "last_activated": "2026-12-22",
-   "activation_count": 2,
-   "context": "Official US 10Y par yield breached 5.02% (+4 bp), triggering -₹9,430 cr Mon FII outflow, flipping India Cash-Deployment 10Y gate to NOT MET, and pulling Nifty 50 down -0.77%."
   },
   {
    "to": "semiconductors",
@@ -108,6 +108,11 @@
   }
  ],
  "recent_signals": [
+  {
+   "date": "2026-12-23",
+   "headline": "Official US Treasury 10-year par yield held unchanged at 5.02% on Tue Dec 22 — its second consecutive session above 5.00% — ahead of Wed Nov PCE (2Y 4.85% -1 bp; 30Y 5.41% unchanged), keeping the India Cash-Deployment US 10Y Gate at NOT MET (~30% war / ~70% Fed-macro). Corporate credit remains calm: ICE BofA/YCharts US High Yield OAS tightened further to ~3.57% (Dec 21, vs 3.65%–3.71% Dec 17–18). (Source: US Treasury Official, YCharts/ICE BofA)",
+   "verification": "CONFIRMED"
+  },
   {
    "date": "2026-12-22",
    "headline": "Official US 10Y Treasury par yield jumped +4 bp to 5.02% on Mon Dec 21 (2Y 4.86% +5 bp, 30Y 5.41% +4 bp; CBOE ^TNX 5.01%), snapping an 8-session sub-5.00% streak on $90+ oil inflation risk and 82.7%-85.8% Jan 27 Fed hike pricing (~30% war / ~70% Fed-macro). The breach flips the India Cash-Deployment US 10Y & Credit Gate from MET to NOT MET, though credit remains calm (ICE BofA HY OAS tightened to 3.65% on Dec 18; HYG +0.16% to $76.16). (Sources: US Treasury, CME FedWatch, YCharts/ICE BofA)",
@@ -136,11 +141,6 @@
   {
    "date": "2026-12-12",
    "headline": "Official US Treasury 10Y par yield fell -5 bps to 4.88% on Fri Dec 11 (^TNX 4.883%; 2Y 4.74% -4bps; 30Y 5.26% -4bps), officially COMPLETING Day 3 of 3 consecutive sessions below 5.00% (Dec 9: 4.92%, Dec 10: 4.93%, Dec 11: 4.88%) — India 10Y cash-deployment gate MET. Disinflationary relief from -6% crude and Senate 82-14 shutdown avoidance drove the rally; FRED HY OAS timed out (last 3.65% Dec 9) while live proxy HYG rose +0.22% to $76.12 confirming calm credit (<3.75% stress gate) (US Treasury, CNBC, market-data.json).",
-   "verification": "CONFIRMED"
-  },
-  {
-   "date": "2026-12-11",
-   "headline": "Official US Treasury 10Y par yield printed 4.93% on Dec 10 (+1 bp vs Dec 9's 4.92%; ^TNX 4.929%), marking Day 2 of 3 consecutive sessions below 5.00% (India cash-deployment 10Y gate Day 2 of 3 MET; Day 3 confirmation Fri Dec 11 close, reported Mon Dec 14). Safe-haven duration demand during the ~3% equity rout offset sticky Nov Core CPI (2.9% y/y). 2Y par held 4.78%, 30Y par 5.30%; FRED HY OAS widened +5 bps to 3.65% (Dec 9; still <3.75% stress gate). (Source: US Treasury, FRED, market-data.json)",
    "verification": "CONFIRMED"
   }
  ],
@@ -177,7 +177,7 @@
   },
   {
    "period": "2026-12",
-   "summary": "1 signals archived. [2026-12-10] Despite the hawkish Dec 9 FOMC 2027 dot plot (4.6%), official US Treasury par yields fell across the curve: 10Y par dropped -9 bps to 4.92% (first close <5.00% in 5 sessions;...",
+   "summary": "1 signals archived. [2026-12-11] Official US Treasury 10Y par yield printed 4.93% on Dec 10 (+1 bp vs Dec 9's 4.92%; ^TNX 4.929%), marking Day 2 of 3 consecutive sessions below 5.00% (India cash-deployment 10Y...",
    "signal_count": 1,
    "auto": true
   }

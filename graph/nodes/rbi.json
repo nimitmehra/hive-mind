@@ -3,7 +3,7 @@
  "name": "Reserve Bank of India",
  "type": "institution",
  "created": "2026-03-23",
- "last_updated": "2026-12-22",
+ "last_updated": "2026-12-23",
  "summary": "The Reserve Bank of India is in an active 'calibrated tightening' cycle, surprising markets on Dec 4, 2026 (64th MPC) with a +50 bps repo rate hike to 6.00% (SDF 5.75%, MSF 6.25%; vs +25 bps consensus) after Oct CPI hit 6.09% and Q2 FY27 GDP printed 7.9%. FY27 forecasts stand at 7.5% GDP and 5.3% CPI; 10Y G-Sec yields jumped to 7.38%–7.39%. FX reserves dipped $1.50B to $699.40B (4-month low, ~10 months import cover), while RBI tightened forex derivative rules (Circular No. 30 abolishing the $2M FERR threshold) and allowed OMCs to source 50% of daily dollar needs in the open spot market.",
  "current": {
   "forex_reserves": "$702.042B (wk ended Dec 11, +$3.454B w/w)",
@@ -19,7 +19,7 @@
   "vrr_27nov": "₹75,006 cr (3-day, 5.60% cut-off)",
   "mpc_next": "2-4 Dec (+25bp consensus)",
   "mpc_outlook": "2-4 Dec MPC: +25bp to 5.75% consensus; ₹50k cr Overnight VRR for Mon 30 Nov.",
-  "fx_reserves": "$702B",
+  "fx_reserves": "$702.042B (Dec 11, +$3.454B w/w)",
   "overnight_vrr": "₹34,492 cr @ 5.51%",
   "repo_rate": "6.00%",
   "omc_dollar_window": "50% open spot FX / 50% SBI-routed (narrowed Dec 1–2)",
@@ -29,11 +29,12 @@
   "hh_inflation_1y": "10.2%",
   "ten_year_gsec": "7.25%-7.26%",
   "overnight_wacr": "5.81%",
-  "india_10y_gsec": "7.236%",
+  "india_10y_gsec": "7.27%-7.29%",
   "price": "Repo 6.00% | FX Reserves $702.042B (+$3.454B, Dec 11) | 10Y G-Sec 7.24% (Dec 18)",
   "vrr_rate": "6.01%",
   "call_money": "6.03%",
-  "date": "2026-12-22"
+  "date": "2026-12-22",
+  "vrr_dec23": "₹45,590 cr 14d @ 6.01% + ₹50,000 cr O/N"
  },
  "active_triggers": [
   {
@@ -46,8 +47,8 @@
    ],
    "added": "2026-03-23",
    "notes": "REVIEWED 2026-10-13 — STAYS WATCHING — the 7-Oct hike was at a scheduled MPC, not inter-meeting.\n[prior] REVIEWED 2026-09-22 — STAYS WATCHING — no inter-meeting action; the RBI is acting through OMO sales (liquidity), not the repo.\n[prior] REVIEWED 2026-09-17 — STAYS WATCHING — no emergency move; scheduled 7-Oct now consensus-hike (forecast, not action).\n[prior] REVIEWED 2026-09-14 — STAYS WATCHING — n",
-   "note_2026-12-20": "[reviewed, stays watching] 64th MPC minutes + SBI Research Dec 19 note reinforce pause-through-Budget baseline; Mon Dec 21 ₹1T VRR is liquidity-supportive.",
-   "note_2026-12-22": "[reviewed, stays watching] Zero emergency-hike signal; Dec 21-22 28-day VRR auctions (6.01%) and 34th FSDC-SC meeting remain liquidity-supportive. Stays WATCHING."
+   "note_2026-12-22": "[reviewed, stays watching] Zero emergency-hike signal; Dec 21-22 28-day VRR auctions (6.01%) and 34th FSDC-SC meeting remain liquidity-supportive. Stays WATCHING.",
+   "note_2026-12-23": "[reviewed, stays watching] Zero hike signal; RBI injected ₹1,00,000 cr notified VRR liquidity on Dec 23."
   },
   {
    "condition": "RBI winds down OMC special-credit-facility on Branch 3 Brent sub-$103 sustained 2-3 sessions",
@@ -59,8 +60,8 @@
    ],
    "added": "2026-04-27",
    "notes": "REVIEWED 2026-10-13 — MOVED THE OPPOSITE WAY: OMC support EXPANDED (dollar window 10 Oct), not wound down.\n[prior] REVIEWED 2026-09-17 — STAYS WATCHING — as above.\n[prior] REVIEWED 2026-09-14 — STAYS WATCHING — Brent >$100 again; no wind-down conceivable.",
-   "note_2026-12-15": "[reviewed, stays watching] 2026-12-15: WATCHING — Dec 4 50% rollback stands; no full wind-down announced despite Brent at $85.00.",
-   "note_2026-12-16": "[reviewed, stays watching] 2026-12-16: No new RBI circular winding down remaining 50% OMC dollar window despite Brent $83.60/bbl."
+   "note_2026-12-16": "[reviewed, stays watching] 2026-12-16: No new RBI circular winding down remaining 50% OMC dollar window despite Brent $83.60/bbl.",
+   "note_2026-12-23": "[reviewed, stays watching] No new circular winding down remaining 50%; Dec 4 partial rollback stands."
   }
  ],
  "top_edges": [
@@ -85,11 +86,11 @@
   {
    "to": "inr-usd",
    "type": "intervention_macroprudential_escalation_deep_in_toolbox_yet_inr_wont_hold_95_stress_signal",
-   "weight": 9.7,
+   "weight": 9.8,
    "directness": 1,
-   "last_activated": "2026-12-19",
-   "activation_count": 15,
-   "context": "RBI FX reserves rebounded +$3.454B to $702.042B alongside ₹1T 28-day VRR backstop as INR closed 92.35-92.38"
+   "last_activated": "2026-12-23",
+   "activation_count": 16,
+   "context": "RBI injected ₹1 lakh cr notified VRR liquidity and reportedly consulted banks on rebuilding $702B FX reserves as INR hit ₹92.95"
   },
   {
    "to": "nifty-50",
@@ -110,6 +111,16 @@
   }
  ],
  "recent_signals": [
+  {
+   "date": "2026-12-23",
+   "headline": "Reuters reported (citing bank treasury sources) that the RBI privately consulted major commercial banks on pacing spot dollar purchases to rebuild its $702.042B FX reserves without triggering speculative rupee selling, though the rupee's Dec 23 slide to ₹92.95 immediately narrows that accretion window. (Source: Reuters via Business Standard, ANI, BusinessLine — REPORTED)",
+   "verification": "REPORTED"
+  },
+  {
+   "date": "2026-12-23",
+   "headline": "RBI injected dual VRR liquidity on Dec 23 (allotted ₹45,590 cr of ₹50,000 cr 14-day VRR at 6.01% + notified ₹50,000 cr overnight VRR) as India 10Y G-Sec rose to 7.27%–7.29% and overnight call rate hit 6.07%; zero emergency rate hike signal and no new circular winding down the remaining 50% of the OMC dollar facility. Official FX reserves rose $3.454B to $702.042B (week ended Dec 11). (Source: RBI Press Releases 2026-2027/1763 & prid=64239–64243, CCIL)",
+   "verification": "CONFIRMED"
+  },
   {
    "date": "2026-12-22",
    "headline": "RBI smoothly managed ~₹3.04T year-end banking liquidity deficit via consecutive 28-day VRR auctions at a calm 6.01% cut-off (Dec 22: ₹51,335 cr allotted vs ₹1.25L cr notified; Dec 21: ₹81,949 cr vs ₹1.00L cr). Governor Sanjay Malhotra chaired the 34th FSDC Sub-Committee meeting in Mumbai with zero emergency rate or regulatory curbs. 10Y G-Sec held 7.21%-7.23%; FX reserves at $702B. (Sources: RBI PR 1749, 1757, 64233, 64234)",
@@ -133,16 +144,6 @@
   {
    "date": "2026-12-18",
    "headline": "India 10Y G-Sec yield held near a 3-week low at 7.23% (7.236%) on Dec 17 despite US 10Y par jumping +9 bps to 4.99%. RBI allotted ₹75,004 cr in its 14-day VRR auction at 6.01% cut-off (PRID 64209/64215) and completed underwriting for ₹33,000 cr G-Sec re-issue on Dec 18; weekly FX reserves (prior $698.59B) due ~17:00 IST. Axis Bank Annual Outlook 2027 flagged 25-50 bps of additional RBI hikes in FY28 (to 6.25%-6.50%). Zero emergency inter-meeting action or OMC dollar-window wind-down. (Source: RBI Press Releases, TradingEconomics, Axis Bank)",
-   "verification": "CONFIRMED"
-  },
-  {
-   "date": "2026-12-17",
-   "headline": "RBI smoothly anchored overnight liquidity at 6.01% cut-off via back-to-back 14-day VRR auctions: ₹1,83,708 cr allotted Dec 16 (PR 1725) and ₹75,004 cr allotted Dec 17 (PR 1731). 10Y G-Sec held steady at 7.19-7.21%. No new circular winding down the remaining 50% OMC dollar window; Nov's record $49.63B trade deficit raises external-balance watchfulness ahead of Fri Dec 18 FX reserves WSS. (Sources: RBI Press Releases 1725/1726/1731, TradingEconomics, Economic Times)",
-   "verification": "CONFIRMED"
-  },
-  {
-   "date": "2026-12-16",
-   "headline": "RBI injected ₹1,83,708 cr via a ₹2,00,000 cr 14-day VRR auction on Dec 16 (PR 2026-2027/1725, 6.01% cut-off, 6.02% WAR) after advance-tax/GST outflows pushed Dec 15 overnight WAR to 6.07% (>6.00% repo). India 10Y G-Sec eased to ~7.19%-7.20% on sub-$85 Brent and 4.84% US 10Y; 50% OMC dollar window unchanged. (Sources: RBI PR 64202/64203, TradingEconomics)",
    "verification": "CONFIRMED"
   }
  ],
@@ -179,8 +180,8 @@
   },
   {
    "period": "2026-12",
-   "summary": "1 signals archived. [2026-12-15] Nov 2026 CPI printed 6.17% YoY (>6.00% upper tolerance band for a 2nd consecutive month; food 9.04%), keeping rate cuts off the table 10 days after the RBI MPC's +50 bps hike...",
-   "signal_count": 1,
+   "summary": "2 signals archived. [2026-12-17] RBI smoothly anchored overnight liquidity at 6.01% cut-off via back-to-back 14-day VRR auctions: ₹1,83,708 cr allotted Dec 16 (PR 1725) and ₹75,004 cr allotted Dec 17 (PR... | [2026-12-16] RBI injected ₹1,83,708 cr via a ₹2,00,000 cr 14-day VRR auction on Dec 16 (PR 2026-2027/1725, 6.01% cut-off, 6.02% WAR) after advance-tax/GST outflows pushed Dec 15 overnight...",
+   "signal_count": 2,
    "auto": true
   }
  ]

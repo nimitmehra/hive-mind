@@ -455,6 +455,23 @@
    "note_2026-10-26": "[reviewed, stays watching] NOT FIRED — €97.19 intraday 26 Oct, the closest yet.",
    "status_changed": "2026-10-31",
    "note_2026-10-31": "[watching → fired] FIRED: November TTF touched €100–100.9 intraday on 28 Oct (Reuters/RTÉ, Euronews, Il Sole — CONFIRMED), the first time since December 2022; December settled ~€103.6 on 30 Oct (first clean settle above €100). (intel ISR-A7, MAC-A13)"
+  },
+  {
+   "condition": "TTF front-month settles above €120/MWh by 31 Dec (winter stress beyond the 2022-threshold) — OR back below €80 (premium unwinds on a deal/warm winter)",
+   "status": "fired",
+   "cascade": [
+    "european-ttf-gas",
+    "natural-gas-lng",
+    "qatar",
+    "ecb",
+    "cheniere-energy"
+   ],
+   "added": "2026-10-31",
+   "notes": "Dec ~€103.6 (30 Oct); storage ~75% (record-low for season); Qatar FM to end-Dec; BofA had Q4 ~€100, Citi €56 (Citi falsified in practice). (intel ISR-A7/D)",
+   "note_2026-12-07": "[reviewed, stays watching] NOT FIRED — Dec 4 settle €80.20/MWh; hovering just above €80 floor as milder mid-Dec weather offsets <65% EU storage.",
+   "status_changed": "2026-12-08",
+   "status_detail": "FIRED (sub-€80 leg: Dec 7 front-month settle €77.25-€77.35/MWh)",
+   "note_2026-12-08": "[watching → fired] FIRED (sub-€80 leg) — Front-month Dutch TTF settled at €77.25-€77.35/MWh (-3.5% to -4.0%) on Dec 7 (first close <€80 since early Oct; independently confirmed by Investing.com/TradingPedia alongside TTF=F €74.51 roll_warning: true)."
   }
  ],
  "fed": [

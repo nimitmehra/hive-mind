@@ -3,7 +3,7 @@
  "name": "Shipping / Tanker Rates",
  "type": "sector",
  "created": "2026-03-23",
- "last_updated": "2026-12-22",
+ "last_updated": "2026-12-23",
  "summary": "Tankers, Day 266. Two stories still pull against each other. Freight is correcting: the benchmark VLCC Gulf–China rate fell 17.9% in the week to 13 Nov to about $1.06m a day, its lowest since mid-September, as Gulf exports recover (Reuters: 'roughly pre-war'; Kpler: about half the early-November level — unreconciled) and Frontline drifts in the mid-$40s. Yet the attacks of 16–18 Nov off Khasab were the deadliest of this round — an Indian missing from Tara Gas, a Jordanian missing and 11 injured from the ADNOC L&S tanker NAVIG8 MESSI, a ship on Iran's non-compliance list — and trade press says repeated attacks keep shrinking the pool of owners willing to work the Gulf. No attacker has been named; no new hit was logged on 19–20 Nov. No war-risk quote has been printed since mid-October. The Red Sea is untouched by the Houthis for 70 days, but on 20 Nov they told shipping companies to pull ships out of Saudi Red Sea ports after the coalition struck Hodeidah. Watches: Houthi Red Sea attacks — not fired; AWRP below 0.8% — no data.",
  "current": {
   "status": "Day 297: UKMTO 256-26 & 257-26 Hormuz projectile hits Dec 20; CENTCOM 174 redirected, 7 disabled, 122 humanitarian; IRGC STS threat; FRO $47.67 (+5.72% Fri)",
@@ -11,7 +11,7 @@
   "price": "FRO $47.67 (+5.72% 1D, Dec 18); BOAT $48.44 (+1.79% 1D)",
   "driver": "Hormuz attack tape + shuttle trade tying up ~20% of VLCCs; floor found.",
   "regime": "CORRECTING ON RECOVERING FLOWS WHILE HITS TURN LETHAL: rates down ~64% from the October record; four projectile hits 16–18 Nov, attacker unnamed",
-  "fro": "$47.67 (+5.72% 1D)",
+  "fro": "$48.39 (+1.51% Dec 21)",
   "nov_hormuz_hits": "17 tankers",
   "daily_transits": "4-5/day (~608 queued)",
   "tugboat_hire": "$120,000/day (post-PGSA 26-vessel blacklist)",
@@ -25,11 +25,13 @@
   "monthly_change": "-3.10% / -11.12%",
   "date": "2026-12-21",
   "frontline_fro": "$45.09 (+4.33%)",
-  "boat_etf": "$47.59 (+3.12%)",
+  "boat_etf": "$49.20 (+1.57% Dec 21)",
   "hormuz_transits": "12/day (3/3 outbound tankers AIS-dark)",
   "as_of": "2026-12-18",
   "boat_1d": "+1.57%",
-  "fro_1d": "+1.51%"
+  "fro_1d": "+1.51%",
+  "vessels_struck_since_dec20": "7",
+  "us_blockade_disabled": "8 (175 redirected)"
  },
  "active_triggers": [
   {
@@ -42,8 +44,8 @@
    ],
    "added": "2026-03-23",
    "notes": "REVIEWED 2026-09-22 — STAYS WATCHING — none; pledge on record.\n[prior] REVIEWED 2026-09-14 — STAYS WATCHING — position changed (Houthis hold the strait), action against neutral hulls not confirmed; declared exemption for non-Saudi ships holding so far.",
-   "note_2026-11-20": "[reviewed, stays watching] NOT FIRED — 70 days without a Houthi attack on a non-Saudi ship; the 20-Nov port threat is RHETORIC; the Mukalla skiff is unattributed. (intel SAU A4, B1)",
-   "note_2026-12-03": "[reviewed, stays watching] 2026-12-03: WATCHING — Day 82 clean for non-Saudi commercial vessels in Red Sea/Bab el-Mandeb."
+   "note_2026-12-03": "[reviewed, stays watching] 2026-12-03: WATCHING — Day 82 clean for non-Saudi commercial vessels in Red Sea/Bab el-Mandeb.",
+   "note_2026-12-23": "[reviewed, stays watching] Red Sea neutral shipping Day 102 clean per UKMTO/JMIC; attacks remain concentrated in Hormuz/Gulf of Oman."
   },
   {
    "condition": "Lloyd's AWRP Persian Gulf rate falls below 0.8% for 5 consecutive sessions (Branch 3 deepening test)",
@@ -99,6 +101,11 @@
  ],
  "recent_signals": [
   {
+   "date": "2026-12-23",
+   "headline": "Maritime attrition intensified: 7 commercial vessels reported struck across the Middle East since Sunday Dec 20 (including GasLog Greece and Charlotte Maersk off Khor Fakkan Dec 22), while CENTCOM disabled M/V Ken G in its 8th blockade strike. Separately, EU 22nd sanctions package bars crude/product/LNG tankers with Russian P&I insurance from EU ports starting Mar 19, 2027 (+74 vessels, total 735), tightening compliant-tanker supply. gCaptain reports VLCC rates are expected to stay above pre-war norms into 2027. (Source: UKMTO, gCaptain, EU Council, market-data.json)",
+   "verification": "CONFIRMED"
+  },
+  {
    "date": "2026-12-22",
    "headline": "Shipping equities gained Mon Dec 21 (BOAT +1.57% to $49.20; FRO +1.51% to $48.39) as a third UKMTO commercial vessel strike in 24 hours (ADNOC L&S tanker Bani Yas, 8 nm N of Sohar) kept JMIC Hormuz threat at SEVERE and hull war-risk premiums near ~7%, while Red Sea neutral shipping reached Day 101 clean. (Sources: market-data.json, UKMTO, Riviera Maritime Media)",
    "verification": "CONFIRMED"
@@ -126,11 +133,6 @@
   {
    "date": "2026-12-17",
    "headline": "Maritime risk escalated across both chokepoints Dec 16: HK-flagged crude tanker Mulberry hit by projectile off Ras Al Khafji (engine-room fire; 3 missing REPORTED), Saudi-linked tanker Lilac sunk 33 nm NE of Djibouti (4 missing incl. 2 Indians), and Fujairah anchored vessels hit by falling debris (UKMTO 249-26). Tanker proxy Frontline (FRO) jumped +4.50% to $43.22 (~70% war). Windward Dec 16: 9/14 Hormuz transits (6/7 commercial tankers) ran dark. (Sources: UKMTO, Windward, Seatrade Maritime, market-data.json)",
-   "verification": "CONFIRMED"
-  },
-  {
-   "date": "2026-12-16",
-   "headline": "Drone struck St. Kitts-flagged oil tanker Pure Point off Iraq's Basra oil port Dec 15 (minor bow damage, 0 casualties, unattributed), extending maritime harassment to northern Persian Gulf anchorages alongside UKMTO Warning 247-26 and Nakilat's Al Kharsaah (Dec 14). PGSA blacklist holds at 294 ships; Frontline (FRO) edged down -0.51% to $41.35 Tue Dec 15. (Sources: Anadolu Agency, UKMTO, Riviera Maritime, Yahoo Finance 5m bars)",
    "verification": "CONFIRMED"
   }
  ],
@@ -167,7 +169,7 @@
   },
   {
    "period": "2026-12",
-   "summary": "1 signals archived. [2026-12-15] Tanker equities sold off sharply on Dec 14 despite fresh Hormuz strikes (Limah, Khasab, Acers fire/abandonment, Al Kharsaah) and PGSA expanding its blacklist to 294 ships:...",
+   "summary": "1 signals archived. [2026-12-16] Drone struck St. Kitts-flagged oil tanker Pure Point off Iraq's Basra oil port Dec 15 (minor bow damage, 0 casualties, unattributed), extending maritime harassment to northern...",
    "signal_count": 1,
    "auto": true
   }
