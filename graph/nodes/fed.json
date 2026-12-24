@@ -3,7 +3,7 @@
  "name": "Federal Reserve",
  "type": "institution",
  "created": "2026-03-23",
- "last_updated": "2026-12-23",
+ "last_updated": "2026-12-24",
  "summary": "Federal Reserve, Day 266. The Fed is still the main channel through which the war reaches US and global markets — its October minutes said inflation is 'largely reflecting rises in energy prices this year due to the Middle East conflict' and that almost all participants expect further rises, with a move above 25bp 'could warrant consideration' on 9 Dec. A December 25bp hike remains fully priced, but the 50bp tail has gone: odds fell from ~10% on 19 Nov to ~0–2% on 20 Nov (our math), despite Governor Waller's half-point case, after a weak Philly Fed and higher claims and as the AI rout drove a bond rally. With Brent near $91 and breakevens falling, the war's push on the Fed is weakening while the growth scare grows. Watches: Fed signals a hike (active) — reinforced; 28-Oct hold + 9-Dec hike — on course; 50bp on 9 Dec — further.",
  "current": {
   "status": "Day 297: US 10Y par 4.98% (Day 8 <5.00%); HY OAS 3.71%-3.89%; Jan 27, 2027 FOMC +25bp hike odds 84%-88.2% (CME FedWatch/Kalshi)",
@@ -31,7 +31,7 @@
   "date": "2026-12-14",
   "us_10y_par": "4.98% (Day 8 <5.00%)",
   "us_2y_par": "4.67% (-5bps Dec 15)",
-  "jan_2027_hike_odds": "~82% (+25bp, CME FedWatch)",
+  "jan_2027_hike_odds": "85%–87% (+25 bp on Jan 27, 2027)",
   "policy_rate": "4.00%-4.25%",
   "jan_27_hike_odds": "85%–88.2% (+25bp)",
   "hy_oas": "3.71%–3.91% (sec.)",
@@ -53,8 +53,8 @@
    "added": "2026-03-23",
    "status_changed": "2026-09-14",
    "notes": "REVIEWED 2026-10-13 — REMAINS ACTIVE: Logan, Waller, minutes all signal more.\n[prior] REVIEWED 2026-09-22 — REMAINS ACTIVE (executed 16 Sep; dots one more).\n[prior] REVIEWED 2026-09-17 — REMAINS ACTIVE, now EXECUTED (hike delivered 16 Sep). Guidance for a further hike (dot median) keeps the signal live.\n[prior] REVIEWED 2026-09-14 — ACTIVE — CONFIRMED signal: Chair Warsh's on-record ",
-   "note_2026-12-20": "[reviewed, stays active] Stays active; Jan 27, 2027 +25 bp hike odds firmed to 85%–88.2%.",
-   "note_2026-12-23": "[reviewed, stays active] ACTIVE: Jan 27, 2027 +25 bp hike odds hold at ~83%–85% ahead of Nov PCE."
+   "note_2026-12-23": "[reviewed, stays active] ACTIVE: Jan 27, 2027 +25 bp hike odds hold at ~83%–85% ahead of Nov PCE.",
+   "note_2026-12-24": "[reviewed, stays active] ACTIVE reinforced: Hot Nov Core PCE (3.4% YoY) lifted Jan 27, 2027 +25 bp hike odds to 85%–87%."
   },
   {
    "condition": "FOMC 28 Oct holds despite Brent >$100 (Fed looks through energy) — AND the 9 Dec meeting hikes (reaction function confirmed)",
@@ -90,11 +90,11 @@
   {
    "to": "us-10y-yield",
    "type": "rate_expectations",
-   "weight": 9.0,
+   "weight": 9.5,
    "directness": 1,
-   "last_activated": "2026-12-18",
-   "activation_count": 13,
-   "context": "Confirmed US 10Y par +9 bps to 4.99% (2Y +10 bps to 4.81%) with Jan 27 Fed hike odds at ~81%-85%"
+   "last_activated": "2026-12-24",
+   "activation_count": 14,
+   "context": "Hot Nov Core PCE (3.4% YoY) lifted US 10Y par yield to 5.03% (3rd session >5.00%) and Jan Fed hike odds to 85%–87%"
   },
   {
    "to": "inr-usd",
@@ -143,6 +143,11 @@
  ],
  "recent_signals": [
   {
+   "date": "2026-12-24",
+   "headline": "Hot November US PCE (Core 3.4% YoY, 3-year high; Headline 3.8% YoY) pushed CME FedWatch odds for a +25 bp hike on Jan 27, 2027 (to 4.25%–4.50%) up to 85%–87% (from ~83%–85%), reinforcing the active hike-signal regime. (Sources: CME FedWatch, Nasdaq/CFO Dive)",
+   "verification": "CONFIRMED"
+  },
+  {
    "date": "2026-12-23",
    "headline": "CME FedWatch holds ~83%–85% odds of a +25 bp Fed rate hike on Jan 27, 2027 (to 4.25%–4.50%) ahead of Wednesday's November PCE inflation print, even after Conference Board US consumer confidence fell to 92.2 in December. (Source: CME FedWatch, Investing.com, FXEmpire)",
    "verification": "CONFIRMED"
@@ -170,11 +175,6 @@
   {
    "date": "2026-12-18",
    "headline": "CME FedWatch (30D Fed Funds futures) prices ~81%-85% odds of a +25 bp hike (to 4.25%-4.50%) at the Jan 27, 2027 FOMC meeting (+1-2 pts). Synchronized global tightening accelerated as the BOJ hiked +25 bps to 1.50% (31-year high, 7-2 vote) on Dec 18 and the ECB hiked +25 bps to 2.75% DFR on Dec 17, joining the Fed (Dec 9) and RBI (Dec 4) in December tightening. (Source: CME FedWatch, Bank of Japan, ECB, CNBC)",
-   "verification": "CONFIRMED"
-  },
-  {
-   "date": "2026-12-17",
-   "headline": "CME FedWatch holds at ~80-83% probability of a consecutive +25 bp Fed hike at the Jan 27, 2027 FOMC (after Dec 9's unanimous hike to 4.00-4.25%). US 10Y par yield rose +6 bps to 4.90% on Dec 16 (6th straight session <5.00%), while HYG closed flat at $76.08 (+0.01%), confirming zero corporate-credit stress. (Sources: US Treasury, FXStreet, market-data.json)",
    "verification": "CONFIRMED"
   }
  ],
@@ -211,7 +211,7 @@
   },
   {
    "period": "2026-12",
-   "summary": "1 signals archived. [2026-12-16] Sticky US Nov PPI (+5.7% YoY, -0.1% MoM; core goods/AI data-center demand) and hawkish NY Fed Pres. Williams remarks pushed CME FedWatch odds of a +25bp Jan 27, 2027 FOMC hike...",
+   "summary": "1 signals archived. [2026-12-17] CME FedWatch holds at ~80-83% probability of a consecutive +25 bp Fed hike at the Jan 27, 2027 FOMC (after Dec 9's unanimous hike to 4.00-4.25%). US 10Y par yield rose +6 bps...",
    "signal_count": 1,
    "auto": true
   }

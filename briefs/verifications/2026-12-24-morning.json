@@ -1,0 +1,83 @@
+{
+  "date": "2026-12-24",
+  "edition": "morning",
+  "mode": "production",
+  "workflow_version": "v4.1-earned-context-cards",
+  "models": {
+    "selector": "inherit",
+    "writer": "inherit",
+    "verifier": "inherit"
+  },
+  "total_elapsed_s": 199.5,
+  "brief_words": 2199,
+  "brief_lines": 120,
+  "render_stats": {
+    "total_words": 2197,
+    "total_points": 9,
+    "cards_with_context": 3,
+    "cards_with_watch": 1,
+    "max_point_words": 151,
+    "market_rows": 9,
+    "critical_lint_count": 0,
+    "warning_lint_count": 0
+  },
+  "rewrites": 1,
+  "final_verify": {
+    "status": "PASS",
+    "items_checked": 50,
+    "fails": [],
+    "flags": [],
+    "unexplained_jargon": [],
+    "editorial_score_1_to_10": 9.5
+  },
+  "history": [
+    {
+      "attempt": 1,
+      "write_s": 47.14,
+      "verify_s": 17.18,
+      "render_stats": {
+        "total_words": 2174,
+        "total_points": 9,
+        "cards_with_context": 3,
+        "cards_with_watch": 2,
+        "max_point_words": 157,
+        "market_rows": 8,
+        "critical_lint_count": 0,
+        "warning_lint_count": 0
+      },
+      "py_crit": [],
+      "py_warn": [],
+      "status": "FAIL",
+      "claims_checked": 87,
+      "critical_issues": [
+        "Card 4 ('Israel strikes Hezbollah missile site in Lebanon's Beqaa Valley amid Beirut unrest'): Remove the leaked field-name artifact '- **Watch:** ,what_happened:.' by setting the card's `watch` / `watch_if_critical` JSON field to `\"\"` (empty string), matching Stage-1 `selected_stories[3].watch_if_critical = \"\"`."
+      ],
+      "minor_issues": [],
+      "unexplained_jargon": [],
+      "clarity_score": 8.5
+    },
+    {
+      "attempt": 2,
+      "write_s": 52.14,
+      "verify_s": 32.44,
+      "render_stats": {
+        "total_words": 2197,
+        "total_points": 9,
+        "cards_with_context": 3,
+        "cards_with_watch": 1,
+        "max_point_words": 151,
+        "market_rows": 9,
+        "critical_lint_count": 0,
+        "warning_lint_count": 0
+      },
+      "py_crit": [],
+      "py_warn": [],
+      "status": "PASS",
+      "claims_checked": 50,
+      "critical_issues": [],
+      "minor_issues": [],
+      "unexplained_jargon": [],
+      "clarity_score": 9.5
+    }
+  ]
+}
