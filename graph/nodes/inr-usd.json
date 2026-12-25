@@ -3,7 +3,7 @@
  "name": "INR/USD Exchange Rate",
  "type": "index",
  "created": "2026-03-23",
- "last_updated": "2026-12-24",
+ "last_updated": "2026-12-25",
  "summary": "Rupee, Day 266. The rupee broke through 93: PTI closes of 93.32 on 19 Nov and 92.67 on 20 Nov (provisional), the first close stronger than 93 since 10 April and, per BS, on course for its best month in eight years. The driver is money, not the war: record foreign equity inflows (about $13bn in November, much of it a rotation out of the AI trade in Korea and Taiwan), plus lower crude and exporter sales; no report says the RBI bought dollars into the move, though dealers think it could. The same week's reserves print fell $14.2bn (mostly gold valuation and FX-swap maturities, per Reuters), which is not a run on the rupee. The oil link now runs mostly through flows. Watches: stronger than 93 with Brent below $103 for three sessions — session 1 of 3 (earliest Wed 25 Nov; Tue 24 Nov is an NSE/currency holiday, Guru Nanak Jayanti); weaker than 95 by 30 Nov — further; RBI OMC facility wind-down — not fired.",
  "current": {
   "price": "₹92.89 (live INR=X; ₹92.95 early Wed)",
@@ -26,7 +26,9 @@
   "onshore": "₹92.35–₹92.38 (Dec 18 close)",
   "as_of": "2026-12-20",
   "onshore_prev_close": "₹92.42",
-  "prev_close": "₹92.82 (Dec 22 PTI)"
+  "prev_close": "₹92.82 (Dec 22 PTI)",
+  "pti_close": "₹93.00–₹93.01 (Dec 24, first ₹93.00 close since Dec 4)",
+  "inr_x": "₹92.93 (+0.09%, Dec 25)"
  },
  "active_triggers": [
   {
@@ -40,8 +42,8 @@
    ],
    "added": "2026-04-27",
    "notes": "REVIEWED 2026-10-13 — opposite: support expanded via the OMC dollar window (10 Oct).\n[prior] REVIEWED 2026-09-22 — STAYS WATCHING — no news.\n[prior] REVIEWED 2026-09-17 — STAYS WATCHING — Brent >$100; not conceivable.",
-   "note_2026-12-23": "[reviewed, stays watching] No new RBI circular winding down remaining 50% of OMC dollar facility.",
-   "note_2026-12-24": "[reviewed, stays watching] No new RBI circular winding down remaining 50% of OMC dollar facility."
+   "note_2026-12-24": "[reviewed, stays watching] No new RBI circular winding down remaining 50% of OMC dollar facility.",
+   "note_2026-12-25": "[reviewed, stays watching] No new RBI circular winding down remaining 50% of OMC dollar facility as of Dec 25."
   }
  ],
  "top_edges": [
@@ -83,6 +85,11 @@
  ],
  "recent_signals": [
   {
+   "date": "2026-12-25",
+   "headline": "The rupee reversed intraday gains (₹92.71) to close provisionally at ₹93.00–₹93.01/USD per PTI on Dec 24 (-21–22 paise)—its first close at the ₹93.00 handle since Dec 4—with offshore INR=X at ₹92.93 on Dec 25. RBI's Dec Bulletin revealed $23.84B in net October spot FX sales ($48.79B sold vs $24.95B bought) to defend the rupee, while UBI projected a ₹92–94 year-end range. (Source: PTI/The Hindu, market-data.json, RBI Bulletin, The Tribune)",
+   "verification": "CONFIRMED"
+  },
+  {
    "date": "2026-12-24",
    "headline": "Rupee firmed 8 paise to ₹92.71 in early Thu trade (after closing ₹92.79 PTI / ₹92.83 prov. Wed) on sub-$90 Brent and softer DXY (106.23), before easing to ₹92.85 (+0.11%) midday. Verified Dec 11 RBI FX reserves rose +$3.45B w/w to $702.04B. (Sources: PTI/The Hindu, market-data.json, Business Standard)",
    "verification": "CONFIRMED"
@@ -110,11 +117,6 @@
   {
    "date": "2026-12-19",
    "headline": "Indian rupee logged a third straight decline on Fri Dec 18 to ₹92.35-92.38/USD (PTI; INR=X ₹92.31), pressured by $90.02 Brent, DXY 106.29, and 4.98% US 10Y yields. (Sources: PTI/The Hindu, Rediff, market-data.json)",
-   "verification": "CONFIRMED"
-  },
-  {
-   "date": "2026-12-18",
-   "headline": "PTI interbank USD/INR settled 15 paise weaker at ₹92.28 on Dec 17 (range ₹92.12-₹92.43) and edged to ₹92.39 (+0.32%) on Fri Dec 18 morning as higher crude weighed despite softer DXY (105.82) and FPI inflows. Separately, Axis Bank's Annual Outlook 2027 (Dec 17) projected USD/INR weakening to ₹98.50 by Jun 2027 and ₹100/USD by Dec 2027 on core BoP compression and reserve constraints (first ₹100/USD institutional call logged in graph). (Source: PTI via ThePrint/The Hindu, market-data.json, Axis Bank Annual Outlook 2027)",
    "verification": "CONFIRMED"
   }
  ],
@@ -151,7 +153,7 @@
   },
   {
    "period": "2026-12",
-   "summary": "1 signals archived. [2026-12-17] Rupee fell 28 paise to ₹92.41 in early Dec 17 trade on higher oil ($88.11 Brent) and Nov's all-time record $49.63B merchandise trade deficit ($91.71B imports), before...",
+   "summary": "1 signals archived. [2026-12-18] PTI interbank USD/INR settled 15 paise weaker at ₹92.28 on Dec 17 (range ₹92.12-₹92.43) and edged to ₹92.39 (+0.32%) on Fri Dec 18 morning as higher crude weighed despite...",
    "signal_count": 1,
    "auto": true
   }

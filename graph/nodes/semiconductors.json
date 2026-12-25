@@ -3,17 +3,17 @@
  "name": "Semiconductors (SMH/SOX)",
  "type": "sector",
  "created": "2026-04-25",
- "last_updated": "2026-12-24",
+ "last_updated": "2026-12-25",
  "summary": "Semiconductors / AI complex, Day 266. The AI scare turned into a crash on 19–20 Nov, and it has nothing to do with the war. In the US on Thursday, Hunterbrook's short report on AMD (−7.7%) and the 'sell the news' trade around Anthropic's record IPO took the SOX down 2.4% and Nvidia to a 52-week low, after the FT reported TSMC and Samsung pausing some chip shipments to China under new US export rules. Asia followed on Friday: TAIEX −6.2% (−17.5% on the week), KOSPI −5.2% back below 5,000, Nikkei −5.1% (SoftBank −14.5%), Samsung −7%, SK hynix −6%, TSMC −4.8%; the SOX was −3.6% live. Earlier in the week Nvidia's beat had not stopped the slide. The strand that matters for this graph is where the money went: foreigners sold Korea and Taiwan and bought India (+₹17,720 cr on Thu–Fri), the rotation the `semiconductors → fii-flows` edge describes — so an AI rebound is now a risk to India's inflows. No helium or fab-gas story; no hyperscaler capex cut (the credit/capex watch stays open). Watches: hyperscaler capex cut or AI-basket CDS >100bp — not fired; Texas data-centre moratorium — not searched.",
  "current": {
   "price": "^SOX 10,194.41 (+0.14% Fri); TSMC +3.29%, Samsung +4.44%, SK hynix +1.80% (Mon Dec 21)",
   "driver": "~95% non-war AI/tech rally; Asian chipmakers looked past US Senate chip export-control bill",
   "status": "Broad chip rebound on AI bargain-hunting & allied tariff-cap relief",
-  "sox": "9,831.27 (+1.75% Dec 23)",
+  "sox": "9,743.25 (-0.90%, Dec 24)",
   "samsung": "₩174,300 (+1.51% Dec 16)",
   "sk_hynix": "₩1,181,000 (+2.25% Dec 16)",
   "tsmc": "NT$2,065 (-3.73% Dec 23)",
-  "smh": "$451.68 (+1.76% Dec 23)",
+  "smh": "$448.65 (-0.67%)",
   "kospi": "5,324.72 (+0.76% live Wed)",
   "asia_chip_rout": "Samsung -5.77%, SK hynix -5.83%, TSMC -2.38% Fri on OpenAI",
   "delta_1d": "-6.40% (^SOX) / -6.05% (SMH)",
@@ -41,8 +41,8 @@
    ],
    "added": "2026-10-31",
    "notes": "Alphabet guides 2027 capex to 'increase significantly', Amazon 'meaningfully more'; SK hynix: DRAM/HBM sold out through 2029. Barclays: AI basket at ~76bp over CDX.IG vs ~10bp six months ago (REPORTED, secondary). (intel MAC-A9/A11/C)",
-   "note_2026-12-11": "[reviewed, stays watching] WATCHING (CLOSER): Nscale West Virginia halt for Anthropic is an early private-financing crack, not yet a hyperscaler Q4 2027 capex guidance cut.",
-   "note_2026-12-14": "[reviewed, stays watching] Dec 14: Klay Group's call for Nvidia guidance cut is analyst commentary, not a hyperscaler 2027 capex cut. Stays watching."
+   "note_2026-12-14": "[reviewed, stays watching] Dec 14: Klay Group's call for Nvidia guidance cut is analyst commentary, not a hyperscaler 2027 capex cut. Stays watching.",
+   "note_2026-12-25": "[reviewed, stays watching] Dec 24–25 dip driven by US Export Controls Modernization Act; no hyperscaler capex cut or Texas moratorium."
   },
   {
    "condition": "Texas enacts or formally announces a moratorium on AI data-centre construction or grid connections by 31 Mar 2027",
@@ -57,8 +57,8 @@
    ],
    "added": "2026-11-04",
    "notes": "Hinojosa (D) won the governorship 3 Nov and has backed a moratorium (CNBC paraphrase; her own wording not found). Wells Fargo: 27% of planned US data-centre gigawatts are in Texas. A non-war tail risk for the AI complex that drives Korean/Taiwanese flows and the capital-substitution channel to India. (intel MAC-A6)",
-   "note_2026-11-19": "[reviewed, stays watching] NOT FIRED — not searched this run. (intel MAC trigger summary)",
-   "note_2026-11-20": "[reviewed, stays watching] NOT FIRED — not searched this run. (intel MAC trigger summary)"
+   "note_2026-11-20": "[reviewed, stays watching] NOT FIRED — not searched this run. (intel MAC trigger summary)",
+   "note_2026-12-25": "[reviewed, stays watching] Dec 24–25 dip driven by US Export Controls Modernization Act; no hyperscaler capex cut or Texas moratorium."
   }
  ],
  "top_edges": [
@@ -137,6 +137,11 @@
  ],
  "recent_signals": [
   {
+   "date": "2026-12-25",
+   "headline": "Semiconductors decoupled lower from Wall Street's rally—PHLX Semiconductor (^SOX) fell -0.90% to 9,743.25 (SMH -0.67% to $448.65)—after Trump committed to sign the bipartisan Export Controls Modernization Act of 2026 tightening AI-chip and equipment curbs on China, spilling into Dec 25 Asian trade (Shanghai -0.67%, Nikkei -0.57%) while Chinese rare-earth stocks surged 6%–10% on retaliation bets (~0% war / ~100% US–China tech policy). (Source: market-data.json, CNBC, Al Jazeera)",
+   "verification": "CONFIRMED"
+  },
+  {
    "date": "2026-12-24",
    "headline": "Chip equities rebounded sharply on the 6-month US–China trade truce extension and dip-buying (^SOX +1.75% to 9,831.27, SMH +1.76% to $451.68, TSMC +2.66% to NT$2,120, Samsung +2.05% to ₩184.5k, SK hynix +0.51% to ₩1,183k on a $10B 2027 AI/chip fund), even as US S. 6088 export-control and Chinese rare-mineral friction persists. Zero helium shortage. (Sources: market-data.json, CNBC)",
    "verification": "CONFIRMED"
@@ -164,11 +169,6 @@
   {
    "date": "2026-12-18",
    "headline": "PHLX Semiconductor (^SOX) exploded +8.65% to 10,180.03 (SMH +8.33% to $468.28) on Thu Dec 17—led by Arm (+12.77%), Nvidia (+11.75%), AMD (+11.60%), and Broadcom (+7.87%) on Apple-Micron deal follow-through, Anthropic AI-chip demand, and US-China chip-thaw optimism (~95% non-war)—before Micron's >6% post-earnings sell-the-news drop cooled Fri futures and Korean memory names. (Source: market-data.json, CNBC)",
-   "verification": "CONFIRMED"
-  },
-  {
-   "date": "2026-12-17",
-   "headline": "PHLX Semiconductor (^SOX) surged +5.99% to 9,369.93 (SMH +5.54% to $432.29; NVDA +3.4% to $123.06; AMD >+9%; MU ~+7.9%) on Dec 16 after Micron announced an $8.5B Virginia memory supply deal with Apple alongside Trump-Xi chip-export thaw (~95% non-war). CNBC (Dec 17) noted banks remain cautious on AI data-center debt financing underneath the equity bounce. (Sources: market-data.json, Nasdaq.com, Investing.com, CNBC)",
    "verification": "CONFIRMED"
   }
  ],
@@ -205,7 +205,7 @@
   },
   {
    "period": "2026-12",
-   "summary": "1 signals archived. [2026-12-16] PHLX Semiconductor (^SOX) slipped -0.52% to 8,839.58 Tue Dec 15 as Nvidia (NVDA -3.63% to $119.13) absorbed CEO Huang foreign-nationals affairs disclosures and China AI-chip...",
+   "summary": "1 signals archived. [2026-12-17] PHLX Semiconductor (^SOX) surged +5.99% to 9,369.93 (SMH +5.54% to $432.29; NVDA +3.4% to $123.06; AMD >+9%; MU ~+7.9%) on Dec 16 after Micron announced an $8.5B Virginia...",
    "signal_count": 1,
    "auto": true
   }

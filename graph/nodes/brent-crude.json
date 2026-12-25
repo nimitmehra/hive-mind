@@ -3,10 +3,10 @@
  "name": "Brent Crude",
  "type": "commodity",
  "created": "2026-03-23",
- "last_updated": "2026-12-24",
+ "last_updated": "2026-12-25",
  "summary": "Front-month February Brent (BZG27.NYM) eased -0.55% to $94.81/bbl on Dec 3 (Wed settle $95.33), slipping $0.19 back below the $95.00 India deployment gate as Wednesday's bearish EIA +3.3M bbl US crude build and Rystad 2027 surplus warnings offset early bids from the Dec 2 MT Glasgow Hormuz strike and Riyadh missile debris. Curve structure remains contained (Feb–WTI Jan spread $8.06/bbl, Feb–Mar backwardation $2.65/bbl). Continuous BZ=F (-3.33% to $92.16) is a contract-roll distortion. War attribution ~75-80% (Hormuz holds the ~$95 floor; supply/inventory data caps upside).",
  "current": {
-  "price": "$89.53/bbl (Feb 2027 BZG27.NYM; Mar BZH27 $87.51; WTI CLG27 $80.60)",
+  "price": "$90.80/bbl (BZG27.NYM / BZ=F, Dec 24)",
   "delta_1d": "-1.24% (BZG27)",
   "delta_1m": "+1.7% (script, front-month continuous)",
   "delta_vs_4jul": "n/a",
@@ -23,9 +23,9 @@
   "status": "Above $95 deployment gate (+$0.44); awaiting Sun 29 Nov OPEC+ communique & Mon 30 Nov open",
   "daily_change": "+0.26%",
   "brent_mar": "$88.25/bbl",
-  "brent_wti_spread": "$9.19/bbl",
+  "brent_wti_spread": "$9.87/bbl",
   "jan_expiry": "$95.66 (Nov 30)",
-  "wti": "$83.73/bbl (CLG27.NYM)",
+  "wti": "$80.93/bbl (CLG27.NYM)",
   "deployment_gate": "MET — $2.54 below $95 gate",
   "change_1d": "-1.04%",
   "spread_wti": "$8.48/bbl (vs CLF27 $83.15; Feb-Mar backwardation $2.84)",
@@ -37,7 +37,8 @@
   "contract": "BZG27.NYM (Feb 2027)",
   "wti_feb": "$81.34/bbl",
   "spread_brent_wti": "$8.91/bbl",
-  "cont_bz_f": "$90.49/bbl (roll distortion)"
+  "cont_bz_f": "$90.49/bbl (roll distortion)",
+  "mar_brent": "$88.22/bbl"
  },
  "price_snapshots": [
   {
@@ -95,8 +96,8 @@
    "added": "2026-03-24",
    "status_changed": "2026-07-19",
    "notes": "REVIEWED 2026-10-13 — STAYS WATCHING — physical leg met (Dated ~$125–135) but futures peaked $107.33 intraday (12 Oct); not 'Houthi Red Sea entry' (Houthis still spare neutral hulls).\n[prior] REVIEWED 2026-09-22 — STAYS WATCHING — futures $100–102; Houthis have not attacked a non-Saudi hull (day 11/14 of the Krieg test). Physical Oman/Dated >$130 is NOT the trigger (written on futures).\n[prior] REVIEWED 2026-09-17 — STAYS WATCHING — futures $105–109; DATED Brent did print >$130 (Bloomber",
-   "note_2026-12-23": "[reviewed, stays watching] BZG27.NYM $92.92/bbl (-$37.08 below $130 gate); sustained Saudi exports (6.27 mb/d Oct) and Trump strike restraint cap upside.",
-   "note_2026-12-24": "[reviewed, stays watching] FURTHER: BZG27.NYM broke below $90 to $89.53/bbl (-$40.47 below $130 gate) on Trump strike restraint."
+   "note_2026-12-24": "[reviewed, stays watching] FURTHER: BZG27.NYM broke below $90 to $89.53/bbl (-$40.47 below $130 gate) on Trump strike restraint.",
+   "note_2026-12-25": "[reviewed, stays watching] BZG27.NYM closed $90.80/bbl (+0.17% Dec 24), -$39.20 below $130 gate."
   }
  ],
  "top_edges": [
@@ -175,6 +176,11 @@
  ],
  "recent_signals": [
   {
+   "date": "2026-12-25",
+   "headline": "Front-month Feb 2027 Brent (BZG27.NYM) steadied +0.17% to $90.80/bbl in shortened Christmas Eve trade (Mar Brent $88.22, $2.58 backwardation) while Feb WTI (CLG27.NYM) slipped -0.44% to $80.93/bbl on an unexpected EIA US crude build—widening the active Brent–WTI spread +$0.51 to $9.87/bbl (still <$10 India cash-deployment gate, headroom narrowed to $0.13). Attribution: ~65% war (mainland strike restraint vs. Hormuz tanker-incident floor) / ~35% EIA build & holiday-thin macro. (Source: market-data.json, CNBC/Reuters, OilPrice.com)",
+   "verification": "CONFIRMED"
+  },
+  {
    "date": "2026-12-24",
    "headline": "Front-month Feb 2027 Brent (BZG27.NYM) broke below $90, falling -1.24% to $89.53/bbl (down $4.37 from Tue's $93.90 peak; Mar BZH27 -1.06% to $87.51, $2.02 backwardation; Feb WTI CLG27 -0.85% to $80.60; Brent-WTI spread narrowed to $8.93/bbl < $10 gate; continuous BZ=F $87.51 [-3.46%] reflects contract roll). Markets looked through overnight Houthi missile interceptions and unverified Iranian mine claims as Trump's 'no immediate plan' to strike Iran drained war premium (~75% war / ~25% macro). (Sources: NYMEX/ICE, Reuters/CNBC)",
    "verification": "CONFIRMED"
@@ -202,11 +208,6 @@
   {
    "date": "2026-12-19",
    "headline": "Front-month Feb 2027 Brent (BZG27.NYM) settled Fri Dec 18 at $90.02/bbl (+0.40% 1D, 5m high $90.66; >5%-6% weekly gain) as Hormuz/Fujairah tanker attacks lifted Gulf war-risk hull insurance to ~7%; Mar 2027 Brent closed $87.80 ($2.22 backwardation). Jan 2027 WTI (CLF27.NYM) eased -0.32% to $81.25/bbl, widening the Brent-WTI spread to $8.77/bbl (<$10 gate; Brent $4.98 below India's $95 gate). (~70% war / ~30% macro; 2027 surplus forecasts cap upside). (Sources: market-data.json, CNBC, DTN)",
-   "verification": "CONFIRMED"
-  },
-  {
-   "date": "2026-12-18",
-   "headline": "Front-month Feb 2027 Brent (BZG27.NYM) surged ~4% on Thu Dec 17 to settle at $89.66/bbl (5m high $89.72 at 16:40 UTC) on the record 8-tanker Gulf attack wave before easing -0.38% to $89.32/bbl Fri morning (~70% war / ~30% macro; Mar 2027 BZH27 at $87.36; continuous BZ=F rolled producing spurious -2.57% print). Jan 2027 WTI (CLF27) sits at $81.23/bbl, keeping the Brent-WTI spread at $8.09/bbl (<$10 India gate) and Brent below the $95 oil gate as 2027 glut forecasts (Fitch/IEA ~$80 avg) cap upside below $90. (Source: market-data.json, yfinance 5m bars, OilPrice.com)",
    "verification": "CONFIRMED"
   }
  ],
@@ -243,7 +244,7 @@
   },
   {
    "period": "2026-12",
-   "summary": "1 signals archived. [2026-12-17] Feb 2027 Brent (BZG27.NYM) surged +2.24% to $88.11/bbl (after +3.62% Dec 16; Mar 2027 BZ=F $86.44, +2.17%; Jan 2027 WTI broke $80 to $80.03, +2.16%; Brent-WTI spread widened to...",
+   "summary": "1 signals archived. [2026-12-18] Front-month Feb 2027 Brent (BZG27.NYM) surged ~4% on Thu Dec 17 to settle at $89.66/bbl (5m high $89.72 at 16:40 UTC) on the record 8-tanker Gulf attack wave before easing...",
    "signal_count": 1,
    "auto": true
   }

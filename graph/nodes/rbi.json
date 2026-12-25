@@ -3,7 +3,7 @@
  "name": "Reserve Bank of India",
  "type": "institution",
  "created": "2026-03-23",
- "last_updated": "2026-12-24",
+ "last_updated": "2026-12-25",
  "summary": "The Reserve Bank of India is in an active 'calibrated tightening' cycle, surprising markets on Dec 4, 2026 (64th MPC) with a +50 bps repo rate hike to 6.00% (SDF 5.75%, MSF 6.25%; vs +25 bps consensus) after Oct CPI hit 6.09% and Q2 FY27 GDP printed 7.9%. FY27 forecasts stand at 7.5% GDP and 5.3% CPI; 10Y G-Sec yields jumped to 7.38%–7.39%. FX reserves dipped $1.50B to $699.40B (4-month low, ~10 months import cover), while RBI tightened forex derivative rules (Circular No. 30 abolishing the $2M FERR threshold) and allowed OMCs to source 50% of daily dollar needs in the open spot market.",
  "current": {
   "forex_reserves": "$702.042B (wk ended Dec 11, +$3.454B w/w)",
@@ -19,7 +19,7 @@
   "vrr_27nov": "₹75,006 cr (3-day, 5.60% cut-off)",
   "mpc_next": "2-4 Dec (+25bp consensus)",
   "mpc_outlook": "2-4 Dec MPC: +25bp to 5.75% consensus; ₹50k cr Overnight VRR for Mon 30 Nov.",
-  "fx_reserves": "$702.042B (Dec 11, +$3.454B w/w)",
+  "fx_reserves": "$702.042B (week ended Dec 11, holiday unchanged)",
   "overnight_vrr": "₹34,492 cr @ 5.51%",
   "repo_rate": "6.00%",
   "omc_dollar_window": "50% open spot FX / 50% SBI-routed (narrowed Dec 1–2)",
@@ -29,12 +29,14 @@
   "hh_inflation_1y": "10.2%",
   "ten_year_gsec": "7.25%-7.26%",
   "overnight_wacr": "5.81%",
-  "india_10y_gsec": "7.27%-7.29%",
+  "india_10y_gsec": "~7.25% (Dec 24)",
   "price": "Repo 6.00% | FX Reserves $702.042B (+$3.454B, Dec 11) | 10Y G-Sec 7.24% (Dec 18)",
   "vrr_rate": "6.01%",
   "call_money": "6.03%",
   "date": "2026-12-22",
-  "vrr_dec23": "₹45,590 cr 14d @ 6.01% + ₹50,000 cr O/N"
+  "vrr_dec23": "₹45,590 cr 14d @ 6.01% + ₹50,000 cr O/N",
+  "oct_spot_fx_sales": "-$23.84B net",
+  "net_forward_short": "$231.381B (end-Oct)"
  },
  "active_triggers": [
   {
@@ -47,8 +49,8 @@
    ],
    "added": "2026-03-23",
    "notes": "REVIEWED 2026-10-13 — STAYS WATCHING — the 7-Oct hike was at a scheduled MPC, not inter-meeting.\n[prior] REVIEWED 2026-09-22 — STAYS WATCHING — no inter-meeting action; the RBI is acting through OMO sales (liquidity), not the repo.\n[prior] REVIEWED 2026-09-17 — STAYS WATCHING — no emergency move; scheduled 7-Oct now consensus-hike (forecast, not action).\n[prior] REVIEWED 2026-09-14 — STAYS WATCHING — n",
-   "note_2026-12-23": "[reviewed, stays watching] Zero hike signal; RBI injected ₹1,00,000 cr notified VRR liquidity on Dec 23.",
-   "note_2026-12-24": "[reviewed, stays watching] Zero hike signal; RBI defended short-end yields by rejecting all 182D/364D T-bill bids on Dec 23 and injecting ₹14,615 cr via 2nd overnight VRR."
+   "note_2026-12-24": "[reviewed, stays watching] Zero hike signal; RBI defended short-end yields by rejecting all 182D/364D T-bill bids on Dec 23 and injecting ₹14,615 cr via 2nd overnight VRR.",
+   "note_2026-12-25": "[reviewed, stays watching] Zero inter-meeting hike signal Dec 24–25; RBI defended short-end yields via partial 2029 G-Sec acceptance."
   },
   {
    "condition": "RBI winds down OMC special-credit-facility on Branch 3 Brent sub-$103 sustained 2-3 sessions",
@@ -60,11 +62,20 @@
    ],
    "added": "2026-04-27",
    "notes": "REVIEWED 2026-10-13 — MOVED THE OPPOSITE WAY: OMC support EXPANDED (dollar window 10 Oct), not wound down.\n[prior] REVIEWED 2026-09-17 — STAYS WATCHING — as above.\n[prior] REVIEWED 2026-09-14 — STAYS WATCHING — Brent >$100 again; no wind-down conceivable.",
-   "note_2026-12-23": "[reviewed, stays watching] No new circular winding down remaining 50%; Dec 4 partial rollback stands.",
-   "note_2026-12-24": "[reviewed, stays watching] No new RBI circular winding down remaining 50% of OMC dollar facility."
+   "note_2026-12-24": "[reviewed, stays watching] No new RBI circular winding down remaining 50% of OMC dollar facility.",
+   "note_2026-12-25": "[reviewed, stays watching] No new RBI circular winding down remaining 50% of OMC dollar facility as of Dec 25."
   }
  ],
  "top_edges": [
+  {
+   "to": "inr-usd",
+   "type": "intervention_macroprudential_escalation_deep_in_toolbox_yet_inr_wont_hold_95_stress_signal",
+   "weight": 10.0,
+   "directness": 1,
+   "last_activated": "2026-12-25",
+   "activation_count": 17,
+   "context": "RBI Dec Bulletin revealed $23.84B net Oct spot FX sales to defend the rupee as INR breached ₹93.00/USD at Dec 24 PTI close."
+  },
   {
    "to": "indian-oil-marketing",
    "type": "related",
@@ -82,15 +93,6 @@
    "last_activated": "2026-11-30",
    "activation_count": 3,
    "context": "CONFIRMED: RBI injected ₹1.25L cr via two overnight VRR auctions (Nov 30) amid liquidity tightness ahead of Dec 2–4 MPC"
-  },
-  {
-   "to": "inr-usd",
-   "type": "intervention_macroprudential_escalation_deep_in_toolbox_yet_inr_wont_hold_95_stress_signal",
-   "weight": 9.8,
-   "directness": 1,
-   "last_activated": "2026-12-23",
-   "activation_count": 16,
-   "context": "RBI injected ₹1 lakh cr notified VRR liquidity and reportedly consulted banks on rebuilding $702B FX reserves as INR hit ₹92.95"
   },
   {
    "to": "nifty-50",
@@ -111,6 +113,11 @@
   }
  ],
  "recent_signals": [
+  {
+   "date": "2026-12-25",
+   "headline": "RBI pushed back against short-end yield demands for a second straight day on Dec 24, accepting only ₹2,620 cr of ₹9,000 cr notified in 6.20% GS 2029 (6.9419% cut-off) while longer tenors (2033/2056/SGrB) cleared in full with NIL PD devolvement; 10Y G-Sec stabilized near 7.25%. Late Dec 24, RBI's Dec Bulletin revealed net spot FX sales of $23.84B in October (snapping a 4-month buying streak, with net forward short narrowing to $231.38B) and flagged resilient ~7.5% FY27 growth alongside entrenched >6% inflation. (Source: RBI Press Releases 64249, 64250, 64254; Trading Economics; BusinessLine)",
+   "verification": "CONFIRMED"
+  },
   {
    "date": "2026-12-24",
    "headline": "On Dec 23, RBI rejected 100% of 182-day (₹8,000 cr) and 364-day (₹7,000 cr) T-bill bids and accepted only ₹3,625 cr of ₹8,000 cr on 91-day T-bills (cut-off 6.1077%) amid a >₹3.5 lakh cr banking liquidity deficit, refusing to validate higher short-end yields given ~₹8 lakh cr government cash balances. RBI also ran a 2nd ₹50,000 cr overnight VRR (₹14,615 cr allotted at 6.01%); 10Y G-Sec holds 7.27%–7.29% ahead of Thu's ₹33,000 cr G-Sec auction. Verified Dec 11 WSS FX reserves rose +$3.45B w/w to $702.04B. (Sources: RBI PR 2026-2027/1766 & 1767, Business Standard, Economic Times)",
@@ -139,11 +146,6 @@
   {
    "date": "2026-12-20",
    "headline": "₹1,00,000 cr 28-day VRR auction scheduled Mon Dec 21 (09:30–10:00 IST, reversal Jan 18, 2027) to bridge advance-tax/GST outflows; SBI Research (Dec 19) forecast RBI holds repo at 6.00% until Union Budget 2027–28 and shifts stance to neutral (7.7% FY27 real GDP), contrasting with Axis Bank's +25–50 bp FY28 hike call; no circular winding down remaining 50% OMC dollar window (RBI PRID 64224/64225, Businessworld/FPJ).",
-   "verification": "CONFIRMED"
-  },
-  {
-   "date": "2026-12-19",
-   "headline": "RBI FX reserves jumped +$3.454B to $702.042B (week ended Dec 11, PRID 64221), snapping a 4-week slide as FCA surged +$4.119B to $583.709B. RBI announced a ₹1 trillion 28-day VRR auction for Mon Dec 21 (PRID 64224) to bridge advance-tax/GST liquidity, and its ₹33,000 cr Dec 18 G-Sec auction cleared with NIL devolvement (10Y G-Sec anchored at 7.24%). 64th MPC minutes (PRID 64220) confirmed a 5-1 vote for the +50bp hike to 6.00% (Dr. Nagesh Kumar lone 25bp dissent), signaling front-loaded tightening reduces urgency for further sharp hikes. (Sources: RBI PRID 64220/64221/64224, CCIL, Livemint)",
    "verification": "CONFIRMED"
   }
  ],
@@ -180,7 +182,7 @@
   },
   {
    "period": "2026-12",
-   "summary": "1 signals archived. [2026-12-18] India 10Y G-Sec yield held near a 3-week low at 7.23% (7.236%) on Dec 17 despite US 10Y par jumping +9 bps to 4.99%. RBI allotted ₹75,004 cr in its 14-day VRR auction at 6.01%...",
+   "summary": "1 signals archived. [2026-12-19] RBI FX reserves jumped +$3.454B to $702.042B (week ended Dec 11, PRID 64221), snapping a 4-week slide as FCA surged +$4.119B to $583.709B. RBI announced a ₹1 trillion 28-day...",
    "signal_count": 1,
    "auto": true
   }
