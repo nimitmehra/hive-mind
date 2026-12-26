@@ -3,7 +3,7 @@
  "name": "Iraq",
  "type": "country",
  "created": "2026-03-23",
- "last_updated": "2026-12-25",
+ "last_updated": "2026-12-26",
  "summary": "Iraq, Day 241. Pulled toward Washington's pressure campaign rather than serving as a neutral courier. No confirmed second Iraq-origin attack on Saudi energy since 10 Sep (an anonymous Saudi source claims attempts); Baghdad shut the al-Sheeb crossing with Iran (21 Oct) under reported US pressure and denies hosting Houthi offices; tankers were hit off Al Faw and Basrah; the targeted Kurdish opposition party says Iran fired four ballistic missiles at its base in the Kurdistan Region (21 Oct; unclaimed by Iran). Baghdad floats a '6+1' GCC–Iran meeting.",
  "current": {
   "production": "~900K bpd (force majeure)",
@@ -23,8 +23,8 @@
    "notes": "REVIEWED 2026-10-13 — STAYS WATCHING — none in 33 days; no Saudi strike in Iraq.\n[prior] REVIEWED 2026-09-22 — STAYS WATCHING — none; Saudi holding fire on Iraq (day 10+).\n[prior] REVIEWED 2026-09-17 — STAYS WATCHING — no second Iraq-origin attack on Saudi energy; no Saudi strike on Iraq (day 5 of restraint at Baghdad's request); investigation open, Badr/HAAA suspected (FDD/JPost, REPOR",
    "status": "watching",
    "added": "2026-09-14",
-   "note_2026-12-24": "[reviewed, stays watching] Zero Iraq-origin strikes on Saudi energy infrastructure Dec 23–24; Baghdad instead dispatched Hadi al-Amiri to Tehran over Basra tanker strikes.",
-   "note_2026-12-25": "[reviewed, stays watching] Zero Iraq-origin strikes on Saudi energy Dec 24–25; Baghdad quantified >$700M in external-drone tanker damages and is sending a delegation to Tehran."
+   "note_2026-12-25": "[reviewed, stays watching] Zero Iraq-origin strikes on Saudi energy Dec 24–25; Baghdad quantified >$700M in external-drone tanker damages and is sending a delegation to Tehran.",
+   "note_2026-12-26": "[reviewed, stays watching] Stays watching: Dec 24-25 Kataib Hezbollah cross-border drone launch targeted Kuwait, not Saudi energy infrastructure."
   }
  ],
  "top_edges": [
@@ -65,6 +65,15 @@
    "context": "Iraq overtook Saudi Arabia in Nov as India's #2 crude supplier at ~0.82 mb/d on steep SOMO discounts (Kpler/ET EnergyWorld)."
   },
   {
+   "to": "kuwait",
+   "type": "escalation",
+   "weight": 3.0,
+   "directness": 1,
+   "last_activated": "2026-12-26",
+   "activation_count": 1,
+   "context": "Confirmed Dec 24-25 Kataib Hezbollah cross-border drone attack from Iraqi territory into Kuwait (Kuwait/Saudi/UAE MOFA, The National, The Hindu, MEE)"
+  },
+  {
    "to": "strait-of-hormuz",
    "type": "related",
    "weight": 1.5,
@@ -82,6 +91,11 @@
   }
  ],
  "recent_signals": [
+  {
+   "date": "2026-12-26",
+   "headline": "Kataib Hezbollah's Dec 24-25 cross-border drone attack from Iraqi territory into Kuwait directly challenges PM Ali al-Zaidi's Dec 18 Jurf al-Sakhar takeover and militia-containment claim, drawing formal Kuwaiti and GCC diplomatic pressure. Separately, shipping sources report temporary Basra pumping halts after $700M+ Dec 15-23 tanker damages despite Oil Ministry insistence exports continue (The National, MEE, Oil & Gas ME).",
+   "verification": "CONFIRMED"
+  },
   {
    "date": "2026-12-25",
    "headline": "Iraq's government quantified over $700 million in damages from 13 external drones targeting commercial oil tankers in Iraqi waters and the wider Gulf between Dec 15 and Dec 23 (naming MT Floria and MT Wildebeest off Basra), warning of acute fiscal risk as oil provides ~90% of state revenue; PM Ali al-Zaidi formed investigative committees and confirmed a political-security delegation to Tehran. Separately, a US official explicitly denied US involvement in a Dec 24 airstrike on Kataib Hezbollah in Jurf al-Sakhar (REPORTED strike / US attribution denied), and zero Iraq-origin strikes on Saudi energy occurred. (Source: The National, Times of Israel, Gulf News)",
@@ -110,11 +124,6 @@
   {
    "date": "2026-12-20",
    "headline": "Hundreds of Kataib Hezbollah supporters rallied in vehicle/motorcycle convoys across Basra, Nasiriyah, and Amarah on Dec 19 defying PM al-Zaidi's 72-hour ultimatum to dissolve PMF Brigades 45–47 following the Dec 18 federal takeover of Jurf al-Sakhar; zero kinetic spill to Basra oil terminals or Saudi energy. Separately, Baghdad is courting US majors (ExxonMobil, Chevron) to expand long-term oil capacity while affirming OPEC membership amid quota-baseline friction (Al Jazeera, Shafaq News, Rigzone).",
-   "verification": "CONFIRMED"
-  },
-  {
-   "date": "2026-12-19",
-   "headline": "PM Ali al-Zaidi visited Jurf al-Sakhar (Babil) on Dec 18—the first Iraqi PM visit since 2014—as federal police, MoD, and state-backed PMF units took full security control after 12 years of Kataib Hezbollah dominance, following al-Zaidi's Dec 16 72-hour ultimatum dissolving three militia brigades. Kataib Hezbollah SG Abu Hussein al-Hamidawi issued a defiant statement criticizing weapons confiscations and reaffirming Iran allegiance. Zero Iraq-origin strikes hit Saudi energy infrastructure. (Sources: Al Jazeera, Asharq Al-Awsat, The National, Iran International)",
    "verification": "CONFIRMED"
   }
  ],
@@ -151,7 +160,7 @@
   },
   {
    "period": "2026-12",
-   "summary": "1 signals archived. [2026-12-18] Drone/projectile strikes hit foreign oil tankers in Iraqi territorial waters near Basra on Dec 17 (UKMTO Warning 253-26), setting at least one vessel ablaze and forcing crew...",
+   "summary": "1 signals archived. [2026-12-19] PM Ali al-Zaidi visited Jurf al-Sakhar (Babil) on Dec 18—the first Iraqi PM visit since 2014—as federal police, MoD, and state-backed PMF units took full security control after...",
    "signal_count": 1,
    "auto": true
   }
