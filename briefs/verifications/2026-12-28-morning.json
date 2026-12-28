@@ -1,0 +1,60 @@
+{
+  "date": "2026-12-28",
+  "edition": "morning",
+  "mode": "production",
+  "workflow_version": "v4.1-earned-context-cards",
+  "models": {
+    "selector": "inherit",
+    "writer": "inherit",
+    "verifier": "inherit"
+  },
+  "total_elapsed_s": 119.77,
+  "brief_words": 2171,
+  "brief_lines": 121,
+  "render_stats": {
+    "total_words": 2169,
+    "total_points": 9,
+    "cards_with_context": 3,
+    "cards_with_watch": 2,
+    "max_point_words": 126,
+    "market_rows": 9,
+    "critical_lint_count": 0,
+    "warning_lint_count": 1
+  },
+  "rewrites": 0,
+  "final_verify": {
+    "status": "PASS",
+    "items_checked": 28,
+    "fails": [],
+    "flags": [],
+    "unexplained_jargon": [],
+    "editorial_score_1_to_10": 9.5
+  },
+  "history": [
+    {
+      "attempt": 1,
+      "write_s": 32.19,
+      "verify_s": 36.61,
+      "render_stats": {
+        "total_words": 2169,
+        "total_points": 9,
+        "cards_with_context": 3,
+        "cards_with_watch": 2,
+        "max_point_words": 126,
+        "market_rows": 9,
+        "critical_lint_count": 0,
+        "warning_lint_count": 1
+      },
+      "py_crit": [],
+      "py_warn": [
+        "Global Markets & India [card #2]: high specialist-acronym density (INTEREST, LOWEST, RATE, THE, WORLD) — prefer plain English words."
+      ],
+      "status": "PASS",
+      "claims_checked": 28,
+      "critical_issues": [],
+      "minor_issues": [],
+      "unexplained_jargon": [],
+      "clarity_score": 9.5
+    }
+  ]
+}
