@@ -3,7 +3,7 @@
  "name": "Natural Gas / LNG",
  "type": "commodity",
  "created": "2026-03-23",
- "last_updated": "2026-12-27",
+ "last_updated": "2026-12-29",
  "summary": "Natural gas / LNG, Day 266. The transatlantic squeeze that eased in mid-November is tightening again from the European side: TTF rose 8% in two days to ~€87 on Norwegian outages, a cold snap and EU storage near 70% (lowest for the date since 2011), while US LNG — the swing supply that pushed TTF down — is turning toward Asia as JKM rises. Qatar, a fifth of pre-war LNG, remains under force majeure to at least end-December and is reported to be sending Europe nothing. Henry Hub is steady (the apparent +10.7% on 20 Nov is a futures roll). The winners remain US exporters; Europe's buffer is thin going into January–February, and a Hormuz LNG disruption then would bite harder than the current Norway outage. War share of the latest TTF rise: ~15–25%.",
  "current": {
   "price": "$3.126/MMBtu (NG=F, Dec 24 final, roll_warning)",
@@ -11,7 +11,7 @@
   "henry_hub_driver": "WEATHER (~0% crisis): US summer heat demand, above-normal temps forecast through June 24. Strength persists DESPITE ample storage (~5% above 5-yr avg) and softer LNG feedgas (seasonal maintenance). Do NOT let +10.7% MoM contaminate the energy-crisis read; does NOT reverse on a Hormuz deal.",
   "lng_premium": "Cheniere +4.3% (7 Aug) as a Hormuz-REOPENING proxy (the Iran-Oman route agreement raises odds LNG flows normalize) + Train 6 Corpus Christi completion + the structural Qatar-offline tailwind (US Gulf Coast captures share). TTF easing on the de-escalation but still elevated. The LNG trade is now pricing reopening odds, not just disruption.",
   "status": "Day 279: ADNOC L&S LNG carrier MT Glasgow struck exiting Hormuz Dec 2; EU Yamal LNG payments near €10.3B in 2026.",
-  "henry_hub": "$3.154/MMBtu (-10.98% roll-affected Dec 24)",
+  "henry_hub": "$2.746/MMBtu (-8.07% roll)",
   "ttf": "€70.09/MWh (+2.45%)",
   "delta_1d": "-11.77% (roll)",
   "delta_1m": "-5.93%"
@@ -82,6 +82,11 @@
  ],
  "recent_signals": [
   {
+   "date": "2026-12-29",
+   "headline": "US Henry Hub (NG=F) fell -8.07% to $2.746/MMBtu (roll_warning: true; -21.34% 1m) on contract roll and domestic weather (~10% war), while Cheniere (LNG) closed flat at $314.16 (-0.14%). Global LNG risk ticked higher after Nakilat confirmed Q-Max carrier Bu Samra was struck in Hormuz and final Russian Yamal LNG cargoes rushed into Europe ahead of the Jan 1 EU ban. (Source: market-data.json, Nakilat/AA, OilPrice)",
+   "verification": "CONFIRMED"
+  },
+  {
    "date": "2026-12-27",
    "headline": "Henry Hub (NG=F) printed $3.126/MMBtu (-11.77% 1D, -5.93% 1M) on Dec 24 with roll_warning: true (contract roll distortion, ~10% war attribution). Globally, Gulf LNG exports recovered to ~50% via ~50 aging carriers while Russian LNG tankers rush ahead of the Jan 1, 2027 EU ban. (Sources: market-data.json, gCaptain/Kpler, Bloomberg)",
    "verification": "CONFIRMED"
@@ -89,11 +94,6 @@
   {
    "date": "2026-12-23",
    "headline": "Henry Hub (NG=F) eased -1.17% to $3.537/MMBtu (+11.09% 1m) on Dec 23, keeping the trans-Atlantic LNG arbitrage wide open vs TTF €70.09/MWh. Global LNG transit risk intensified after Bermuda-flagged LNG carrier GasLog Greece was struck and set ablaze off Khor Fakkan during an STS transfer on Dec 22 (fire extinguished, zero injuries) and EU 22nd sanctions package extended Russian P&I insurance bans to LNG tankers starting Mar 19, 2027. (Source: market-data.json, UKMTO, gCaptain, EU Council)",
-   "verification": "CONFIRMED"
-  },
-  {
-   "date": "2026-12-11",
-   "headline": "US Henry Hub natural gas (NG=F) rose +1.36% to $4.028/MMBtu (+25.29% 1M) on Dec 11 alongside European TTF's +2.88% rebound to €78.14/MWh and robust Atlantic LNG demand. (Source: market-data.json)",
    "verification": "CONFIRMED"
   }
  ],
@@ -130,7 +130,7 @@
   },
   {
    "period": "2026-12",
-   "summary": "1 signals archived. [2026-12-08] US Henry Hub (NG=F) rose +1.38% to $3.525/MMBtu (+17.58% 1m) on sustained US LNG feedgas demand supplying Europe. In the Strait of Hormuz, an outbound Qatari-linked LNG carrier...",
+   "summary": "1 signals archived. [2026-12-11] US Henry Hub natural gas (NG=F) rose +1.36% to $4.028/MMBtu (+25.29% 1M) on Dec 11 alongside European TTF's +2.88% rebound to €78.14/MWh and robust Atlantic LNG demand....",
    "signal_count": 1,
    "auto": true
   }

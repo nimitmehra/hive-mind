@@ -3,10 +3,10 @@
  "name": "INR/USD Exchange Rate",
  "type": "index",
  "created": "2026-03-23",
- "last_updated": "2026-12-28",
+ "last_updated": "2026-12-29",
  "summary": "Rupee, Day 266. The rupee broke through 93: PTI closes of 93.32 on 19 Nov and 92.67 on 20 Nov (provisional), the first close stronger than 93 since 10 April and, per BS, on course for its best month in eight years. The driver is money, not the war: record foreign equity inflows (about $13bn in November, much of it a rotation out of the AI trade in Korea and Taiwan), plus lower crude and exporter sales; no report says the RBI bought dollars into the move, though dealers think it could. The same week's reserves print fell $14.2bn (mostly gold valuation and FX-swap maturities, per Reuters), which is not a run on the rupee. The oil link now runs mostly through flows. Watches: stronger than 93 with Brent below $103 for three sessions — session 1 of 3 (earliest Wed 25 Nov; Tue 24 Nov is an NSE/currency holiday, Guru Nanak Jayanti); weaker than 95 by 30 Nov — further; RBI OMC facility wind-down — not fired.",
  "current": {
-  "price": "₹93.39 intraday (INR=X Dec 28, +0.58%); early PTI interbank ₹93.10",
+  "price": "₹93.67/USD (+0.89% Dec 29 midday; Dec 28 PTI close ₹93.51)",
   "note": "Pressured by DXY 106.32 & 5.04% US 10Y in thin year-end trade; RBI reiterated volatility-smoothing stance Dec 27",
   "driver": "Supported by sub-$85 Brent, softer DXY (105.51), and Dec FPI inflows",
   "delta_1d": "+0.11%",
@@ -85,6 +85,11 @@
  ],
  "recent_signals": [
   {
+   "date": "2026-12-29",
+   "headline": "Indian rupee slumped 50 paise on Mon Dec 28 to PTI close ₹93.51/USD (sharpest single-session drop since July 8) and weakened further +0.89% to ₹93.67/USD midday Tue Dec 29 (intraday low 93.78) on 5.04% US 10Y yields, DXY 106.46, Feb Brent >$91/bbl, and thin year-end liquidity. (Source: PTI/The Hindu, market-data.json)",
+   "verification": "CONFIRMED"
+  },
+  {
    "date": "2026-12-28",
    "headline": "Rupee weakened on Mon Dec 28 reopen: early PTI interbank trade slipped 9 paise to ₹93.10/USD before offshore/spot INR=X drifted to ₹93.39 (+0.58% 1D, +1.24% 1M) on firm DXY (106.32), 5.04% US 10Y yields, and thin year-end liquidity. RBI reiterated Dec 27 that FX intervention targets disorderly volatility rather than defending a fixed band. (Source: PTI via New Indian Express, yfinance, DD News)",
    "verification": "CONFIRMED"
@@ -112,11 +117,6 @@
   {
    "date": "2026-12-23",
    "headline": "Indian rupee extended its losing streak to 6 sessions, closing 42 paise weaker at ₹92.82/USD on Tue Dec 22 and sliding to ₹92.95 early Wed Dec 23 (live INR=X ₹92.89, +0.55%; DXY 106.32) on FII outflows and Tue Brent spike. Note: ₹92.95 is a 3-week low (weakest since Dec 2 ₹92.97), NOT a record low (July/Oct 2026 hit ₹96.52–₹97.00). (Source: PTI via The Hindu/DT Next, market-data.json, graph archive)",
-   "verification": "CONFIRMED"
-  },
-  {
-   "date": "2026-12-22",
-   "headline": "USD/INR closed 4p weaker at ₹92.42 on Mon Dec 21 and slipped past ₹92.50 on Tue morning (₹92.54 onshore; ₹92.565 offshore INR=X, +0.28%) under pressure from Mon's -₹9,430 cr FII outflow, US 10Y breaching 5.02%, and firm DXY (106.29). (Sources: PTI, market-data.json)",
    "verification": "CONFIRMED"
   }
  ],
@@ -153,17 +153,12 @@
   },
   {
    "period": "2026-12",
-   "summary": "1 signals archived. [2026-12-21] Onshore USD/INR opened Mon Dec 21 14 paise stronger at Rs 92.24/USD (PTI) vs Fri close Rs 92.38, supported by sustained FII inflows (+Rs 4,126 cr Fri), before offshore/spot...",
+   "summary": "1 signals archived. [2026-12-22] USD/INR closed 4p weaker at ₹92.42 on Mon Dec 21 and slipped past ₹92.50 on Tue morning (₹92.54 onshore; ₹92.565 offshore INR=X, +0.28%) under pressure from Mon's -₹9,430 cr...",
    "signal_count": 1,
    "auto": true
   }
  ],
  "price_snapshots": [
-  {
-   "date": "2026-10-26",
-   "price": "94.38 (21 Oct, six-week high) → 95.22 (26 Oct)",
-   "trigger": "Jio IPO inflows + RBI window, then Brent $117"
-  },
   {
    "date": "2026-11-04",
    "price": "94.58 (4 Nov, PTI prov.)",
@@ -198,6 +193,11 @@
    "date": "2026-12-02",
    "price": "₹92.93 (+0.71%)",
    "trigger": "Rupee weakened toward ₹93.00 as RBI narrowed OMC special dollar window by 50% and Feb Brent breached $95.60"
+  },
+  {
+   "date": "2026-12-29",
+   "price": "₹93.67/USD (+0.89%)",
+   "trigger": "Extended Mon Dec 28 50-paise slump (sharpest since July) on 5.04% US 10Y yields & Brent >$91/bbl"
   }
  ]
 }

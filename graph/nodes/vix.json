@@ -3,10 +3,10 @@
  "name": "VIX (CBOE Volatility Index)",
  "type": "index",
  "created": "2026-05-13",
- "last_updated": "2026-12-27",
+ "last_updated": "2026-12-29",
  "summary": "VIX, Day 266. 28.44 at the 19-Nov close (+15.8%), ~28.5 live on 20 Nov with a high near 29.7 — the highest since March (CNBC) and well above the graph's 25 'kinetic' marker for a second straight day. But the crossing came at 21:00 IST Thursday with the AMD short report and the peak at ~22:35 IST with Anthropic's IPO open; no Trump strike order, Iranian ballistic launch or Israeli enrichment strike falls in those minutes, so it is logged as a non-kinetic spike and the watch stays closest, not fired. Equity volatility is pricing the AI unwind and the growth scare, not Hormuz.",
  "current": {
-  "price": "14.82 (-5.48% Dec 24; -47.61% 1M); India VIX 12.66 (-3.14%)",
+  "price": "15.43 (+4.12% Dec 28; <25 threshold)",
   "read": "Well below 25 stress gate (-10.18 pts)",
   "driver": "AI unwind + weak data; war a minor contributor",
   "status": "Non-war AI/equity spike; below 25 kinetic-coincident trigger",
@@ -80,6 +80,11 @@
  ],
  "recent_signals": [
   {
+   "date": "2026-12-29",
+   "headline": "VIX rose +4.12% to 15.43 on Mon Dec 28 (-42.43% 1m), remaining well below the 25 kinetic-stress threshold despite US strikes on Cuba and Hormuz tanker attacks. (Source: market-data.json)",
+   "verification": "CONFIRMED"
+  },
+  {
    "date": "2026-12-27",
    "headline": "Equity volatility remained deeply muted at Dec 24 closes: ^VIX 14.82 (-5.48% 1D, -47.61% 1M) and ^INDIAVIX 12.66 (-3.14% 1D, -28.35% 1M), well below the 25 stress gate ahead of Mon Dec 28 reopen. (Source: market-data.json)",
    "verification": "CONFIRMED"
@@ -107,11 +112,6 @@
   {
    "date": "2026-12-18",
    "headline": "CBOE VIX plunged -14.26% to 20.38 on Thu Dec 17 (intraday 5m low 20.05 at 21:00 UTC) as US equities rallied uninterrupted through the 8-tanker Gulf wave, dropping well below the 25 kinetic-stress gate (~95% non-war). (Source: market-data.json, yfinance 5m bars)",
-   "verification": "CONFIRMED"
-  },
-  {
-   "date": "2026-12-17",
-   "headline": "VIX dropped -6.42% to 23.77 on Dec 16 (down from 25.40, falling back below the 25 stress threshold) as US chip equities surged (~95% non-war), confirming Dec 15's >25 close was non-kinetic. (Sources: market-data.json, Yahoo Finance 5m bars)",
    "verification": "CONFIRMED"
   }
  ],
@@ -148,17 +148,12 @@
   },
   {
    "period": "2026-12",
-   "summary": "1 signals archived. [2026-12-16] VIX closed at 25.38 (+3.13% from 24.61) on Tue Dec 15 — its first close above 25.00 in this leg — driven 100% by non-kinetic catalysts (5.7% YoY US PPI, ~82% Jan Fed hike...",
+   "summary": "1 signals archived. [2026-12-17] VIX dropped -6.42% to 23.77 on Dec 16 (down from 25.40, falling back below the 25 stress threshold) as US chip equities surged (~95% non-war), confirming Dec 15's >25 close was...",
    "signal_count": 1,
    "auto": true
   }
  ],
  "price_snapshots": [
-  {
-   "date": "2026-12-12",
-   "price": "23.25 (-11.36% 1D)",
-   "trigger": "Daily move >3% (-11.36%) & crossed back below 25 on US tech stabilization and Senate CR"
-  },
   {
    "date": "2026-12-15",
    "price": "24.61 (+5.85%, intraday 25.30)",
@@ -193,6 +188,11 @@
    "date": "2026-12-25",
    "price": "14.82",
    "trigger": "Daily move -5.48% to >1-month low on Santa Claus rally and Iran mainland strike restraint"
+  },
+  {
+   "date": "2026-12-29",
+   "price": "15.43 (+4.12%)",
+   "trigger": "Daily move >3% (+4.12%) on thin year-end liquidity & US Cuba strikes, still well below 25 stress threshold"
   }
  ]
 }

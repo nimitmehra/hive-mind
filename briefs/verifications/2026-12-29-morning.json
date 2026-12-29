@@ -1,0 +1,97 @@
+{
+  "date": "2026-12-29",
+  "edition": "morning",
+  "mode": "production",
+  "workflow_version": "v4.1-earned-context-cards",
+  "models": {
+    "selector": "inherit",
+    "writer": "inherit",
+    "verifier": "inherit"
+  },
+  "total_elapsed_s": 181.33,
+  "brief_words": 2276,
+  "brief_lines": 123,
+  "render_stats": {
+    "total_words": 2274,
+    "total_points": 9,
+    "cards_with_context": 3,
+    "cards_with_watch": 2,
+    "max_point_words": 152,
+    "market_rows": 8,
+    "critical_lint_count": 0,
+    "warning_lint_count": 1
+  },
+  "rewrites": 1,
+  "final_verify": {
+    "status": "PASS",
+    "items_checked": 73,
+    "fails": [],
+    "flags": [
+      "Total word count is 2,274 words, slightly above the 2,250-word soft cap (non-critical Python lint warning)."
+    ],
+    "unexplained_jargon": [],
+    "editorial_score_1_to_10": 9.5
+  },
+  "history": [
+    {
+      "attempt": 1,
+      "write_s": 29.51,
+      "verify_s": 19.88,
+      "render_stats": {
+        "total_words": 2224,
+        "total_points": 9,
+        "cards_with_context": 3,
+        "cards_with_watch": 2,
+        "max_point_words": 150,
+        "market_rows": 8,
+        "critical_lint_count": 1,
+        "warning_lint_count": 1
+      },
+      "py_crit": [
+        "Global Markets & India [card #3]: uses glue word 'Meanwhile' inside what_happened — split unrelated events into separate cards."
+      ],
+      "py_warn": [
+        "The War, Diplomacy & Shipping [card #2]: what_happened is 86w (target <= 75) — trim filler."
+      ],
+      "status": "FAIL",
+      "claims_checked": 42,
+      "critical_issues": [
+        "V1 — Python Linter Gate: Global Markets & India [card #3] (\"Rupee slides to ₹93.67 and Nifty slips under 5.04% US yields and $91+ oil\") uses the banned glue word \"Meanwhile\" inside `what_happened` (\"Meanwhile, the Reserve Bank of India disclosed $72.85 billion in special dollar-rupee swap inflows...\"). Remove \"Meanwhile\" and either connect the RBI dollar-rupee swap figure directly to rupee liquidity/support without a glue transition, or drop the Indian fuel-retailers clause (which is already covered in `What didn't happen`)."
+      ],
+      "minor_issues": [
+        "Python lint warning: The War, Diplomacy & Shipping [card #2] `what_happened` is 86 words (target <= 75 words); trim ~11 words while preserving the `reportedly` hedge on MV Ocean Freedom and the `unverified and contradicted` attribution on the IRGC claim.",
+        "V2 numeric precision: Markets table `US 10-Year Treasury Yield` lists move as `+0.01 pct pts (1d)`, whereas official Treasury par yields were flat at `5.04%` on both 12/24/2026 and 12/28/2026 (`0.00 pct pts`), and CBOE `^TNX` (`5.036`) moved `+0.16% (1d)`. Align the move column with `market_data_compact`.",
+        "V5 plain-English polish: In Global Markets & India [card #3] `why_it_matters`, consider replacing \"decoupling negatively from Asia's tech rally\" with \"moving in the opposite direction from Asia's tech rally\" to avoid wire-speak."
+      ],
+      "unexplained_jargon": [],
+      "clarity_score": 9
+    },
+    {
+      "attempt": 2,
+      "write_s": 39.49,
+      "verify_s": 36.6,
+      "render_stats": {
+        "total_words": 2274,
+        "total_points": 9,
+        "cards_with_context": 3,
+        "cards_with_watch": 2,
+        "max_point_words": 152,
+        "market_rows": 8,
+        "critical_lint_count": 0,
+        "warning_lint_count": 1
+      },
+      "py_crit": [],
+      "py_warn": [
+        "Total rendered brief is 2274 words (slightly above 2250 soft cap)."
+      ],
+      "status": "PASS",
+      "claims_checked": 73,
+      "critical_issues": [],
+      "minor_issues": [
+        "Total word count is 2,274 words, slightly above the 2,250-word soft cap (non-critical Python lint warning)."
+      ],
+      "unexplained_jargon": [],
+      "clarity_score": 9.5
+    }
+  ]
+}
