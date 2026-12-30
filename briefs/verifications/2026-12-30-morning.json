@@ -1,0 +1,64 @@
+{
+  "date": "2026-12-30",
+  "edition": "morning",
+  "mode": "production",
+  "workflow_version": "v4.1-earned-context-cards",
+  "models": {
+    "selector": "inherit",
+    "writer": "inherit",
+    "verifier": "inherit"
+  },
+  "total_elapsed_s": 117.13,
+  "brief_words": 2280,
+  "brief_lines": 121,
+  "render_stats": {
+    "total_words": 2274,
+    "total_points": 9,
+    "cards_with_context": 4,
+    "cards_with_watch": 1,
+    "max_point_words": 135,
+    "market_rows": 9,
+    "critical_lint_count": 0,
+    "warning_lint_count": 1
+  },
+  "rewrites": 0,
+  "final_verify": {
+    "status": "PASS",
+    "items_checked": 42,
+    "fails": [],
+    "flags": [
+      "Takeaway 3 used the unexpanded acronym 'RBI' in its bold lead before explaining 'India's central bank' in the next sentence; replaced with 'India's central bank' / 'The Reserve Bank of India' in corrected_brief_markdown."
+    ],
+    "unexplained_jargon": [],
+    "editorial_score_1_to_10": 9.5
+  },
+  "history": [
+    {
+      "attempt": 1,
+      "write_s": 30.94,
+      "verify_s": 30.3,
+      "render_stats": {
+        "total_words": 2274,
+        "total_points": 9,
+        "cards_with_context": 4,
+        "cards_with_watch": 1,
+        "max_point_words": 135,
+        "market_rows": 9,
+        "critical_lint_count": 0,
+        "warning_lint_count": 1
+      },
+      "py_crit": [],
+      "py_warn": [
+        "Total rendered brief is 2274 words (slightly above 2250 soft cap)."
+      ],
+      "status": "PASS",
+      "claims_checked": 42,
+      "critical_issues": [],
+      "minor_issues": [
+        "Takeaway 3 used the unexpanded acronym 'RBI' in its bold lead before explaining 'India's central bank' in the next sentence; replaced with 'India's central bank' / 'The Reserve Bank of India' in corrected_brief_markdown."
+      ],
+      "unexplained_jargon": [],
+      "clarity_score": 9.5
+    }
+  ]
+}

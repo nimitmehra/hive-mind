@@ -3,7 +3,7 @@
  "name": "Shipping / Tanker Rates",
  "type": "sector",
  "created": "2026-03-23",
- "last_updated": "2026-12-29",
+ "last_updated": "2026-12-30",
  "summary": "Tankers, Day 266. Two stories still pull against each other. Freight is correcting: the benchmark VLCC Gulf–China rate fell 17.9% in the week to 13 Nov to about $1.06m a day, its lowest since mid-September, as Gulf exports recover (Reuters: 'roughly pre-war'; Kpler: about half the early-November level — unreconciled) and Frontline drifts in the mid-$40s. Yet the attacks of 16–18 Nov off Khasab were the deadliest of this round — an Indian missing from Tara Gas, a Jordanian missing and 11 injured from the ADNOC L&S tanker NAVIG8 MESSI, a ship on Iran's non-compliance list — and trade press says repeated attacks keep shrinking the pool of owners willing to work the Gulf. No attacker has been named; no new hit was logged on 19–20 Nov. No war-risk quote has been printed since mid-October. The Red Sea is untouched by the Houthis for 70 days, but on 20 Nov they told shipping companies to pull ships out of Saudi Red Sea ports after the coalition struck Hodeidah. Watches: Houthi Red Sea attacks — not fired; AWRP below 0.8% — no data.",
  "current": {
   "status": "Day 304: JMIC 251 cumulative incidents; Hormuz 2-day clean streak (~3.2 commercial/tanker crossings/day); Red Sea Day 107 clean; SOMO clarifies buyer-borne FOB Hormuz risk; FRO $51.32, BOAT $50.79 (Dec 24)",
@@ -16,8 +16,8 @@
   "daily_transits": "4-5/day (~608 queued)",
   "tugboat_hire": "$120,000/day (post-PGSA 26-vessel blacklist)",
   "imo_tally": "150–151 vessels targeted/struck, 26 deaths",
-  "fro_price": "$48.39",
-  "boat_price": "$49.20",
+  "fro_price": 54.23,
+  "boat_price": 53.25,
   "boat": "$50.79 (+0.45%, Dec 24)",
   "bab_el_mandeb_transits": "30-32/day",
   "lng": "$323.40 (-0.73%)",
@@ -31,7 +31,9 @@
   "boat_1d": "+1.57%",
   "fro_1d": "+1.51%",
   "vessels_struck_since_dec20": "7",
-  "us_blockade_disabled": "8 (175 redirected)"
+  "us_blockade_disabled": "8 (175 redirected)",
+  "boat_1d_pct": 4.31,
+  "fro_1d_pct": 4.11
  },
  "active_triggers": [
   {
@@ -101,6 +103,11 @@
  ],
  "recent_signals": [
   {
+   "date": "2026-12-30",
+   "headline": "Shipping equities surged on Dec 29 as direct war beneficiaries of Hormuz tanker strikes (Bu Samra + UKMTO 275-26..279-26): BOAT +4.31% to $53.25 (+11.36% 1M) and Frontline (FRO) +4.11% to $54.23 (+13.79% 1M) (~90% war-driven), even as flat crude fell on API inventory builds. (Sources: market-data.json, UKMTO)",
+   "verification": "CONFIRMED"
+  },
+  {
    "date": "2026-12-29",
    "headline": "Hormuz tanker risk re-escalated Dec 28 with UKMTO Warnings 275-26 & 276-26 (two outbound tankers struck), Nakilat's Q-Max LNG carrier Bu Samra hit, and cargo vessel MV Ocean Freedom suffering a fatal drone strike (REPORTED). Iraq's SOMO formalized FOB Basra port-delivery shifting full Hormuz war-risk/STS costs to buyers, while Saudi Aramco signaled 2027 shuttle/delivery flexibility (REPORTED). BOAT ETF closed $51.05 (+0.51%); Frontline (FRO) $52.09 (+1.50%). Red Sea neutral shipping reached Day 108 clean. (Source: UKMTO, Nakilat, Qatar Tribune, market-data.json)",
    "verification": "CONFIRMED"
@@ -128,11 +135,6 @@
   {
    "date": "2026-12-24",
    "headline": "UKMTO Warnings 265-26 & 266-26 (Dec 23) extended the Arabian Gulf projectile-strike wave, keeping JMIC threat at SEVERE and Hormuz AIS traffic ~75%–80% below baseline, while neutral Red Sea shipping reached Day 103 clean. Tanker equities held firm (BOAT $50.51, FRO $50.66). (Sources: UKMTO, JMIC, market-data.json)",
-   "verification": "CONFIRMED"
-  },
-  {
-   "date": "2026-12-23",
-   "headline": "Maritime attrition intensified: 7 commercial vessels reported struck across the Middle East since Sunday Dec 20 (including GasLog Greece and Charlotte Maersk off Khor Fakkan Dec 22), while CENTCOM disabled M/V Ken G in its 8th blockade strike. Separately, EU 22nd sanctions package bars crude/product/LNG tankers with Russian P&I insurance from EU ports starting Mar 19, 2027 (+74 vessels, total 735), tightening compliant-tanker supply. gCaptain reports VLCC rates are expected to stay above pre-war norms into 2027. (Source: UKMTO, gCaptain, EU Council, market-data.json)",
    "verification": "CONFIRMED"
   }
  ],
@@ -169,17 +171,12 @@
   },
   {
    "period": "2026-12",
-   "summary": "1 signals archived. [2026-12-22] Shipping equities gained Mon Dec 21 (BOAT +1.57% to $49.20; FRO +1.51% to $48.39) as a third UKMTO commercial vessel strike in 24 hours (ADNOC L&S tanker Bani Yas, 8 nm N of...",
+   "summary": "1 signals archived. [2026-12-23] Maritime attrition intensified: 7 commercial vessels reported struck across the Middle East since Sunday Dec 20 (including GasLog Greece and Charlotte Maersk off Khor Fakkan...",
    "signal_count": 1,
    "auto": true
   }
  ],
  "price_snapshots": [
-  {
-   "date": "2026-12-07",
-   "price": "FRO $48.32 (+3.03%) / BOAT $49.22 (+0.90%)",
-   "trigger": "FRO >3% daily move following US disabling of M/T Fogas and UKMTO Gulf of Oman advisories"
-  },
   {
    "date": "2026-12-08",
    "price": "FRO $50.43 (+4.37%)",
@@ -214,6 +211,11 @@
    "date": "2026-12-19",
    "price": "FRO $47.67 (+5.72%)",
    "trigger": "Hormuz/Fujairah tanker strike wave & 7% Gulf war-risk hull insurance jump"
+  },
+  {
+   "date": "2026-12-30",
+   "price": "BOAT $53.25 (+4.31%) / FRO $54.23 (+4.11%)",
+   "trigger": "Direct war-beneficiary surge (>3% daily move) following Dec 28-29 Hormuz tanker strikes (Bu Samra + UKMTO alerts)"
   }
  ]
 }

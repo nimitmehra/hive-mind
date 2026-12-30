@@ -3,10 +3,10 @@
  "name": "European TTF Natural Gas",
  "type": "commodity",
  "created": "2026-03-28",
- "last_updated": "2026-12-29",
+ "last_updated": "2026-12-30",
  "summary": "European TTF front-month gas jumped +4.53% to €87.53/MWh on Dec 2 (genuine intraday rally confirmed by 5m bars €82.50→€87.80) after LNG carrier MT Glasgow was struck exiting Hormuz, widening its buffer above the €70 active cascade threshold and €80 floor. Physical winter stress is acute: EU storage sits at 65.0-65.5% (~19pp below the 5-year average; Germany 52-53%) with Norway's Visund field restricted into late December. An EC proposal to sunset 90% storage mandates post-2027 offers no relief for winter 2026-27.",
  "current": {
-  "price": "€66.75/MWh (+4.56% 1d, roll_warning: true; -23.54% 1m)",
+  "price": 64.01,
   "driver": "~35% war / ~65% macro & supply workarounds; 3rd session <€70 if holds (5-NYSE-session unwind Mon Jan 4, 2027)",
   "delta_1m": "-30.36%",
   "regime": "WINTER SUPPLY SQUEEZE (NON-WAR) REVERSES THE PREMIUM UNWIND: from €80.85 back to ~€87 on Norway and cold; storage lowest for the date since 2011",
@@ -23,16 +23,14 @@
   "date": "2026-12-21",
   "as_of": "2026-12-18",
   "change_1m": "-20.75%",
-  "eu_storage_pct": "54.8%-55.8%",
+  "eu_storage_pct": 54.8,
   "sub_70_sessions": 3,
-  "unwind_check_date": "2027-01-04 (Mon, NYSE)"
+  "unwind_check_date": "2027-01-04",
+  "unit": "EUR/MWh",
+  "delta_1d_pct": -4.1,
+  "sessions_below_70": 4
  },
  "price_snapshots": [
-  {
-   "date": "2026-12-12",
-   "price": "€74.67/MWh (-4.45% 1D)",
-   "trigger": "Daily move >3% (-4.45%): milder weather & LNG arrivals pulled TTF toward 2-month low even as EU storage fell to 58.4%"
-  },
   {
    "date": "2026-12-15",
    "price": "€70.39/MWh (-5.72%, roll_warning: true)",
@@ -67,6 +65,11 @@
    "date": "2026-12-29",
    "price": "€66.75/MWh (+4.56%, roll)",
    "trigger": "Daily move >3% (+4.56% roll-adjusted) on Qatari LNG carrier Bu Samra Hormuz strike & Jan 1 Russian LNG ban; 3rd session <€70"
+  },
+  {
+   "date": "2026-12-30",
+   "price": "€64.01/MWh (-4.10%)",
+   "trigger": "4th consecutive session <€70/MWh (>3% daily drop, roll_warning active) ahead of Jan 1 Russian LNG ban & Mon Jan 4 unwind check"
   }
  ],
  "active_triggers": [
@@ -82,8 +85,8 @@
    "added": "2026-04-27",
    "notes": "RE-MET 2026-10-13: de-activated 29 Sep (one close €69.81) per its own rule; met again from 6 Oct (5th consecutive close >€70 since 30 Sep); 10 consecutive closes >€70 through 13 Oct (€86.65).\n[prior] REVIEWED 2026-09-22 — REMAINS MET/ACTIVE — every session since ~3 Sep >€70; €73.25 now. A close <€70 de-activates.",
    "status_changed": "2026-10-13",
-   "note_2026-12-28": "[reviewed, stays active] Dec 28: Trading ~€64.62/MWh on Dec 28 reopen (3rd session <€70 if close holds); 5-NYSE-session unwind check verified via market_calendar.py for Mon Jan 4, 2027 (skips Fri Jan 1 New Year's Day). Stays active.",
-   "note_2026-12-29": "[reviewed, stays active] STAYS ACTIVE — 3rd consecutive session <€70 (€66.75 Dec 28, roll); 5-NYSE-session unwind check Mon Jan 4, 2027."
+   "note_2026-12-29": "[reviewed, stays active] STAYS ACTIVE — 3rd consecutive session <€70 (€66.75 Dec 28, roll); 5-NYSE-session unwind check Mon Jan 4, 2027.",
+   "note_2026-12-30": "[reviewed, stays active] TTF=F closed €64.01/MWh (-4.10%, roll_warning) on Dec 29 — 4th consecutive session <€70/MWh. 5th NYSE-session unwind check is Mon Jan 4, 2027 (verified via market_calendar.py, skipping Fri Jan 1 holiday)."
   }
  ],
  "top_edges": [
@@ -125,6 +128,11 @@
  ],
  "recent_signals": [
   {
+   "date": "2026-12-30",
+   "headline": "European TTF gas (TTF=F) dropped -4.10% on Dec 29 to €64.01/MWh (-23.06% 1M; roll_warning active), logging its 4th consecutive session below the €70/MWh cascade threshold ahead of the Mon Jan 4, 2027 5th-NYSE-session unwind check (Fri Jan 1 NYSE holiday). EU storage stands near 54.8% with stable Norwegian Gassco flows as the EU's full Jan 1 ban on remaining long-term Russian LNG contracts takes effect tomorrow. (Sources: market-data.json, Voltstack Energy, EnergyPeople)",
+   "verification": "CONFIRMED"
+  },
+  {
    "date": "2026-12-29",
    "headline": "European TTF Gas (TTF=F) jumped +4.56% to €66.75/MWh on Dec 28 (roll_warning: true; -23.54% 1m), pricing Qatari LNG carrier Bu Samra's Hormuz hit and decade-low 54.8%-55.8% EU storage ahead of the Jan 1, 2027 EU Russian LNG ban (final Yamal cargoes rushing to France/Belgium). Despite the bounce, TTF held below €70/MWh for a 3rd consecutive session; 5-NYSE-session unwind check remains Mon Jan 4, 2027 (verified via market_calendar.py, skipping Fri Jan 1 New Year's Day). Mild weather and US LNG inflows cap spikes despite Norway Visund/Ormen Lange outages. (Source: market-data.json, OilPrice, Anadolu Agency)",
    "verification": "CONFIRMED"
@@ -152,11 +160,6 @@
   {
    "date": "2026-12-24",
    "headline": "European TTF (TTF=F) fell -5.12% to €66.51/MWh on Dec 23 (roll_warning: true, back below €70/MWh) as mild Atlantic weather and Trump's Iran strike restraint unwound Tuesday's tanker-hit spike, even as EU storage sits at a decade-low 55%–56% (Germany ~45%) with Norway's Visund platform offline into late Jan 2027 and OilPrice.com flagging Qatar LNG disruptions dragging into 2027. (Sources: market-data.json, Investing.com, OilPrice.com)",
-   "verification": "CONFIRMED"
-  },
-  {
-   "date": "2026-12-23",
-   "headline": "Continuous TTF=F re-crossed €70/MWh on Tue Dec 22, rising +2.45% to €70.09/MWh (from €68.42, alert: true) amid the GasLog Greece LNG tanker strike off the UAE (~55% war / ~45% winter-storage macro), though European front-month reports cite €66.25–€66.31/MWh on mild late-Dec weather. EU underground storage stands at 55.2%–55.7% (lowest seasonal level since 2012, ~12 pp below multi-year average), leaving Europe exposed to any Jan–Feb cold snap. (Source: market-data.json, Investing.com, Trading Economics, gCaptain)",
    "verification": "CONFIRMED"
   }
  ],
@@ -193,7 +196,7 @@
   },
   {
    "period": "2026-12",
-   "summary": "1 signals archived. [2026-12-22] Front-month Dutch TTF (TTF=F) settled Mon Dec 21 at €68.42/MWh (-4.57% 1D, roll_warning: true; ICE/Trading Economics €68.43-€68.64), a second consecutive session below the...",
+   "summary": "1 signals archived. [2026-12-23] Continuous TTF=F re-crossed €70/MWh on Tue Dec 22, rising +2.45% to €70.09/MWh (from €68.42, alert: true) amid the GasLog Greece LNG tanker strike off the UAE (~55% war / ~45%...",
    "signal_count": 1,
    "auto": true
   }

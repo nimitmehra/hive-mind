@@ -3,7 +3,7 @@
  "name": "South Korea",
  "type": "country",
  "created": "2026-03-28",
- "last_updated": "2026-12-29",
+ "last_updated": "2026-12-30",
  "summary": "South Korea, Day 266. Korea is at the centre of the AI/chip sell-off, not the war. KOSPI closed below 5,000 on 17 Nov and again on 20 Nov (4,869.96, −5.2%, the lowest since mid-January) as the US AI rout and new US export curbs — Samsung and TSMC pausing some China shipments — hit Samsung and SK hynix; foreigners sold ₩1.14trn on Friday while retail bought. The won is steady (~1,338). The war's channels — oil into inflation and the Fed, and the helium buffer — are not visible in the data, and no fab has cut output for helium. Watch: Samsung or SK hynix helium-driven production halt — not fired.",
  "current": {
   "price": "KOSPI 5,140.71 (-2.02% 1D, +9.12% 1M, Dec 28); Samsung ₩179.4k (-2.34%), SK hynix ₩1,136k (-3.57%)",
@@ -12,7 +12,7 @@
   "delta_3m": "KOSPI +39.9%; USD/KRW +3.5%",
   "buffer_clock": "Korean fab buffer ~3 weeks remaining to mid-June exhaustion (Day 73 since Ras Laffan halt March 2; TrendForce 'two-week clock' from March 24 fully elapsed). Kornbluth 'tsunami a thousand miles offshore' held one more session. Most time-sensitive trigger in graph — helium-clock-expiry window May 16-23.",
   "status": "Day 272: BoK hiked 25bp to 3.25% & upgraded GDP (3.9%/4.1%); Cheonghae expanded to Arabian Sea but Lee excludes Hormuz; joint Saudi oil stockpiling expanded; KOSPI 4,734 (+0.77%).",
-  "kospi": "5,236.17 (+1.89%)",
+  "kospi": 5176.76,
   "usd_krw": "₩1,349.42 (+1.98% 1D, Dec 16)",
   "krw": "1,320.85 (+0.27%)",
   "usdkrw": "₩1,327.28 (+0.77%)",
@@ -21,7 +21,9 @@
   "monthly_change": "-2.26%",
   "date": "2026-12-15",
   "samsung": "₩180,700 (+1.01%)",
-  "sk_hynix": "₩1,180,000 (-0.17%)"
+  "sk_hynix": "₩1,180,000 (-0.17%)",
+  "kospi_1d_pct": -1.18,
+  "cheonghae_vote": "215-14-5 (extended through Dec 31, 2027, south of Oman)"
  },
  "active_triggers": [
   {
@@ -38,6 +40,15 @@
   }
  ],
  "top_edges": [
+  {
+   "to": "strait-of-hormuz",
+   "type": "related",
+   "weight": 4.1,
+   "directness": 1,
+   "last_activated": "2026-12-30",
+   "activation_count": 1,
+   "context": "Confirmed 215-14-5 National Assembly passage expanding Cheonghae naval unit to waters south of Oman with mine-countermeasure UUVs"
+  },
   {
    "to": "semiconductors",
    "type": "related",
@@ -69,17 +80,14 @@
    "directness": 1,
    "last_activated": "2026-04-02",
    "activation_count": 0
-  },
-  {
-   "to": "strait-of-hormuz",
-   "type": "related",
-   "weight": 2.1,
-   "directness": 1,
-   "last_activated": "2026-04-02",
-   "activation_count": 0
   }
  ],
  "recent_signals": [
+  {
+   "date": "2026-12-30",
+   "headline": "South Korea's National Assembly voted 215-14-5 on Dec 29-30 to extend the Cheonghae naval unit through Dec 31, 2027 and expand its operational area to waters south of Oman (~650 km from Hormuz) with up to 395 personnel, P-8A patrol aircraft, uncrewed mine-countermeasure vehicles, and EOD team. Iran MFA spokesperson Esmaeil Baghaei warned Seoul on X that the 'shortsighted' vote is 'dangerous' and carries consequences. On KRX's final 2026 session (Dec 30), KOSPI fell -1.18% (5,176.76) on US SOX/DRAM selling rather than helium shortages. (Sources: Korea JoongAng Daily, Al Jazeera, Japan Times, market-data.json)",
+   "verification": "CONFIRMED"
+  },
   {
    "date": "2026-12-29",
    "headline": "KOSPI rebounded +1.89% to 5,236.17 on Tue Dec 29 (Samsung +1.01% to ₩180.5k; SK hynix +2.38% to ₩1,161k), shrugging off US strikes on Cuba in a tech-led regional rally (~90% non-war). Zero helium-driven fab halts announced. (Source: market-data.json, Al Jazeera)",
@@ -108,11 +116,6 @@
   {
    "date": "2026-12-18",
    "headline": "Korean equities pulled back on Fri Dec 18 after Micron's >6% post-earnings after-hours drop outweighed Thu's ^SOX +8.65% rally: KOSPI -0.64% to 5,120.92, Samsung -1.51% to ₩176.3k, SK hynix -0.94% to ₩1,212.5k; USD/KRW strengthened -1.09% to ₩1,338.48. Zero helium-driven fab halts. (Source: market-data.json, CNBC)",
-   "verification": "CONFIRMED"
-  },
-  {
-   "date": "2026-12-17",
-   "headline": "South Korean equities rallied Thu Dec 17 (KOSPI +2.26% to 5,153.69; SK hynix +4.08% to ₩1,224k; Samsung +3.05% to ₩179.3k) on Wall Street's chip rebound (Micron-Apple $8.5B memory deal + Trump-Xi chip thaw; ~95% non-war). (Sources: market-data.json)",
    "verification": "CONFIRMED"
   }
  ],
@@ -149,7 +152,7 @@
   },
   {
    "period": "2026-12",
-   "summary": "1 signals archived. [2026-12-16] KOSPI fell -1.78% to 5,039.84 and USD/KRW jumped +1.98% to ₩1,349.42 on Wed Dec 16 amid Wall Street's tech/rate rout, though Samsung (+1.51%) and SK hynix (+2.25%) pared losses...",
+   "summary": "1 signals archived. [2026-12-17] South Korean equities rallied Thu Dec 17 (KOSPI +2.26% to 5,153.69; SK hynix +4.08% to ₩1,224k; Samsung +3.05% to ₩179.3k) on Wall Street's chip rebound (Micron-Apple $8.5B...",
    "signal_count": 1,
    "auto": true
   }

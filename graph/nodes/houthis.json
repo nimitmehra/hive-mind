@@ -3,7 +3,7 @@
  "name": "Houthis (Yemen)",
  "type": "institution",
  "created": "2026-03-23",
- "last_updated": "2026-12-29",
+ "last_updated": "2026-12-30",
  "summary": "Houthis, Day 266. Two fronts, both against the Saudi-led camp, and the Saudi one is escalating fastest. Houthi fire now reaches Riyadh daily, and on Thu 19 Nov a strike damaged several floors of the PIF Tower in the financial district (damage confirmed by Saudi Civil Defence; a direct Houthi missile hit reported by three Reuters sources). The Houthis claim more — the SADAF petrochemical complex in Jubail, King Khalid airport, Khamis Mushait, East–West pumping stations — none confirmed by Riyadh or Aramco. On Fri 20 Nov their spokesman Saree threatened Jeddah and 'all Saudi ports along the Red Sea coast', told shipping companies to pull their ships out and named the Shuqaiq power station, if Hodeidah port was struck; the coalition struck it about two hours later on its own account. Whether the Houthis carry out the port threat is the new test (a new watch to 15 Dec); none had been found by Friday evening. On land they hold the Bab el-Mandeb coast in the wires' own words, but Tur al-Bahah — Aden's first line — holds and there is no new wire report from the Aden front. At sea they have not attacked a non-Saudi ship for 70 days. Watches: Aden/Tur al-Bahah/heights — closest, not fired; neutral or non-Saudi merchant attack — not fired, closer in risk; holy-city — not fired; Perim/Mocha retake — not fired; attack on Israel (active) — no new launch.",
  "current": {
   "status": "Day 304: Hit Jeddah power transformer Dec 27 & claimed Riyadh/Jizan strikes; lost 4 more fuel/supply ships to coalition strikes at Ras Isa (7 in 9d); neutral Red Sea shipping Day 107 clean; Taiz clashes ongoing",
@@ -67,8 +67,8 @@
    "notes": "REVIEWED 2026-10-13 — STAYS WATCHING — NOT FIRED (32 days). Krieg 14-day test expired ~25 Sep unfired. Chrystal Sky near-miss (4 Oct, south of Mokha) unattributed — does not meet the trigger.\n[prior] REVIEWED 2026-09-22 — STAYS WATCHING — NOT FIRED. No UKMTO/JMIC/Ambrey merchant incident in the southern Red Sea 17–21 Sep; Houthi public pledge (AP 20 Sep) to spare non-Saudi hulls is RHETORIC consistent with behaviour — no weight change on the pledge itself. Krieg 14-day test day 11 (expires ~25 S",
    "status": "watching",
    "added": "2026-09-14",
-   "note_2026-12-25": "[reviewed, stays watching] Day 104 clean streak for neutral non-Saudi vessels in Red Sea/Bab el-Mandeb as of Dec 25; JMIC threat remains SUBSTANTIAL.",
-   "note_2026-12-29": "[reviewed, stays watching] Day 108 clean in Red Sea / Bab el-Mandeb (zero UKMTO warnings)."
+   "note_2026-12-29": "[reviewed, stays watching] Day 108 clean in Red Sea / Bab el-Mandeb (zero UKMTO warnings).",
+   "note_2026-12-30": "[reviewed, stays watching] Neutral non-Saudi Red Sea shipping hit Day 109 clean; Dec 30 hit was on a tanker berthed at Saudi Arabia's Jazan refinery."
   },
   {
    "condition": "Yemeni government/coalition RETAKES Perim or Mocha (confirmed by AFP/Reuters on-ground reporting)",
@@ -116,9 +116,9 @@
    "type": "yanbu_route_under_houthi_guns_perim_seizure_meets_pipeline_outage",
    "weight": 10.0,
    "directness": 1,
-   "last_activated": "2026-12-28",
-   "activation_count": 46,
-   "context": "Confirmed Houthi strike hit Jeddah electrical transformer Dec 27 + drones intercepted over Riyadh/west"
+   "last_activated": "2026-12-30",
+   "activation_count": 47,
+   "context": "UKMTO-confirmed projectile hit on tanker at Jazan refinery + HOCC 7-Saudi-port evacuation notice"
   },
   {
    "to": "brent-crude",
@@ -130,6 +130,15 @@
    "context": "19 Nov: Asian-hours Brent lift to $93.48 attributed to the Houthi Riyadh hit ('Oil prices gain as Houthi attacks on Riyadh raise supply concerns', Business Times/Reuters headline) — faded to a flat settle; the 20-Nov port threat was not priced. [activation at unchanged weight: reported/preparation/rhetoric or tangentia"
   },
   {
+   "to": "red-sea",
+   "type": "bab_el_mandeb_second_chokepoint_jul20_embargo_declared_not_enforced_isw_no_houthi_attack_on_shipping_since_7_jul_through",
+   "weight": 8.5,
+   "directness": 1,
+   "last_activated": "2026-12-30",
+   "activation_count": 9,
+   "context": "Jazan Red Sea berth tanker hit + HOCC 7-port evacuation notice (neutral Bab el-Mandeb stays Day 109 clean)"
+  },
+  {
    "to": "shipping-tankers",
    "type": "related",
    "weight": 8.5,
@@ -137,15 +146,6 @@
    "last_activated": "2026-09-22",
    "activation_count": 3,
    "context": "HELD: pledge is rhetoric; five laden Saudi tankers exited unmolested (Kpler); no change (intel A5)."
-  },
-  {
-   "to": "red-sea",
-   "type": "bab_el_mandeb_second_chokepoint_jul20_embargo_declared_not_enforced_isw_no_houthi_attack_on_shipping_since_7_jul_through",
-   "weight": 7.8,
-   "directness": 1,
-   "last_activated": "2026-12-20",
-   "activation_count": 8,
-   "context": "Rhetoric/threat: Dec 19 evacuation warning to shipping lines at Jeddah/Saudi Red Sea ports; Day 99 clean on neutral shipping"
   },
   {
    "to": "united-states",
@@ -184,6 +184,11 @@
  ],
  "recent_signals": [
   {
+   "date": "2026-12-30",
+   "headline": "Houthi spokesperson Brig. Gen. Yahya Saree claimed 4 retaliatory strikes (Jazan, Najran, Yanbu pumping station, Abha airport — unconfirmed by Saudi) while Houthi HOCC issued a formal evacuation notice naming all 7 Saudi Red Sea ports (Jeddah, King Abdullah, Yanbu Commercial, King Fahd Industrial Yanbu, Rabigh, Jazan, NEOM). Saba/Mehr claimed 1,054 coalition strikes Dec 21-27 (65+ killed, one-sided). Neutral non-Saudi Red Sea shipping reached Day 109 clean. (Sources: Middle East Eye, Al Jazeera, UKMTO via The Hindu, Saba/Mehr)",
+   "verification": "RHETORIC/THREAT"
+  },
+  {
    "date": "2026-12-29",
    "headline": "Neutral, non-Saudi commercial shipping in the southern Red Sea / Bab el-Mandeb reached Day 108 clean (zero UKMTO warnings Dec 28-29). On land, fighting escalated in southwestern Yemen: contested Taiz wholesale market explosion killed 12-18 civilians (Houthi media blames coalition airstrike; Yemeni government blames Houthi ballistic missile, REPORTED), while Houthi Saba agency CLAIMED coalition airstrikes hit Mocha port killing 10-15+ (unconfirmed by coalition; zero ground retake of Mocha or Perim). (Source: UKMTO, Times of Israel, BSS News, Saba)",
    "verification": "CONFIRMED"
@@ -211,11 +216,6 @@
   {
    "date": "2026-12-25",
    "headline": "Houthi spokesperson Yahya Sarea claimed a direct strike on Saudi Aramco's Shedgum gas plant (uncorroborated repeat target; coalition confirmed Eastern Province/Riyadh interceptions with zero damage), while Saudi-led coalition warplanes struck Amran Cement Factory and Sufyan telecoms in northern Yemen on Dec 24. In the Red Sea/Bab el-Mandeb, neutral non-Saudi commercial shipping reached Day 104 clean since Sep 11 with zero UKMTO-confirmed attacks. (Source: Al Arabiya, Xinhua, Saba, UKMTO/JMIC)",
-   "verification": "CONFIRMED"
-  },
-  {
-   "date": "2026-12-24",
-   "headline": "Escalated cross-border fire overnight Dec 23–24 with a ballistic missile toward Saudi Eastern Province and four drones toward Riyadh (all intercepted by coalition with zero damage); spokesperson Yahya Saree claimed hits on Riyadh Power Plant No. 10, Riyadh refinery, and Yanbu refinery (CLAIMED/unverified). Active fighting also continued in Taiz province. Neutral non-Saudi Red Sea shipping reached Day 103 clean (since Sep 11). (Sources: Saudi Gazette/SPA, Al Jazeera, ANI, UKMTO/JMIC)",
    "verification": "CONFIRMED"
   }
  ],
@@ -252,7 +252,7 @@
   },
   {
    "period": "2026-12",
-   "summary": "1 signals archived. [2026-12-23] Coalition air defenses intercepted a Houthi cruise missile and UAV targeting western Saudi Arabia Dec 22–23; Houthis claimed retaliatory strikes on Aramco/Uthmaniyah...",
+   "summary": "1 signals archived. [2026-12-24] Escalated cross-border fire overnight Dec 23–24 with a ballistic missile toward Saudi Eastern Province and four drones toward Riyadh (all intercepted by coalition with zero...",
    "signal_count": 1,
    "auto": true
   }

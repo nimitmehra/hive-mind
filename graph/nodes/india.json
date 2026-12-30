@@ -3,7 +3,7 @@
  "name": "India",
  "type": "country",
  "created": "2026-03-23",
- "last_updated": "2026-12-29",
+ "last_updated": "2026-12-30",
  "summary": "India, Day 290 (2026-12-15). Trade overhang cleared as Commerce Minister Goyal and USTR Greer signed the India–US interim bilateral trade framework at the Miami G20 on Dec 14 (17% tariff rate, 1,850+ categories exempt, duty-free generic pharma/APIs, dairy/agri protected; $500B 5-yr US purchase figure clarified as non-binding commercial intent). Indian equities stayed resilient amid a global chip rout (Nifty 50 25,892.10, -0.15%; India VIX 14.67; USD/INR ₹92.18; Dec 14 FIIs +₹1,742 cr, DIIs +₹812 cr). Macro/energy friction persists: Nov CPI hit 6.17% (>6% RBI band for a 2nd month, keeping rate cuts off the table after RBI's Dec 4 +50 bps hike to 6.00%), QatarEnergy cut Petronet LNG's 2027 ACQ by one-third (7.5 -> 5 MTPA) with force majeure active to GAIL/IOCL/BPCL, and 2 Indian seafarers are missing after an attack on UAE-flagged MSV Emirates 5 near Khasab (MEA condemned without naming Iran).",
  "current": {
   "status": "Day 304: Hyderabad father & 3yo daughter among Dec 26 Riyadh debris injured (MEA assisting); 2 MT Al Tarf seafarers still missing Day 4; Nifty +0.12% to 25,309.55, INR weak to ₹93.39; Cash-Deployment Gate HOLD",
@@ -24,34 +24,7 @@
   "india_10y_gsec": "7.27%-7.29%",
   "cash_deployment_gate": "0 MET, 2 NOT MET, 1 NARROWING (Oil Gate flipped NOT MET on $10.49 Brent-WTI spread)"
  },
- "active_triggers": [
-  {
-   "condition": "US phased generic-pharma tariff (0% -> 100% -> 200%) is finalised/formalised into rule, OR India secures a carve-out — a non-crisis structural headwind that does NOT reverse on a Hormuz ceasefire",
-   "status": "fired",
-   "cascade": [
-    "indian-it",
-    "united-states",
-    "nifty-50"
-   ],
-   "added": "2026-07-22",
-   "notes": "REVIEWED 2026-10-13 — STAYS WATCHING — no formal generic-pharma order; Sec 232 duties apply to patented drugs only (from 29 Sep for all affected firms).\n[prior] REVIEWED 2026-09-22 — STAYS WATCHING — no news.\n[prior] REVIEWED 2026-09-17 — STAYS WATCHING — no update.\n[prior] REVIEWED 2026-09-14 — STAYS WATCHING — no update this sweep.\n[prior] ADDED 22 Jul. Trump announced a phased tariff on generic drugs — 0% for ~2 years from ~1 Aug, then 100% (~2028), up t",
-   "note_2026-11-20": "[reviewed, stays watching] NOT FIRED — not re-searched this run; nothing found. (intel IND-A9)",
-   "status_changed": "2026-12-15",
-   "status_detail": "Duty-free generic-pharma/API carve-out secured in Dec 14 signed framework.",
-   "note_2026-12-15": "[watching → fired] 2026-12-15: FIRED on the carve-out leg — Indian generic medicines and APIs retain duty-free US access under the signed Dec 14 India–US interim trade framework."
-  },
-  {
-   "condition": "US imposes any tariff on India under the Sanctioning Russia and Iran Act (signed 18 Sep) — OR the India–US interim trade deal is signed",
-   "status": "fired",
-   "cascade": "Tariff = hit to nifty-50/inr-usd/fii-flows/indian-it; signature = removes a non-crisis overhang.",
-   "added": "2026-10-13",
-   "notes": "Added 2026-10-13. Authority only so far; India's Russian crude 1.74 mb/d (Sept).",
-   "note_2026-12-14": "[reviewed, stays watching] Dec 14: Closer on interim deal leg (Trump 'very close' at Miami G20), but no signed text and zero tariff action. Stays watching.",
-   "status_changed": "2026-12-15",
-   "status_detail": "Signed-deal leg fired Dec 14 at Miami G20 (zero SRIA tariff).",
-   "note_2026-12-15": "[watching → fired] 2026-12-15: FIRED on the signed-deal leg — Goyal and USTR Greer formally signed the India–US interim bilateral trade framework at the Miami G20 on Dec 14 (17% tariff rate, 1,850+ categories exempt, $500B 5-yr non-binding commercial intent; zero SRIA tariff action)."
-  }
- ],
+ "active_triggers": [],
  "top_edges": [
   {
    "to": "rbi",
@@ -126,6 +99,11 @@
  ],
  "recent_signals": [
   {
+   "date": "2026-12-30",
+   "headline": "MEA officially confirmed and strongly condemned the Dec 28 Hormuz drone strike on MV Ocean Freedom that killed Indian bosun Tudar Bellarmine Fernando (16 Indian crew safe at Khor Fakkan, UAE), upgrading prior REPORTED status to CONFIRMED. Separately, energy press reported Indian refiners (ONGC Videsh, IOC, OIL, Reliance) joining a Venezuela heavy-crude framework while IPGL fulfilled its $120M Chabahar equipment obligation. (Sources: MEA, The News Minute, OilPrice.com)",
+   "verification": "CONFIRMED"
+  },
+  {
    "date": "2026-12-29",
    "headline": "India decoupled negatively from Asia's tech rebound on Dec 29 midday (Nifty 50 -0.48% to 25,269.50; USD/INR +0.89% to ₹93.67 after Mon Dec 28's 50-paise slump to ₹93.51, sharpest since July) as active Brent-WTI spread breached the $10.00/bbl India Oil Gate at $10.49/bbl (overall Cash-Deployment Gate flips to 0 MET, 2 NOT MET, 1 NARROWING). On maritime welfare, 2 of 13 Indian seafarers from Dec 24 MT Al Tarf remain missing (Day 5 SAR), while Indian press reported an Indian seafarer was killed in a Dec 28 drone strike on MV Ocean Freedom (REPORTED; MEA had not logged new casualties as of 12:02 IST). (Source: market-data.json, PTI/The Hindu, MEA/ANI, New Indian Express)",
    "verification": "CONFIRMED"
@@ -153,11 +131,6 @@
   {
    "date": "2026-12-24",
    "headline": "Zero new Indian seafarer casualties or MEA statements Dec 23–24 despite Iran's unverified mine claims. Indian equities slipped Thu midday (Nifty 50 -0.81% to 25,320.30, Nifty IT -2.36%) on hot 3.4% US Core PCE and 5.03% US 10Y yields, after Wed's +0.24% close (FII +₹14.33 cr, DII +₹160.50 cr). India Cash-Deployment Gate unchanged: 1 MET (Brent Feb 2027 $89.53 < $95, spread $8.93 < $10), 1 NOT MET (US 10Y 5.03% > 5.00%), 1 NARROWING (VIX 15.68, Fed Jan 27 hike 85%–87%). (Sources: market-data.json, Kotak Neo, PTI, PIB)",
-   "verification": "CONFIRMED"
-  },
-  {
-   "date": "2026-12-23",
-   "headline": "Indian equities slipped on sticky 5.02% US 10Y yields, Tue Brent $93.90 spike, and Asian tech rout (Nifty 50 25,372.45 -0.74%, Sensex 82,605.43 -0.81%, India VIX 13.21 -3.03%), while Dec 22 FII selling moderated to -₹2,534.31 cr vs DII buying +₹3,331.44 cr (NSDL MTD Dec equities +₹33,013 cr). MEA/MoPSW confirmed all 35 Indian seafarers safe across 3 tankers struck Dec 21 (MT Sheng Hai Long, MT Chang An, MT Bani Yas). MoS Finance Pankaj Chaudhary defended sovereign borrowing (<5% external debt, 3.24% FPI G-Sec share) as 10Y G-Sec rose to 7.27%–7.29%. Cash-deployment gate unchanged: 1 MET (Oil), 1 NOT MET (US 10Y 5.02%), 1 NARROWING (Fed ~83%–85% Jan hike). (Source: market-data.json, NSE, NSDL, DD News, ET CFO)",
    "verification": "CONFIRMED"
   }
  ],
@@ -194,7 +167,7 @@
   },
   {
    "period": "2026-12",
-   "summary": "1 signals archived. [2026-12-22] Union FM Sitharaman tabled ₹1.10 trillion net FY27 Supplementary Demands for Grants (₹1.58T gross), led by ₹21.7k-₹21.8k cr fertilizer and ₹12.7k cr food subsidies, alongside a...",
+   "summary": "1 signals archived. [2026-12-23] Indian equities slipped on sticky 5.02% US 10Y yields, Tue Brent $93.90 spike, and Asian tech rout (Nifty 50 25,372.45 -0.74%, Sensex 82,605.43 -0.81%, India VIX 13.21 -3.03%),...",
    "signal_count": 1,
    "auto": true
   }
