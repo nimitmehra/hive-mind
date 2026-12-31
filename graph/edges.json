@@ -1,5 +1,5 @@
 {
- "last_updated": "2026-12-30",
+ "last_updated": "2026-12-31",
  "edges": [
   {
    "from": "aluminum",
@@ -748,16 +748,17 @@
   {
    "from": "fed",
    "to": "sp-500",
-   "weight": 10.0,
-   "last_activated": "2026-11-10",
+   "weight": 8.5,
+   "last_activated": "2026-12-31",
    "note_2026-09-14": "CONFIRMED hike repricing = ~60% of the −1.8% month (markets C9)",
    "note_2026-09-17": "CONFIRMED: hike → Dow −1.2%, S&P −0.4%, XLF −1.5% (markets C3). At cap.",
    "added": "2026-05-16",
    "context_2026-11-10": "10 Nov: S&P futures −0.6%, Nasdaq-100 futures −0.8% in 15 minutes after the hot CPI. Activation, no weight change.",
    "directness": 1,
    "type": "discount_rate",
-   "activation_count": 4,
-   "rationale": "Per markets.md E1: Warsh + PPI + Trump-Iran reversal three-force collision drove S&P -1.24%, NASDAQ -1.54%, Dow -1.07%. Stagflation regime shift session — cleanest single example of three independent forces colliding in one tape."
+   "activation_count": 5,
+   "rationale": "Per markets.md E1: Warsh + PPI + Trump-Iran reversal three-force collision drove S&P -1.24%, NASDAQ -1.54%, Dow -1.07%. Stagflation regime shift session — cleanest single example of three independent forces colliding in one tape.",
+   "context_2026-12-31": "Hawkish Dec 8-9 FOMC minutes directly drove Dec 30 S&P 500 -0.84% selloff (5m bars -15 pts at 14:00-14:25 EST)"
   },
   {
    "from": "fed",
@@ -1207,16 +1208,17 @@
   {
    "from": "houthis",
    "to": "brent-crude",
-   "weight": 10.0,
+   "weight": 7.0,
    "directness": 1,
-   "last_activated": "2026-11-20",
-   "activation_count": 6,
+   "last_activated": "2026-12-31",
+   "activation_count": 7,
    "rationale": "[2026-07-23] HELD-HIGH at 9.0 (correcting an erroneous same-session downgrade to 7.5 that was mislabelled 'raised'). The Red Sea front went KINETIC on 23 July — two Saudi tankers struck, one ablaze — and this was a named contributor to Brent's charge toward $100 (Al Jazeera: 'Oil rises above $96 after Houthi attacks on Saudi ships'). On a kinetic-escalation day this edge should NOT be lowered. Held at 9.0 rather than 10.0 only because Bab el-Mandeb is NOT closed (ISW: transits halved to 30 from 64, not shut) and a sanctioned Iranian vessel transits freely — a coercive second-chokepoint risk premium in oil, not a supply cutoff.",
    "note_2026-09-14": "CONFIRMED Perim seizure priced: Goldman +$25 scenario; Brent $108 (markets C1)",
    "context_2026-10-26": "CONFIRMED price effect of Houthi strikes on Saudi energy/airports (16, 22, 23 Oct legs). At cap; activation logged.",
    "context_2026-10-31": "2026-10-31: activation — Houthi claims on Ras Tanura/Abqaiq/Rabigh cited in 28 and 30 Oct oil moves. (intel MAC-A1)",
    "context_2026-11-13": "12 Nov: Reuters' settle story cites the Houthi claims on Saudi energy sites",
-   "context_2026-11-20": "19 Nov: Asian-hours Brent lift to $93.48 attributed to the Houthi Riyadh hit ('Oil prices gain as Houthi attacks on Riyadh raise supply concerns', Business Times/Reuters headline) — faded to a flat settle; the 20-Nov port threat was not priced. [activation at unchanged weight: reported/preparation/rhetoric or tangential]"
+   "context_2026-11-20": "19 Nov: Asian-hours Brent lift to $93.48 attributed to the Houthi Riyadh hit ('Oil prices gain as Houthi attacks on Riyadh raise supply concerns', Business Times/Reuters headline) — faded to a flat settle; the 20-Nov port threat was not priced. [activation at unchanged weight: reported/preparation/rhetoric or tangential]",
+   "context_2026-12-31": "Dec 31 Houthi Riyadh missile alert + Iran strike deliberations lifted Mar-27 Brent +3.82% to $87.54/bbl"
   },
   {
    "from": "houthis",
@@ -1274,8 +1276,8 @@
   {
    "from": "houthis",
    "to": "saudi-arabia",
-   "weight": 10.0,
-   "last_activated": "2026-12-30",
+   "weight": 9.0,
+   "last_activated": "2026-12-31",
    "added": "2026-09-14",
    "note_2026-07-30": "Activation bump 9.0->9.5 on the confirmed Saudi coalition counterstrike (25 Jul) + Houthi missiles at Yanbu — the front is now openly kinetic both ways.",
    "note_2026-09-14": "CONFIRMED Houthi strikes on Jazan/Abha/Najran energy sites (73 wounded, 8 Sep); Sharurah 13 Sep (intel A9)",
@@ -1295,7 +1297,7 @@
    "context_2026-11-20": "19 Nov: PIF Tower in Riyadh — 'material damage to several floors' (Saudi Civil Defence via SPA, CONFIRMED); a direct Houthi missile hit REPORTED by three Reuters sources; Fri 20 Nov more drones/missile intercepted (coalition). SADAF/KKIA/Khamis Mushait hit claims CLAIMED (no weight); the 20-Nov port threat is RHETORIC (no weight). [formula 10.0; CONFIRMED → max(old, formula)]",
    "directness": 1,
    "type": "yanbu_route_under_houthi_guns_perim_seizure_meets_pipeline_outage",
-   "activation_count": 47,
+   "activation_count": 48,
    "rationale": "Distinct from the kinetic edge: the Houthi hold on the Bab el-Mandeb (11 Sep) lands on the same Saudi barrels whose bypass pipeline shut the same day — Yanbu-to-Asia flows (8.1 mb/d in Q2) now transit a proxy-held strait. NBC + EIA/FinanceFeeds flows data. 2nd order; 7.0 per markets.md E.",
    "merged_prior_rationale": "[2026-07-23] UPGRADED 7.0 -> 9.0 — from DECLARATION to CONFIRMED KINETIC. The Houthis struck two Saudi crude tankers (Encelia, Layla; one ablaze, crew safe) on 23 July, confirmed by Saudi SPA (host) + UKMTO (authority) + multiple wires. This crosses the 'first kinetic Houthi attack on a Saudi hull' ",
    "context_2026-11-25": "Confirmed 2nd Riyadh KAFD PIF Tower strike in 6 days (24 Nov, 11 injured)",
@@ -1325,7 +1327,8 @@
    "context_2026-12-25": "Saudi-led coalition intercepted Houthi ballistic missile over Eastern Province and drones over Riyadh on Dec 24–25; Houthi Shedgum claim uncorroborated.",
    "context_2026-12-27": "Confirmed Dec 26 Houthi cruise missile intercepted over Riyadh with falling debris killing 2 and injuring 24",
    "context_2026-12-28": "Confirmed Houthi strike hit Jeddah electrical transformer Dec 27 + drones intercepted over Riyadh/west",
-   "context_2026-12-30": "UKMTO-confirmed projectile hit on tanker at Jazan refinery + HOCC 7-Saudi-port evacuation notice"
+   "context_2026-12-30": "UKMTO-confirmed projectile hit on tanker at Jazan refinery + HOCC 7-Saudi-port evacuation notice",
+   "context_2026-12-31": "Confirmed Dec 31 Houthi ballistic missile launch at Riyadh (intercepted) + Al Majdoul Tower evacuation warning; 2nd Riyadh salvo in 5 days"
   },
   {
    "from": "houthis",
@@ -3034,11 +3037,11 @@
   {
    "from": "rbi",
    "to": "inr-usd",
-   "weight": 10.0,
+   "weight": 8.5,
    "directness": 1,
-   "last_activated": "2026-12-25",
+   "last_activated": "2026-12-31",
    "type": "intervention_macroprudential_escalation_deep_in_toolbox_yet_inr_wont_hold_95_stress_signal",
-   "activation_count": 17,
+   "activation_count": 18,
    "note_2026-09-14": "CONFIRMED defence at ~95.5–95.7 (markets A)",
    "context_2026-10-13": "CONFIRMED ACTION: 10-Oct OMC dollar window + derivative curbs → rupee +93p (12 Oct). At cap; activation logged.",
    "context_2026-10-26": "CONFIRMED: window + reserves held the rupee in a 94.38–95.36 band. At cap; activation logged.",
@@ -3054,7 +3057,8 @@
    "context_2026-12-14": "Confirmed Dec 14 14-day VRR ₹47,797 cr at 6.01% + Reuters report that RBI 20% FERR compressed corporate FX options -57%, stabilizing INR at ₹92.10",
    "context_2026-12-19": "RBI FX reserves rebounded +$3.454B to $702.042B alongside ₹1T 28-day VRR backstop as INR closed 92.35-92.38",
    "context_2026-12-23": "RBI injected ₹1 lakh cr notified VRR liquidity and reportedly consulted banks on rebuilding $702B FX reserves as INR hit ₹92.95",
-   "context_2026-12-25": "RBI Dec Bulletin revealed $23.84B net Oct spot FX sales to defend the rupee as INR breached ₹93.00/USD at Dec 24 PTI close."
+   "context_2026-12-25": "RBI Dec Bulletin revealed $23.84B net Oct spot FX sales to defend the rupee as INR breached ₹93.00/USD at Dec 24 PTI close.",
+   "context_2026-12-31": "RBI reportedly tapped $5B+ short-term USD/INR FX swaps as rupee slid to ₹93.75 and June 8 swap window expires Dec 31"
   },
   {
    "from": "rbi",
@@ -3124,6 +3128,17 @@
    "last_activated": "2026-03-12",
    "pre_decay_weight": 5.0,
    "last_decayed": "2026-11-20"
+  },
+  {
+   "from": "russia",
+   "to": "european-ttf-gas",
+   "weight": 7.5,
+   "directness": 2,
+   "last_activated": "2026-12-31",
+   "type": "new_edge",
+   "added": "2026-12-31",
+   "rationale": "Yamal LNG tankers piling up off Norway hours before Jan 1, 2027 EU full ban on long-term Russian LNG contracts",
+   "activation_count": 1
   },
   {
    "from": "russia",
@@ -3779,6 +3794,17 @@
   },
   {
    "from": "strait-of-hormuz",
+   "to": "fujairah",
+   "weight": 8.5,
+   "directness": 2,
+   "last_activated": "2026-12-31",
+   "type": "new_edge",
+   "added": "2026-12-31",
+   "rationale": "Confirmed UKMTO 281-26 projectile strike on anchored PCTC YT Victory 5 nm off Fujairah + Gulf STS relocation to Oman/Gulf of Kutch",
+   "activation_count": 1
+  },
+  {
+   "from": "strait-of-hormuz",
    "to": "india",
    "weight": 10.0,
    "directness": 1,
@@ -3844,11 +3870,11 @@
   {
    "from": "strait-of-hormuz",
    "to": "shipping-tankers",
-   "weight": 10.0,
+   "weight": 9.5,
    "directness": 1,
-   "last_activated": "2026-12-30",
+   "last_activated": "2026-12-31",
    "context": "2026-06-12: Reopening read as VOLUME-bullish for tankers (Frontline +9.8%) -- idled-fleet re-employment.",
-   "activation_count": 36,
+   "activation_count": 37,
    "rationale": "[2026-07-19] Frontline -7.4% 1M WHILE oil +11.6% 1M — the blockade destroys transit VOLUME; utilisation not spot rate drives the equity. ~530 ships stranded; 8 major container carriers suspended Hormuz or rerouted via the Cape. Iran's 5-day anti-shipping pause reads as TARGET SCARCITY, not restraint. HELD AT MAX.",
    "note_2026-09-14": "CONFIRMED TD3C ~$982k/day, 2x in a month (markets C6)",
    "note_2026-09-17": "CONFIRMED: Saudi re-routing via Hormuz under escort → Frontline +4% on an oil-down day (markets C6). At cap.",
@@ -3884,7 +3910,8 @@
    "context_2026-12-26": "Confirmed UKMTO 270-26 tanker projectile strike 66 nm NE of Al Jubail",
    "context_2026-12-27": "Day 1 clean post-UKMTO 270-26; Gulf LNG shipping ~50% recovered via ~50 older carriers and AIS-dark shuttles",
    "context_2026-12-28": "Confirmed JMIC 251 cumulative incidents (16 Dec Hormuz hits) & SOMO FOB buyer-borne risk; 2-day clean streak Dec 26-27",
-   "context_2026-12-30": "Confirmed UKMTO 279-26 inbound tanker projectile hit; BOAT +4.31% / FRO +4.11%"
+   "context_2026-12-30": "Confirmed UKMTO 279-26 inbound tanker projectile hit; BOAT +4.31% / FRO +4.11%",
+   "context_2026-12-31": "UKMTO 281-26 YT Victory strike + confirmed Indian seafarer fatality on MV Ocean Freedom; AIS transits suppressed 80-90%"
   },
   {
    "from": "strait-of-hormuz",

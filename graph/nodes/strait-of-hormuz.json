@@ -3,7 +3,7 @@
  "name": "Strait of Hormuz",
  "type": "trade_route",
  "created": "2026-03-23",
- "last_updated": "2026-12-30",
+ "last_updated": "2026-12-31",
  "summary": "Strait of Hormuz, Day 266. The ship war moved to the strait's Omani side and turned lethal on 16–18 Nov: at least four merchant ships in transit were hit by projectiles 3–13 nm north of Khasab, with an Indian missing from the abandoned LPG carrier Tara Gas and a Jordanian missing from the ADNOC L&S tanker NAVIG8 MESSI (11 injured). NAVIG8 MESSI is row 17 of Iran's 2/3-Nov non-compliance list, so the graph's blacklist watch FIRED on its letter (dated 17 Nov) — but that shows only that a listed ADNOC tanker was struck and identified, not who fired: no official names an attacker (JMIC: 'no attributions'), the list is often applied after ships are hit, and most listed ships have never been attacked. No new UKMTO-logged hit was found on 19–20 Nov; Iran's navies keep claiming 'mine' hits on unnamed tankers that no tracker confirms. Traffic evidence conflicts: Reuters says crude shipments are 'roughly pre-war' and Brent fell on Gulf 'export flows', while Kpler has crude transits at about half the early-November level and Windward's AIS-visible counts are single digits. Selective Iranian control and enforcement by fire remain active watches. No November war-risk quote. Watches: blacklist — FIRED 17 Nov; enforcement and selective control (active); limpet/anchorage — closer (unconfirmed sightings); 15+/day lane test, Salalah meeting, 0.5% insurance — not fired.",
  "current": {
   "status": "Day 304: JMIC cumulative incidents reach 251 (16 Dec Hormuz hits); 2-day clean streak (Dec 26-27, zero new verified UKMTO hits); visible AIS ~3.2 commercial/tanker crossings/day (~7-10 total); JMIC SEVERE; Iranian Dec 27 mine/drone claims unverified",
@@ -86,8 +86,8 @@
    "notes": "REVIEWED 2026-10-13 — STAYS WATCHING — FURTHER AWAY: 15+ reached on some late-Sep/early-Oct days but never with zero attacks; Kpler 7 on 6 Oct; attacks on ~15 of the last 21 days.\n[prior] REVIEWED 2026-09-22 — STAYS WATCHING — NOT MET on either leg: counts 8–17/day (gCaptain/PortWatch/Windward) and five UKMTO-logged attacks in the window. Cooper's 'six-month-high FLOWS' is barrels via escorted VLCCs, not vessel count.\n[prior] REVIEWED 2026-09-17 — STAYS WATCHING — independent counts ",
    "status": "watching",
    "added": "2026-09-14",
-   "note_2026-12-28": "[reviewed, stays watching] Dec 28: 2-day clean streak (Dec 26-27) with zero verified UKMTO hits, but visible AIS traffic (~3.2 commercial / ~7-10 total/day) remains far below 15+/day threshold; earliest 5-day clean date Thu Dec 31. Stays watching.",
-   "note_2026-12-29": "[reviewed, stays watching] 2-day clean streak BROKEN Dec 28 by UKMTO 275-26 & 276-26; clock resets to Day 0."
+   "note_2026-12-29": "[reviewed, stays watching] 2-day clean streak BROKEN Dec 28 by UKMTO 275-26 & 276-26; clock resets to Day 0.",
+   "note_2026-12-31": "[reviewed, stays watching] AIS transits remain 7-9/day with UKMTO 281-26 logged Dec 30; 5-day clean-lane clock pinned at Day 0."
   },
   {
    "condition": "The postponed Salalah Iran–Gulf Hormuz meeting CONVENES with Saudi Arabia AND Bahrain attending and a signed lane text",
@@ -116,20 +116,11 @@
    ],
    "added": "2026-10-31",
    "notes": "First successful limpet attack 29 Oct (Louise 1, outbound, above the waterline; UKMTO 187-26). EOS's Martin Kelly: ships at anchor face 'particular risk'; ~490 vessels waiting outside the strait (JMIC 108). (intel KIN-B1)",
-   "note_2026-12-23": "[reviewed, stays watching] Dec 22 Khor Fakkan hits (GasLog Greece, Charlotte Maersk) were unknown projectiles during STS/transit, not confirmed hull-attached limpet devices at anchor.",
-   "note_2026-12-25": "[reviewed, stays watching] Dec 24 UKMTO 267-26 (Shinas) and 268-26 (Sohar, MT Al Tarf) were unknown projectile strikes rather than confirmed hull-attached limpet mines; trigger stays watching."
+   "note_2026-12-25": "[reviewed, stays watching] Dec 24 UKMTO 267-26 (Shinas) and 268-26 (Sohar, MT Al Tarf) were unknown projectile strikes rather than confirmed hull-attached limpet mines; trigger stays watching.",
+   "note_2026-12-31": "[reviewed, stays watching] UKMTO 281-26 (YT Victory at Fujairah anchorage) was an unidentified projectile strike, not a confirmed hull-attached limpet device. Stays watching."
   }
  ],
  "top_edges": [
-  {
-   "to": "shipping-tankers",
-   "type": "related",
-   "weight": 10.0,
-   "directness": 1,
-   "last_activated": "2026-12-30",
-   "activation_count": 36,
-   "context": "Confirmed UKMTO 279-26 inbound tanker projectile hit; BOAT +4.31% / FRO +4.11%"
-  },
   {
    "to": "brent-crude",
    "type": "stanchart_130_145_path_active_2_session_sustain_fired_may18",
@@ -147,6 +138,24 @@
    "last_activated": "2026-11-19",
    "activation_count": 6,
    "context": "16–17 Nov: Tara Gas (24 of 25 crew Indian) hit twice and abandoned off Khasab; one Indian missing; MEA: attacks 'must end' (no attacker named). [formula 10.0; CONFIRMED → max(old, formula)]"
+  },
+  {
+   "to": "shipping-tankers",
+   "type": "related",
+   "weight": 9.5,
+   "directness": 1,
+   "last_activated": "2026-12-31",
+   "activation_count": 37,
+   "context": "UKMTO 281-26 YT Victory strike + confirmed Indian seafarer fatality on MV Ocean Freedom; AIS transits suppressed 80-90%"
+  },
+  {
+   "to": "fujairah",
+   "type": "new_edge",
+   "weight": 8.5,
+   "directness": 2,
+   "last_activated": "2026-12-31",
+   "activation_count": 1,
+   "context": "Confirmed UKMTO 281-26 projectile strike on anchored PCTC YT Victory 5 nm off Fujairah + Gulf STS relocation to Oman/Gulf of Kutch"
   },
   {
    "to": "natural-gas-lng",
@@ -182,17 +191,14 @@
    "directness": 1,
    "last_activated": "2026-04-28",
    "activation_count": 0
-  },
-  {
-   "to": "irgc",
-   "type": "related",
-   "weight": 2.3,
-   "directness": 1,
-   "last_activated": "2026-04-22",
-   "activation_count": 0
   }
  ],
  "recent_signals": [
+  {
+   "date": "2026-12-31",
+   "headline": "JMIC/UKMTO threat remains SEVERE/Critical; AIS-visible transits suppressed 80-90% at 7-9/day (5-day clean-lane trigger pinned at Day 0 after UKMTO 281-26 projectile strike set Chinese-linked PCTC YT Victory ablaze 5 nm off Fujairah Dec 30). India confirmed 1 seafarer killed in Dec 28 MV Ocean Freedom drone strike. Separate Iranian claims of 6 tankers hitting mines disputed by UKMTO/JMIC. (Source: UKMTO, hormuz.now, Maritime Executive, gCaptain)",
+   "verification": "CONFIRMED"
+  },
   {
    "date": "2026-12-30",
    "headline": "UKMTO issued Alert 279-26 (~20:30 UTC Dec 29) confirming an inbound merchant tanker transiting the Strait of Hormuz was struck by an unknown projectile (crew safe, no pollution or major structural damage), keeping the clean-transit streak pinned at Day 0. Separately, IRGC Navy claimed via Tasnim/WANA that 2+3 'violating' tankers hit naval mines and caught fire east/west of Hormuz — uncorroborated by UKMTO/JMIC. (Sources: Gulf News, Middle East Eye, UKMTO; IRGC claims via Tasnim/WANA)",
@@ -222,11 +228,6 @@
    "date": "2026-12-27",
    "headline": "Zero new UKMTO/JMIC attack warnings logged Dec 26-27 following UKMTO 270-26 (Dec 25 Al Jubail strike), advancing the 5-day attack-free reopening clock to Day 1 clean (earliest 5-day checkpoint Thu Dec 31). AIS-visible commercial traffic remains choked at ~7-10 vessels/day (JMIC threat SEVERE); IRGC/Artesh claims of \"two more\" mine-struck tankers remain uncorroborated. (Sources: UKMTO, JMIC/gCaptain, Lloyd's List)",
    "verification": "CONFIRMED"
-  },
-  {
-   "date": "2026-12-26",
-   "headline": "Parliament Speaker Ghalibaf told Chinese media (Dec 25-26) Tehran enacted 'special wartime measures' for Chinese-owned/crewed/cargo vessels; operational AIS volumes remain choked well below >50 Chinese vessels/week (Lianhe Zaobao, Arab News).",
-   "verification": "REPORTED"
   }
  ],
  "historical_summaries": [
@@ -262,7 +263,7 @@
   },
   {
    "period": "2026-12",
-   "summary": "1 signals archived. [2026-12-26] UKMTO Warning 270-26 (Dec 25) confirmed a commercial tanker was struck by an unknown projectile 66 nm NE of Al Jubail, Saudi Arabia (fire extinguished, crew safe, no...",
+   "summary": "1 signals archived. [2026-12-26] Parliament Speaker Ghalibaf told Chinese media (Dec 25-26) Tehran enacted 'special wartime measures' for Chinese-owned/crewed/cargo vessels; operational AIS volumes remain...",
    "signal_count": 1,
    "auto": true
   }

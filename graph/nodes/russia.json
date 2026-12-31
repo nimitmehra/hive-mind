@@ -3,7 +3,7 @@
  "name": "Russia",
  "type": "country",
  "created": "2026-03-23",
- "last_updated": "2026-12-30",
+ "last_updated": "2026-12-31",
  "summary": "Russia, Day 241. Moscow is bidding to be the fourth channel on Iran: Lavrov's first wartime visit to Tehran (19 Oct), a GCC dialogue in Manama (18 Oct), Putin's offer of mediation to Witkoff (21 Oct) and Pezeshkian in Moscow on 27 Oct. The one concrete asset it brings, custody of Iran's enriched uranium, was refused by Rezaei ('not a single gram'). On energy the 11-Oct 'energy ceasefire' collapsed within days, the Trump–Putin diesel flows are modest, and Urals has swung from a premium to a ~$31 discount to Dated.",
  "current": {
   "status": "Day 303: Russian LNG tankers rushing to discharge at EU terminals ahead of Jan 1, 2027 EU import ban; UNSC/IAEA Iran shield unchanged"
@@ -11,7 +11,7 @@
  "active_triggers": [
   {
    "condition": "Riyadh publicly names Russia (SPA/MOFA statement) over targeting intelligence for Houthi or Iraqi-militia strikes, OR downgrades a Russia track (e.g. OPEC+ coordination), by 31 Dec",
-   "status": "watching",
+   "status": "expired",
    "cascade": [
     "russia",
     "saudi-arabia",
@@ -20,8 +20,10 @@
    ],
    "added": "2026-10-31",
    "notes": "AP/AURORAH (28 Oct) — REPORTED; Saudi Deputy Minister Krimly (mid-Oct): 'We do discuss these matters regularly with China and Russia'; Faisal–Lavrov (Atlanta) suggests Riyadh compartmentalises for now. (intel SAU-B2)",
-   "note_2026-12-24": "[reviewed, stays watching] FURTHER: Saudi Deputy FM Waleed al-Khuraiji attended the 7th Arab-Russian Cooperation Forum in Moscow without naming Russia; OPEC+ coordination intact.",
-   "note_2026-12-25": "[reviewed, stays watching] Unfired as of Dec 25; Lavrov met Arab/Iraqi FMs in Moscow Dec 23–24."
+   "note_2026-12-25": "[reviewed, stays watching] Unfired as of Dec 25; Lavrov met Arab/Iraqi FMs in Moscow Dec 23–24.",
+   "status_changed": "2026-12-31",
+   "status_detail": "Expired unfired Dec 31, 2026",
+   "note_2026-12-31": "[watching → expired] Dec 31 deadline passed with zero SPA/MOFA statements naming Russia and OPEC+ coordination intact through Q1 2027."
   }
  ],
  "top_edges": [
@@ -33,6 +35,15 @@
    "last_activated": "2026-12-08",
    "activation_count": 2,
    "context": "Refreshed on Dec 7 UNSC Res 2231/1737 procedural objection contesting E3/US snapback sanctions."
+  },
+  {
+   "to": "european-ttf-gas",
+   "type": "new_edge",
+   "weight": 7.5,
+   "directness": 2,
+   "last_activated": "2026-12-31",
+   "activation_count": 1,
+   "context": "Yamal LNG tankers piling up off Norway hours before Jan 1, 2027 EU full ban on long-term Russian LNG contracts"
   },
   {
    "to": "brent-crude",
@@ -88,6 +99,11 @@
  ],
  "recent_signals": [
   {
+   "date": "2026-12-31",
+   "headline": "Dec 31 trigger (Riyadh publicly naming Russia over targeting intel or downgrading OPEC+ coordination) expired unfired. Separately, AIS tracking shows Russian Yamal LNG ice-class tankers piling up empty off Norway ahead of Jan 1, 2027 EU full ban on long-term Russian LNG contracts and UK maritime bans; DPM Alexander Novak called the embargo 'energy suicide.' (Source: gCaptain, Barents Observer, Anadolu Agency)",
+   "verification": "CONFIRMED"
+  },
+  {
    "date": "2026-12-30",
    "headline": "Russian UN Ambassador Vasily Nebenzia denounced US Havana strikes at the Dec 29 UNSC session and pledged continued assistance to Cuba. OPEC+ quotas held steady into year-end; EU ban on remaining long-term Russian LNG contracts takes effect Jan 1, 2027. (Sources: Jerusalem Post, EnergyNow)",
    "verification": "CONFIRMED"
@@ -115,11 +131,6 @@
   {
    "date": "2026-12-23",
    "headline": "Iran more than doubled northern Caspian Sea port traffic (>70% from Russia) to import Russian grain, food, and animal feed to offset the US Persian Gulf blockade, though winter Volga ice cuts capacity 60%–70%. Separately, EU 22nd sanctions package (adopted Dec 17) bars crude/petroleum/LNG tankers carrying Russian P&I insurance from EU ports starting Mar 19, 2027 and added 74 shadow-fleet vessels (total 735). Zero SPA/MOFA statement naming Russia on Houthi targeting intel. (Source: gCaptain, S&P Global, EU Council, Japan Times)",
-   "verification": "CONFIRMED"
-  },
-  {
-   "date": "2026-12-22",
-   "headline": "Russia joined the unanimous 15-0 UNSC resolution on Dec 21 recommending Catherine Pollard as 2-month caretaker UN Secretary-General (Jan 1-Feb 28, 2027) amid P5 deadlock. Zero Riyadh SPA or MOFA statements publicly naming Russia over Houthi targeting intelligence. (Sources: Al Jazeera, UN.org)",
    "verification": "CONFIRMED"
   }
  ],
@@ -156,7 +167,7 @@
   },
   {
    "period": "2026-12",
-   "summary": "1 signals archived. [2026-12-19] P5 deadlock after 11 inconclusive UNSG polls forced the UNSC on Dec 18-19 to nominate Catherine Pollard (Guyana) as a 2-month administrative caretaker from Jan 1, 2027,...",
+   "summary": "1 signals archived. [2026-12-22] Russia joined the unanimous 15-0 UNSC resolution on Dec 21 recommending Catherine Pollard as 2-month caretaker UN Secretary-General (Jan 1-Feb 28, 2027) amid P5 deadlock. Zero...",
    "signal_count": 1,
    "auto": true
   }
