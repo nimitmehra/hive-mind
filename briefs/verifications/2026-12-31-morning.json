@@ -1,0 +1,62 @@
+{
+  "date": "2026-12-31",
+  "edition": "morning",
+  "mode": "production",
+  "workflow_version": "v4.1-earned-context-cards",
+  "models": {
+    "selector": "inherit",
+    "writer": "inherit",
+    "verifier": "inherit"
+  },
+  "total_elapsed_s": 118.22,
+  "brief_words": 2550,
+  "brief_lines": 123,
+  "render_stats": {
+    "total_words": 2548,
+    "total_points": 9,
+    "cards_with_context": 3,
+    "cards_with_watch": 2,
+    "max_point_words": 146,
+    "market_rows": 9,
+    "critical_lint_count": 0,
+    "warning_lint_count": 3
+  },
+  "rewrites": 0,
+  "final_verify": {
+    "status": "PASS",
+    "items_checked": 42,
+    "fails": [],
+    "flags": [],
+    "unexplained_jargon": [],
+    "editorial_score_1_to_10": 9.5
+  },
+  "history": [
+    {
+      "attempt": 1,
+      "write_s": 38.81,
+      "verify_s": 31.45,
+      "render_stats": {
+        "total_words": 2548,
+        "total_points": 9,
+        "cards_with_context": 3,
+        "cards_with_watch": 2,
+        "max_point_words": 146,
+        "market_rows": 9,
+        "critical_lint_count": 0,
+        "warning_lint_count": 3
+      },
+      "py_crit": [],
+      "py_warn": [
+        "The War, Shipping & Diplomacy [card #1]: what_happened is 86w (target <= 75) — trim filler.",
+        "The War, Shipping & Diplomacy [card #3]: what_happened is 86w (target <= 75) — trim filler.",
+        "Total rendered brief is 2548 words (slightly above 2250 soft cap)."
+      ],
+      "status": "PASS",
+      "claims_checked": 42,
+      "critical_issues": [],
+      "minor_issues": [],
+      "unexplained_jargon": [],
+      "clarity_score": 9.5
+    }
+  ]
+}
