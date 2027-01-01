@@ -3,7 +3,7 @@
  "name": "Qatar",
  "type": "country",
  "created": "2026-03-23",
- "last_updated": "2026-12-31",
+ "last_updated": "2027-01-01",
  "summary": "Qatar, Day 290 (2026-12-15). Physical LNG damage at Ras Laffan (repairs to mid/late-2029) is now cascading into 2027 contract allocations: Petronet LNG disclosed on Dec 15 that QatarEnergy slashed its 2027 ACQ by one-third (7.5 -> 5 MTPA) with force majeure to GAIL/IOCL/BPCL still active, while Nakilat-operated LNG carrier Al Kharsaah was reportedly struck in Hormuz on Dec 14 (structural damage, crew safe). Diplomatically, Doha remains a non-combatant Gulf host (condemning the Dec 14 Kuwait strike) while keeping mediation channels open.",
  "current": {
   "ttf_gas": "European TTF gas eased to ~€57/MWh off its highs (3 Aug) as Qatar sent its FIRST LNG tanker through Hormuz in >3 weeks — a genuine physical-easing signal on the strike pause. Still elevated; QatarEnergy force majeure floor persists. The first sign the LNG cascade may be starting to unwind, though sustained resumption is unconfirmed.",
@@ -36,8 +36,8 @@
    ],
    "added": "2026-11-12",
    "notes": "Added 12 Nov. Poland's Orlen terminated a 1 Mtpa 2009 oil-linked QatarEnergy contract (to 2034) citing the 'ongoing force majeure' — the first buyer to cancel (The National, 11 Nov; 60-day notice). QatarEnergy silent; its notice covers shipments 'until the end of the year'. A second cancellation or an extension past 31 Dec would show Ras Laffan's outage turning into lost long-term market share. A single consultant's claim of an extension (Eurasia Business News) does not count. (intel SAU-B3)",
-   "note_2026-12-30": "[reviewed, stays watching] FM active through Dec 31 (1 day left); no second buyer termination or formal post-Dec 31 extension yet.",
-   "note_2026-12-31": "[reviewed, stays watching] Partial FM extension into May 2027 reported for Italy's Edison (Forbes ME), but no formal on-the-record blanket extension or second buyer termination yet; deadline Jan 31, 2027. Stays watching."
+   "note_2026-12-31": "[reviewed, stays watching] Partial FM extension into May 2027 reported for Italy's Edison (Forbes ME), but no formal on-the-record blanket extension or second buyer termination yet; deadline Jan 31, 2027. Stays watching.",
+   "note_2027-01-01": "[reviewed, stays watching] 2027-01-01: Petronet renewed downstream/tanker FM Dec 31 citing no Jan 2027 clarity, but did not terminate SPA and QatarEnergy has not issued an on-the-record blanket extension. Stays watching."
   }
  ],
  "top_edges": [
@@ -78,6 +78,15 @@
    "context": "CONFIRMED QatarEnergy plan to buy +7-10 MTPA additional US LNG as Ras Laffan repairs extend to mid-to-late 2029"
   },
   {
+   "to": "indian-oil-marketing",
+   "type": "supply_shock",
+   "weight": 6.0,
+   "directness": 1,
+   "last_activated": "2027-01-01",
+   "activation_count": 2,
+   "context": "Confirmed Petronet LNG Dec 31 renewal of force majeure notices to GAIL/IOCL/BPCL & QatarEnergy over Jan 2027 loading silence"
+  },
+  {
    "to": "helium",
    "type": "related",
    "weight": 5.5,
@@ -95,15 +104,6 @@
    "activation_count": 0
   },
   {
-   "to": "indian-oil-marketing",
-   "type": "supply_shock",
-   "weight": 4.5,
-   "directness": 1,
-   "last_activated": "2026-12-15",
-   "activation_count": 1,
-   "context": "QatarEnergy formally slashed Petronet LNG's 2027 ACQ by one-third (7.5 -> 5 MTPA) citing Ras Laffan facility damage, keeping force majeure active to GAIL/IOCL/BPCL (GAIL -6–7%, Petronet -4–5% Dec 15)."
-  },
-  {
    "to": "strait-of-hormuz",
    "type": "doha_hosting_hormuz_heu_frozen_asset_negotiation_venue",
    "weight": 3.4,
@@ -113,6 +113,11 @@
   }
  ],
  "recent_signals": [
+  {
+   "date": "2027-01-01",
+   "headline": "Petronet LNG renewed force majeure notices to GAIL/IOCL/BPCL and on tankers to QatarEnergy Dec 31 citing lack of Jan 2027 loading clarity after prior FM ran through Dec 31 (ANI, Economic Times). QatarEnergy issued no on-the-record blanket FM extension; Ras Laffan train repairs unchanged (mid-to-late 2029). Qatar FM expected at Tehran regional summit (REPORTED: MEE). Mainland quiet.",
+   "verification": "CONFIRMED"
+  },
   {
    "date": "2026-12-31",
    "headline": "Zero mainland strikes Dec 30-31. Industry reporting (Forbes Middle East/OilPrice) indicates QatarEnergy extended force majeure notices on specific European long-term contracts (including Italy's Edison) into early May 2027, though no formal blanket on-the-record QatarEnergy extension or second buyer termination has been confirmed ahead of Jan 31, 2027 trigger deadline. (Source: Forbes Middle East, Gulf News)",
@@ -141,11 +146,6 @@
   {
    "date": "2026-12-25",
    "headline": "Qatar mainland remained quiet on Dec 24–25 with zero new Ras Laffan repair-timeline extension (remains mid-to-late 2029) and no second long-term buyer contract termination beyond Orlen; QatarEnergy's winter force majeure continues underpinning LNG floors even as spot TTF eased to €63.84/MWh. (Source: OilPrice.com, market-data.json)",
-   "verification": "CONFIRMED"
-  },
-  {
-   "date": "2026-12-24",
-   "headline": "Mainland remained quiet on Dec 23–24; OilPrice.com (Dec 24) reported that Qatar's ongoing Hormuz LNG export disruptions have pushed the anticipated 2026 global LNG glut into 2027. (Sources: OilPrice.com, Gulf News)",
    "verification": "CONFIRMED"
   }
  ],
@@ -182,7 +182,7 @@
   },
   {
    "period": "2026-12",
-   "summary": "1 signals archived. [2026-12-23] Qatar mainland quiet Dec 22–23; Qatar MOFA condemned the Dec 21–22 Iranian strike on Kuwait's Ali Al-Salem Air Base, stressing indivisible GCC security. (Source: Qatar MOFA,...",
+   "summary": "1 signals archived. [2026-12-24] Mainland remained quiet on Dec 23–24; OilPrice.com (Dec 24) reported that Qatar's ongoing Hormuz LNG export disruptions have pushed the anticipated 2026 global LNG glut into...",
    "signal_count": 1,
    "auto": true
   }

@@ -3,29 +3,29 @@
  "name": "Brent Crude",
  "type": "commodity",
  "created": "2026-03-23",
- "last_updated": "2026-12-31",
+ "last_updated": "2027-01-01",
  "summary": "Front-month February Brent (BZG27.NYM) eased -0.55% to $94.81/bbl on Dec 3 (Wed settle $95.33), slipping $0.19 back below the $95.00 India deployment gate as Wednesday's bearish EIA +3.3M bbl US crude build and Rystad 2027 surplus warnings offset early bids from the Dec 2 MT Glasgow Hormuz strike and Riyadh missile debris. Curve structure remains contained (Feb–WTI Jan spread $8.06/bbl, Feb–Mar backwardation $2.65/bbl). Continuous BZ=F (-3.33% to $92.16) is a contract-roll distortion. War attribution ~75-80% (Hormuz holds the ~$95 floor; supply/inventory data caps upside).",
  "current": {
-  "price": "$87.54/bbl (Mar-27 BZH27.NYM, +3.82% 1D)",
+  "price": "$90.33/bbl (Mar-27 BZH27.NYM, +7.13% 1D)",
   "delta_1d": "+0.11% (BZG27); -2.59% BZ=F roll artifact",
   "delta_1m": "+0.29% (BZG27)",
   "delta_vs_4jul": "n/a",
   "regime": "EXPORT RECOVERY + SURPLUS OUTWEIGH WAR HEADLINES (19–20 Nov): Friday's drop oil-specific on 'export flows' (Reuters); Houthi Saudi-port threat not priced; condition 1 MET; Jan–Dec27 spread $14.57",
   "roll_note": "BZ=F = January since 2 Nov. January expires ~30 Nov: count only the contract front on the settle date.",
   "physical_gap": "No new EFP print; Flynn 'roughly zero' (17–18 Nov); FRED spot $92.94 (17 Nov)",
-  "driver": "~65% war / ~35% macro (US-Iran direct-talks dip offset by Tehran non-response & 251-incident JMIC tally)",
+  "driver": "85% war / 15% non-war (NYT Iran strike report + MT Al Faya/Sohar alerts)",
   "note": "Deployment gate (<$95) AT THRESHOLD; Jan–Dec27 backwardation $17.11; Brent–WTI $10.76.",
   "backwardation_jan_dec27": "$19.66/bbl",
   "wti_jan": "$84.12",
   "backwardation": "$2.60/bbl (Feb–Mar)",
   "gate_status": "MET DECISIVELY ($3.37 below $95 gate)",
-  "spread": "$9.71/bbl active (BZG27-CLG27, -$0.18 vs Dec 24; $0.29 below $10 gate)",
+  "spread": "$9.46/bbl (+$1.31 d/d, <$10 gate)",
   "status": "Above $95 deployment gate (+$0.44); awaiting Sun 29 Nov OPEC+ communique & Mon 30 Nov open",
   "daily_change": "+0.26%",
   "brent_mar": "$88.25/bbl",
   "brent_wti_spread": "$8.15/bbl",
   "jan_expiry": "$95.66 (Nov 30)",
-  "wti": "$79.39/bbl (+3.97%)",
+  "wti": "$80.87/bbl (Feb-27 CLG27.NYM, +5.91% 1D)",
   "deployment_gate": "MET — $2.54 below $95 gate",
   "change_1d": "-1.04%",
   "spread_wti": "$8.48/bbl (vs CLF27 $83.15; Feb-Mar backwardation $2.84)",
@@ -46,11 +46,6 @@
   "wti_feb27": 77.89
  },
  "price_snapshots": [
-  {
-   "date": "2026-12-11",
-   "price": "$87.34/bbl (-3.15%)",
-   "trigger": "Broke below $88 on US House 213-208 war-powers vote, Eisenkot swearing-in, and Aramco -$8/bbl Asian OSP discount (~55% war de-escalation / ~45% macro-supply)"
-  },
   {
    "date": "2026-12-12",
    "price": "$84.77/bbl (BZG27.NYM, -6.00% 1D)",
@@ -85,6 +80,11 @@
    "date": "2026-12-31",
    "price": "$87.54/bbl (+3.82% on BZH27.NYM; WTI $79.39 +3.97%)",
    "trigger": "Dec 31 Houthi Riyadh missile/Al Majdoul Tower alert + Mar-a-Lago Iran-strike deliberations reversed Dec 30 EIA +5.0M bbl build; Brent-WTI spread $8.15/bbl (roll-assisted)"
+  },
+  {
+   "date": "2027-01-01",
+   "price": "$90.33/bbl (BZH27.NYM)",
+   "trigger": "Daily move +7.13% on NYT Iran strike report + Hormuz/Oman tanker alerts; Brent-WTI spread $9.46/bbl"
   }
  ],
  "active_triggers": [
@@ -163,11 +163,11 @@
   {
    "to": "us-10y-yield",
    "type": "energy_cpi_passthrough_gasoline_27pct_fueloil_52pct_10y_4_97",
-   "weight": 7.5,
+   "weight": 8.0,
    "directness": 1,
-   "last_activated": "2026-12-12",
-   "activation_count": 9,
-   "context": "CONFIRMED: -6.00% Brent drop to $84.77 drove US 10Y par -5 bps to 4.88% (completing Day 3 <5.00%)"
+   "last_activated": "2027-01-01",
+   "activation_count": 10,
+   "context": "Confirmed +15 bp US 10Y par jump to 5.21% Dec 31 partially driven by +7.13% Brent surge (30% war / 70% non-war)"
   },
   {
    "to": "marine-war-risk-insurance",
@@ -180,6 +180,11 @@
   }
  ],
  "recent_signals": [
+  {
+   "date": "2027-01-01",
+   "headline": "Active front-month Mar-27 Brent (BZH27.NYM) surged +7.13% (+$6.01) to $90.33/bbl Dec 31 (Apr-27 +6.76% to $88.42; Feb-27 WTI +5.91% to $80.87) on NYT report Trump weighing renewed Iran strikes + Hormuz/Oman tanker attacks (85% war / 15% non-war). Active Brent-WTI spread widened +$1.31 to $9.46/bbl (<$10 gate); still -$39.67 below $130 trigger (market-data.json, CNBC).",
+   "verification": "CONFIRMED"
+  },
   {
    "date": "2026-12-31",
    "headline": "Active front-month Mar-27 Brent (BZH27.NYM) surged +3.82% to $87.54/bbl on Dec 31 (WTI +3.97% to $79.39) on Houthi Riyadh tower alert and reports of US weighing renewed Iran strikes—reversing Dec 30's -2.62% drop ($87.03 expiring Feb-27) after EIA's surprise +5.0M bbl US crude build (to 428.3M bbl). Active Brent-WTI spread narrowed to $8.15/bbl (<$10 India gate, though ~$2.71 is Feb->Mar backwardation roll). (Source: market-data.json, EIA, Reuters)",
@@ -209,11 +214,6 @@
    "date": "2026-12-26",
    "headline": "CREA analysis (FT/Indian Express, Dec 25) quantified a $680B excess global energy-import bill in 2026 ($2.2B/day Mar-Dec; peaking $105B in Oct) from the Iran war and Russian refinery strikes, with EU (~€100B), China, and India absorbing the brunt while US (+$72B) and Russia (+$52B) captured windfalls. Active Feb 2027 Brent holds $90.80/bbl (spread $9.87/bbl, $0.13 below $10 stress gate) ahead of Mon Dec 28 reopen (CREA, market-data.json).",
    "verification": "REPORTED"
-  },
-  {
-   "date": "2026-12-25",
-   "headline": "Front-month Feb 2027 Brent (BZG27.NYM) steadied +0.17% to $90.80/bbl in shortened Christmas Eve trade (Mar Brent $88.22, $2.58 backwardation) while Feb WTI (CLG27.NYM) slipped -0.44% to $80.93/bbl on an unexpected EIA US crude build—widening the active Brent–WTI spread +$0.51 to $9.87/bbl (still <$10 India cash-deployment gate, headroom narrowed to $0.13). Attribution: ~65% war (mainland strike restraint vs. Hormuz tanker-incident floor) / ~35% EIA build & holiday-thin macro. (Source: market-data.json, CNBC/Reuters, OilPrice.com)",
-   "verification": "CONFIRMED"
   }
  ],
  "historical_summaries": [
@@ -249,7 +249,7 @@
   },
   {
    "period": "2026-12",
-   "summary": "1 signals archived. [2026-12-24] Front-month Feb 2027 Brent (BZG27.NYM) broke below $90, falling -1.24% to $89.53/bbl (down $4.37 from Tue's $93.90 peak; Mar BZH27 -1.06% to $87.51, $2.02 backwardation; Feb...",
+   "summary": "1 signals archived. [2026-12-25] Front-month Feb 2027 Brent (BZG27.NYM) steadied +0.17% to $90.80/bbl in shortened Christmas Eve trade (Mar Brent $88.22, $2.58 backwardation) while Feb WTI (CLG27.NYM) slipped...",
    "signal_count": 1,
    "auto": true
   }
