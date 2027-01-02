@@ -1,0 +1,62 @@
+{
+  "date": "2027-01-02",
+  "edition": "morning",
+  "mode": "production",
+  "workflow_version": "v4.1-earned-context-cards",
+  "models": {
+    "selector": "inherit",
+    "writer": "inherit",
+    "verifier": "inherit"
+  },
+  "total_elapsed_s": 137.22,
+  "brief_words": 2192,
+  "brief_lines": 121,
+  "render_stats": {
+    "total_words": 2185,
+    "total_points": 9,
+    "cards_with_context": 3,
+    "cards_with_watch": 2,
+    "max_point_words": 128,
+    "market_rows": 8,
+    "critical_lint_count": 0,
+    "warning_lint_count": 0
+  },
+  "rewrites": 0,
+  "final_verify": {
+    "status": "PASS",
+    "items_checked": 73,
+    "fails": [],
+    "flags": [
+      "In Section I, Card 5 ('Iran's Guards ban tanker loading at Gulf ports, eyeing $100 oil test'), 'US oil up nearly 8% and Brent near $90 to $95—after December 31 closes of $90.33 and $80.87' reversed the parallel order of the two benchmarks ($90.33 is Brent, $80.87 is US oil/WTI). Clarified inline in corrected_brief_markdown to '$80.87 for US oil and $90.33 for Brent'."
+    ],
+    "unexplained_jargon": [],
+    "editorial_score_1_to_10": 9.5
+  },
+  "history": [
+    {
+      "attempt": 1,
+      "write_s": 34.84,
+      "verify_s": 32.48,
+      "render_stats": {
+        "total_words": 2185,
+        "total_points": 9,
+        "cards_with_context": 3,
+        "cards_with_watch": 2,
+        "max_point_words": 128,
+        "market_rows": 8,
+        "critical_lint_count": 0,
+        "warning_lint_count": 0
+      },
+      "py_crit": [],
+      "py_warn": [],
+      "status": "PASS",
+      "claims_checked": 73,
+      "critical_issues": [],
+      "minor_issues": [
+        "In Section I, Card 5 ('Iran's Guards ban tanker loading at Gulf ports, eyeing $100 oil test'), 'US oil up nearly 8% and Brent near $90 to $95—after December 31 closes of $90.33 and $80.87' reversed the parallel order of the two benchmarks ($90.33 is Brent, $80.87 is US oil/WTI). Clarified inline in corrected_brief_markdown to '$80.87 for US oil and $90.33 for Brent'."
+      ],
+      "unexplained_jargon": [],
+      "clarity_score": 9.5
+    }
+  ]
+}

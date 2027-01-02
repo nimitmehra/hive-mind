@@ -3,10 +3,10 @@
  "name": "Islamic Revolutionary Guard Corps (IRGC)",
  "type": "institution",
  "created": "2026-03-28",
- "last_updated": "2027-01-01",
- "summary": "IRGC, Day 241. The operator of the Hormuz ship war by Iran's own officials' account: Reuters' Iranian sources say the leadership approved an October escalation to keep oil high before the US midterms, the SNSC secretary says Iran hits 'five or six every night', CENTCOM blamed an IRGC projectile for the GFS Pride sinking, and Lloyd's List now names Iran as the targeter; UKMTO still attributes nothing per incident and the IRGC's own specific claims (mines, 'seven vessels') have repeatedly been false. Tactics shifted to engine-room hits, small-boat RPGs and spotter dhows; its strait authority's sanctions list is 124 ships. Rhetoric widened to Gulf undersea cables and 'new weapons'.",
+ "last_updated": "2027-01-02",
+ "summary": "IRGC, Day 306 (2027-01-02). Absorbed a high-visibility CENTCOM GBU-43/B MOAB strike on its Farsi Island forward Navy outpost and targeted strikes on IRGC chief Ahmad Vahidi's Mashhad compound (fate unconfirmed), while executing retaliatory Operation Fath al-Mobin ballistic missile/drone salvos against Israel and five Gulf states. Doctrinally escalated the maritime war by announcing a ban on oil tanker berthing at all Persian Gulf and Gulf of Oman terminals effective 17:00 Tehran time Jan 2, placing Fujairah, Sohar, Ras Tanura, and Basra in its stated target envelope.",
  "current": {
-  "status": "Day 305: Tasnim claims 6-7 tankers burning in Hormuz (unverified by UKMTO); operational projectile strikes hit MT Al Faya and tanker off Sohar."
+  "status": "Day 306: Executing Operation Fath al-Mobin salvos; Farsi Island Navy outpost hit by US GBU-43/B MOAB; banned tanker berthing at all Persian Gulf & Gulf of Oman terminals eff. 17:00 Tehran time Jan 2 (RHETORIC/THREAT)."
  },
  "active_triggers": [
   {
@@ -57,9 +57,18 @@
    "type": "management_not_free_passage_pre_positioning_iran_oman_toll_mechanism_day4_of_14",
    "weight": 10.0,
    "directness": 1,
-   "last_activated": "2026-12-30",
-   "activation_count": 17,
-   "context": "UKMTO 279-26 projectile hit + IRGC Navy multi-tanker mine claims"
+   "last_activated": "2027-01-02",
+   "activation_count": 18,
+   "context": "CONFIRMED ACTION: UKMTO 003-27, JMIC SEVERE, AIS -75% to -90%, plus IRGC tanker berthing ban."
+  },
+  {
+   "to": "fujairah",
+   "type": "threat",
+   "weight": 5.0,
+   "directness": 1,
+   "last_activated": "2027-01-02",
+   "activation_count": 1,
+   "context": "NEW EDGE (RHETORIC/THREAT): Official IRGC Navy directive banning oil tanker berthing at Persian Gulf & Gulf of Oman terminals eff. 17:00 Tehran time Jan 2, placing Fujairah in stated target envelope."
   },
   {
    "to": "iran",
@@ -108,17 +117,14 @@
    "directness": 1,
    "last_activated": "2026-03-31",
    "activation_count": 0
-  },
-  {
-   "to": "houthis",
-   "type": "related",
-   "weight": 2.0,
-   "directness": 1,
-   "last_activated": "2026-03-31",
-   "activation_count": 0
   }
  ],
  "recent_signals": [
+  {
+   "date": "2027-01-02",
+   "headline": "IRGC launched Operation Fath al-Mobin retaliatory missile and drone salvos against Israel and Gulf host bases (claiming hits on Al-Minhad, Ali Al Salem, and Al Udeid — unverified), while suffering a CENTCOM GBU-43/B MOAB strike on its Farsi Island Navy outpost. Doctrinally escalating beyond Hormuz transit interdiction, IRGC Navy Command officially banned oil tankers from berthing or loading at any Persian Gulf or Gulf of Oman terminal effective 17:00 Tehran time (19:00 IST) Jan 2, threatening to strike defiant ports directly (RHETORIC/THREAT pending post-deadline enforcement). (Sources: WANA, Middle East Eye, Türkiye Today, CENTCOM)",
+   "verification": "CONFIRMED"
+  },
   {
    "date": "2027-01-01",
    "headline": "IRGC-linked Tasnim escalated unverified Hormuz mine claims overnight to 6-7 'non-compliant' tankers burning (CLAIMED; uncorroborated by UKMTO/JMIC, which log projectile hits on MT Al Faya and off Sohar). Hormozgan local channels attributed Bandar Abbas noises to controlled IRGC Navy detonations (Tribune, UKMTO).",
@@ -148,11 +154,6 @@
    "date": "2026-12-26",
    "headline": "IRGC Navy and Iranian state media (Mehr, WANA) claimed four 'non-compliant' oil tankers hit naval mines near Hormuz on Dec 25; unverified by UKMTO, JMIC, or CENTCOM (Mehr, WANA, MEE).",
    "verification": "CLAIMED"
-  },
-  {
-   "date": "2026-12-26",
-   "headline": "IRGC spokesman Brig. Gen. Hossein Mohebbi threatened (Dec 25) to turn US-linked Middle East AI/cloud data centers 'into ashes' if US strikes resume; zero kinetic or cyber action (Tasnim, Al Jazeera, MEE).",
-   "verification": "RHETORIC/THREAT"
   }
  ],
  "historical_summaries": [
@@ -188,7 +189,7 @@
   },
   {
    "period": "2026-12",
-   "summary": "1 signals archived. [2026-12-25] IRGC Navy claimed additional tankers struck naval mines in the eastern Strait of Hormuz (pushing Tehran's unverified 2-day tally to 11–14, denied by US Treasury Secretary...",
+   "summary": "1 signals archived. [2026-12-26] IRGC spokesman Brig. Gen. Hossein Mohebbi threatened (Dec 25) to turn US-linked Middle East AI/cloud data centers 'into ashes' if US strikes resume; zero kinetic or cyber...",
    "signal_count": 1,
    "auto": true
   }

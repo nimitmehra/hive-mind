@@ -3,10 +3,10 @@
  "name": "Israel",
  "type": "country",
  "created": "2026-03-23",
- "last_updated": "2027-01-01",
- "summary": "Israel transitioned to a new minority government on 2026-12-10 as former IDF Chief of Staff Gadi Eisenkot was sworn in as 15th PM (58–50 Knesset vote), ousting Benjamin Netanyahu and forming an 8-member security cabinet with Avigdor Liberman (Defense) and Yair Lapid (Foreign Affairs). Eisenkot's coalition guidelines drop Netanyahu's regime-change objective on Iran; Trump warmly congratulated Eisenkot and invited him to the White House, while mainland Iran reached Night 21 without US/Israeli airstrikes. Iran's PGSA countered on Dec 11 with a 24-month Hormuz transit ban on any commercial vessel calling at Israeli ports from Jan 1, 2027.",
+ "last_updated": "2027-01-02",
+ "summary": "Israel, Day 306 (2027-01-02). Three weeks into PM Gadi Eisenkot's minority government (58–50 Knesset vote Dec 10), Israel launched joint Operation True Alliance with the US against mainland Iran, ending the 42-night pause. Nationwide sirens, airspace closure, and Home Front Command lockdowns followed Iranian ballistic retaliation, though IDF/CENTCOM reported most missiles intercepted with no widespread casualties. The war immediately strained Eisenkot's parliamentary arithmetic as far-Left Arab-Jewish lawmakers condemned the offensive; the northern Hezbollah front remains quiet under stern IDF deterrence warnings.",
  "current": {
-  "status": "Day 305: Security establishment fears 'closing window' after Trump 'nothing imminent'; 3rd week anti-Eisenkot rallies; IDF 2026 toll 113 deaths; zero 72h unilateral strike leak.",
+  "status": "Day 306: Joint Operation True Alliance underway with US; airspace closed & Home Front Command lockdown; majority of Iranian retaliatory missiles intercepted (no mass casualties); far-Left bloc condemns war; NSC warns off UAE transit.",
   "mainland_iran_quiet_nights": 39,
   "us_aid_deadline_days_remaining": 2,
   "imminent_strike_leaks": "None"
@@ -22,12 +22,12 @@
    ],
    "added": "2026-03-23",
    "notes": "REVIEWED 2026-09-22 — STAYS WATCHING — no.\n[prior] REVIEWED 2026-09-17 — STAYS WATCHING — nothing.\n[prior] REVIEWED 2026-09-14 — STAYS WATCHING — nothing.",
-   "note_2026-11-19": "[reviewed, stays watching] NOT FIRED — no Israel–Iran fire 16–19 Nov. (intel ISR A-7)",
-   "note_2026-11-20": "[reviewed, stays watching] NOT FIRED — no Israel–Iran fire 19–20 Nov. (intel ISR A-4)"
+   "note_2026-11-20": "[reviewed, stays watching] NOT FIRED — no Israel–Iran fire 19–20 Nov. (intel ISR A-4)",
+   "note_2027-01-02": "[reviewed, stays watching] 2027-01-02: Zero reports of Iranian projectiles targeting Dimona during Jan 2 retaliatory salvos. Stays watching."
   },
   {
    "condition": "Channel 12/13 or Haaretz publishes IDF imminent-strike preparation on Iran track within 72 hours",
-   "status": "active",
+   "status": "resolved",
    "cascade": [
     "israel",
     "iran",
@@ -37,11 +37,22 @@
    ],
    "added": "2026-04-22",
    "notes": "REVIEWED 2026-10-13 — NEAR-MISS, NOT RE-FIRED: the 8-Oct Channel 12 report describes a US instruction to prepare within three weeks, contradicted by the President the same day; Haaretz (10 Oct) has the IDF arguing for delay.\n[prior] REVIEWED 2026-09-22 — REMAINS ACTIVE (carried) — NOT met this window: no such report 17–21 Sep; Washington, not Jerusalem, is the decision node.\n[prior] REVIEWED 2026-09-17 — REMAINS ACTIVE (historical) — NOT acted on; Israel stayed out of the Sept US–Iran cycles; the Germany meeting is coordination",
-   "note_2026-12-28": "[reviewed, stays active] Dec 28: Zero Channel 12/13 or Haaretz leaks of imminent 72h IDF Iran strike; Mar-a-Lago hold intact. Stays active (monitoring).",
-   "note_2026-12-31": "[reviewed, stays active] Zero Channel 12/13 or Haaretz leaks of an imminent 72h unilateral IDF Iran strike on Dec 30-31; NSC head Nitzan Alon briefed cabinet Dec 30 after Vance talks."
+   "note_2026-12-31": "[reviewed, stays active] Zero Channel 12/13 or Haaretz leaks of an imminent 72h unilateral IDF Iran strike on Dec 30-31; NSC head Nitzan Alon briefed cabinet Dec 30 after Vance talks.",
+   "status_changed": "2027-01-02",
+   "status_detail": "Superseded by confirmed joint US-Israel execution of Operation True Alliance on Jan 2, 2027",
+   "note_2027-01-02": "[active → resolved] 2027-01-02: Superseded by confirmed joint US-Israel execution of Operation True Alliance on Jan 2, 2027."
   }
  ],
  "top_edges": [
+  {
+   "to": "iran",
+   "type": "related",
+   "weight": 10.0,
+   "directness": 1,
+   "last_activated": "2027-01-02",
+   "activation_count": 7,
+   "context": "CONFIRMED ACTION: Joint Operation True Alliance strikes on Iranian nuclear, chemical, air-defense, and leadership targets."
+  },
   {
    "to": "hezbollah",
    "type": "jun7_3_idf_killed_katz_no_withdrawal_ops_continue",
@@ -59,15 +70,6 @@
    "last_activated": "2026-12-28",
    "activation_count": 11,
    "context": "Confirmed IDF Bekaa Valley strikes Dec 27; Beirut airport resumed; Dahiyeh blasts confirmed non-IDF accident"
-  },
-  {
-   "to": "iran",
-   "type": "related",
-   "weight": 10.0,
-   "directness": 1,
-   "last_activated": "2026-11-20",
-   "activation_count": 6,
-   "context": "19–20 Nov: Ynet 'the die has been cast' (unnamed); IDF on record: 'no change to the current instructions'; no Israel–Iran fire (REPORTED/PREPARATION). [activation at unchanged weight: reported/preparation/rhetoric or tangential]"
   },
   {
    "to": "united-states",
@@ -88,6 +90,11 @@
   }
  ],
  "recent_signals": [
+  {
+   "date": "2027-01-02",
+   "headline": "PM Gadi Eisenkot confirmed Israel launched joint Operation True Alliance (Covenant of Truth) with the US against Iran's nuclear, chemical, air-defense, and leadership targets after concluding diplomacy was exhausted. Iranian retaliatory ballistic missiles triggered nationwide Israeli sirens, airspace closure (Ben Gurion suspended), and Home Front Command lockdown; IDF Chief Eyal Zamir and CENTCOM reported the majority of missiles were intercepted with no widespread casualties inside Israel. Far-Left Arab-Jewish coalition-enabling bloc condemned the offensive as 'imperialist madness,' and Israel's NSC warned citizens to avoid UAE transit flights. (Sources: Jerusalem Post, Times of Israel, AP/GPB, Anadolu Agency)",
+   "verification": "CONFIRMED"
+  },
   {
    "date": "2027-01-01",
    "headline": "Israeli security officials told Ynetnews (Jan 1) they fear a 'closing window' for US-led strikes after Trump's 'nothing imminent' remark. PM Eisenkot faces a 3rd week of right-wing rallies (Jerusalem Post) and public war fatigue after IDF released 2026 toll of 113 military deaths. Zero Channel 12/13 or Haaretz 72h unilateral strike leak.",
@@ -116,11 +123,6 @@
   {
    "date": "2026-12-28",
    "headline": "PM Gadi Eisenkot convened an emergency NSC meeting on violent domestic protests (Channel 12 vs Haaretz diverged on West Bank extremist involvement); Israeli prosecutors indicted an IAF reserve major for allegedly using classified intelligence to bet on Polymarket regarding Iran/Yemen strikes. (Source: Times of Israel, Jerusalem Post, The Block)",
-   "verification": "CONFIRMED"
-  },
-  {
-   "date": "2026-12-28",
-   "headline": "IDF expanded eastern Lebanon strikes into the Bekaa Valley (including Nabi Chit) on Dec 27, while both IDF and Hezbollah rapidly denied any Israeli strike in early Dec 28 Beirut Dahiyeh explosions (confirmed accidental shoe-factory chemical fire). Night 38 mainland Iran quiet; 3 days to Dec 31 US aid target with zero formal State/OMB notice. (Source: France 24, Times of Israel, Jerusalem Post, Guardian)",
    "verification": "CONFIRMED"
   }
  ],
@@ -157,7 +159,7 @@
   },
   {
    "period": "2026-12",
-   "summary": "1 signals archived. [2026-12-27] PM Eisenkot confirmed briefing opposition leader Netanyahu on Dec 25 over US 2027 military aid continuity (4 days to Dec 31, zero formal US termination notices). Domestically,...",
+   "summary": "1 signals archived. [2026-12-28] IDF expanded eastern Lebanon strikes into the Bekaa Valley (including Nabi Chit) on Dec 27, while both IDF and Hezbollah rapidly denied any Israeli strike in early Dec 28...",
    "signal_count": 1,
    "auto": true
   }
